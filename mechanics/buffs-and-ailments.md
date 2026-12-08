@@ -1,0 +1,1282 @@
+# Buffs, debuffs and ailments
+
+1278 visible buff and debuff names with their tooltip text (the game files also keep some from old or removed content). For full explanations of ailments and mechanics, see the glossary ([Ignite](../mechanics/glossary/ignite.md) and the other files in `glossary/`). Grep the name.
+
+- **A Fragment of Freezing Star**: You are taking cold damage over time from being near a cold fragment of the Temple of Kopec's Sun.
+- **A Fragment of Sun**: You are taking fire damage over time from being near a fragment of the Temple of Kopec's Sun.
+- **Abberath's Fury**: Create a small explosion with each step, dealing fire damage in an area around you.
+- **Absorption Charges**: Players Recoup a percentage of Elemental Damage they take as Energy Shield for each Absorption Charge they have.
+- **Abyssal Cry**: Your movement speed is reduced.
+- **Abyssal Tempest**: A portion of your Damage is Converted to Chaos Damage.
+- **Abyssal Wasting**: Debuff reduces life regeneration rate by 50%.
+- **Acceleration Shrine**: Increased Skill and Movement Speed.
+- **Acceleration Shrine**: You have increased Action Speed and Projectile Speed
+- **Acceleration Shrine**: You have increased Skill and Movement Speed.
+- **Accuracy and Crits Aura**: Allies have increased Accuracy and Critical Hit Chance
+- **Acid Pit**: You are taking Chaos Damage
+- **Additional Life Recovery**: You are recovering additional life from a Flask.
+- **Additional Totems**: You summon additional totems
+- **Adrenaline**: You deal increased Damage, and have increased Attack, Cast and Movement Speed and additional Physical Damage Reduction.
+- **Affliction Charges**: Players gain more Damage with Ailments and more Effect of Non-Damaging Ailments for each Affliction Charge they have.
+- **Aid of the Draiocht**: You have the aid of the Draíocht. Return to the Blackwood.
+- **Alchemist's Genius**: Flasks have increased effect on you, and you gain an increased number of Flask Charges.
+- **Align Fate Delay**: You must wait before having your fate align again.
+- **Align Fate**: Align Fate will create a visage when an enemy is present.
+- **Alva's Gift**: You have increased Quantity and Rarity of Items found
+- **Always Crit Aura**: Allies always get Critical Hits
+- **Amanamu's Void**: Damage can only be dealt to targets inside the Void.
+- **Ambush**: Your next Melee Attack will be exerted by Ambush
+- **Amethyst Charm**: You have additional Chaos Resistance.
+- **Amethyst Flask**: You have additional Chaos Resistance
+- **Ancestral Cry**: You have embodied Kaom. Your Strikes and Slams are Ancestrally Boosted.
+- **Ancestral Earthbreaker**: You have increased Area of Effect with Melee Skills.
+- **Ancestral Embankment**: Your Glory generation is improved.
+- **Ancestral Protector**: You have more Attack Speed.
+- **Ancestral Warchief**: You deal more Melee Damage.
+- **Ancient Flame**: You are taking Fire Damage over Time and have reduced Skill and Movement Speed while standing in the Flame
+- **Ancient Flame**: You are taking Fire Damage over Time while standing in the Flame
+- **Ancient Surge**: You are taking Lightning Damage over Time
+- **Ancient's Challenge**: You are treated as having additional Power.
+- **Anger Aura**: Grants additional Fire Damage
+- **Animus Sensitivity**: Gain Life Recoup and cause Animus Exchange to Sacrifice additional Life and Energy Shield.
+- **Annihilating Light**: You take more Fire damage from hits, less Cold damage from hits and have additional chance to be Ignited
+- **Antidote Charm**: All Poison has been removed from you, and you cannot be Poisoned.
+- **Apocalypse**: You are bringing the wrath of nature down upon your enemies.
+- **Aquamarine Flask**: The effect of being Frozen on you is reduced.
+- **Arakaali Shrine**: You have increased Chaos Damage, gain some Physical and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.
+- **Arc Trap**: You are slowed
+- **Arcane Cloak**: Grants Added Lightning Damage, and a percentage of damage from hits will be taken from this buff before your Life or Energy Shield.
+- **Arcane Embankment**: You have increased Critical Hit Chance.
+- **Arcane Surge**: You have increased Cast Speed and Mana Regeneration.
+- **Arcane Tempest**: You have increased Elemental Damage and Cast Speed. You gain 10 life over one second when you cast a spell.
+- **Archon of Chayula**: You deal more Physical and Chaos Damage, Wither enemies on Hit and periodically create Chaos Tornados.
+- **Archon of Undeath**: Your Minions deal more Damage. More Cooldown Recovery Rate for Command Skills. More Limit of Temporary Minion Skills.
+- **Archon Recovery**: You cannot gain Archon buffs.
+- **Arctic Armour**: Some Physical and Fire damage to you is prevented, Consumes Mana
+- **Arctic Armour**: When you are Hit by a Melee Attack, you retaliate with Cold Damage but lose a stage.
+- **Arctic Armour**: You are gaining stages of a retaliatory barrier over time.
+- **Arctic Armour**: You are immune to being Frozen. While stationary, you take less fire and physical damage.
+- **Arctic Vortex**: Your movement speed is slowed and you are taking Cold Damage over time
+- **Arena Master's Presence**: You have 20% increased Damage, Attack, Cast and Movement Speed.
+- **Armour Break**: A portion of Armour has been Broken.
+- **Armour Immunity**: All Armour has been repaired on you, and your Armour is Indestructible.
+- **Artillery Embankment**: You deal more Damage against Immobilised Enemies.
+- **Assassin's Blade**: Instantly kill non-Boss Monsters on Hit
+- **Asset Lock Buff**: You have increased item rarity.
+- **Asset Lock Inactive**: You have not activated your Asset Lock. If you do so, it'll provide an increase to item rarity.
+- **Augury of Penitence**: You take increased Elemental Damage
+- **Augury of Penitence**: You take increased Elemental Damage and deal less Elemental Damage.
+- **Aukuna's Hunt**: You are affected by Aukuna's Hunt. Aukuna will fire additional projectiles at you. Keep moving!
+- **Aukuna's Lasso**: You are being slowed by Aukuna's Lasso and are losing flask charges! Run away to break the tether.
+- **Aul's Uprising**: Enemies have increased Critical Strike chance against you.
+- **Aul's Uprising**: You provide extra flask charges when killed.
+- **Aul's Uprising**: You recover slower from being stunned.
+- **Avian's Flight**: You and your minions have increased Movement Speed.
+- **Avian's Might**: You and your minions have a chance to deal Double Damage.
+- **Balance**: You are testing the game with raw stats and blanket mods. You should never see this outside of Grinding Gear Games.
+- **Balek's Gift**: You have increased Quantity and Rarity of Items found
+- **Bane**: You are taking Chaos Damage over time.
+- **Baranite Cleric's Aura**: You are dealing a portion of Physical Damage as Extra Lightning Damage and have higher chance to Shock.
+- **Barbs**: You are dealing Thorns damage on Hit with skills supported by Barbs
+- **Barbs**: You are dealing Thorns damage twice on Hit with skills supported by Barbs
+- **Barkskin**: Taking damage to your Energy Shield will bolster your Armour.
+- **Basalt Flask**: You have more Armour
+- **Bastion of Hope**: You are being granted Block Chance by a Guardian
+- **Bastion of Hope**: You are being granted Stun Immunity by a Guardian
+- **Battlemage's Cry**: Your attack damage is affected by increases and reductions to spell damage, and your critical strike chance is increased.
+- **Bear Trap**: You are held in place by a Bear Trap and will take increased damage from Traps and Mines.
+- **Bear Trap**: Your Movement Speed is lowered and you will take increased damage from Traps and Mines.
+- **Behead**: You have taken a modifier from a slain Rare Monster.
+- **Berserk**: You deal more damage, have more attack speed, more movement speed and take less damage.
+- **Bestial Roar**: You are slowed.
+- **Bhatair's Vengeance**: You are infused with glacial rage, gaining a portion of your Damage as Cold Damage.
+- **Binding Chains**: Slowed by Binding Chains. Move to break the chains
+- **Bismuth Flask**: You have additional Elemental Resistances
+- **Black Powder Blitz**: Your dodge roll is replaced by an explosive leap.
+- **Blackflame Ignite**: Move to the active cemetery to complete the ritual to nullify Catarina's power.
+- **Blackflame Ignite**: You are taking fire damage
+- **Blackflame**: You have no Life or Energy Shield Recovery
+- **Blade Flurry**: Your Blade Flurry has more damage
+- **Blade Vortex**: You have blades in a Blade Vortex around you
+- **Blasphemy**: You are applying the effects of socketed Curse Skills to enemies in an area.
+- **Blazing Critical**: You are dealing additional Fire damage with Attacks.
+- **Bleeding Immunity**: All Bleeding has been removed from you, and Bleeding cannot be inflicted on you.
+- **Bleeding**: Debuff inflicts Physical damage over time. This Damage bypasses Energy Shield.
+- **Bleeding**: You are Bleeding, causing you to take Physical Damage over time.
+- **Blessing of The Immured Fury**: You have increased Item Rarity, Armour, Evasion and Energy Shield, and Gain 30% of Damage as Extra Lightning Damage
+- **Blight**: You are taking Chaos Damage Over Time
+- **Blinded**: Debuff reduces Accuracy and Evasion.
+- **Blitz Charge**: You gain bonuses from your Ascendancy for having Blitz Charges
+- **Block Test**: Testing only!!!!
+- **Blood Bladestorm**: You are in a Blood Bladestorm
+- **Blood Boil**: Enemies in your Presence accumulate blood boils periodically. When they die, the boils pop applying Corrupted Blood to targets near them.
+- **Blood Charges**: These charges are granted by and affect your Reap skill.
+- **Blood Drained**: You are taking physical damage and have reduced movement speed.
+- **Blood Fever**: You are taking Physical and Fire damage over time.
+- **Blood of the Bearer**: Grants Life regeneration
+- **Blood of the Bearer**: You are taking Physical Damage over Time
+- **Blood of the Warrior**: Tukohama's blood roars in your veins.
+- **Blood Offering**: You have increased Damage, and are Regenerating Life
+- **Blood Purge**: You are taking physical damage over time from a Blood Purge
+- **Blood Rage**: Life degeneration, life leech, increased rate of attack. You gain Frenzy charges for killing enemies
+- **Blood Rage**: Taking Physical Damage over time based on Life and Energy Shield, while increasing Attack Speed and Life Leech. Killing an enemy refreshes the buff duration and can grant a Frenzy Charge.
+- **Blood Remnant**: You have increased Life regeneration rate from collecting the spilled blood of your fallen Enemies
+- **Blood Ritual**: You are taking physical damage over time from a Blood Ritual
+- **Blood Salve**: Reduces Flask Charges used and remove Corrupted Blood when you use a flask.
+- **Blood Stance**: You are in Blood Stance.
+- **Blood Stance**: You are in Blood Stance. You have a chance to Bleed on hit with attacks.
+- **Bloodhound's Mark**: Receives Heavy Stun buildup from Blood Loss, and releases a blood explosion when killed or Heavy Stunned.
+- **Boiling Blood**: You are taking Fire Damage over time
+- **Boiling Blood**: You are taking Physical & Fire Damage over time.
+- **Boiling Blood**: You are taking Physical Damage over time
+- **Bone Armour**: A percentage of all Damage from Hits is taken from this buff before your Life or Energy Shield. You are Immune to Bleeding.
+- **Bone Offering**: You are taking less Damage from Hits while shielded.
+- **Bone Offering**: You have Block Chance, Spell Block Chance, and recover Life when you Block
+- **Bone Roil**: You are taking Physical Damage over time from the Bone Roil
+- **Boon of the First Ones**: Einhar is granting you life regeneration, life leech and life on kill.
+- **Branching Affliction**: You are taking Physical and Chaos Damage while standing in the Branching Affliction.
+- **Briarpatch**: Your Physical Attack damage is stored, and casting a Spell will create a patch of Thorny Ground that deals the stored damage to enemies moving over it.
+- **Bringer of Flame**: An Infernalist is granting you all your Damage contributes to Ignite Chance and Magnitude
+- **Brittle Armour**: Physical damage taken causes Armour Break on you.
+- **Brittle Conflux**: All of your damage inflicts Brittle.
+- **Broken Stance**: Each Attack Hit taken has added Physical damage.
+- **Brutal Attack**: Attacks with fervour
+- **Brutal Charges**: Players gain a chance to deal Triple Damage and increased Stun Threshold for each Brutal Charge they have.
+- **Brutal Shrine**: Your hits have Knockback, and increased Damage and Stun Duration
+- **Brutally Pinned**: You cannot move
+- **Burning Arrow**: You are taking fire damage over time.
+- **Burning Aura**: You are taking burning damage while standing in the burning aura
+- **Burning Bond**: You are taking Fire Damage over time
+- **Burning Ground**: Debuff inflicts Fire damage over time
+- **Burning Orb**: You are taking Fire Damage while near a Burning Orb
+- **Burning Shrine**: Fire rains down around you
+- **Burning**: You are taking fire damage over time.
+- **Burning**: You have been affected by an enemy's Herald of Ash, dealing Fire Damage over time to you
+- **Called Shots**: You are ready to Mark an enemy.
+- **Called Shots**: You cannot yet Mark another enemy with this Skill.
+- **Cannot Die Aura**: Other Allies Cannot Die
+- **Carrion Golem**: Your Carrion Golem is granting additional Physical Damage for Non-Golem Minions
+- **Cat's Agility**: You have increased Attack and Cast Speed.
+- **Cat's Stealth**: You have increased Critical Strike Chance, a chance to avoid Damage, and are harder for enemies to see.
+- **Caustic Ground**: You are taking Chaos Damage from standing in Caustic Ground
+- **Caustic Ground**: You are taking Chaos Damage over time and your Movement Speed is being reduced due to standing on Tor Gul's vomit.
+- **Caustic Strike**: You are creating Caustic Ground around you. Keep moving to remove this Debuff.
+- **Caustic Webbing**: You are taking increased Chaos Damage
+- **Cauterised Flesh**: You have lower maximum Fire Resistance and your Travel Skills have less Cooldown Recovery Speed
+- **Challenger Charges**: You gain bonuses from your Ascendancy for having Challenger Charges
+- **Chaos & Cold Beam Debuff**: You are taking increased Chaos and Cold Damage the longer you are in the beam
+- **Chaos & Cold Beam**: You are taking Chaos and Cold Damage Over Time
+- **Chaos & Physical Beam Debuff**: You are taking increased Chaos and Physical Damage the longer you are in the beam
+- **Chaos & Physical Beam**: You are taking Chaos and Physical Damage over time
+- **Chaos Empowerment**: You have increased Chaos Damage taken. You take reduced Damage from all other Damage types.
+- **Chaos Golem**: Your Chaos Golem is granting you additional Physical Damage Reduction
+- **Chaos Resistance Loss**: You have reduced Chaos Resistance.
+- **Chaos Sandstorm**: You are taking chaos damage over time.
+- **Chaos Surge**: Your next Projectile Attack will cause a Chaos explosion
+- **Chaotic Bond**: You are taking Chaos Damage over time
+- **Charged Dash Stage**: DNT-UNUSED Your Charged Dash has more Damage when released.
+- **Charged Net**: You are being slowed by a charged net.
+- **Charged Shrine**: You have a chance to gain a Power, Frenzy or Endurance Charge on Hit and on Kill, and gain extra bonuses from Charges.
+- **Charged Staff**: Your Quarterstaff swings release slashing waves of energy, and are empowered with Lightning.
+- **Charged Tornado**: You take increased damage while standing in the Charged Tornado
+- **Cheat**: You are using alternate skill art
+- **Chieftain's Wrath**: You deal a portion of your Physical Damage as extra Fire Damage
+- **Chill Immunity**: All Chill has been removed from you, and you cannot be Chilled.
+- **Chill Prevention**: You cannot be Chilled
+- **Chilled Ground**: Slowed.
+- **Chilled**: Slowed.
+- **Chilling Bond**: You are taking Cold Damage over time
+- **Chilling Conflux**: All of your damage Chills.
+- **Chilling Vision**: You have reduced movement speed and are taking Cold Damage over Time
+- **Choking Miasma**: You are taking Chaos Damage over time
+- **Clarity Aura**: Grants Mana regeneration
+- **Cleansing Charm**: All Curses have been removed from you, and Curses cannot be inflicted on you.
+- **Coated in Azurite**: You are taking Cold Damage over time and have reduced Movement Speed.
+- **Cold Aegis**: Cold Damage from Hits is taken from this Aegis before your Life or Energy Shield. The Aegis will be restored to full value if you take no Cold Damage from Hits for a while.
+- **Cold Aegis**: The Aegis is depleted. It will be restored to full value after a short delay.
+- **Cold Beam**: You are slowed and taking Cold Damage from a Cold Beam skill
+- **Cold Beam**: You are taking Cold Damage over time
+- **Cold Conflux**: You deal more Cold Damage
+- **Cold Damage Aura**: Allies deal additional cold damage
+- **Cold Empowerment**: You have increased Cold Damage taken. You take reduced Damage from all other Damage types.
+- **Cold Exposure**: Debuff inflicts lowered Cold Resistance.
+- **Cold Resistance Loss**: You have reduced Cold Resistance.
+- **Cold Snap**: You are taking cold damage over time from a Cold Snap
+- **Cold Surge**: Your next Projectile Attack will cause a Cold explosion
+- **Cold Swarm**: You are taking Cold Damage from a Cold Swarm
+- **Cold Thorns**: You reflect cold damage when hit
+- **Cold Thorns**: You reflect Cold Damage when Hit
+- **Cold Vulnerability**: Lowered Cold Resistance to a minimum of 0
+- **Combat Rush**: Your next Travel skill will be faster. Doesn't apply to skills supported by Close Combat Support.
+- **Combat-Ready**: You deal increased Damage, and have increased Attack, Cast and Movement Speed.
+- **Concentrated Darkness**: You are taking Physical Damage over time while near the sphere of darkness.
+- **Conductivity**: Curse inflicts lowered Lightning Resistance.
+- **Consecrated Ground**: Grants Life Regeneration
+- **Consecrated Ground**: Grants Life Regeneration, and reduces the effect of Curses on you.
+- **Consecrated Ground**: You are on an enemy's Consecrated Ground.
+- **Consuming Tempest**: You have Soul Eater.
+- **Contagion**: Debuff inflicts Chaos damage over time.
+- **Convalescence**: Energy Shield Recharge cannot be interrupted. This Buff is removed at maximum Energy Shield.
+- **Convergence**: You deal more Elemental Damage.
+- **Converted**: You have been temporarily converted to another team
+- **Copied Modifier**: You have copied Modifiers from Monsters for yourself.
+- **Coralito's Signature**: You are taking Chaos Damage and your Critical Strikes do not deal Extra Damage. You have a chance to Poison and Poisons from Critical Strikes are stronger.
+- **Corpse Walk**: While you are moving, you spawn corpses beneath you each second.
+- **Corrupted Blood Immunity**: All Corrupted Blood has been removed from you, and Corrupted Blood cannot be inflicted on you.
+- **Corrupted Blood**: Debuff inflicts Physical damage over time.
+- **Corrupted Ground**: You are taking Physical Damage over time
+- **Corrupting Fever**: Your Corrupting Fever skill applies Corrupted Blood when you hit enemies.
+- **Corrupting Fulmination**: You are taking Lightning Damage over time
+- **Corrupting Shrine**: All item drops are Corrupted.
+- **Corrupting Smoke**: You are taking Physical Damage over time
+- **Corrupting Tempest**: Items you find are Corrupted.
+- **Corruption of the Awakener**: You take 10% increased Damage and are 6% slower for each stack.
+- **Corundum Flask**: Your Stun Threshold is increased, and you cannot be stunned more than once during this flask effect.
+- **Coruscating Elixir**: Chaos damage does not cause doubled loss of Energy Shield
+- **Costly Might**: You are faster, leech Life from Physical Attack Damage and deal increased Physical Damage, but are taking Physical Damage over time
+- **Costly Potency**: DNT-UNUSED You are faster, DO NOT leech Life from Elemental Damage and deal increased Elemental Damage, but are taking Fire Damage over time
+- **Covered in Ash**: Movement speed Slowed and takes increased Fire damage.
+- **Covered in Frost**: You Critical Strike chance is lowered and you take Increased Cold Damage.
+- **Covered in Oil**: Movement speed Slowed and inflicted with Fire Exposure. Ignited Ground or Detonator Skills are guaranteed to Ignite.
+- **Covered in Spiders**: You are covered in spiders! Burn them off! You move faster but Attack and Cast slower and deal less Damage.
+- **Covered in Webs**: You have reduced movement speed while covered in webs.
+- **Covetous Shrine**: You have increased Item Quantity and Rarity but take increased Damage
+- **Crab Aspect**: Aspect of the Crab grants you additional Physical Damage Reduction per Crab Barrier.
+- **Craiceann's Torment**: Craiceann's Roar reduces your damage and speed, and increases your damage taken.
+- **Craicic Presence**: Allies take reduced damage and chill enemies when hit.
+- **Creeping Agony**: You are taking Burning Damage from a Creeping Agony
+- **Creeping Darkness**: Light Radius, Item Rarity and Item Quantity decays over time, and are increased by kills.
+- **Creeping Frost**: You are taking cold damage over time from Creeping Frost's chilling area
+- **Creeping Ice**: You are taking Cold Damage from Creeping Ice
+- **Critical Weakness**: Hits have additional Critical Hit Chance based on Critical Weakness magnitude.
+- **Crown of the Tyrant**: You have reduced Resistances.
+- **Cruelty**: Skills supported by Cruelty Support deal more damage over time.
+- **Crushing Darkness**: You take more Cold damage from hits, less Fire damage from hits and have additional chance to be Frozen
+- **Crystallised Fear**: You cannot move.
+- **Cutscene in Progress**: Right-click to skip cutscene.
+- **Cyclone**: You have stages from channelling Cyclone. These charges will be lost while not channelling.
+- **Damage Aura**: Grants increased Damage
+- **Damage Aura**: You deal increased Damage
+- **Damage Reduction Aura**: Allies take less Damage
+- **Dancing Dervish**: Manifested Dancing Dervishes are disabling their original item.
+- **Dark Tempest**: DNT-UNUSED You are within a Dark Tempest. Your spells are empowered with cold damage.
+- **Dark Vortex**: You are taking damage from Lunaris's Dark Vortex
+- **Darkness**: The darkness is overwhelming; you are dying. Get to the light!
+- **Darkness**: You are fighting against the darkness! Your movement speed against the flow is slowed, and you are taking Physical Damage over time.
+- **Darkness**: You are slowed and are taking Physical Damage over time.
+- **Darkness**: You are taking Physical Damage over time.
+- **Darkness**: You deal no Damage while in Darkness.
+- **Darktongue's Kiss**: You are taking Chaos Damage Over Time
+- **Daze Immunity**: All Daze has been removed from you, and you cannot be Dazed.
+- **Daze**: Damage is building up Daze.
+- **Dazed**: Debuff inflicts 50% more Stun buildup.
+- **Deadly Resolve**: Getting Hit by an enemy will Trigger Deadly Resolve, dealing Physical damage in an area towards that enemy.
+- **Death Geas**: You take increased damage from Hits and Ailments.
+- **Death Walk**: With each step, destroys a nearby corpse to deal fire damage in an area.
+- **Death Wish**: A number of your minions are affected by Death Wish.
+- **Death's Oath**: You are taking Chaos Damage over time
+- **Death**: You are dying from being outside of the active Royale combat zone. Follow the pointer underneath your character.
+- **Deathly Chill**: You are taking Cold Damage over time.
+- **Debilitate**: Debuff Slows movement speed and inflicts less damage dealt.
+- **Decay**: Debuff inflicts Chaos damage over time.
+- **Decaying Memory**: You are slowed while in the decayed area of the Memory. You will be removed from the Memory if you travel too far into the decayed area.
+- **Decaying Spores**: You are taking Physical Damage over time from a Foul Sage's Spores.
+- **Deep One's Presence**: Allies deal extra cold damage and have a chance to blind on hit.
+- **Defiance Banner Stage**: Your Banner is gaining stages while you carry it.
+- **Defiance Banner**: You have more Armour and Evasion, and increased Movement Speed.
+- **Defiance Banner**: Your Critical Strike Chance is reduced.
+- **Defiance**: You defy pain, up to a point.
+- **Degeneration Aura**: Enemies take Chaos Damage over time
+- **Degeneration Aura**: Enemies take Lightning Damage over time
+- **Degeneration Aura**: Enemies take Physical Damage over time
+- **Demigod's Authority**: You have increased item rarity
+- **Demolished Armour**: Increased Physical damage taken.
+- **Demonflame**: You are transformed by Demonic power. You lose Life every second per stack of Demonflame.
+- **Desecrated Ground**: You are taking Chaos Damage while standing on Desecrated Ground
+- **Desecrated Ground**: You are taking Physical damage over time and cannot recover Life or Energy Shield.
+- **Desolation of the Awakener**: You are taking Fire Damage, Physical Damage, Chaos Damage, Lightning Damage, have reduced maximum Fire, Chaos, and Lightning Resistances, and cannot Recover Life or Energy Shield.
+- **Despair**: Curse inflicts lowered Chaos Resistance.
+- **Destructive Link**: You are sharing your critical strike chance with the linked target.
+- **Destructive Link**: You have additional critical strike multiplier, and use the link's source's critical strike chance for main hand hits.
+- **Determination Aura**: Grants more Armour
+- **Detonating Arrow**: You are gaining stages by channelling the Detonating Arrow skill.
+- **Detonation Imminent**: Volatility will soon detonate
+- **Devouring Darkness**: You are taking Physical Damage over time.
+- **Devouring Tempest**: Nearby corpses are devoured to heal you.
+- **Dexterity Motes**: Virtuous Barrier grants increased Evasion, Armour and Energy Shield for each Dexterity Mote. You lose a random Mote when you are Hit.
+- **Diamond Flask**: You have increased Critical Hit Chance
+- **Diamond Shrine**: Always deals Critical Hits.
+- **Diamond Shrine**: You always deal Critical Hits
+- **Diamond Shrine**: You always deal Critical Hits.
+- **Digestive Acid**: You are taking Physical and Chaos damage over time
+- **Diluting Touch**: You are gaining less Flask Charges and your Flasks have reduced Effect. This debuff is removed when you stop being Delirious.
+- **Discipline**: You have additional Total Energy Shield.
+- **Disorientated**: Your attack and cast speeds are lowered.
+- **Divination Distillate**: Grants increased Item Quantity, Item Rarity, Elemental Resistances and Light Radius
+- **Divine Beam**: You are taking fire damage over time.
+- **Divine Beam**: You are taking increased fire damage the longer you are in the beam.
+- **Divine Charge**: You are charged with divine energy
+- **Divine Flare**: You are losing Resolve over time from a Divine Flare
+- **Divine Flare**: You are taking Burning Damage from a Divine Flare
+- **Divine Ire**: You're gathering energy from all around you, preparing to unleash it.
+- **Divine Opportunity**: Grants longer Perfect Timing window.
+- **Divine Shrine**: Taking 80% less damage.
+- **Divine Shrine**: You cannot be Damaged
+- **Divine Shrine**: You cannot be Damaged.
+- **Divine Tempest**: You cannot be Damaged.
+- **Divinity**: You are empowered with Divinity, making you Immune to Damage and able to destroy Aspects of Divinity
+- **Divinity**: You are larger, deal more Elemental Damage, take less Elemental Damage and are immune to Curses.
+- **Doedre's Suffering**: Your action speed is 5% slower for each stack of Doedre's Suffering.
+- **Doedre's Torment**: You are taking 6% increased damage for each stack of Doedre's Torment.
+- **Doedre's Withering**: You and your Minions are dealing 5% less damage for each stack of Doedre's Withering.
+- **Doomed**: You are about to die.
+- **Doryani's Conflagration**: You are taking fire damage over time.
+- **Doryani's Conflagration**: You are taking increased fire damage the longer you are in the beam.
+- **Dousing Charm**: All Burning has been removed from you, and Burning cannot be inflicted on you.
+- **Dousing Charm**: All Ignite has been removed from you, and Ignite cannot be inflicted on you.
+- **Dread Banner Maximum Fortification**: You have additional maximum Fortification.
+- **Dread Banner Stage**: Your Banner is gaining stages while you carry it.
+- **Dread Banner**: A Banner is granting you more Elemental Ailment threshold, additional maximum Elemental Resistances, as well as Flask charge generation.
+- **Dread Banner**: You are less accurate.
+- **Dreamer's Gift**: You have increased Item Rarity in Breach Hives
+- **Dreamer's Might**: You deal more Damage and are immune to Damage
+- **Drenched**: Easier to Shock and Freeze.
+- **Drought**: Your flask and charm charges are being drained over time and you cannot gain flask or charm charges
+- **Drowning**: You are being slowed and suffocated by grasping bile.
+- **Drowning**: You are drowning and will die soon
+- **Druidic Prowess**: Each Druidic Prowess grants 10% increased Skill Speed and causes Hits with Spell Damage to grant 3 Rage. Maximum 3 Druidic Prowess.
+- **Duration Test**: Skill Effect Duration, Buff Duration
+- **Dying Breath**: Grants increased Damage
+- **Dying Breath**: You have increased effect of Curses on you
+- **Dying Sun**: You have increased Area of Effect, and fire additional Projectiles
+- **Eaten Soul**: Gain increased Skill Speed from devouring the souls of nearby dead.
+- **Ebon Affliction**: Shadow scarabs are swarming into your flesh. You will be banished from the Viridian Wildwood at 10 stacks.
+- **Echoing Shrine**: Your skills are repeated.
+- **Echoing Tempest**: Your skills are repeated.
+- **Effigeal Embankment**: You are dealing increased Damage over Time.
+- **Effigy**: You are bonded to a nearby Effigy. Damage from hits dealt to the Effigy is also reflected to you. Move away from the Effigy to break the bond
+- **Eldritch Battery**: You have Eldritch Battery, allowing you to spend Energy Shield for Costs of Skills.
+- **Eldritch Decay**: You are taking Physical Damage while standing in Eldritch Decay
+- **Eldritch Empowerment**: Sirus has imbued you, increasing your speed and causing your non-Chaos Damage to deal extra Chaos Damage.
+- **Electrified Rune**: You are taking Lightning Damage and losing Mana.
+- **Electrified**: Lightning damage causes Electrocution buildup.
+- **Electrifying Bond**: You are taking Lightning Damage over time
+- **Electrifying Gaze**: You have 30% less action speed.
+- **Electrifying Orb**: You are taking Lightning Damage over Time
+- **Electrifying Sight**: You are taking Lightning Damage over Time
+- **Elemental Aegis**: Elemental Damage from Hits is taken from this Aegis before your Life or Energy Shield. The Aegis will be restored to full value if you take no Elemental Damage from Hits for a while.
+- **Elemental Aegis**: The Aegis is depleted. It will be restored to full value after a short delay.
+- **Elemental Archon**: You deal more Elemental Damage with Spells.  More Ignite chance with Spells.  More Freeze Buildup with Spells. More Shock chance with Spells.
+- **Elemental Conflux**: All of your damage Shocks, Chills, and Ignites.
+- **Elemental Damage Aura**: Allies deal increased Elemental Damage
+- **Elemental Damage Taken Increase**: You take increased Elemental Damage.
+- **Elemental Exposure**: Lowered elemental Resistances.
+- **Elemental Reflection Aura**: Allies Reflect Elemental Damage
+- **Elemental Reflection**: Reflects Elemental Damage
+- **Elemental Thorns**: Fire a Projectile which deals Damage of each Element Damage when you take Elemental Damage.
+- **Elemental Warding**: You are immune to Curses
+- **Elemental Warding**: You are unaffected by Curses
+- **Elemental Weakness**: Curse inflicts lowered Elemental Resistances.
+- **Elusive**: You have increased Movement Speed, and additional chance to avoid damage. This buff's effects are reduced over time.
+- **Emberstorm**: Nearby Volatile Emberstorms are attracted to you
+- **Emergency Reload**: Your ammo is Empowered.
+- **Endless Hazard**: You take Physical Damage whenever you use a movement skill
+- **Endless Pain**: You are taking increased damage from all sources
+- **Endurance Charges**: You have Endurance Charges. These can interact with or augment certain skills and effects.
+- **Enduring Cry**: You have extra physical damage reduction and elemental resistance for each endurance charge you have.
+- **Enduring Shrine**: Increased Life and Defences.
+- **Enduring Shrine**: You have increased Life and Defences.
+- **Energy Blade**: You have less energy shield while your weapons are Energy Blades.
+- **Energy Shield Aura**: Allies have Energy Shield
+- **Energy Shield Regeneration**: You are Regenerating Energy Shield
+- **Enervation**: You are taking Physical Damage over time and your Resolve is being drained.
+- **Enervation**: You have less Movement Speed, and cannot Recover Life or Energy Shield
+- **Enfeeble**: Curse inflicts less damage dealt.
+- **Engulfed by Ghostfire**: You are taking fire damage over time
+- **Enhanced Culling**: Your Culling Strike threshold is increased.
+- **Enlarging Tempest**: Your Damage and Size are increased, and you take reduced Damage.
+- **Enlightening Shrine**: Grants increased Experience.
+- **Enlightening Shrine**: You gain increased Experience.
+- **Ensnared**: You are slowed by an Ensnaring Arrow. Move away from the arrow to break the Snare.
+- **Entangle Vines**: Movement speed Slowed by each attached vine. Moving breaks the vines.
+- **Envy Aura**: Grants additional Chaos Damage
+- **Eroding Touch**: You are taking increased Damage. This debuff is removed when you stop being Delirious.
+- **Escalating Vulnerability**: You are taking increased damage. The effect of this increases every second
+- **Esh's Storm**: You are taking Lightning Damage over time
+- **Essence Drain Regeneration**: You are regenerating life from Essence Drain
+- **Essence Drain**: Debuff inflicts Chaos damage over time.
+- **Essence Glutton**: You have Mana and Energy Shield Regeneration per nearby corpse
+- **Essence of Anger**: You have reduced Fire Resistance.
+- **Essence of Hatred**: You have reduced Cold Resistance.
+- **Essence of Misery**: You are taking Chaos Damage over time.
+- **Essence of Wrath**: You have reduced Lightning Resistance.
+- **Eternal Empire Aura**: You are dealing increased Damage, have increased Attack and Cast speed and take reduced Damage.
+- **Eternal Scourge**: You have reduced Life, Energy Shield and Mana Recovery Rate.
+- **Ethereal Tempest**: You have Phasing, allowing you to move through enemies. You have a chance to avoid damage.
+- **Evasion Aura**: Allies have additional Evasion
+- **Everlasting Sacrifice**: You have additional Maximum Resistances
+- **Executioner's Presence**: Life and Energy Shield cannot recover above 50%
+- **Executioner**: Cleave has Culling Strike, a larger Area of Effect and deals more Damage against Enemies that are on Low Life.
+- **Explosive Fervour**: Ignore Grenade Skill Cooldowns.  Grenade Skills fire an additional projectile. Grenades explode on any impact. 15% increased Attack Speed per different Grenade Skill used Recently. You cannot gain Explosive Rhythm.
+- **Explosive Retch**: You are slowed for each stack of this Debuff.
+- **Explosive Rhythm**: The Cooldown Recovery Rate of your Grenade Skills is increased.
+- **Exposed to Corruption**: For each Stack: Scourge Monsters deal 1% more Damage to you with Hits and Ailments 2% more Quantity of Items found from Scourge Monsters 2% more Rarity of Items found from Scourge Monsters 0.5% more Corruption absorbed by items in your Blood Crucible
+- **Exsanguinate**: Taking Physical Damage over time.
+- **Exsanguinate**: You are taking Fire Damage over time.
+- **Exterminating Cold**: You are taking Cold Damage over time and being Slowed
+- **Extinguish**: You cannot inflict elemental ailments.
+- **Eye of Malice**: You have increased Fire and Cold Resistances
+- **Fading Flesh**: You are taking Physical Damage over time.
+- **Fairgraves' Tricorne**: You have been touched by a Tormented Spirit
+- **Fanatic Charges**: You gain bonuses from your Ascendancy for having Fanatic Charges
+- **Fanaticism**: Spells you cast yourself have more Cast Speed, reduced Cost, and increased Area of Effect
+- **Far Shot**: Far Shot stat, Damage
+- **Farric Presence**: Allies have increased accuracy and critical strike chance.
+- **Farric Presence**: Allies have increased attack speed.
+- **Faster Run**: Increased movement velocity
+- **Faster Run**: You have increased Movement Speed
+- **Fear Incarnate**: Your Culling Strike Threshold is increased.
+- **Fear Overwhelming**: Your Attacks have increased area of effect.
+- **Fearful**: You are taking Cold Damage over time for each manifestation of fear near you.
+- **Feast of Flesh**: You are Regenerating Life and Mana.
+- **Fed Upon**: You are taking Physical Damage over time.
+- **Fenumal Presence**: Allies poison on hit and deal extra chaos damage.
+- **Fertile Presence**: Allies cannot be slowed or stunned.
+- **Fertile Presence**: Allies deal increased damage.
+- **Finality**: Final Strikes have 100% increased Critical Hit Chance. Strike skills skip to their Final Strike if they have one. Skills cannot gain Combo.
+- **Fire Aegis**: Fire Damage from Hits is taken from this Aegis before your Life or Energy Shield. The Aegis will be restored to full value if you take no Fire Damage from Hits for a while.
+- **Fire Aegis**: The Aegis is depleted. It will be restored to full value after a short delay.
+- **Fire Conflux**: You deal more Fire Damage
+- **Fire Damage Aura**: Allies deal additional fire damage
+- **Fire Empowerment**: You have increased Fire Damage taken. You take reduced Damage from all other Damage types.
+- **Fire Exposure**: Debuff inflicts lowered Fire Resistance.
+- **Fire Resistance Loss**: You have reduced Fire Resistance.
+- **Fire Surge**: Your next Projectile Attack will cause a Fire explosion
+- **Fire Swarm**: You are taking Fire Damage from a Fire Swarm
+- **Fire Tornado**: You are taking Fire Damage over time due to being inside the Tornado.
+- **Fire Vulnerability**: Lowered Fire Resistance to a minimum of 0
+- **Fire Weapon**: Your weapon does additional fire damage
+- **Fire**: You are burning spiders and taking Fire Damage over time
+- **Flame Archon**: You deal more Fire Damage with Spells. Convert Elemental Damage with Spells to Fire. More Ignite chance with Spells.
+- **Flame Golem**: Your Flame Golem is granting you increased Damage
+- **Flame Link**: You are giving the target of this link additional Fire Damage.
+- **Flame Link**: You have additional Fire Damage.
+- **Flame Thrower**: You are taking Fire Damage Over Time from lingering Flame Thrower flames
+- **Flame Wall**: You are taking Fire Damage while inside a Flame Wall.
+- **Flame-Touched**: The Great Eye approaches. The flames nip at your heels.
+- **Flameblast**: You are using Flameblast
+- **Flammability**: Curse inflicts lowered Fire Resistance.
+- **Flammability**: Increased chance to Ignite based on Flammability magnitude.
+- **Flask Drain**: You are losing Flask Charges over time and you cannot gain Flask Charges.
+- **Flesh Offering**: You have increased Attack, Cast and Movement Speed
+- **Flesh**: You are in Blood Stance, nearby enemies are maimed and take increased physical damage.
+- **Flicker Strike**: You have increased Movement Speed
+- **Focused**: You are focused. Item modifiers may provide bonuses based on this.
+- **Font of Blood**: You are regenerating Life while nearby a Font of Blood
+- **Font of Mana**: You have increased Mana Regeneration while nearby a Font of Mana
+- **Font of Rage**: You are regenerating Rage while nearby a Font of Rage
+- **Footsteps Cheat**: Using Footstep Effects
+- **Forbidden Rite**: You are using Forbidden Rite
+- **Forbidden Taste**: You are taking Chaos Damage over time
+- **Foresight**: You cannot avoid your fate, and your Dodge Roll cannot avoid Hits.
+- **Fortification**: Players take 1% less Damage from Hits per Fortification.
+- **Fortify**: You have more Evasion Rating
+- **Fortify**: You take less damage when hit
+- **Fragile Regrowth**: You regenerate life based on how much Fragile Regrowth you have.
+- **Freeze Immunity**: All Freeze has been removed from you, and you cannot be Frozen
+- **Freeze Mine**: You have lost Cold Resistance due to being Frozen by Freeze Mine
+- **Freeze Prevention**: You cannot be Frozen
+- **Freezing Mark**: Gaining extra damage as Cold damage.
+- **Freezing Shrine**: Gains Damage as Extra Cold Damage.
+- **Freezing Shrine**: Ice Novas happen around you
+- **Freezing Shrine**: You gain Damage as Cold Damage and freezing shards fire around you in a spiral.
+- **Frenzied**: You have increased Damage, Skill Speed, Movement Speed and reduced Damage taken.
+- **Frenzy Charges**: You have Frenzy Charges. These can interact with or augment certain skills and effects.
+- **Frigid Roar**: You take increased Cold Damage.
+- **Frontal Proximity Shield**: You cannot be harmed by direct damage from enemies in front the shield.
+- **Frost Nova**: You are dealing increased Cold Damage
+- **Frost Shield**: The Frost Shield will take some damage for you.
+- **Frost Tornado**: You are taking Cold Damage over time due to being inside the Tornado.
+- **Frozen Damage Increase**: You take increased damage
+- **Frozen Ground**: You are taking Cold Damage over Time
+- **Frozen**: Cannot move or take actions
+- **Full Recovery**: You are recovering all your Life, Mana, Energy Shield, and Runic Ward.
+- **Fully Broken Armour**: Debuff negates all Armour, and causes increased Physical damage taken from Hits except on players.
+- **Fully Charged**: Your Skills Gain extra Lightning damage and Rend becomes a larger sweep.
+- **Fulmination**: Skill Hits against Shocked enemies in your Presence also Hit other Shocked enemies in your Presence.
+- **Fungal Ground**: You deal less Damage due to enemy Fungal Ground.
+- **Fungal Ground**: You gain a percentage of Non-Chaos Damage as extra Chaos Damage while on allied Fungal Ground.
+- **Fury Charges**: Furryious
+- **Gale Force**: Winds gather around you.
+- **Galvanic Field**: You have more chance to Shock. Shocking an enemy will create an Orb.
+- **Galvanic Flare**: You are taking Lightning Damage from a Galvanic Flare
+- **Galvanizing Tempest**: A portion of your Physical Damage is gained as Lightning Damage, you always Shock, and you deal increased Lightning Damage.
+- **Gambler's Greed**: Items dropped by slain enemies have vastly increased quantity and rarity. You also take increased damage.
+- **Gambler's Greed**: You take increased damage and are slower as punishment for your greed
+- **Gamma Ray**: You are taking fire damage over time.
+- **Gamma Ray**: You are taking increased fire damage the longer you are in the beam.
+- **Garb of the Ephemeral**: You cannot deal Critical Strikes
+- **Garb of the Ephemeral**: Your Action Speed cannot be modified to below base value
+- **Garukhan's Favour**: Ignore the first Damage taken from an Enemy Hit
+- **Garukhan's Sandstorm**: You are taking Physical Damage over time.
+- **Ghost Shroud**: You have Ghost Shrouds.
+- **Ghostflame Graveyard**: You are taking fire damage
+- **Gloom Shrine**: Gains Damage as Extra Chaos Damage.
+- **Gloom Shrine**: You gain a portion of Non-Chaos Damage as extra Chaos Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as Chaos Damage.
+- **Gloom Shrine**: You gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.
+- **Glorious Madness**: You're going gloriously mad. You will be repeatedly touched in random ways.
+- **Gluttony of Elements**: Taking Elemental Damage instead heals you. You cannot gain Vaal souls. You are Immune to Curses.
+- **Goddess Beam**: You are taking Burning Damage
+- **Gold Flask**: You find items of increased Rarity
+- **Golden Charm**: You find items of increased Rarity.
+- **Grace Aura**: Grants additional Evasion
+- **Granite Flask**: You have additional Armour
+- **Grappled**: You are slowed while a Viper Legionnaire has you hooked
+- **Grasping Hooks**: You are being heavily slowed by Ghorr's hooked tentacles
+- **Grasping Ornaments**: Your attack speed, cast speed and movement speed are reduced from standing in Grasping Ornaments.
+- **Grasping Pincers**: Your attack speed, cast speed and movement speed are reduced from standing in Grasping Pincers.
+- **Grasping Tentacles**: Your attack speed, cast speed and movement speed are reduced from standing in Grasping Tentacles.
+- **Grasping Vines**: Grasping Vines slow your enemies when you take a hit.
+- **Grasping Vines**: Movement speed Slowed by each attached vine. Moving breaks the vines.
+- **Grasping Vines**: Movement speed Slowed by each vine on you. Moving breaks the vines.
+- **Gravitation**: Your Movement Speed is reduced due to being in range of the black hole. The Movement Speed reduction is stronger the closer you are.
+- **Gravity Well**: You are slowed and taking Cold Damage over time.
+- **Greed Shrine**: All Equipment drops converted to other items.
+- **Greed Shrine**: All Equipment found converted to other items.
+- **Greed Shrine**: Monsters you kill only drop gold.
+- **Green Effluent**: You and your Minions are dealing 7% less damage for each stack of Green Effluent.
+- **Grim Feast**: Nearby Reviving Minion deaths create Grim Remnants which can be used to Revive your Minions.
+- **Ground Spores**: You are taking Physical Damage while standing in Ground Spores
+- **Grounding Charm**: All Shock has been removed from you, and you cannot be Shocked.
+- **Gruelling Madness**: Your movement speed is Slowed. Additional Gruelling Madness increase potency of all Slows on you.
+- **Gruthkul's Despair**: Gruthkul's Despair consumes you. You are slowed, take more damage and have reduced light radius.
+- **Guard**: All damage from Hits is taken from this buff before your Life or Energy Shield.
+- **Guatelitzi's Ablation**: You are Regenerating a percentage of your Life and Mana each second.
+- **Haemolytic Aura**: You are taking Physical Damage over time
+- **Hallucination**: You are Hallucinating
+- **Harmony of Purpose**: You can't gain Charges
+- **Harmony of Purpose**: You share Charges with Party Members in this Aura
+- **Haste Aura**: Grants increased Attack, Cast and Movement Speed
+- **Hatred Aura**: Grants some of Physical damage as extra Cold Damage, and more Cold Damage
+- **Headhunter**: You have taken the mods of a slain Rare Monster for yourself
+- **Heartstopper**: You are taking no damage over time from any source.
+- **Heat**: Rapid Shot and Grenade Skills Gain Fire damage
+- **Heat**: You have reduced maximum Fire Resistance.
+- **Helbrym's Composure**: When this Buff expires you gain Guard and Rage based on stored damage.
+- **Herald of Agony**: You have additional chance to Poison and deal More Poison Damage.
+- **Herald of Ash**: Overkilling an enemy will burn nearby enemies based on overkill damage.
+- **Herald of Blood**: Slain Enemies with Blood Loss explode dealing Physical Attack Damage
+- **Herald of Ice**: Shattering an enemy deals cold damage to nearby enemies.
+- **Herald of Purity**: You deal more physical damage.
+- **Herald of the Royal Queen**: Slain Enemies with Blood Loss explode dealing Physical Attack Damage
+- **Herald of Thunder**: Killing a shocked enemy will cause your next few attack hits to call down lightning bolts.
+- **Herald of Thunder**: Your attack hits call down lightning bolts.
+- **Heretic's Ire**: You are taking Chaos Damage over time.
+- **Heretical Flare**: You are taking Physical Damage over time from a Heretical Flare
+- **Hexing Shrine**: Your hits inflict random curses.
+- **High-Impact Mines**: Nearby Enemy Mines are giving Hits against you a chance to deal Double Damage.
+- **Hinder Immunity**: All Hinder has been removed from you, and you cannot be Hindered.
+- **Hinder**: Movement speed Slowed
+- **Hinder**: Movement speed Slowed.
+- **Hindsight**: Hinekora observes your Future-Past.
+- **Hit by Explosive Arrow**: You're going to go boom
+- **Hit by Viper Strike**: You are taking Chaos Damage from Viper Strike
+- **Hollow Focus**: Ethereal bells appear near you periodically
+- **Holy Fire**: You are taking Fire damage over time
+- **Holy Relic's Boon**: You're regenerating life.
+- **Holy Vengeance**: You have been found unworthy by the Twilight Order, slowing you and making you easier to critically hit.
+- **Hunted by Azmeri Spirit**: You are hunted by an Azmeri Spirit
+- **Hunter's Lesson**: You have taken the mods of a slain Rare Monster for yourself
+- **Hunters' Cunning**: You are gaining attack, cast and movement speed.
+- **Hunters' Disdain**: You are gaining a percentage of your evasion rating as armour.
+- **Hunters' Invigoration**: You are gaining massive life regeneration.
+- **Hunters' Sanctity**: You cannot die.
+- **Hypothermia**: Curse inflicts lowered Cold Resistance.
+- **Hyrri's Reward**: It is easier to get treasure now!
+- **Ice Archon**: You deal more Cold Damage with Spells. Convert Elemental Damage with Spells to Cold.  More Freeze Buildup with Spells.
+- **Ice Bite**: You are dealing additional Cold damage.
+- **Ice Golem**: Your Ice Golem is granting you increased Accuracy and Critical Strike Chance
+- **Ice-Tipped Arrows**: Your Bow and Spear Projectile Attacks are Empowered to create Ice Fragments.
+- **Icicle Mines**: Nearby Enemy Mines are increasing the Critical Strike Chance of Hits against you.
+- **Ignagduk's Harvest**: You have increased Fire Resistance and item rarity
+- **Ignite Immunity**: All Ignite has been removed from you, and you cannot be Ignited.
+- **Ignite Prevention**: You cannot be Ignited
+- **Ignited Damage Increase**: You take increased damage
+- **Ignited**: Debuff inflicts Fire damage over time
+- **Ignited**: You're on fire
+- **Igniting Conflux**: All of your damage Ignites.
+- **Immobilised**: You cannot move.
+- **Immolation**: You are taking Fire Damage while near Vornas.
+- **Immortal Call**: You are invulnerable to Physical Damage.
+- **Immortal Call**: You take less Physical and Elemental Damage.
+- **Immunity**: You are Immune to Damage
+- **Impaled**: Impaled, subsequent Hits inflict additional hit damage.
+- **Impedance**: You have reduced Action Speed.
+- **Impenetrable Shrine**: You have increased Armour, Evasion and Energy Shield
+- **Impotence**: You and your Minions are dealing no damage.
+- **Imprisoned**: Travel skills are disabled while in the Ice Prison
+- **Impurity Aura**: Grants additional Chaos Resistance
+- **Impurity of Fire**: Hits ignore your Fire Resistance
+- **Impurity of Ice**: Hits ignore your Cold Resistance
+- **Impurity of Lightning**: Hits ignore your Lightning Resistance
+- **Incinerate**: You are using Incinerate
+- **Incinerate**: Your Incinerate deals more Damage and is larger
+- **Incision**: Number of Incisions cause a higher chance to be inflicted with Bleeding.
+- **Increased Evasion**: You have increased evasion while this flask is in effect
+- **Increased Experience**: Increased experience for 30 seconds
+- **Increased Movement Speed**: You have increased Movement Speed
+- **Increased Movement Speed**: You move faster while this flask is in effect
+- **Indifference of the Cosmos**: You have lowered Maximum Cold Resistance
+- **Inescapable Doom**: You take increased Damage.
+- **Inevitable Agony**: Debuff tracks Damage taken. When it expires, a portion of that damage will be taken again.
+- **Infernal Blow**: You will explode if killed, dealing fire damage based on your maximum life. If this debuff has charges, it will deal attack damage in an area around you when it expires or has 6 charges.
+- **Infernal Contract**: Your Infernal Familiar will be revived soon
+- **Infernal Cry**: You will explode if you die with this debuff.
+- **Inferno Bolt**: Skill triggers when an enemy hits you.
+- **Infested**: Parasites burst from your body and drain your flask charges.
+- **Infusion**: You deal more Damage of types matching your Channelled Skill's Gem's tags
+- **Inner Choking Miasma**: You are taking significantly more Chaos Damage over time
+- **Inner Deatomization Storm**: Your integral anatomical structure is being ripped apart until you die.
+- **Innervate**: You are dealing additional Lightning Damage
+- **Insanity**: You are no longer Sane.
+- **Inspiration Charge**: Your skills supported by Inspiration Support gain bonuses.
+- **Inspirational**: An Ascendant is granting you Increased Damage while they have Fortify
+- **Inspirational**: You have increased Movement Speed from a Champion
+- **Inspirational**: You have increased Movement Speed from an Ascendant
+- **Inspired Learning**: You have taken the mod of a slain Rare Monster for yourself
+- **Intelligence Motes**: Virtuous Barrier grants additional Life and Mana Regeneration rate for each Intelligence Mote. You lose a random Mote when you are Hit.
+- **Intensity**: This spell has built up Intensity from consecutive casts. Removed by moving.
+- **Intervention**: You cannot take Damage from enemies.
+- **Intimidated**: Intimidated, increasing Damage taken and reducing Damage dealt.
+- **Intimidated**: You are Intimidated, increasing Damage taken and reducing Damage dealt
+- **Intimidating Cry**: Enemies' armour is less effective against your hits
+- **Intuitive Link**: You can trigger spells from the linked target's hits.
+- **Intuitive Link**: Your hits trigger the link's source's spells.
+- **Invulnerability Aura**: Allies cannot take damage.
+- **Invulnerability**: You cannot be damaged
+- **Invulnerable**: You cannot be Damaged.
+- **Ire of the Dead**: Nearby corpses unleash their soul towards you.
+- **Iron Ward**: While active, stores a percentage of the Physical damage that is prevented by your Armour or other damage reduction. Using the Warding Nova Skill unleashes the stored damage in a nova of spikes.
+- **Jade Flask**: You have additional Evasion Rating
+- **Jade**: Grants 1% additional Physical Damage Reduction per stack. Maximum of 10 Jade stacks.
+- **Jagged Ground**: Debuff Slows movement speed.
+- **Jewel Mod Thief**: You have taken a random mod of a slain Rare Monster for yourself
+- **Kalisa's Grace**: You have a higher chance of dealing a Critical Strike.
+- **Kaom's Blessing**: Your next Fire Spell is Ancestrally Boosted.
+- **Keeper of the Arc**: You are taking less damage from hits.
+- **Keeper of the Arc**: You are taking less damage over time.
+- **Kelari's Malediction**: Explosive Corpse Beetles are spawning from nearby Corpses.
+- **Khatal's Rejuvenation**: You have increased Cooldown Recovery Rate per stack of Khatal's Rejuvenation
+- **Kiara's Determination**: You are immune to Freeze, Chill, Curses and Stun while this flask is active.
+- **Kingmaker's Presence**: You have Culling Strike, increased item rarity, and additional critical strike multiplier and fortification while near allies using Kingmaker
+- **Kirac's Boon**: You have additional Armour and Evasion, and increased Damage
+- **Kulemak's Desecration**: You are taking Physical damage over time.
+- **Kulemak's Inferno**: You are taking Fire damage over time.
+- **Kurgal's Gasp**: Monster is Revived and Empowered for a Duration
+- **Large Physical Damage Aura**: Allies Deal Extra Physical Damage
+- **Lavianga's Cup**: Your skills cost no mana while this flask is in effect
+- **Leyline**: You deal more Spell damage, but are constantly losing Runic Ward and cannot recover it.
+- **Lich's Beam**: You are taking Physical Damage over Time
+- **Life Regen Aura**: Allies Regenerate Life
+- **Life Regeneration Aura**: You are regenerating Life
+- **Life Regeneration**: You are Regenerating Life
+- **Life Regeneration**: You are regenerating life while standing in range of the banner
+- **Life Remnants**: You create Life Remnants when you kill or Hit enemies. Walking over a Life Remnant consumes it to restore your Life.
+- **Lifetap**: Your flasks recover increased amounts of life.
+- **Lightning Aegis**: Lightning Damage from Hits is taken from this Aegis before your Life or Energy Shield. The Aegis will be restored to full value if you take no Lightning Damage from Hits for a while.
+- **Lightning Aegis**: The Aegis is depleted. It will be restored to full value after a short delay.
+- **Lightning Archon**: You deal more Lightning Damage with Spells. Convert Elemental Damage with Spells to Lightning. More Shock chance with Spells.
+- **Lightning Beam**: You are taking Lightning Damage from a Lightning Beam skill.
+- **Lightning Bond**: You're taking Lightning Damage from Lightning Bond
+- **Lightning Conflux**: You deal more Lightning Damage
+- **Lightning Damage Aura**: Allies deal additional lightning damage
+- **Lightning Empowerment**: You have increased Lightning Damage taken. You take reduced Damage from all other Damage types.
+- **Lightning Exposure**: Debuff inflicts lowered Lightning Resistance.
+- **Lightning Golem Wrath**: Grants additional Lightning Damage to Attacks and Spells
+- **Lightning Golem**: Your Lightning Golem is granting you increased Attack and Cast Speed
+- **Lightning Resistance Loss**: You have reduced Lightning Resistance.
+- **Lightning Shrine**: Shock Novas happen around you
+- **Lightning Surge**: Your next Projectile Attack will cause a Lightning explosion
+- **Lightning Swarm**: You are taking Lightning Damage from a Lightning Swarm
+- **Lightning Thorns**: You emit Lightning Projectiles when hit.
+- **Lightning Vulnerability**: Lowered Lightning Resistance to a minimum of 0
+- **Lingering Illusion**: Dodge Rolling will create an illusory copy of you.
+- **Lion's Roar**: You deal more Melee Physical Damage and Knock enemies back
+- **Lioneye's Arrows**: You have been punctured by Lioneye's Arrows. It will cause Bleeding and Maim when he retracts them out of you.
+- **Liquid Gold**: Your movement speed is reduced while standing in liquid gold
+- **Livewire**: You are taking Lightning Damage over time, but your Action Speed is increased
+- **Living Blood**: You are taking Physical Damage
+- **Living Crystals**: Skill triggers when an enemy hits you.
+- **Loss of Morale**: You are dealing reduced damage while in range of the banner
+- **Lost Focus**: Target has lost concentration, reducing cooldown recovery.
+- **Lost in Fog**: You are taking Cold Damage over time
+- **Lucky Arc**: Your Arc Damage is Lucky
+- **Lunar Blessing**: You and your Wolf minions deal extra Cold damage.
+- **Lunaris Shrine**: You have increased Cold Damage, your skills chain additional times, you fire additional Projectiles, and you always avoid Projectiles.
+- **Magma Barrier Active Block**: Your next Block is imbued with Fire and grants an Endurance Charge.
+- **Magma Barrier**: You have increased chance to Block. At maximum charge, raise your shield to imbue your next Block with Fire and grant an Endurance Charge.
+- **Magnetic Storm**: You are slowed from the Magnetic Storm
+- **Maim Immunity**: All Maim has been removed from you, and you cannot be Maimed.
+- **Maimed**: Reduced Evasion and movement speed Slowed.
+- **Malachai's Endurance**: Malachai's Endurance grants you a 20% chance to gain an Endurance Charge when you kill enemies.
+- **Malachai's Frenzy**: Malachai's Frenzy grants you a 20% chance to gain a Frenzy Charge when you kill enemies.
+- **Malachai's Power**: Malachai's Power grants you a 20% chance to gain a Power Charge when you kill enemies.
+- **Malevolence Aura**: Grants more Damage over Time, and increased skill duration
+- **Malignant Madness**: You are slower and deal reduced damage due to a nearby Tentacle Fiend.
+- **Malignant Madness**: You are slower and deal reduced damage.
+- **Mana Regeneration Aura**: You have increased Mana Regeneration
+- **Mana Regeneration**: You are Regenerating Mana
+- **Mana Remnants**: You create Mana Remnants when you kill or Critically Hit enemies affected by Elemental Ailments. Walking over a Mana Remnant consumes it to restore your Mana.
+- **Mana Rune**: You are taking Lightning Damage and losing Mana.
+- **Mana Shield**: damage_removed_from_mana_before_life
+- **Mana Siphoning**: You are taking Lightning Damage over time and having Mana drained. You cannot recover Mana
+- **Mana Tempest**: You are within a Mana Tempest. Your spells are empowered with lightning damage.
+- **Mantra of Destruction**: Your next Quarterstaff Attack deals extra Chaos damage and grants Purple Flames of Chayula on kill.
+- **Mark of Dominus**: Sends Miscreations against you, causing them to chase you and explode
+- **Mark of the Synthete**: You have been marked. Filimites in the arena will fire projectiles at you as you move or charge up a larger projectile while you are stationary.
+- **Marked for Consumption**: Damage dealt by Tavakai is restored to him as life
+- **Marked for Death**: You are taking 50% increased Damage.
+- **Massive Shrine**: You have increased Life, Area of Effect, and Size
+- **Master of Metal**: You deal additional physical damage for each Impale on enemies you hit
+- **Maven's Game**: You are slowed and taking Fire, Cold and Lightning damage over time
+- **Maven's Grace**: You are faster
+- **Maven's Punishment**: Your maximum Elemental Resistances are lower and you cannot recover Life or Energy Shield
+- **Medium Physical Damage Aura**: Allies Deal Extra Physical Damage
+- **Meteoric Shrine**: Gains Damage as Extra Fire Damage.
+- **Meteoric Shrine**: You gain Damage as Fire Damage and Meteors rain down around you.
+- **Midnight Zenith**: Gain Arctic Petals from critical strikes, and consume them to create Ice Crystals once enough are gained.
+- **Mine and Trap Test**: trap_trigger_radius_+%, trap_throwing_speed_+%, mine_laying_speed_+%, mine_damage_penetrates_%_elemental_resistance, mine_damage_+%, trap_damage_+%, trap_damage_penetrates_%_elemental_resistance, mine_detonation_radius_+%
+- **Minion Test**: Max Spectres, Zombies, Skeletons, Skeletons per cast
+- **Mirage Archer**: Dodge roll to create a Mirage which uses ranged Attacks.
+- **Mirage Deadeye**: Fire Projectile Attacks to create a Mirage which uses ranged Attacks.
+- **Mirror of Refraction**: Mirrors of Refraction periodically appear in your Presence.
+- **Molten Gold**: You are taking escalating Fire Damage over time and your movement speed is reduced while standing in lava.
+- **Molten Shell**: You have additional Armour, and a percentage of damage from hits will be taken from this buff before your Life or Energy Shield.
+- **Moon's Presence**: You deal less damage, and take increased Fire and Physical damage while near a Chieftain's totems
+- **Mortar Embankment**: You are Gaining Damage as Fire.
+- **Mountain's Teachings**: Your Attacks deal more damage, you take less damage from small Hits, and you have more Stun Threshold.
+- **Mounting Greed**: Gain increased Rarity of Items on kill
+- **Mud**: You're being weighed down by mud, slowing your movement speed.
+- **Mystic Miasma**: You are taking Cold and Chaos Damage over time while standing in the Mystic Miasma.
+- **Mystic Potency**: You deal increased Spell damage
+- **Nature's Archon**: You deal more Damage with Plant Skills. More Skill Effect Duration with Plant Skills. Plant Skills are Overgrown. Additional Limit to Plant Skills.
+- **Nature's Exchange**: You have Cold Thorns.
+- **Navira's Calming**: You have increased Mana Regeneration.
+- **Navira's Embrace**: A percentage of damage dealt by enemies outside the bubble will be absorbed by the bubble.
+- **Navira's Oasis**: You gain Flask charges and have significant Life and Mana Recoup.
+- **Navira's Well**: You have increased Energy Shield Recharge Rate.
+- **Nemesis Leaguestone**: You have taken the mods of a slain Rare Monster for yourself
+- **Net Throw**: Your movement speed is reduced while standing in a net
+- **Ngamahu, Flame's Advance**: Gain extra Fire Damage based on Physical Damage.
+- **No Chaos Resistance**: You have no Chaos Resistance.
+- **Noxious Fumes**: You are slowed.
+- **Obscuring Tempest**: Smoke shrouds you.
+- **Offering of Judgement**: You are taking Burning Damage
+- **Offering of Judgement**: You are taking Chaos Damage Over Time
+- **Oiled Ground**: Movement speed Slowed and inflicted with Fire Exposure. Ignited Ground or Detonator Skills will Ignite the Oil.
+- **Omnitect's Paralysis**: You have less Movement Speed and take increased Lightning Damage
+- **Omnitect's Thruster**: You are taking more damage from the Omnitect's thruster the longer you stand underneath it.
+- **On Guard**: You are blocking attacks coming from in front of you. Blocking attacks grants you Revenge.
+- **Onslaught**: You have 20% increased Skill Speed and 10% increased movement speed
+- **Oppression**: You are slowed and deal 30% less Damage and take 30% increased Damage
+- **Orb Fire**: You are taking fire damage over time from Maven's Orb
+- **Outer Deatomization Storm**: Your integral anatomical structure is being ripped apart until you die.
+- **Overencumbered**: You are Slowed. This effect stacks.
+- **Overflowing Chalice**: You gain Flask Charges over time, and Flasks give increased recovery.
+- **Overheated**: Your Crossbow is too hot to fire any more Rapid Shots.
+- **Overwhelm**: Your critical strike multiplier is lower while near a Slayer.
+- **Overwhelming Presence**: Reduced Stun and Ailment Threshold.
+- **Pacified**: You cannot deal damage.
+- **Pain Offering**: You have increased Attack Speed, Cast Speed and Damage.
+- **Paralysing Touch**: You are slowed. This debuff is removed when you stop being Delirious.
+- **Parried**: Takes substantially more Attack damage and cannot Evade.
+- **Paua Shell**: You have 80% increased Armour, Evasion and Energy Shield and 40% increased Block chance
+- **PC Bang Entitlements**: You are currently receiving some Stash Tabs and Cosmetic Microtransactions because you are playing from a PC Bang.   Once the league's Mystery Box has been released, you will receive a free Mystery Box every six hours. There is a maximum of 10 free boxes.
+- **Penance**: You have been energised by a Penance Brand.
+- **Perfect Deflection**: You have additional Deflection Rating.
+- **Perfection**: You are dealing more Damage for each Perfection buff on you
+- **Perquil's Toe**: You are Lucky when Damaging Enemies.
+- **Pestilent Slash Damage**: You are taking chaos damage over time from Pestilent Strike.
+- **Pestilent Strike Damage**: You are taking chaos damage over time from Pestilent Strike.
+- **Pestilent Strike**: If you die under the effect of this buff, surrounding targets will take chaos damage over time based on the Poisons on you.
+- **Petrification**: You are becoming Petrified
+- **Petrified Blood**: When hit, a percentage of the life you would lose from the bottom half of your life is not lost immediately, then you lose life over 4 seconds based on the prevented loss. Your skills cost life as well as mana while you are above low life, and you can only go above low life by using flasks.
+- **Petrified**: You are Petrified
+- **Phantasmal Might**: Your spells deal additional physical damage.
+- **Phase Run Damage**: You deal more Melee Physical Damage.
+- **Phase Run**: You have Phasing, allowing you to move through enemies. You move faster, are less visible to enemies and deal more Melee Physical Damage.
+- **Phase Running**: You are fast and hard to see. If you end this buff by making a weapon attack, that attack will do more damage
+- **Phasing Buff**: You have Phasing, allowing you to move through enemies.
+- **Phoenix Fire Bomb**: You have reduced Fire Resistance.
+- **Physical Aegis**: Physical Damage from Hits is taken from this Aegis before your Life or Energy Shield. The Aegis will be restored to full value if you take no Physical Damage from Hits for a while.
+- **Physical Aegis**: The Aegis is depleted. It will be restored to full value after a short delay.
+- **Physical Damage Aura**: Allies Deal Extra Physical Damage
+- **Physical Damage Immunity**: You are invulnerable to Physical Damage.
+- **Physical Damage Taken Increase**: You take increased Physical Damage.
+- **Physical Empowerment**: You have increased Physical Damage taken. You take reduced Damage from all other Damage types.
+- **Physical Reflection Aura**: Allies Reflect Physical Damage
+- **Physical Reflection**: Reflects Physical Damage
+- **Physical Thorns**: Fire a Projectile which deals Physical Damage when you take Physical Damage.
+- **Piercing Screech**: You take Increased Physical and Fire Damage
+- **Piety Beam**: You are taking Lightning Damage from a Lightning Beam skill.
+- **Piety's Rage**: You take increased damage for each stack of Piety's Rage
+- **Pinnacle of Power**: You deal more Elemental Damage and can apply Elemental Ailments with other damage types.
+- **Pinned Immunity**: DNT-UNUSED You have been freed from all Pinned, and you cannot be Pinned.
+- **Pinned**: You are held in place by arrows
+- **Plague Bearer**: While active, store a percentage of the Poison Damage you deal, up to a cap. Activate Plague Nova to deal Physical Damage to enemies around you based on the amount of stored Poison.
+- **Plague Bearer**: You are taking damage from an enemy Infecting with Plague Bearer
+- **Plague**: You are taking Chaos Damage Over Time
+- **Plaguebringer**: You deal more Damage
+- **Plaguebringer**: You deal reduced Damage
+- **Poison Immunity**: All Poison has been removed from you, and you cannot be Poisoned.
+- **Poisoned Pool**: You are taking Chaos Damage over time.
+- **Poisoned**: Debuff inflicts Chaos damage over time which bypasses Energy Shield.
+- **Polymorphed**: Your form has been changed.
+- **Portent Vapors**: You take increased damage for each stack of Portent Vapors
+- **Power Charges**: You have Power Charges. These can interact with or augment certain skills and effects.
+- **Practical Magic**: You have increased Spell damage.
+- **Precision Aura**: You have additional Accuracy and increased Critical Strike Chance
+- **Precursor Slow**: You Are Being Slowed by Precursor Magic.
+- **Prey**: The scent of blood lures your foe
+- **Pride**: You will take more physical damage from all sources. This effect will become more powerful as you stay in this aura longer.
+- **Primal Aegis**: Elemental Damage from Hits is taken from this Aegis before your Life or Energy Shield. The Aegis will be restored to full value if you take no Elemental Damage from Hits for a while.
+- **Primal Aegis**: The Aegis is depleted. It will be restored to full value after a short delay.
+- **Primal Inspiration**: You are inspired by the howl of an allied Azmerian Wolf, granting you 20% Damage as Extra Physical Damage.
+- **Primal Malady**: You take increased damage from Oshabi's Primal skills
+- **Primal Owl Feather**: Consumed when Dodge Rolling to Trigger Primal Bounty.
+- **Primal Rage**: You are moving and attacking faster
+- **Profane Flame**: You are much more likely to be Critically Hit
+- **Profane Flame**: You are much more likely to be Critically Hit and your resistances are lowered
+- **Profane Ground**: You are on an enemy's Profane Ground, lowering your resistances and making you easier to critically hit.
+- **Projectile Test**: Chain, Additional Projectiles, Projectile Speed
+- **Protective Link**: You are sharing your chance to block attacks with the linked target.
+- **Protective Link**: You recover life on block and your chance to block attacks is equal to the link source.
+- **Proximity Shield**: You cannot be harmed by direct damage from enemies outside the shield.
+- **Punisher**: You deal more Melee Damage and have increased Attack Speed
+- **Puppet Master**: You have increased skill speed and reduced Movement Speed penalty of Command Skills Your Minions deal increased Damage with Command Skills, and have increased Movement and Skill Speed
+- **Purge the Faithful**: You are taking Fire damage over time.
+- **Purge the Faithful**: You are taking increased Fire damage the longer you remain in the beam.
+- **Purity of Elements Aura**: Grants additional Elemental Resistances and Immunity to Elemental Ailments
+- **Purity of Fire Aura**: Grants additional Fire Resistance
+- **Purity of Ice Aura**: Grants additional Cold Resistance
+- **Purity of Lightning Aura**: Grants additional Lightning Resistance
+- **Purple Effluent**: You are 7% slower for each stack of Purple Effluent.
+- **Purple Flame of Chayula**: Gain Damage as Chaos Damage per stack.
+- **Pursuit of Faith**: You have Increased Damage
+- **Putrefaction**: You are taking Physical Damage over time
+- **Pyroclast Mines**: Nearby Enemy Mines are adding Fire Damage to Hits against you.
+- **Quartz Flask**: You have additional chance to Suppress Spell Damage and Phasing, allowing you to move through enemies
+- **Quicksand Hourglass**: You have 50% more Cast Speed.
+- **Quicksand**: You are being slowed by Quicksand.
+- **Quicksilver Flask**: You have increased Movement Speed
+- **Radiant Crusade**: You deal more Damage
+- **Radiant Faith**: You are being granted Armour by a Guardian
+- **Radiant Faith**: You are being granted Energy Shield by a Guardian
+- **Radiating Tempest**: You have increased Item Rarity and Quantity.
+- **Rain of Blades**: Your Projectile Attacks spend Runic Ward to conjure blades.
+- **Raised Spider**: Each of your Raised Spiders is granting you increased Attack Speed and increased Damage with Poison
+- **Rallied**: A portion of your ally's weapon damage is being added to you
+- **Rallying Cry**: You deal increased Damage and have additional Mana Regeneration.
+- **Rampage**: @#%*)@#%*@^)
+- **Ratnado**: You are taking Physical Damage over time
+- **Ravenous Swarm**: You create swarms of insects every few seconds.
+- **Reap**: You are taking Fire Damage over time.
+- **Reap**: You are taking Physical Damage over time.
+- **Reave**: Your Reave has more Area of Effect
+- **Red Effluent**: You are taking 10% increased damage for each stack of Red Effluent.
+- **Redeemer's Storm**: You are taking Cold Damage over Time
+- **Refining Tempest**: Items you find have Quality.
+- **Reforming Minions**: Your Persistent Minions will be revived when this timer ends
+- **Refractive Plating**: A portion of your Armour is applying to Elemental Hit Damage taken and you gain additional Deflection Rating based on your Evasion.
+- **Refutation**: Automatically Block Hits from all directions and apply Parried to enemies you Block.
+- **Rejuvenation Totem Aura**: Grants Life and Mana regeneration
+- **Rejuvenation Totem Aura**: Grants Life regeneration
+- **Rejuvenation**: You have increased Life Regeneration
+- **Remnant of Corruption**: You are slowed and taking Physical Damage over time
+- **Remnants of Kalguur**: You create Runic Ward Remnants when you Stun or kill an enemy. Walking over a Runic Ward Remnant consumes it to restore your Runic Ward.
+- **Replenishing Shrine**: Regenerating Life and Mana.
+- **Replenishing Shrine**: You are regenerating Life and Mana
+- **Replenishing Shrine**: You are regenerating Life and Mana.
+- **Replica Headhunter**: You have taken the mods of a slain Magic Monster for yourself
+- **Replica Kalisa's Grace**: You have increased Area of Effect.
+- **Replica Rumi's Concoction**: You are Petrified
+- **Repulsion**: Hitting this enemy will Trigger a Repulsion Wave.
+- **Requiem**: Your Crossbow shot is replaced by a barrage of tormented souls.
+- **Resistance Shrine**: Additional Resistance to Elemental Damage.
+- **Resistance Shrine**: You have additional Resistance to Elemental Damage
+- **Resistance Shrine**: You have additional Resistance to Elemental Damage.
+- **Resisting Tempest**: You cannot be Chilled, Frozen, Ignited or Shocked. You have additional Elemental Resistances and maximum Elemental Resistances.
+- **Resists Aura**: Allies Resist Elemental Damage
+- **Resolve Weakness**: Hits against you impact 50% more Resolve
+- **Restorative Tempest**: You are regenerating Life and Mana.
+- **Restore**: You are regenerating Life, Mana or Energy Shield
+- **Revealing Tempest**: Items you find are Identified.
+- **Reviving Carrion**: Your Carrion Golem will be revived soon
+- **Reviving Chaos**: Your Chaos Golem will be revived soon
+- **Reviving Flame**: Your Flame Golem will be revived soon
+- **Reviving Ice**: Your Ice Golem will be revived soon
+- **Reviving Lightning**: Your Lightning Golem will be revived soon
+- **Reviving Stone**: Your Stone Golem will be revived soon
+- **Righteous Fire**: You are taking burning damage from being near an enemy using Righteous Fire
+- **Righteous Fire**: You take burning damage, deal burning damage to those around you, and have increased spell damage.
+- **Righteous Fire**: You take burning damage, deal burning damage to those around you.
+- **Righteous Lightning**: You are taking lightning damage from being near an enemy using Righteous Lightning
+- **Righteous Lightning**: You deal lightning damage to those around you, while draining your mana.
+- **Ripwire Embankment**: Your Skill Speed is increased.
+- **Rite of Restoration**: You are standing in a Rite of Restoration
+- **Ritual of Dance**: Keep moving or you will be imprisoned.
+- **Ritual of Meditation**: Stop moving or you will be imprisoned.
+- **Ritual of Undeath**: Stand in the cemetery with Blackflame Ignite to complete the ritual and nullify Catarina's power.
+- **Ritual Sacrifice**: You have taken the modifiers of a Rare Monster for yourself
+- **Riven Armour**: Each Attack Hit taken has added Physical damage.
+- **Roar of the Jade Hulk**: You have 50% increased Damage
+- **Ruby Charm**: You have additional Fire Resistance.
+- **Ruby Flask**: You have additional Fire Resistance and less Fire Damage taken
+- **Ruin**: You have Ruin. On reaching 7 Ruin, you will fail the Trials
+- **Ruinous Burning Bond**: You are taking Fire Damage over time and periodically gaining Ruin
+- **Ruinous Chaotic Bond**: You are taking Chaos Damage over time and periodically gaining Ruin
+- **Ruinous Chilling Bond**: You are taking Cold Damage over time and periodically gaining Ruin
+- **Ruinous Electrifying Bond**: You are taking Lightning Damage over time and periodically gaining Ruin
+- **Rumblemarch Life Regen**: Grants Life regeneration
+- **Runefather's Boast**: Grants additional Armour, Evasion Rating, and Stun Threshold.
+- **Runic Binding**: Reduces your Spell damage and Skill Cost Efficiency. Removed when you Shapeshift to grant Unbound Potential
+- **Runic Plates**: Runic Plates protect you, preventing damage from and backlashing against a number of Hits you take.
+- **Runic Reprieve**: Block Hits against you. Damage is taken from Runic Ward before Life while this is active.
+- **Sacred Ashes**: You are taking Physical and Fire Damage over time
+- **Sacred Suffering**: You have reduced physical damage reduction and maximum resistances.
+- **Sand Bladestorm**: You are in a Sand Bladestorm, granting you increased movement speed.
+- **Sand Stance**: You are in Sand Stance.
+- **Sand Stance**: You are in Sand Stance. You have a chance to Blind on hit with attacks.
+- **Sands of Time**: You are gaining Area of Effect.
+- **Sands of Time**: You are gaining Skill Speed.
+- **Sandstorm**: You are taking Physical damage over time while standing in the Sandstorm.
+- **Sandstorm**: You are taking physical damage over time.
+- **Sanguine Revelry**: You create Hateful Remnants when you Hit or kill Bleeding enemies. Walking over a Hateful Remnant consumes it to grant you Rage and causes you to recover Life based on your current Rage.
+- **Sanguine Tide**: You are Gaining damage as Physical.
+- **Sapphire Charm**: You have additional Cold Resistance.
+- **Sapphire Flask**: You have additional Cold Resistance and less Cold Damage taken
+- **Sapping Conflux**: All of your damage Saps.
+- **Saqawine Presence**: Allies have a chance to avoid damage.
+- **Saqawine Presence**: Allies have increased movement speed.
+- **Savage Frenzy**: You deal more damage and have Onslaught, but constantly lose Life.
+- **Savage Fury**: Attacking enemies builds Fury, and activating Savage Fury sends you into a frenzy which grants you damage and speed but causes you to lose life.
+- **Scathing Tempest**: You always deal Critical Strikes.
+- **Scavenged Plating**: You have Thorns and more Armour.
+- **Scientist's Beam**: You are taking Lightning Damage over Time
+- **Scorching Conflux**: All of your damage Scorches.
+- **Scorching Ray**: You are burning, taking fire damage over time from a Scorching Ray.
+- **Scourge Arrow**: You're charging an arrow with verdant energy.
+- **Screech**: You have reduced movement speed
+- **Searing Beam**: You're taking Burning Damage from a Searing Bond skill
+- **Searing Heat**: You are taking Fire damage over time.
+- **Searing Rune**: You are taking Fire Damage and cannot recover Life or Energy Shield.
+- **Seeking Shrine**: Increased Rarity of Items Dropped.
+- **Seeking Shrine**: You have increased Rarity of Items Found.
+- **Seething Body**: An Infernalist is granting you Damage Gained as Fire Damage
+- **Seething Tempest**: A portion of your Physical Damage is gained as Fire Damage, you always Ignite, and you deal increased Fire Damage.
+- **Sentinel Shield**: Skill triggers when an enemy hits you.
+- **Sewage Toxins**: You are taking Chaos Damage over time
+- **Shade Form**: You are invulnerable to Physical Damage and hard to see.
+- **Shadow Surge**: You are taking ever-increasing Physical Damage per stack of Shadow Surge.
+- **Shaper's Presence**: Effects on you and nearby allies expire slower.
+- **Shaper's Seed**: Grants Life Regeneration and increased Mana Regeneration
+- **Shard Scavenger**: Crossbow Attacks do not consume bolts
+- **Sharding Tempest**: You gain four additional projectiles, and you fire your projectiles in a nova. You have increased area of effect.
+- **Shattered Shield**: You cannot block and gain no defences from equipped shield. Your spells deal added physical damage based on shield quality.
+- **Shavronne's Aura**: Allies have Energy Shield that cannot be bypassed by Chaos Damage
+- **Shelter of the Wild**: You are regenerating Life, and the Bear Spirit takes a percentage of the damage you would be dealt.
+- **Shining Tempest**: You have increased Item Rarity and Quantity.
+- **Shivering Tempest**: A portion of your Physical Damage is gained as Cold Damage, you always Freeze, and you deal increased Cold Damage.
+- **Shock Immunity**: All Shock has been removed from you, and you cannot be Shocked.
+- **Shock Prevention**: You cannot be Shocked
+- **Shocked**: Debuff inflicts increased damage taken
+- **Shocked**: Debuff inflicts increased damage taken.
+- **Shocking Conflux**: All of your damage Shocks.
+- **Shockwave Embankment**: You have increased Area of Effect.
+- **Shrill Screech**: Shocks on you have increased effect and duration, and can increase damage taken to a higher value than normal.
+- **Shrink**: You have been shrunk! You're more vulnerable to damage, and deal less damage.
+- **Shrinking Tempest**: Your Damage and Size are reduced, and you take increased Damage.
+- **Shrouded Shrine**: Smoke shrouds you
+- **Sight Beyond Sight**: By Hinekora's guidance you escape death.
+- **Sigil of Power**: You are standing in a Sigil of Power
+- **Signalled Prey**: You have been signalled to be prey, causing an enemy's predator minions to target you.
+- **Silence**: You are cursed. You cannot speak the magic words to cast spells, or yell to use warcries.
+- **Silence**: You cannot Cast Spells
+- **Silver Charm**: Your speed is unaffected by Slows.
+- **Singularity**: You're in the grip of a Singularity
+- **Siphon Elements**: Applying Elemental Ailments has a chance to create Infusion Remnants.
+- **Siphoning Trap**: You are regenerating Life and Mana from a Siphoning Trap
+- **Siphoning Trap**: You are taking Cold Damage over Time from a Siphoning Trap
+- **Skeletal Shrine**: Skeletons are summoned to you
+- **Skitterbots**: Your Skitterbots are granting you more Trap and Mine Damage.
+- **Slipstream**: You have increased Action Speed from the Slipstream.
+- **Slow Aura**: Enemies are Slowed
+- **Slow**: You are slowed
+- **Slowed Time**: You are slowed
+- **Slowed**: Enemies are Slowed
+- **Slowed**: Your Movement Speed is reduced due to being damaged by the Electric Fence skill
+- **Slowed**: Your movement speed is reduced while standing in the Viscous Swamp.
+- **Smite Aura**: Grants additional Lightning Damage and chance to Shock.
+- **Smothered**: You recover Life, Mana and Energy Shield more slowly.
+- **Snow Bolt**: Skill triggers when an enemy hits you.
+- **Snow Cloak**: The snowstorm protects you. You have a chance to avoid damage while in it.
+- **Snowstorm**: You are chilled and significantly less accurate while in the Snowstorm.
+- **Soaring Ground**: You have increased Evasion Rating, deal increased damage while on Full Life, and have Onslaught.
+- **Solaris Shrine**: You have increased Fire Damage, always critically strike, take no extra damage from critical strikes and avoid all Elemental Ailments.
+- **Sorcery Ward**: Elemental Damage from Hits is taken from this Buff before your Life or Energy Shield.
+- **Sorcery Ward**: The Buff is depleted. It will be restored to full value after a short delay.
+- **Soul Drain**: You are taking Cold damage over time. Stand still to hold on to your soul.
+- **Soul Link**: Some of the damage from hits dealt to you will instead be taken from the Energy Shield of this link's source.
+- **Soul Link**: Your Energy Shield also protects the linked target from some of the damage they would take from hits.
+- **Soul Siphoning of Enfeebling**: You are taking Physical Damage over time and dealing Less Damage.
+- **Soul Siphoning of Exhaustion**: You are taking Physical Damage over time and lose Skill Speed as you use Skills.
+- **Soulchill**: You are taking Cold Damage over time
+- **Soulfire**: You are taking fire damage over time  The light of the dead Burns flesh from thy mortal frame Only bones remain
+- **Soulrend**: You are taking Chaos Damage over time.
+- **Soulrend**: You are taking Physical Damage over time
+- **Spectral Pack**: Your Spectral Wolves are granting you additional Physical Damage with Attacks
+- **Speed Aura**: Allies Move and Attack Faster
+- **Speed Gale**: You are faster
+- **Speed Randomisation**: Your movement speed is being randomly modified
+- **Spellslinger**: You will trigger spells when you fire wand projectiles.
+- **Spider's Web**: Damage you take is increased.
+- **Spider's Web**: You are slowed.
+- **Spider's Web**: You have reduced Movement Speed
+- **Spiral Test Cheat**: base_number_of_projectiles_in_spiral_nova, projectile_spiral_nova_time_ms, projectile_spiral_nova_angle, projectile_spiral_nova_starting_angle_offset, projectile_spiral_nova_both_directions
+- **Spiraling Conspiracy**: Mist Ravens answer your call, granting the Flock more Damage and Area of Effect.
+- **Spirit Charges**: Required to use certain skills.
+- **Spirit Offering**: You have increased Critical Strike Chance and additional Critical Strike Multiplier
+- **Spore Cloud**: You are taking Chaos Damage over Time and have reduced movement speed.
+- **Spore Howl**: You have reduced movement speed.
+- **Spring Hare's Fortune**: You find items of increased Rarity.
+- **Sprouting Madness**: You are slower.
+- **Staggering Force**: Your Quarterstaff Attacks fire Projectiles
+- **Star Touched**: You are slowed and have reduced Action Speed
+- **Static Shrine**: Lightning arcs from you
+- **Static Strike**: Static Strike deals damage around you as each stack expires.
+- **Static Strike**: You are charged with static energy.
+- **Staunching Charm**: All Bleeding has been removed from you, and Bleeding cannot be inflicted on you.
+- **Steel Shard**: Steel Shards are consumed by some attack skills.
+- **Steel Ward**: You have additional chance to Block Projectile Attack Damage.
+- **Steelskin**: A percentage of all Damage from Hits is taken from this buff before your Life or Energy Shield.
+- **Stibnite Flask**: You have more Evasion Rating
+- **Stinging Tempest**: You always deal Critical Strikes.
+- **Stoicism**: Your Skills Supported by Stoicism are gaining Damage up to a cap.
+- **Stolen modifiers**: You have taken the modifiers of a slain Rare Monster for yourself
+- **Stolen Power**: You have taken one of the mods of a slain Rare Monster for yourself
+- **Stone Charm**: You cannot be Stunned.
+- **Stone Gaze**: You are becoming Petrified.
+- **Stone Golem**: Your Stone Golem is granting you additional Life Regeneration
+- **Stone**: You are in Sand Stance, nearby enemies are blinded and you take less damage from enemies which are not nearby.
+- **Storm Burst**: You have Storm Burst orbs that will explode when you stop channelling
+- **Storm Tornado**: You are taking Lightning Damage over time due to being inside the Tornado.
+- **Stormblast Mines**: Nearby Enemy Mines are increasing the Damage you take
+- **Strength Motes**: Virtuous Barrier grants 2% increased maximum Life for each Strength Mote. You lose a random Mote when you are Hit.
+- **Sulphite Intoxication**: Gains 30% of Damage as Extra Lightning Damage
+- **Sulphite Intoxication**: You have increased Movement Speed and Damage, and additional maximum Elemental Resistances
+- **Sulphite Intoxication**: You have increased Movement Speed, additional Elemental Resistances and Gain 30% of Damage as Extra Lightning Damage
+- **Sulphur Flask**: You deal increased Damage
+- **Sundered Armour**: Debuff negates all Armour, and causes increased Physical damage taken from Hits except on players.
+- **Sundered Ground**: You are taking Physical and Fire Damage and have reduced Life Recovery Rate
+- **Supercharged Slam Stages**: You are channelling Supercharged Slam.
+- **Suppressing Fire**: Your spells and ranged attacks are suppressed, causing them to fire and cast at a slower rate
+- **Suppressive Ground**: Cooldown Recovery Speed is being lowered.
+- **Swarm's Advance**: Grants more damage with Queen's Procession per stack.
+- **Tailwind**: Grants 1% increased movement speed, 2% increased Skill Speed, 10% increased Evasion Rating and prevent 1% of Damage from Deflected Hits per stack. Maximum 10 stacks.
+- **Tainted Endurance Charges**: Your Power Charges have been Tainted
+- **Tainted Flesh**: Your life has been reserved as a result of using skills while under the effect of Tainting Flesh.
+- **Tainted Frenzy Charges**: Your Frenzy Charges have been Tainted
+- **Tainted Power Charges**: Your Endurance Charges have been Tainted
+- **Tainted Soul**: Your mana has been reserved as a result of using skills while under the effect of Tainting Soul.
+- **Tainting Flesh**: Your flesh has been tainted. You reserve life equal to the upfront cost of skills.
+- **Tainting Soul**: Your soul has been tainted. You reserve mana equal to the upfront cost of skills.
+- **Tarred Ground**: Your movement speed is reduced while standing in tar
+- **TAS Lock**: You are currently in 60 second safe mode. You may not perform sensitive operations yet.
+- **Tasalio's Rhythm**: Skills Supported by Tasalio's Rhythm deal more damage and have a shorter Perfect Timing window per Tasalio's Rhythm on you.
+- **Taste of Hate**: You deal extra cold damage, you take a portion of physical damage as cold and have chance to avoid freeze and chill ailments.
+- **Taunted**: You deal less damage to enemies which have not taunted you.
+- **Tawhoa's Forest**: Your damage dealt is significantly reduced while within Tawhoa's Forest
+- **Tempest Bell**: Your Tempest Bell is active. Hit it to do damage in an Area.
+- **Tempest Shrine**: Gains Damage as Extra Lightning Damage.
+- **Tempest Shrine**: You gain Damage as Lightning Damage and bolts strike the ground around you.
+- **Temporal Anomaly**: You are being slowed by a temporal anomaly.
+- **Temporal Anomaly**: You are faster due to a temporal anomaly.
+- **Temporal Bubble**: You have severely lowered action speed and your cooldowns take longer to recover. Negative effects on you take longer to expire
+- **Temporal Chains**: Curse Slows and makes other effects expire more slowly.
+- **Temporal Interference**: Pausing is disabled
+- **Temporal Rift**: The boss is about to rewind you
+- **Temporal Rift**: You can turn back time.
+- **Temporality**: Slowed
+- **Tethered**: Movement speed Slowed. Moving far enough away from the tether will break it.
+- **Thaumaturgical Dynamism**: You are passively generating Charges.
+- **Thawing Charm**: All Chill has been removed from you, and you cannot be Chilled.
+- **Thawing Charm**: All Freeze has been removed from you, and you cannot be Frozen
+- **The Black Reaping**: You are taking Physical and Cold Damage over Time from Vorana's most renowned ability
+- **The Blade's Storm**: You are taking Lightning Damage over Time
+- **The Bull's Horns**: You reflect Physical and Elemental damage when hit.
+- **The Enmity Divine**: Your damage, attack speed, and movement speed is enhanced, and you take reduced damage.
+- **The Flow Untethered**: Time moves more swiftly for you and those around you.
+- **The Fracturing Spinner**: Your projectiles have additional properties.
+- **The Immortal Will**: You cannot be stunned or have elemental ailments applied to you, take less damage and are unaffected by curses on you.
+- **The Impaled**: You cannot be impaled again, and Call of Steel cannot remove impale debuffs from you.
+- **The Shattered Divinity**: Your projectiles have additional properties.
+- **The Stars Answer**: Starfall is repeatedly triggered targeting enemies or locations around you.
+- **The Surging Thoughts**: You have additional chance to Shock enemies, and lightning resistance penetration.
+- **The Torrent's Reclamation**: Time moves more swiftly for you and allies around you.
+- **The Unshattered Will**: You cannot be stunned or have elemental ailments applied to you, and take less damage.
+- **The Yielding Mortality**: Your damage, attack speed, and movement speed is enhanced, you take reduced damage and bleeding enemies that you kill will explode, dealing physical damage.
+- **Thirst for Blood**: You deal more damage with Bleeding.
+- **Thorned Shrine**: You Reflect some Physical and Elemental Damage
+- **Thorned Vines**: Movement speed Slowed and taking Chaos damage over time. Moving breaks the vines.
+- **Thrill of the Kill**: You are dealing additional Lightning damage with Attacks.
+- **Thunder Web**: You have reduced Action Speed and take Increased Damage
+- **Thunderous Roar**: You take increased Lightning Damage.
+- **Tidal Wave**: You are caught in the tide, which slows you and deals cold damage over time.
+- **Time Freeze**: Time has been Frozen, you are unable to move.
+- **Time of Need**: You are receiving periodic Blessings, which heal you and remove Curses and Ailments from you
+- **Topaz Charm**: You have additional Lightning Resistance.
+- **Topaz Flask**: You have additional Lightning Resistance and less Lightning Damage taken
+- **Tornado**: You are taking Physical Damage over time and your Movement Speed is being reduced due to being inside the Tornado. An additional stack of this effect is applied when deep inside the Tornado.
+- **Tornado**: You are taking Physical Damage over time while inside the Tornado
+- **Totem Test**: number_of_additional_totems_allowed, totem_life_+%, totem_duration_+%, totem_range_+%, totem_damage_+%, totem_elemental_resistance_%, totem_additional_physical_damage_reduction_%, totem_skill_cast_speed_+%, totem_skill_attack_speed_+%, summon_totem_cast_speed_+%
+- **Touch of The Beast**: Enemies you Kill Explode
+- **Tower Imbuement**: You have increased Attack, Cast and Movement Speed, and increased Damage.
+- **Tower Imbuement**: You have increased Attack, Cast and Movement Speed, increased Damage and increased Critical Strike Chance.
+- **Tower Imbuement**: You have increased Attack, Cast and Movement Speed, increased Damage, increased Critical Strike Chance and increased Life Regeneration.
+- **Tower Imbuement**: You have increased Attack, Cast and Movement Speed.
+- **Toxic Bloom**: Your Skill costs are increased, you are regenerating Life, and your Projectile Attacks are creating Toxic Pustules on enemies Hit.
+- **Toxic Rain Spore Pod**: You're slowed and are taking Chaos Damage over time.
+- **Toxic Vines**: You are slowed and taking chaos damage from vines. Move to break them.
+- **Trail of Caltrops**: Scatter caltrops when you dodge.
+- **Transmogrifying Tempest**: Non-Unique Items you find, excluding Currency, Gems and Maps drop as their sell price.
+- **Trap Test**: Max Traps, Trap Duration, Trap Laying Speed
+- **Trap, Mine, Totem Damage**: Trap Damage, Mine Damage, Totem Damage
+- **Trapped in a cocoon**: You can break free from the web
+- **Trauma**: Your Boneshatter skill is more powerful.
+- **Treasure Pile**: You are dealing increased damage
+- **Treasure!**: Drop testing
+- **Trialmaster's Tether**: You are tethered by a chain. Moving too far will slow you, and eventually break the chain. Breaking the chain will cause damage and stun you.
+- **Trialmaster's Weakness**: You are taking increased damage
+- **Tsoagoth Shrine**: You cannot be Chilled, Frozen or Stunned. You take some Physical Damage as Cold Damage.
+- **Twilight Order Damage Aura**: Allies deal additional lightning damage and additional damage against the undead.
+- **Umbral Soul**: This Soul type grants 15% increased Area of Effect per Soul.
+- **Umbral Soul**: This Soul type grants 15% increased Attack Damage per Soul.
+- **Umbral Soul**: This Soul type grants 15% increased Projectile Speed per Soul.
+- **Umbral Soul**: This Soul type grants 25% increased Spell Damage per Soul.
+- **Umbral Soul**: This Soul type grants 30% increased  Energy Shield Recharge Rate per Soul.
+- **Umbral Soul**: This Soul type grants 35% increased maximum Energy Shield per Soul.
+- **Umbral Soul**: This Soul type grants 6% increased Skill Speed per Soul.
+- **Umbral Soul**: This Soul type grants 60% increased Stun Buildup per Soul.
+- **Unbound Fury**: You are accumulating Unbound Fury. Once you reach maximum Unbound Fury, you can consume it to become Unbound.
+- **Unbound Potential**: Increases your Damage, Armour, and Energy Shield. Lost when Shapeshifting back into a Human.
+- **Unbound**: While Unbound, you deal more Elemental Damage, have more Elemental Ailment Buildup and more chance to inflict Elemental Ailments.
+- **Undying Rage**: Grants increased Physical Damage and Movement Speed
+- **Unholy Damage**: Enemies and allies around the corrupted undead deal increased Damage.
+- **Unholy Might**: Gain Damage as extra Chaos Damage
+- **Unholy Scalding**: You are taking Fire Damage over time and losing Resolve over time.
+- **Unnerve**: You are Unnerved, increasing Spell Damage taken.
+- **Unravelling Bolt**: Chaos Damage from Hits also Contributes to Shock Chance.
+- **Unravelling Flame**: Chaos Damage from Hits also Contributes to Ignite Chance and Magnitude.
+- **Unravelling Frost**: Chaos Damage from Hits also Contributes to Freeze Buildup.
+- **Unrighteous Fire**: You are taking burning damage from being near an enemy using Unrighteous Fire
+- **Unrighteous Fire**: You take burning damage, deal burning damage to those around you.
+- **Unstoppable Hero**: DNT-UNUSED You have Fortification from a nearby Champion
+- **UNUSED Oil Patch**: UNUSED
+- **Unwavering Crusade**: You have increased Attack, Cast and Movement Speed, have increased Area of Effect and Intimidate and Unnerve Enemies on Hit
+- **Vaal Arctic Armour Buff**: Grants Mana and Energy Shield Regeneration
+- **Vaal Arctic Armour**: You are encased in protective ice, which counts as being frozen.
+- **Vaal Blade Flurry**: Your Vaal Blade Flurry is gaining stages, granting additional radius.
+- **Vaal Clarity Aura**: Skills cost no Mana
+- **Vaal Cold Snap**: You are taking cold damage over time from a Vaal Cold Snap
+- **Vaal Determination Aura**: Grants additional Armour and Resistances
+- **Vaal Discipline Aura**: Prevents Energy Shield Recharge from being delayed by Damage
+- **Vaal Earthquake**: With each step, the earth trembles
+- **Vaal Grace Aura**: Grants additional chance to Evade Attack Hits, and makes Suppressed Spell Damage unlucky against you.
+- **Vaal Haste Aura**: Grants increased Attack, Cast and Movement Speed
+- **Vaal Immortal Call**: You cannot die. You cannot gain Vaal souls.
+- **Vaal Impurity of Fire**: Grants immunity to Ignite and raises maximum Fire Resistance.
+- **Vaal Impurity of Ice**: Grants immunity to Freeze and Chill, and raises maximum Cold Resistance.
+- **Vaal Impurity of Lightning**: Grants immunity to Shock and raises maximum Lightning Resistance.
+- **Vaal Reap**: You have additional maximum Blood Charges.
+- **Vaal Rejuvenation Totem Aura**: Grants Life and Mana regeneration
+- **Vaal Rejuvenation Totem Aura**: Grants Life regeneration
+- **Vaal Righteous Fire**: You are taking burning damage from being near an enemy using Vaal Righteous Fire
+- **Vaal Righteous Fire**: You deal more spell damage.
+- **Vaal Soul Core**: Return this to a Stone Altar. You are taking escalating Physical Damage over Time.
+- **Vaal Venom Gyre**: Vaal Venom Gyre is creating caught projectiles.
+- **Vaal Vitality Aura**: Grants Life regeneration
+- **Vampiric Link**: DNT-UNUSED You get the recovery when the link's source leeches life.
+- **Vampiric Link**: DNT-UNUSED Your maximum total recovery per second from life leech is higher, and is copied to the linked target. The linked target recovers from your life leech instead of you.
+- **Veiling Tempest**: Your Elemental Resistances are Zero, and your Light radius is reduced.
+- **Venom Gyre Blades**: You have Venom Gyre blades ready to be thrown with Whirling Blades
+- **Venomous Web**: You are taking Chaos Damage over time and have reduced Movement Speed
+- **Verdant Spores**: You have 60% reduced Recovery rate of Life and Energy Shield
+- **Verglas**: Your skills supported with Verglas are gaining damage as Cold
+- **Verisium Infusion**: Can be used in place of any Elemental Infusion.
+- **Victario's Flight**: You and your allies have increased movement speed
+- **Vile Bastion**: You are regenerating Energy Shield
+- **Vilenta's Beam**: You are taking Fire Damage over Time
+- **Vilenta's Beam**: You are taking Physical Damage over Time
+- **Vine Arrow**: Movement Speed Slowed and taking Chaos damage over time.
+- **Violent Retaliation**: You have increased Physical Damage and Block Chance
+- **Viridi's Sanctum**: You are within Viridi's Sanctum, gaining significant Life, Mana and Energy Shield Regeneration
+- **Virulence**: Your Agony Crawler minion gains bonuses based on your Virulence. Virulence is lost over time.
+- **Vitality Aura**: Grants Life regeneration
+- **Vivid Malady**: You take increased damage from Oshabi's Vivid skills
+- **Vivid Wisp**: Attacking will consume your Vivid Wisps to trigger a Vivid Stampede.
+- **Void Arrows**: Can trigger the Void Shot skill while you have Void Arrows
+- **Void Beacon**: You have no Life Regeneration and reduced Cold and Chaos Resistance while near an Occultist
+- **Void Drained**: You take increased damage and are slower as the void drains you
+- **Void Gaze**: You have reduced Chaos Damage Resistance
+- **Void Illusion**: Dodge Rolling will create an illusory copy of you.
+- **Void Lens**: You are slowed and taking Cold Damage over time
+- **Void Snare**: You have reduced Action Speed
+- **Volatile Power**: You have survived Volatile detonation and are gaining damage as Chaos
+- **Volcano**: You are gaining Volcano stages
+- **Voltaic Charge**: You are building up Voltaic Charge
+- **Voltaic Mark**: Gaining extra damage as Lightning damage.
+- **Voltaxic Burst**: Voltaxic Burst will deal damage in a nova when this expires.
+- **Voltaxic Sulphite Ground**: You are taking Lightning and Physical damage over time.
+- **Vomitous Ooze**: You are taking Physical and Chaos damage over time, and have reduced Movement Speed
+- **Vortex**: You are taking cold damage from a Vortex.
+- **Vortex**: You are taking cold damage over time.
+- **Vortex**: You are taking damage from a Lightning Vortex
+- **Vortex**: You are taking damage from a Vortex
+- **Vulnerability**: Curse removes a portion of Total Armour.
+- **Waking Nightmare**: You take 10% increased Damage and have 10% reduced Light Radius for 10 seconds per stack
+- **Walking Calamity**: Meteors rain down around you, and you Gain extra Fire damage and regenerate Rage.
+- **War Banner Stage**: Your Banner is gaining stages while you carry it.
+- **War Banner**: Physical damage you take is increased.
+- **War Banner**: You have more Attack Damage, increased Attack Speed and increased Accuracy.
+- **War Bringer**: Your Exerted Attacks deal more Attack Damage.
+- **Warcaller's Bellow**: You gain 10 Rage on Hit with Attacks and have 20% increased Skill Speed
+- **Warm Campfire**: You are warming yourself by the fire.
+- **Warp**: You will teleport to this enemy if it falls under the Cull threshold, exploding them.
+- **Wasting Touch**: You have reduced Life and Energy Shield Recovery Rate. This debuff is removed when you stop being Delirious.
+- **Webbed**: Movement speed Slowed. Moving far enough away from the web  will break it.
+- **Weight of Despair**: You are taking Physical Damage over time and have reduced movement speed.
+- **Whirlwind**: You are in a Sandstorm, reducing your movement speed and Blinding you.
+- **Wild Malady**: You take increased damage from Oshabi's Wild skills
+- **Wildshard**: Your spells supported by Sione's Temper have a chance to fire additional projectiles in a circle.
+- **Wildwood's Guidance**: Azmerian spirits guide you on your path revealing Ancient Blooms
+- **Wind Dancer**: You have more Evasion until hit
+- **Winter Orb**: Your Winter Orb has built up stages, letting you pelt nearby enemies with projectiles faster.
+- **Wintertide's End**: You are taking cold damage over time from being near an ending Wintertide Brand effect.
+- **Wintertide**: You are taking cold damage over time from a Wintertide Brand.
+- **Wisp's Blessing**: You are gaining Increased Tribute
+- **Witchfire Brew**: You are dealing increased Damage over Time
+- **Withered**: Debuff inflicts increased Chaos damage taken
+- **Withered**: Debuff inflicts increased Chaos damage taken.
+- **Withering Step**: You have Phasing, and Withering Step's cooldown does not recover. This buff will be removed when you use a skill or lose Elusive.
+- **Wrath Aura**: Grants additional Lightning Damage
+- **Wrath of the Cosmos**: You take 25% increased Damage from Enemies for each stack of Wrath of the Cosmos
+- **You have the Blue Flag**: Right-click to drop. 50% increased damage taken per stack.
+- **You have the Green Flag**: Right-click to drop. 50% increased damage taken per stack.
+- **You have the Karui Spirit**: Bring the Karui Spirit back to the entrance.
+- **You have the Red Flag**: Right-click to drop. 50% increased damage taken per stack.
+- **Zana's Protection**: You are protected by Zana. You will take no damage and cannot die.
+- **Zarokh's Influence**: You Are Being Slowed by Zarokh's Temporal Ball.
+- **Zealot's Oath**: Life Regeneration is applied to Energy Shield instead
+- **Zealotry Aura**: Grants more spell damage, and increased spell critical strike chance. Create consecrated ground when you hit Rare or Unique enemies
+- **Zerphi's Last Breath**: Skills used grant a percentage of Mana Cost as Life over time
+- **Ziggurat Sun**: You are taking fire damage over time from being in view of the Temple of Kopec's Sun.

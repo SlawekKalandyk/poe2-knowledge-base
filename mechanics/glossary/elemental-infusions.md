@@ -1,0 +1,5 @@
+# Elemental Infusions
+
+Some Skills create Elemental Infusion Remnants when specific conditions are met. Picking up the Remnant grants you the Infusion for 20 seconds or until it is Consumed by another Skill. You can have up to 3 of each Infusion by default.
+
+Skills that can Consume Infusions specifically mention the type(s) of Infusion they can Consume and the benefits for doing so. If a Skill repeats or reoccurs, each of them must Consume an Infusion separately to gain the effect.

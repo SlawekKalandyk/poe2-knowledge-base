@@ -1,0 +1,14 @@
+# Chernobog's Pillar
+
+Unique shields · Base: Blacksteel Tower Shield
+League: Dawn of the Hunt
+
+Implicit:
+- Grants Skill: [Raise Shield](../../../skills/raise-shield.md)
+
+Mods:
+- (100-150)% increased Armour
+- +(30-40)% to Fire Resistance
+- +(23-29)% to Chaos Resistance
+- +(150-200) to Stun Threshold
+- Gain 1% of damage as Fire damage per 1% Chance to Block

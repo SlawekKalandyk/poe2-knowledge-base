@@ -1,0 +1,4 @@
+# Spirit Of The Owl
+
+Players possessed by the Spirit Of The Owl have 60% increased Energy Shield, 80% increased Damage and Gain 20% of Damage as Extra Cold Damage.
+Players will also periodically summon a spiritual Owl that conjures a Cold tornado.

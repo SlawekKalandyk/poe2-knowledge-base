@@ -1,0 +1,5 @@
+# Soul Eater
+
+Eat the Souls of enemies that die in your Presence.
+
+Each Soul grants 1% increased Skill Speed. You can have up to 50 eaten Souls, and lose a Soul every 0.5 seconds if you have not eaten one in the past 4 seconds.

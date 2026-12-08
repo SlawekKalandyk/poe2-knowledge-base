@@ -1,0 +1,9 @@
+# Bristleboar
+
+Unique body armours · Base: Leather Vest
+
+- 50% reduced Evasion Rating
+- +(40-60) to maximum Life
+- (3-5) Life Regeneration per second
+- Gain 5 Rage when Hit by an Enemy
+- Gain 10 Rage when Critically Hit by an Enemy
