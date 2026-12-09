@@ -184,9 +184,9 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Meditative Focus**: 60% increased Stun Threshold while Channelling; 30% of Damage taken Recouped as Life while Channelling
 - **Mentorship**: Minions have 15% reduced Attack Speed; Minions have 15% reduced Cast Speed; Minions deal 100% increased Damage with Command Skills
 - **Mighty Trunk**: Totems gain +3% to all Maximum Elemental Resistances; 20% increased Area of Effect for Skills used by Totems
-- **Minion Damage**: Minions deal 15% increased Damage
-- **Minion Damage**: Minions deal 15% increased Damage
 - **Minion Damage**: Minions deal 12% increased Damage
+- **Minion Damage**: Minions deal 15% increased Damage
+- **Minion Damage**: Minions deal 15% increased Damage
 - **Minion Damage**: Minions deal 15% increased Damage
 - **Minion Damage**: Minions deal 15% increased Damage
 - **Minion Duration**: 25% increased Minion Duration
@@ -204,9 +204,9 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Nurturing Nature**: 40% increased Mana Regeneration Rate while on Full Life
 - **Physical Damage**: 15% increased Physical Damage
 - **Physical Damage**: 15% increased Physical Damage
-- **Physical Damage**: 20% increased Physical Damage
-- **Physical Damage**: 16% increased Physical Damage
 - **Physical Damage**: 15% increased Physical Damage
+- **Physical Damage**: 16% increased Physical Damage
+- **Physical Damage**: 20% increased Physical Damage
 - **Physical Damage and Increased Duration**: 5% increased Skill Effect Duration; 12% increased Physical Damage
 - **Physical Damage and Increased Duration**: 5% increased Skill Effect Duration; 12% increased Physical Damage
 - **Physical Damage and Increased Duration**: 5% increased Skill Effect Duration; 12% increased Physical Damage
@@ -227,7 +227,7 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Rough Carapace**: Gain Physical Thorns damage equal to 8% of maximum Life while Shapeshifted
 - **Rustle of the Leaves**: 40% increased Totem Placement speed; Spells Cast by Totems have 6% increased Cast Speed; Attacks used by Totems have 6% increased Attack Speed
 - **Scent of Blood**: 3% increased Movement Speed; 20% increased Bleeding Duration; 40% chance for Attack Hits to apply Incision
-- **Self Sacrificing**: -20% increased Spirit Reservation Efficiency; 40% increased Reservation Efficiency of Minion Skills
+- **Self Sacrificing**: 20% reduced Spirit Reservation Efficiency of Skills; 40% increased Reservation Efficiency of Minion Skills
 - **Shapeshifted Aftershock Chance**: 10% chance for Shapeshift Slam Skills you use yourself to cause an additional Aftershock
 - **Shapeshifted Elemental Damage**: 12% increased Elemental Damage while Shapeshifted
 - **Shapeshifted Elemental Damage**: 12% increased Elemental Damage while Shapeshifted

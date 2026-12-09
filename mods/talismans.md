@@ -279,7 +279,7 @@ Modifiers that can roll on talismans. One table per mod group (only one mod of a
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Damage while you have a Totem (desecrated prefix)
 
@@ -353,11 +353,11 @@ Path of Building's unveiled (desecrated) modifier list.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | (39-51)% increased Critical Hit Chance against Marked Enemies |
 
-### #% increased Spirit Reservation Efficiency (desecrated suffix)
+### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (5-10)% increased Spirit Reservation Efficiency |
+| T1 | desecrated suffix | of Amanamu | 65 | (5-10)% increased Spirit Reservation Efficiency of Skills |
 
 ### #% increased Totem Placement speed (desecrated suffix)
 

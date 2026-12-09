@@ -2,7 +2,7 @@
 
 Unique jewels · Base: jewel (Path of Building generates this unique in code)
 
-Its modifiers come from these pools (Path of Building's lists, tags heart_unique_jewel_prefix / _suffix; how many it gets isn't in this data):
+Its modifiers come from these pools (the game's desecrated modifiers with spawn tags heart_unique_jewel_prefix / _suffix; how many it gets isn't in this data):
 
 Prefixes:
 - Gain (9-15)% of Damage as Extra Fire Damage

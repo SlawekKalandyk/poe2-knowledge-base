@@ -451,7 +451,7 @@ Modifiers that can roll on boots. One table per mod group (only one mod of a gro
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Life Regeneration Rate while moving (desecrated suffix)
 

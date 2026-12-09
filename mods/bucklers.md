@@ -219,7 +219,7 @@ Modifiers that can roll on bucklers. One table per mod group (only one mod of a 
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### # Mana gained when you Block (desecrated suffix)
 

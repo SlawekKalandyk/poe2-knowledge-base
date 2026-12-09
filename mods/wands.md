@@ -336,7 +336,7 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Elemental Damage (desecrated prefix)
 

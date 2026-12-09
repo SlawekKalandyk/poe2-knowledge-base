@@ -20,7 +20,7 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Impenetrable | 75 | (101-110)% increased Armour | Armour |
+| T1 | prefix | Impenetrable | 75 | (101-110)% increased Armour | Armour, Golden Plate |
 | T2 | prefix | Impregnable | 65 | (92-100)% increased Armour | Armour |
 | T3 | prefix | Girded | 60 | (80-91)% increased Armour | Armour |
 | T4 | prefix | Thickened | 54 | (68-79)% increased Armour | Armour |
@@ -33,7 +33,7 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Interpermeated | 75 | (101-110)% increased Armour and Energy Shield | Armour/Energy Shield |
+| T1 | prefix | Interpermeated | 75 | (101-110)% increased Armour and Energy Shield | Armour/Energy Shield, Golden Plate |
 | T2 | prefix | Inspired | 65 | (92-100)% increased Armour and Energy Shield | Armour/Energy Shield |
 | T3 | prefix | Interpolated | 60 | (80-91)% increased Armour and Energy Shield | Armour/Energy Shield |
 | T4 | prefix | Inculcated | 54 | (68-79)% increased Armour and Energy Shield | Armour/Energy Shield |
@@ -57,7 +57,7 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Victor's | 75 | (101-110)% increased Armour and Evasion | Armour/Evasion |
+| T1 | prefix | Victor's | 75 | (101-110)% increased Armour and Evasion | Armour/Evasion, Golden Plate |
 | T2 | prefix | Legend's | 65 | (92-100)% increased Armour and Evasion | Armour/Evasion |
 | T3 | prefix | Hero's | 60 | (80-91)% increased Armour and Evasion | Armour/Evasion |
 | T4 | prefix | Duelist's | 54 | (68-79)% increased Armour and Evasion | Armour/Evasion |
@@ -81,14 +81,14 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Ascendant | 75 | (101-110)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | prefix | Incorporeal | 65 | (92-100)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | prefix | Unreal | 60 | (80-91)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | prefix | Evanescent | 54 | (68-79)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | prefix | Ephemeral | 46 | (56-67)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | prefix | Unworldly | 33 | (43-55)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | prefix | Ethereal | 16 | (27-42)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | prefix | Shadowy | 2 | (15-26)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | prefix | Ascendant | 75 | (101-110)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T2 | prefix | Incorporeal | 65 | (92-100)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T3 | prefix | Unreal | 60 | (80-91)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T4 | prefix | Evanescent | 54 | (68-79)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T5 | prefix | Ephemeral | 46 | (56-67)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T6 | prefix | Unworldly | 33 | (43-55)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T7 | prefix | Ethereal | 16 | (27-42)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
+| T8 | prefix | Shadowy | 2 | (15-26)% increased Armour, Evasion and Energy Shield | Armour/Evasion/Energy Shield |
 
 ### #% increased Armour; +# to maximum Life (prefix)
 
@@ -105,7 +105,7 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Unfaltering | 75 | (101-110)% increased Energy Shield | Energy Shield |
+| T1 | prefix | Unfaltering | 75 | (101-110)% increased Energy Shield | Energy Shield, Golden Plate |
 | T2 | prefix | Unassailable | 65 | (92-100)% increased Energy Shield | Energy Shield |
 | T3 | prefix | Indomitable | 60 | (80-91)% increased Energy Shield | Energy Shield |
 | T4 | prefix | Dauntless | 54 | (68-79)% increased Energy Shield | Energy Shield |
@@ -129,7 +129,7 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Incorporeal | 75 | (101-110)% increased Evasion and Energy Shield | Evasion/Energy Shield |
+| T1 | prefix | Incorporeal | 75 | (101-110)% increased Evasion and Energy Shield | Evasion/Energy Shield, Golden Plate |
 | T2 | prefix | Illusory | 65 | (92-100)% increased Evasion and Energy Shield | Evasion/Energy Shield |
 | T3 | prefix | Unreal | 60 | (80-91)% increased Evasion and Energy Shield | Evasion/Energy Shield |
 | T4 | prefix | Evanescent | 54 | (68-79)% increased Evasion and Energy Shield | Evasion/Energy Shield |
@@ -153,7 +153,7 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Illusion's | 75 | (101-110)% increased Evasion Rating | Evasion |
+| T1 | prefix | Illusion's | 75 | (101-110)% increased Evasion Rating | Evasion, Golden Plate |
 | T2 | prefix | Mirage's | 65 | (92-100)% increased Evasion Rating | Evasion |
 | T3 | prefix | Nightmare's | 60 | (80-91)% increased Evasion Rating | Evasion |
 | T4 | prefix | Phantasm's | 54 | (68-79)% increased Evasion Rating | Evasion |
@@ -177,17 +177,17 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Impervious | 79 | +(278-310) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | prefix | Unmoving | 75 | +(249-277) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | prefix | Abating | 65 | +(222-248) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | prefix | Enveloped | 60 | +(191-221) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | prefix | Encased | 54 | +(160-190) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | prefix | Carapaced | 46 | +(128-159) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | prefix | Plated | 33 | +(99-127) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | prefix | Fortified | 25 | +(78-98) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T9 | prefix | Ribbed | 16 | +(57-77) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T10 | prefix | Studded | 8 | +(28-56) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T11 | prefix | Lacquered | 1 | +(16-27) to Armour | Armour, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | prefix | Impervious | 79 | +(278-310) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T2 | prefix | Unmoving | 75 | +(249-277) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T3 | prefix | Abating | 65 | +(222-248) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T4 | prefix | Enveloped | 60 | +(191-221) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T5 | prefix | Encased | 54 | +(160-190) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T6 | prefix | Carapaced | 46 | +(128-159) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T7 | prefix | Plated | 33 | +(99-127) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T8 | prefix | Fortified | 25 | +(78-98) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T9 | prefix | Ribbed | 16 | +(57-77) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T10 | prefix | Studded | 8 | +(28-56) to Armour | Armour, Armour/Evasion/Energy Shield |
+| T11 | prefix | Lacquered | 1 | +(16-27) to Armour | Armour, Armour/Evasion/Energy Shield |
 
 ### +# to Armour; #% increased Armour (prefix)
 
@@ -204,14 +204,14 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Versatile | 75 | +(150-170) to Armour; +(142-161) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | prefix | Adaptable | 65 | +(128-149) to Armour; +(120-141) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | prefix | Resilient | 60 | +(103-127) to Armour; +(95-119) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | prefix | Sturdy | 54 | +(86-102) to Armour; +(79-94) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | prefix | Durable | 46 | +(72-85) to Armour; +(65-78) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | prefix | Flexible | 33 | +(47-71) to Armour; +(42-64) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | prefix | Pliant | 16 | +(17-46) to Armour; +(11-41) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | prefix | Supple | 1 | +(9-16) to Armour; +(6-10) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | prefix | Versatile | 75 | +(150-170) to Armour; +(142-161) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T2 | prefix | Adaptable | 65 | +(128-149) to Armour; +(120-141) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T3 | prefix | Resilient | 60 | +(103-127) to Armour; +(95-119) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T4 | prefix | Sturdy | 54 | +(86-102) to Armour; +(79-94) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T5 | prefix | Durable | 46 | +(72-85) to Armour; +(65-78) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T6 | prefix | Flexible | 33 | +(47-71) to Armour; +(42-64) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T7 | prefix | Pliant | 16 | +(17-46) to Armour; +(11-41) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
+| T8 | prefix | Supple | 1 | +(9-16) to Armour; +(6-10) to Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield |
 
 ### +# to Armour; +# to Evasion Rating; #% increased Armour and Evasion (prefix)
 
@@ -228,14 +228,14 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Godly | 75 | +(150-170) to Armour; +(43-48) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | prefix | Saintly | 65 | +(128-149) to Armour; +(37-42) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | prefix | Consecrated | 60 | +(103-127) to Armour; +(30-36) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | prefix | Beatified | 54 | +(86-102) to Armour; +(26-29) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | prefix | Hallowed | 46 | +(72-85) to Armour; +(22-25) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | prefix | Sanctified | 33 | +(47-71) to Armour; +(16-21) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | prefix | Anointed | 16 | +(17-46) to Armour; +(9-15) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | prefix | Blessed | 1 | +(9-16) to Armour; +(5-8) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | prefix | Godly | 75 | +(150-170) to Armour; +(43-48) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T2 | prefix | Saintly | 65 | +(128-149) to Armour; +(37-42) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T3 | prefix | Consecrated | 60 | +(103-127) to Armour; +(30-36) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T4 | prefix | Beatified | 54 | +(86-102) to Armour; +(26-29) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T5 | prefix | Hallowed | 46 | +(72-85) to Armour; +(22-25) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T6 | prefix | Sanctified | 33 | +(47-71) to Armour; +(16-21) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T7 | prefix | Anointed | 16 | +(17-46) to Armour; +(9-15) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
+| T8 | prefix | Blessed | 1 | +(9-16) to Armour; +(5-8) to maximum Energy Shield | Armour/Energy Shield, Armour/Evasion/Energy Shield |
 
 ### +# to Armour; +# to maximum Energy Shield; #% increased Armour and Energy Shield (prefix)
 
@@ -252,17 +252,17 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Fugitive | 79 | +(262-300) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T2 | prefix | Lissome | 75 | +(235-261) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T3 | prefix | Adroit | 65 | +(208-234) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T4 | prefix | Elusory | 60 | +(177-207) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T5 | prefix | Vaporous | 54 | +(147-176) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T6 | prefix | Phased | 46 | +(117-146) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T7 | prefix | Blurred | 33 | +(88-116) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T8 | prefix | Fleet | 25 | +(67-87) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T9 | prefix | Acrobat's | 16 | +(47-66) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T10 | prefix | Dancer's | 8 | +(19-46) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
-| T11 | prefix | Agile | 1 | +(11-18) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion, Garment, Golden Mantle |
+| T1 | prefix | Fugitive | 79 | +(262-300) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T2 | prefix | Lissome | 75 | +(235-261) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T3 | prefix | Adroit | 65 | +(208-234) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T4 | prefix | Elusory | 60 | +(177-207) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T5 | prefix | Vaporous | 54 | +(147-176) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T6 | prefix | Phased | 46 | +(117-146) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T7 | prefix | Blurred | 33 | +(88-116) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T8 | prefix | Fleet | 25 | +(67-87) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T9 | prefix | Acrobat's | 16 | +(47-66) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T10 | prefix | Dancer's | 8 | +(19-46) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
+| T11 | prefix | Agile | 1 | +(11-18) to Evasion Rating | Armour/Evasion/Energy Shield, Evasion |
 
 ### +# to Evasion Rating; #% increased Evasion Rating (prefix)
 
@@ -279,14 +279,14 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Banshee's | 75 | +(142-161) to Evasion Rating; +(43-48) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | prefix | Apparition's | 65 | +(120-141) to Evasion Rating; +(37-42) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | prefix | Eidolon's | 60 | +(95-119) to Evasion Rating; +(30-36) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | prefix | Spirit's | 54 | +(79-94) to Evasion Rating; +(26-29) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | prefix | Cherub's | 46 | +(65-78) to Evasion Rating; +(22-25) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | prefix | Sylph's | 33 | +(42-64) to Evasion Rating; +(16-21) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | prefix | Nymph's | 16 | +(11-41) to Evasion Rating; +(9-15) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | prefix | Will-o-wisp's | 1 | +(6-10) to Evasion Rating; +(5-8) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | prefix | Banshee's | 75 | +(142-161) to Evasion Rating; +(43-48) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T2 | prefix | Apparition's | 65 | +(120-141) to Evasion Rating; +(37-42) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T3 | prefix | Eidolon's | 60 | +(95-119) to Evasion Rating; +(30-36) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T4 | prefix | Spirit's | 54 | +(79-94) to Evasion Rating; +(26-29) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T5 | prefix | Cherub's | 46 | +(65-78) to Evasion Rating; +(22-25) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T6 | prefix | Sylph's | 33 | +(42-64) to Evasion Rating; +(16-21) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T7 | prefix | Nymph's | 16 | +(11-41) to Evasion Rating; +(9-15) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
+| T8 | prefix | Will-o-wisp's | 1 | +(6-10) to Evasion Rating; +(5-8) to maximum Energy Shield | Armour/Evasion/Energy Shield, Evasion/Energy Shield |
 
 ### +# to Evasion Rating; +# to maximum Energy Shield; #% increased Evasion and Energy Shield (prefix)
 
@@ -303,17 +303,17 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Resplendent | 79 | +(91-96) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T2 | prefix | Incandescent | 70 | +(81-90) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T3 | prefix | Scintillating | 65 | +(74-80) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T4 | prefix | Dazzling | 60 | +(61-73) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T5 | prefix | Blazing | 54 | +(48-60) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T6 | prefix | Pulsing | 46 | +(42-47) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T7 | prefix | Radiating | 33 | +(36-41) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T8 | prefix | Glowing | 25 | +(31-35) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T9 | prefix | Glittering | 16 | +(25-30) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T10 | prefix | Glimmering | 8 | +(18-24) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
-| T11 | prefix | Shining | 1 | +(10-17) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield, Garment, Golden Mantle |
+| T1 | prefix | Resplendent | 79 | +(91-96) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T2 | prefix | Incandescent | 70 | +(81-90) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T3 | prefix | Scintillating | 65 | +(74-80) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T4 | prefix | Dazzling | 60 | +(61-73) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T5 | prefix | Blazing | 54 | +(48-60) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T6 | prefix | Pulsing | 46 | +(42-47) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T7 | prefix | Radiating | 33 | +(36-41) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T8 | prefix | Glowing | 25 | +(31-35) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T9 | prefix | Glittering | 16 | +(25-30) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T10 | prefix | Glimmering | 8 | +(18-24) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
+| T11 | prefix | Shining | 1 | +(10-17) to maximum Energy Shield | Armour/Evasion/Energy Shield, Energy Shield |
 
 ### +# to maximum Energy Shield; #% increased Energy Shield (prefix)
 
@@ -377,9 +377,9 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Suffusion | 81 | (24-27)% increased Energy Shield Recharge Rate | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | suffix | of Ardour | 66 | (20-23)% increased Energy Shield Recharge Rate | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | suffix | of Buffering | 48 | (16-19)% increased Energy Shield Recharge Rate | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | suffix | of Suffusion | 81 | (24-27)% increased Energy Shield Recharge Rate | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T2 | suffix | of Ardour | 66 | (20-23)% increased Energy Shield Recharge Rate | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T3 | suffix | of Buffering | 48 | (16-19)% increased Energy Shield Recharge Rate | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -425,40 +425,40 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of the Phantom | 74 | +(31-33) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | suffix | of the Jaguar | 66 | +(28-30) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | suffix | of the Leopard | 55 | +(25-27) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | suffix | of the Panther | 44 | +(21-24) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | suffix | of the Falcon | 33 | +(17-20) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | suffix | of the Fox | 22 | +(13-16) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | suffix | of the Lynx | 11 | +(9-12) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | suffix | of the Mongoose | 1 | +(5-8) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | suffix | of the Phantom | 74 | +(31-33) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T2 | suffix | of the Jaguar | 66 | +(28-30) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T3 | suffix | of the Leopard | 55 | +(25-27) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T4 | suffix | of the Panther | 44 | +(21-24) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T5 | suffix | of the Falcon | 33 | +(17-20) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T6 | suffix | of the Fox | 22 | +(13-16) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T7 | suffix | of the Lynx | 11 | +(9-12) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T8 | suffix | of the Mongoose | 1 | +(5-8) to Dexterity | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
 
 ### +# to Intelligence (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of the Virtuoso | 74 | +(31-33) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | suffix | of the Savant | 66 | +(28-30) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | suffix | of the Sage | 55 | +(25-27) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | suffix | of the Philosopher | 44 | +(21-24) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | suffix | of the Augur | 33 | +(17-20) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | suffix | of the Prodigy | 22 | +(13-16) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | suffix | of the Student | 11 | +(9-12) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | suffix | of the Pupil | 1 | +(5-8) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | suffix | of the Virtuoso | 74 | +(31-33) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T2 | suffix | of the Savant | 66 | +(28-30) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T3 | suffix | of the Sage | 55 | +(25-27) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T4 | suffix | of the Philosopher | 44 | +(21-24) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T5 | suffix | of the Augur | 33 | +(17-20) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T6 | suffix | of the Prodigy | 22 | +(13-16) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T7 | suffix | of the Student | 11 | +(9-12) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T8 | suffix | of the Pupil | 1 | +(5-8) to Intelligence | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
 
 ### +# to Strength (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of the Titan | 74 | +(31-33) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | suffix | of the Leviathan | 66 | +(28-30) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | suffix | of the Goliath | 55 | +(25-27) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | suffix | of the Gorilla | 44 | +(21-24) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | suffix | of the Lion | 33 | +(17-20) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | suffix | of the Bear | 22 | +(13-16) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T7 | suffix | of the Wrestler | 11 | +(9-12) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T8 | suffix | of the Brute | 1 | +(5-8) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | suffix | of the Titan | 74 | +(31-33) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T2 | suffix | of the Leviathan | 66 | +(28-30) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T3 | suffix | of the Goliath | 55 | +(25-27) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T4 | suffix | of the Gorilla | 44 | +(21-24) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T5 | suffix | of the Lion | 33 | +(17-20) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T6 | suffix | of the Bear | 22 | +(13-16) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T7 | suffix | of the Wrestler | 11 | +(9-12) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T8 | suffix | of the Brute | 1 | +(5-8) to Strength | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
 
 ### +# to Stun Threshold (suffix)
 
@@ -479,12 +479,12 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Thermokryptance | 81 | +(44-50)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | suffix | of Furring | 66 | +(38-43)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | suffix | of Padding | 48 | +(32-37)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | suffix | of Lining | 36 | +(26-31)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | suffix | of Sheathing | 16 | +(20-25)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | suffix | of Covering | 1 | +(14-19)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | suffix | of Thermokryptance | 81 | +(44-50)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T2 | suffix | of Furring | 66 | +(38-43)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T3 | suffix | of Padding | 48 | +(32-37)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T4 | suffix | of Lining | 36 | +(26-31)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T5 | suffix | of Sheathing | 16 | +(20-25)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
+| T6 | suffix | of Covering | 1 | +(14-19)% of Armour also applies to Elemental Damage | Armour, Armour/Energy Shield, Armour/Evasion, Armour/Evasion/Energy Shield |
 
 ### +#% to Chaos Resistance (suffix)
 
@@ -540,34 +540,34 @@ Modifiers that can roll on body armours. One table per mod group (only one mod o
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Warping | 81 | Gain Deflection Rating equal to (24-26)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T2 | suffix | of Flexure | 66 | Gain Deflection Rating equal to (21-23)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T3 | suffix | of Diversion | 48 | Gain Deflection Rating equal to (18-20)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T4 | suffix | of Curvation | 36 | Gain Deflection Rating equal to (15-17)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T5 | suffix | of Bending | 16 | Gain Deflection Rating equal to (12-14)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
-| T6 | suffix | of Deflecting | 1 | Gain Deflection Rating equal to (8-11)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | suffix | of Warping | 81 | Gain Deflection Rating equal to (24-26)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T2 | suffix | of Flexure | 66 | Gain Deflection Rating equal to (21-23)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T3 | suffix | of Diversion | 48 | Gain Deflection Rating equal to (18-20)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T4 | suffix | of Curvation | 36 | Gain Deflection Rating equal to (15-17)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T5 | suffix | of Bending | 16 | Gain Deflection Rating equal to (12-14)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T6 | suffix | of Deflecting | 1 | Gain Deflection Rating equal to (8-11)% of Evasion Rating | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Reservation Efficiency of Companion Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (12-18)% increased Reservation Efficiency of Companion Skills | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | desecrated suffix | of Ulaman | 65 | (12-18)% increased Reservation Efficiency of Companion Skills | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Golden Plate |
 
-### #% increased Spirit Reservation Efficiency (desecrated suffix)
+### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (6-12)% increased Spirit Reservation Efficiency |
+| T1 | desecrated suffix | of Amanamu | 65 | (6-12)% increased Spirit Reservation Efficiency of Skills |
 
 ### #% of Damage is taken from Mana before Life (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Kurgal | 65 | (10-20)% of Damage is taken from Mana before Life | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | desecrated suffix | of Kurgal | 65 | (10-20)% of Damage is taken from Mana before Life | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Plate |
 
 ### #% of Damage taken Recouped as Mana (desecrated suffix)
 
@@ -627,7 +627,7 @@ Path of Building's unveiled (desecrated) modifier list.
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | Prevent +(3-5)% of Damage from Deflected Hits | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Garment, Golden Mantle |
+| T1 | desecrated suffix | of Ulaman | 65 | Prevent +(3-5)% of Damage from Deflected Hits | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Golden Plate |
 
 ## Corrupted implicits
 

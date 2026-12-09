@@ -247,7 +247,7 @@ Not cut from uncut gems: granted by ascendancy passives, items, shapeshift forms
 
 | Skill | Granted by | Tags | Summary |
 |---|---|---|---|
-| [Abyssal Apparition](abyssal-apparition.md) |  | Spell, Trigger | Consume a Power Charge when you cast a damaging Spell to trigger an Abyssal Apparition who will also cast that same Spell for you. Does not work with Channelling Spells, Spells with a Cooldown, Triggered Spells, Spells granted by items, or Spells which already consume a Power Charge. This Skill is not directly Supportable. |
+| [Abyssal Apparition](abyssal-apparition.md) | Steward of Kulemak (Abyssal Lich ascendancy) | Spell, Trigger | Consume a Power Charge when you cast a damaging Spell to trigger an Abyssal Apparition who will also cast that same Spell for you. Does not work with Channelling Spells, Spells with a Cooldown, Triggered Spells, Spells granted by items, or Spells which already consume a Power Charge. This Skill is not directly Supportable. |
 | [Acidic Concoction](acidic-concoction.md) | Acidic Concoction (Pathfinder ascendancy) | Attack, AoE, Projectile, Physical | Consume Mana Flask charges to throw a flask. |
 | [Align Fate](align-fate.md) | Fateful Vision (Oracle ascendancy) | Buff, Persistent | Manifest versions of you that grant benefits to your Spell cast if you match their Spell cast. |
 | [Ancestral Spirits](ancestral-spirits.md) | Answered Call (Warbringer ascendancy) | Minion, Trigger, Duration | This skill is Triggered each time you summon a Totem, summoning an Ancestral Spirit Minion to fight for you. If the Totem dies then the Ancestral Spirit triggered by it's summoning will die too. |

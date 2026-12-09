@@ -70,7 +70,7 @@ Path: Shared Companion Damage (Companions deal 10% increased Damage; 10% increas
 
 ## The Mhacha's Gift
 
-- Dodging can expend up to 2 Owl Feathers, granting Primal Bounty 100% more
+- Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more
 - Empowerment effect per additional Feather expended
 - Gain Owl Feathers 50% faster
 

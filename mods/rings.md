@@ -518,7 +518,7 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Attack Damage while on Low Life (desecrated prefix)
 

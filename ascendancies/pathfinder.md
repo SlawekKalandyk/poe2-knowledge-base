@@ -22,8 +22,8 @@ Path: Skill Speed (4% increased Skill Speed)
 ## Path Seeker
 
 Choose one of:
-- **Path of the Sorceress**: Can Allocate Passive Skills from the Sorceress's starting point; Grants 4 Passive Skill Point
-- **Path of the Warrior**: Can Allocate Passive Skills from the Warrior's starting point; Grants 4 Passive Skill Point
+- **Path of the Sorceress**: Can Allocate Passive Skills from the Sorceress's starting point; Grants 4 Passive Skill Points
+- **Path of the Warrior**: Can Allocate Passive Skills from the Warrior's starting point; Grants 4 Passive Skill Points
 
 Path: Passive Points (Grants 1 Passive Skill Point)
 

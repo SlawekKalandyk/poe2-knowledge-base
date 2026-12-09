@@ -266,7 +266,7 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Damage against Enemies with Fully Broken Armour (desecrated prefix)
 
@@ -329,11 +329,11 @@ Path of Building's unveiled (desecrated) modifier list.
 | T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cost Efficiency of Attacks |
 | T2 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cost Efficiency of Attacks |
 
-### #% increased Spirit Reservation Efficiency (desecrated suffix)
+### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (5-10)% increased Spirit Reservation Efficiency |
+| T1 | desecrated suffix | of Amanamu | 65 | (5-10)% increased Spirit Reservation Efficiency of Skills |
 
 ### #% increased Totem Placement speed (desecrated suffix)
 

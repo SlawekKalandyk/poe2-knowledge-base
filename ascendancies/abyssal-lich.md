@@ -9,6 +9,7 @@ Notables in order of distance from the start. "Path" = the passives you must tak
 ## Steward of Kulemak
 
 - Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition
+- Grants Skill: [Abyssal Apparition](../skills/abyssal-apparition.md)
 
 Path: Energy Shield if Consumed Power Charge (30% increased maximum Energy Shield if you've consumed a Power Charge Recently)
 
