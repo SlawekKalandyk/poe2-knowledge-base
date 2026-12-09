@@ -3,8 +3,10 @@
 Usage:  python build_kb.py
         (after `node ../tools/export_game_data.mjs` and/or `git -C ../pob2 pull`)
 
-Reads   ../game-data/   game tables exported from the Steam install (ground truth for numbers)
-        ../pob2/src/    Path of Building PoE2: live gem list, passive tree, stat description texts
+Reads   ../game-data/   game tables, stat description files and single game files (passive tree graph, item type
+                        files, Character.ot) exported from the Steam install
+        ../pob2/src/    Path of Building PoE2: which gems are live (Gems.lua) and uniques (Data/Uniques), the two
+                        things the game data doesn't settle
 Rewrites every generated folder below. Never touches CLAUDE.md, README.md, builds/ or this script.
 """
 import difflib
@@ -12,8 +14,9 @@ import json
 import math
 import re
 import shutil
+import struct
 import subprocess
-from collections import defaultdict, deque
+from collections import Counter, defaultdict, deque
 from functools import cache
 from pathlib import Path
 
@@ -21,8 +24,8 @@ KB = Path(__file__).resolve().parent
 ROOT = KB.parent
 TABLES = ROOT / "game-data" / "tables"
 POB = ROOT / "pob2" / "src"
-STAT_DESC = POB / "Data" / "StatDescriptions"
-GAME_STAT_DESC = ROOT / "game-data" / "StatDescriptions"
+STAT_DESC = ROOT / "game-data" / "StatDescriptions"
+GAME_FILES = ROOT / "game-data" / "files"  # single game files the exporter copies (passive tree graph, Character.ot)
 GENERATED = ["classes", "ascendancies", "passives", "skills", "supports", "items", "mods", "world", "monsters", "mechanics", "SOURCE.md"]
 MAX_GEM_LEVEL = 20  # levels shown in skill tables; the data goes to 40 (reachable only with +levels)
 
@@ -72,82 +75,18 @@ def md_table(headers, rows):
     return "\n".join(out)
 
 
-# ---------------------------------------------------------------- Lua data files (PoB2)
-
-LUA_TOKEN = re.compile(r"""
-    \s+ | --\[\[.*?\]\] | --[^\n]*
-  | "(?P<dq>(?:\\.|[^"\\])*)" | '(?P<sq>(?:\\.|[^'\\])*)'
-  | (?P<num>-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)
-  | (?P<name>[A-Za-z_]\w*)
-  | (?P<punct>[{}\[\]=,;])
-""", re.S | re.X)
-
-
-def lua_tokens(src):
-    pos = 0
-    while pos < len(src):
-        m = LUA_TOKEN.match(src, pos)
-        if not m:
-            raise ValueError(f"Unexpected Lua at {pos}: {src[pos:pos + 40]!r}")
-        pos = m.end()
-        if m.group("dq") is not None or m.group("sq") is not None:
-            raw = m.group("dq") if m.group("dq") is not None else m.group("sq")
-            # Keep "\n" escapes as a literal backslash-n: stat texts use it as their line separator.
-            yield "str", re.sub(r"\\([\"'\\])", r"\1", raw)
-        elif m.group("num"):
-            n = float(m.group("num"))
-            yield "num", int(n) if n.is_integer() and "." not in m.group("num") else n
-        elif m.group("name"):
-            yield "name", m.group("name")
-        elif m.group("punct"):
-            yield "p", m.group("punct")
-
-
-def lua_load(path):
-    """Parse a PoB data file of the form `return { ... }` (pure table literals only)."""
-    return lua_parse(Path(path).read_text("utf-8"))
-
-
-def lua_parse(src):
-    toks = list(lua_tokens(src))
-    pos = toks.index(("name", "return")) + 1
-
-    def value():
-        nonlocal pos
-        kind, v = toks[pos]
-        pos += 1
-        if (kind, v) == ("p", "{"):
-            return tbl()
-        if kind == "name":
-            return {"true": True, "false": False, "nil": None}.get(v, v)
-        return v
-
-    def tbl():
-        nonlocal pos
-        out, n = {}, 0
-        while toks[pos] != ("p", "}"):
-            if toks[pos] == ("p", "["):
-                pos += 1
-                key = value()
-                pos += 2  # ] =
-            elif toks[pos][0] == "name" and toks[pos + 1] == ("p", "="):
-                key = toks[pos][1]
-                pos += 2
-            else:
-                n += 1
-                key = n
-            out[key] = value()
-            if toks[pos] in (("p", ","), ("p", ";")):
-                pos += 1
-        pos += 1
-        if out and all(isinstance(k, int) for k in out) and sorted(out) == list(range(1, len(out) + 1)):
-            return [out[i] for i in range(1, len(out) + 1)]
-        return out
-
-    return value()
-
-
 # ---------------------------------------------------------------- stat descriptions (port of PoB2 StatDescriber)
+
+def stat_desc_name(rel):
+    """Path below Data/StatDescriptions without .csd -> scope name: skill-specific files are flattened the way
+    Path of Building names them (specific_skill_stat_descriptions/arc/statset_0 -> arc_statset_0)."""
+    return rel.replace("\\", "/").lower().removeprefix("specific_skill_stat_descriptions/").replace("/", "_")
+
+
+@cache
+def stat_desc_files():
+    return {stat_desc_name(p.relative_to(STAT_DESC).with_suffix("").as_posix()): p for p in STAT_DESC.rglob("*.csd")}
+
 
 def _round(x, dp=0):
     return math.floor(x * 10 ** dp + 0.5) / 10 ** dp
@@ -208,6 +147,7 @@ SPECIALS = {
     "times_twenty": (lambda x: x * 20, None),
     "multiply_by_one_hundred": (lambda x: x * 100, None),
     "plus_two_hundred": (lambda x: x + 200, None),
+    "add_one": (lambda x: x + 1, None),
 }
 NO_OP_SPECIALS = {"reminderstring", "canonical_line", "canonical_stat"}
 unknown_specials = set()
@@ -232,20 +172,23 @@ class StatDescriber:
 
     @staticmethod
     def _path(name):
-        """PoB2's Lua conversion if it has one, else the game's own .csd (exported to game-data/StatDescriptions)."""
-        for p in (STAT_DESC / "Specific_Skill_Stat_Descriptions" / f"{name}.lua", STAT_DESC / f"{name}.lua",
-                  GAME_STAT_DESC / f"{name}.csd"):
-            if p.exists():
-                return p
-        return None
+        """The game's own .csd file for a scope (exported to game-data/StatDescriptions)."""
+        return stat_desc_files().get(name)
 
     def scope_list(self, name):
         if name not in self.scopes:
             path = self._path(name)
-            data = csd_load(path) if path.suffix == ".csd" else lua_load(path)
+            data = csd_load(path)
             parent = data.get("parent")
             self.scopes[name] = [data] + (self.scope_list(parent) if parent else [])
         return self.scopes[name]
+
+    def order(self, stat, scope):
+        """Sort key of a stat's description line: parent files first, then position in the file."""
+        for depth, sc in enumerate(self.scope_list(scope)):
+            if stat in sc:
+                return -depth, sc[stat]
+        return 1, 0
 
     def describe(self, stats, scope, quality=False):
         """stats: {stat_id: number or (min, max)} -> [(line, key stat id)]"""
@@ -344,7 +287,7 @@ def csd_load(path):
         if not line:
             continue
         if m := re.match(r'include "Data/StatDescriptions/(.+)\.csd"$', line):
-            data["parent"] = m.group(1).replace("\\", "/").replace("/statset", "_statset")
+            data["parent"] = stat_desc_name(m.group(1))
         elif m := re.match(r"no_description ([\w+\-%]+)", line):
             n += 1
             data[n], data[m.group(1)], cur = {"stats": [m.group(1)]}, n, None
@@ -398,20 +341,144 @@ def csd_load(path):
 DESCRIBER = StatDescriber()
 
 
-# ---------------------------------------------------------------- passive tree (PoB2 TreeData, latest version)
+# ---------------------------------------------------------------- passive tree (game data: PassiveSkills + .psg graph)
+# The .psg layout and the node rules follow poe2-toolkit's tree extractor (MIT, github.com/rajtik76/poe2-toolkit),
+# which reproduces Path of Building's tree export.
 
-def tree_version_dir():
-    dirs = [d for d in (POB / "TreeData").iterdir() if re.fullmatch(r"\d+_\d+", d.name)]
-    return max(dirs, key=lambda d: tuple(map(int, d.name.split("_"))))
+def parse_psg(buf):
+    """metadata/passiveskillgraph.psg -> (roots, [(skill id, [connected skill ids])]) in file order."""
+    o = 0
+
+    def take(fmt):
+        nonlocal o
+        vals = struct.unpack_from("<" + fmt, buf, o)
+        o += struct.calcsize("<" + fmt)
+        return vals if len(vals) > 1 else vals[0]
+
+    _version, _graph_type, orbit_count = take("BBB")
+    o += orbit_count  # passives per orbit (geometry only)
+    roots = [take("Ii")[0] for _ in range(take("I"))]
+    nodes = []
+    for _ in range(take("I")):  # groups
+        o += 4 + 4 + 4 + 4 + 1  # x, y, flag, unknown, proxy
+        for _ in range(take("I")):
+            skill, _orbit, _orbit_index, n = take("IIII")
+            nodes.append((skill, [take("Ii")[0] for _ in range(n)]))
+    assert o == len(buf), f"psg: read {o} of {len(buf)} bytes"
+    return roots, nodes
+
+
+def released_ascendancy(a):
+    return bool(a["Name"]) and not a["Name"].startswith("[DNT") and not a["Disabled"]
+
+
+def passive_stats(row):
+    stats_t = table("Stats")
+    values = [row[f"Stat{i}Value"] for i in range(1, 8)]
+    stats = {}
+    for idx, v in zip(row["Stats"], values):
+        stats[stats_t[idx]["Id"]] = v
+    return [line for line, _ in DESCRIBER.describe(stats, "passive_skill_stat_descriptions")]
 
 
 @cache
 def tree():
-    return json.loads((tree_version_dir() / "tree.json").read_text("utf-8"))
+    """The passive tree in the shape the builders use: nodes keyed by skill id (name, stats, connections, flags,
+    ascendancyName, classesStart, options for an ascendancy that reuses another's nodes) and the playable classes."""
+    rows, chars, ascs = table("PassiveSkills"), table("Characters"), table("Ascendancy")
+    gems, bases = table("SkillGems"), table("BaseItemTypes")
+    _, graph = parse_psg((GAME_FILES / "metadata" / "passiveskillgraph.psg").read_bytes())
+    by_graph_id = {r["PassiveSkillGraphId"]: r for r in rows if r["PassiveSkillGraphId"] is not None}
+
+    def released(r):
+        if not r or not r["Name"] or r["Name"].startswith("[DNT"):
+            return False
+        return r["Ascendancy"] is None or released_ascendancy(ascs[r["Ascendancy"]])
+
+    live = {skill for skill, _ in graph if released(by_graph_id.get(skill))}
+    recipes = {}
+    results, items = table("BlightCraftingResults"), table("BlightCraftingItems")
+    for rec in table("BlightCraftingRecipes"):
+        res = results[rec["BlightCraftingResult"]] if rec["BlightCraftingResult"] is not None else None
+        if res and res["PassiveSkill"] is not None:
+            recipes[res["PassiveSkill"]] = [clean(items[i]["NameShort"]) for i in rec["BlightCraftingItems"]]
+
+    def node_stats(r):
+        lines = passive_stats(r)
+        if r["GrantedSkill"] is not None:
+            name = bases[gems[r["GrantedSkill"]]["BaseItemType"]]["Name"]
+            if name:
+                lines.append(f"Grants Skill: {name}")
+        if r["SkillPointsGranted"]:
+            n = r["SkillPointsGranted"]
+            lines.append(f"Grants {n} Passive Skill Point{'s' if n != 1 else ''}")
+        if r["WeaponPointsGranted"]:
+            lines.append(f"{r['WeaponPointsGranted']} Passive Skill Points become Weapon Set Skill Points")
+        return lines
+
+    nodes = {}
+    for skill, conns in graph:
+        if skill not in live:
+            continue
+        r = by_graph_id[skill]
+        asc = ascs[r["Ascendancy"]] if r["Ascendancy"] is not None else None
+        mastery = r["MasteryGroup"] is not None and not r["Stats"] and not r["IsNotable"] and not r["IsKeystone"]
+        n = {"skill": skill, "stringId": r["Id"], "stats": node_stats(r),
+             "name": asc["Name"] if r["IsAscendancyStartingNode"] and asc else clean(r["Name"]),
+             "connections": [{"id": c} for c in conns if c in live]}
+        flags = {"isNotable": r["IsNotable"], "isKeystone": r["IsKeystone"], "isOnlyImage": mastery,
+                 "isJewelSocket": r["IsJewelSocket"] and not (r["IsKeystone"] or r["IsNotable"] or mastery),
+                 "isAscendancyStart": r["IsAscendancyStartingNode"], "isMultipleChoice": r["IsMultipleChoice"],
+                 "isMultipleChoiceOption": r["IsMultipleChoiceOption"], "isFreeAllocate": r["IsFree"],
+                 "isAttribute": r["IsAttribute"]}
+        n.update({k: True for k, v in flags.items() if v})
+        if r["IsJewelSocket"] and r["IsAnointmentOnly"]:
+            n.update(sinister=True, noRadius=True)
+        if asc:
+            n["ascendancyName"] = asc["Name"]
+        starts = [chars[i]["Name"] for i in r["Characters"] or []]
+        if starts:
+            n["classesStart"] = starts
+        if clean(r["FlavourText"]):
+            n["flavourText"] = clean(r["FlavourText"])
+        if r["_index"] in recipes:
+            n["recipe"] = recipes[r["_index"]]
+        unlock = [rows[i]["PassiveSkillGraphId"] for i in r["UnlockedBy"] or []]
+        if unlock:
+            n["unlockConstraint"] = {"nodes": unlock}
+            if r["VisibleForAscendancy"] is not None:
+                n["unlockConstraint"]["ascendancy"] = ascs[r["VisibleForAscendancy"]]["Name"]
+        nodes[skill] = n
+
+    # An ascendancy built on another (Abyssal Lich on Lich) reuses its nodes, swapping some for its own.
+    swaps = defaultdict(dict)
+    for o in table("AscendancyPassiveSkillOverrides"):
+        swaps[o["AscendancyToOverrideFor"]][rows[o["SkillToOverride"]]["PassiveSkillGraphId"]] = rows[o["Override"]]
+    for i, a in enumerate(ascs):
+        if a["BaseAscendancy"] is None or not released_ascendancy(a):
+            continue
+        base_name = ascs[a["BaseAscendancy"]]["Name"]
+        for skill, n in nodes.items():
+            if n.get("ascendancyName") != base_name:
+                continue
+            opt = {"ascendancyName": a["Name"]}
+            if skill in swaps[i]:
+                r = swaps[i][skill]
+                opt.update(name=clean(r["Name"]), stats=node_stats(r))
+            n.setdefault("options", {})[a["Name"]] = opt
+
+    classes = []
+    for ci, c in enumerate(chars):
+        own = [a for a in ascs if a["Character"] == ci and released_ascendancy(a)]
+        if own:
+            classes.append({"name": c["Name"], "base_str": c["BaseStrength"], "base_dex": c["BaseDexterity"],
+                            "base_int": c["BaseIntelligence"], "ascendancies": [{"id": a["Id"], "name": a["Name"]}
+                                                                                for a in own]})
+    return {"nodes": nodes, "classes": classes}
 
 
 def tree_nodes():
-    return {int(k): v for k, v in tree()["nodes"].items()}
+    return dict(tree()["nodes"])
 
 
 def tree_graph(nodes):
@@ -444,8 +511,8 @@ def nearest_starts(nodes, adj):
         for nid, d in dist.items():
             if nid not in best or d < best[nid][0]:
                 best[nid] = (d, label)
-            elif d == best[nid][0] and label not in best[nid][1]:
-                best[nid] = (d, best[nid][1] + ", " + label)
+            elif d == best[nid][0] and label not in best[nid][1].split(", "):
+                best[nid] = (d, ", ".join(sorted(best[nid][1].split(", ") + [label])))
     return best
 
 
@@ -490,8 +557,7 @@ def scope_for(active, index, support):
     if support:
         return "gem_stat_descriptions"
     path = (active or {}).get("StatDescription") or ""
-    name = (path.removeprefix("Data/StatDescriptions/").removesuffix(".csd")
-            .removeprefix("specific_skill_stat_descriptions/").replace("/", "_"))
+    name = stat_desc_name(path.removeprefix("Data/StatDescriptions/").removesuffix(".csd"))
     if index:
         alt = re.sub(r"statset_\d+$", f"statset_{index}", name)
         if DESCRIBER.has(alt):
@@ -823,8 +889,7 @@ def build_passives(nodes, adj, near, gems):
 
     main = {nid: n for nid, n in nodes.items() if not n.get("ascendancyName")}
     keystones = sorted((n for n in main.values() if n.get("isKeystone")), key=lambda n: n["name"])
-    out = ["# Keystones", "", f"{len(keystones)} keystones on the passive tree "
-           f"(version {tree_version_dir().name.replace('_', '.')}). Near = closest class start and "
+    out = ["# Keystones", "", f"{len(keystones)} keystones on the passive tree. Near = closest class start and "
            "number of passives from it.", ""]
     for n in keystones:
         out += [f"## {n['name']}", ""] + [f"- {s}" for s in n["stats"]]
@@ -971,11 +1036,14 @@ def passive_skill_grants(nodes):
     """Skill name -> where it is granted (ascendancy notables, keystones...)."""
     grants = defaultdict(list)
     for n in nodes.values():
-        for s in n.get("stats", []):
-            m = GRANTS_SKILL.match(s)
-            if m:
-                where = f"{n['ascendancyName']} ascendancy" if n.get("ascendancyName") else "passive tree"
-                grants[m.group(2)].append(f"{n['name']} ({where})")
+        # Abyssal Lich swaps some Lich nodes for its own (options): those grants belong to Abyssal Lich
+        for v in [n] + list(n.get("options", {}).values()):
+            for s in v.get("stats", []):
+                m = GRANTS_SKILL.match(s)
+                if m:
+                    asc = v.get("ascendancyName") or n.get("ascendancyName")
+                    where = f"{asc} ascendancy" if asc else "passive tree"
+                    grants[m.group(2)].append(f"{v.get('name', n['name'])} ({where})")
     return grants
 
 
@@ -1005,30 +1073,204 @@ def fmt_range(lo, hi):
 
 
 @cache
-def pob_bases():
-    """Live base items from PoB2 Data/Bases (entries marked hidden = unobtainable are dropped)."""
+@cache
+def item_type_file(path):
+    """A game item type file (Metadata/Items/...): (parent path, [(tag op, tag)], socket_info or None)."""
+    f = GAME_FILES / f"{path.lower()}.it"
+    if not f.exists():
+        return "nothing", [], None
+    raw = f.read_bytes()
+    text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig")
+    parent = (re.search(r'extends "(.+?)"', text) or [None, "nothing"])[1]
+    ops = re.findall(r'^\s*(tag|remove_tag) = "(.+?)"', text, re.M)
+    sockets = re.search(r'socket_info = "(.*?)"', text)
+    return parent, ops, sockets.group(1) if sockets else None
+
+
+def item_type_tags(path):
+    """Tags a base inherits through its item type files, parents first (port of PoB2's getBaseItemTags)."""
+    if path == "nothing":
+        return []
+    parent, ops, _ = item_type_file(path)
+    tags = item_type_tags(parent)
+    for op, tag in ops:
+        if op == "tag":
+            tags.append(tag)
+        elif tag in tags:
+            tags.remove(tag)
+    return tags
+
+
+def item_type_sockets(path):
+    """Most augment sockets an item type can have: the highest count in the nearest socket_info
+    ("count:item level:weight ..."; level 9999 = never)."""
+    while path != "nothing":
+        parent, _, info = item_type_file(path)
+        if info is not None:
+            counts = [int(c) for c, lvl, _ in (x.split(":") for x in info.split()) if int(lvl) < 9999]
+            return max(counts, default=0)
+        path = parent
+    return 0
+
+
+# Item classes in the game data -> knowledge base group (file under items/bases/ and mods/).
+BASE_CLASSES = {c: c for c in (
+    "Amulets", "Belts", "Body Armours", "Boots", "Bows", "Bucklers", "Charms", "Claws", "Crossbows", "Daggers",
+    "Fishing Rods", "Flails", "Foci", "Gloves", "Helmets", "Jewels", "One Hand Axes", "One Hand Maces",
+    "One Hand Swords", "Quarterstaves", "Quivers", "Rings", "Sceptres", "Shields", "Spears", "Staves", "Talismans",
+    "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords", "Wands")}
+BASE_CLASSES.update({"Life Flasks": "Flasks", "Mana Flasks": "Flasks", "Transcendent Arm": "Transcendent Limbs",
+                     "Transcendent Leg": "Transcendent Limbs"})
+DEFENCES = (("Armour", "Armour"), ("Evasion", "Evasion"), ("Energy Shield", "EnergyShield"))
+# Defence type by attribute tag: mods are restricted by these tags (some bases' defence values differ from their
+# tag, e.g. Runeforged variants); bases without one are labelled by their non-zero defences.
+ARMOUR_TAG_TYPES = {"str_dex_int_armour": "Armour/Evasion/Energy Shield", "str_dex_armour": "Armour/Evasion",
+                    "str_int_armour": "Armour/Energy Shield", "dex_int_armour": "Evasion/Energy Shield",
+                    "str_armour": "Armour", "dex_armour": "Evasion", "int_armour": "Energy Shield"}
+WEAPON_DAMAGE_STATS = {  # hidden implicit stats that turn a weapon's base damage into another type, or add to it
+    "conversion": {f"local_weapon_implicit_hidden_%_base_damage_is_{t.lower()}": t
+                   for t in ("Fire", "Cold", "Lightning", "Chaos")},
+    "min": {f"local_weapon_implicit_hidden_added_minimum_{t.lower()}_damage": t
+            for t in ("Fire", "Cold", "Lightning", "Chaos")},
+    "max": {f"local_weapon_implicit_hidden_added_maximum_{t.lower()}_damage": t
+            for t in ("Fire", "Cold", "Lightning", "Chaos")},
+}
+
+
+def mod_stats(mod):
+    """Mods row -> {stat id: (min, max)}."""
+    stats_t = table("Stats")
+    return {stats_t[mod[f"Stat{i}"]]["Id"]: tuple(mod[f"Stat{i}Value"]) for i in range(1, 9)
+            if mod.get(f"Stat{i}") is not None}
+
+
+def implicit_lines(mod_rows):
+    """Implicit mods -> lines, mods ordered by where their first line sits in the stat descriptions. The spear's
+    display-only Spear Throw mod has no description; it comes first and names the skill it grants."""
+    described = []
+    for mod in mod_rows:
+        if mod["Id"] == "SpearImplicitDisplaySpearThrow1":
+            described.append(((-99, 0), ["Grants Skill: Spear Throw"]))
+            continue
+        lines = DESCRIBER.describe(mod_stats(mod), "stat_descriptions")
+        if lines:
+            described.append((DESCRIBER.order(lines[0][1], "stat_descriptions"), [l for l, _ in lines]))
+    return [l for _, lines in sorted(described, key=lambda d: d[0]) for l in lines]
+
+
+def weapon_stats(wt, implicits):
+    """Weapon damage by type after the hidden implicit conversions and additions, as Path of Building computes it."""
+    conv, added_min, added_max = defaultdict(float), defaultdict(int), defaultdict(int)
+    for mod in implicits:
+        for stat, (lo, _) in mod_stats(mod).items():
+            if stat in WEAPON_DAMAGE_STATS["conversion"]:
+                conv[WEAPON_DAMAGE_STATS["conversion"][stat]] += lo
+            elif stat in WEAPON_DAMAGE_STATS["min"]:
+                added_min[WEAPON_DAMAGE_STATS["min"][stat]] += lo
+            elif stat in WEAPON_DAMAGE_STATS["max"]:
+                added_max[WEAPON_DAMAGE_STATS["max"][stat]] += lo
+    total = sum(conv.values())
+    factor = 100 / total if total > 100 else 1
+    w = {}
+    for t in ("Physical", "Fire", "Cold", "Lightning", "Chaos"):
+        share = 1 - min(total / 100, 1) if t == "Physical" else conv[t] * factor / 100
+        if share:
+            w[f"{t}Min"], w[f"{t}Max"] = math.floor(wt["DamageMin"] * share), math.floor(wt["DamageMax"] * share)
+        if added_min[t]:
+            w[f"{t}Min"] = added_min[t]
+        if added_max[t]:
+            w[f"{t}Max"] = added_max[t]
+    w["CritChanceBase"] = wt["CritChance"] / 100
+    w["AttackRateBase"] = round(1000 / wt["Speed"], 2)
+    if wt["ReloadTime"] > 0:
+        w["ReloadTimeBase"] = round(wt["ReloadTime"] / 1000, 2)
+    return w
+
+
+@cache
+def game_bases():
+    """Equipment, flask, charm and jewel bases from the game tables (fields and rules as Path of Building's base
+    export: implicit text, weapon damage, defences, flask/charm stats, requirement level, tags for mod rolling)."""
+    bt, classes, mods = table("BaseItemTypes"), table("ItemClasses"), table("Mods")
+    by_base = lambda name, key="BaseItemType": {r[key]: r for r in table(name)}
+    weapons, armours, shields = by_base("WeaponTypes"), by_base("ArmourTypes"), by_base("ShieldTypes")
+    spirit, attrs, flasks = by_base("ItemSpirit"), by_base("AttributeRequirements"), by_base("Flasks")
+    inherent, charges = by_base("ItemInherentSkills"), by_base("ComponentCharges", "BaseItemTypesKey")
+    gems, effects, ges, act = table("SkillGems"), table("GemEffects"), table("GrantedEffects"), table("ActiveSkills")
+    xp_levels = Counter(r["ItemExperienceType"] for r in table("ItemExperiencePerLevel"))
+    mod_types, tags_t = table("ModType"), table("Tags")
+    charm_slots = next(m for m in mods if m["Id"] == "BeltImplicitCharmSlots3")
     out = []
-    for f in sorted((POB / "Data" / "Bases").glob("*.lua")):
-        src = f.read_text("utf-8")
-        for m in re.finditer(r'^itemBases\["(.+?)"\] = (\{.*?^\})', src, re.M | re.S):
-            base = lua_parse("return " + m.group(2))
-            base["name"] = m.group(1).replace("\\'", "'")
-            if not base.get("hidden"):
-                out.append(base)
+    for b in bt:
+        cls = classes[b["ItemClass"]]["Name"] if b["ItemClass"] is not None else None
+        name = (b["Name"] or "").strip()
+        if cls not in BASE_CLASSES or not name or "DNT" in name or "Unique" in b["Id"] or "Runemastered" in name:
+            continue
+        i = b["_index"]
+        implicits = [mods[m] for m in b["Implicit_Mods"]]
+        if cls == "Belts" and not any(mod_types[m["ModType"]]["Name"] == "CharmSlots" for m in implicits):
+            implicits.append(charm_slots)  # every belt has charm slots; some bases leave the mod out
+        lines = implicit_lines(implicits)
+        tags = set(item_type_tags(b["InheritsFrom"])) | {tags_t[t]["Id"] for t in b["Tags"]}
+        if tags & {"belt", "ring"}:  # granted at runtime by the Genesis Tree, so the game tables leave them out
+            tags |= {"genesis_tree_minion", "genesis_tree_caster"}
+        skills = inherent.get(i, {}).get("SkillsGranted") or []
+        for gi in skills:
+            gem = gems[gi]
+            ge = ges[effects[gem["GemEffects"][0]]["GrantedEffect"]]
+            skill = clean(act[ge["ActiveSkill"]]["DisplayedName"])
+            top = xp_levels.get(gem["ItemExperienceType"], 0) if not ge["IsSupport"] else 1
+            level = f"Level (1-{top}) " if top > 1 else ""
+            lines.append(("One variant: " if len(skills) > 1 else "") + f"Grants Skill: {level}{skill}")
+        base = {"name": name, "id": b["Id"], "group": BASE_CLASSES[cls], "tags": dict.fromkeys(tags, True),
+                "implicit": "\n".join(lines), "socketLimit": item_type_sockets(b["InheritsFrom"])}
+        if i in weapons:
+            base["weapon"] = weapon_stats(weapons[i], implicits)
+        if i in armours:
+            a = armours[i]
+            base["armour"] = {k: a[col] for k, col in (("Armour", "Armour"), ("Evasion", "Evasion"),
+                                                       ("EnergyShield", "EnergyShield")) if a[col]}
+            if i in shields:
+                base["armour"]["BlockChance"] = shields[i]["Block"]
+            if a["IncreasedMovementSpeed"]:
+                base["armour"]["MovementPenalty"] = -a["IncreasedMovementSpeed"] / 10000
+            if cls != "Foci":  # armour pieces are labelled by defence type; foci are all energy shield
+                base["subType"] = next((label for tag, label in ARMOUR_TAG_TYPES.items() if tag in tags),
+                                       "/".join(label for label, col in DEFENCES if a[col]))
+        if i in spirit:
+            base["spirit"] = spirit[i]["SpiritGranted"]
+        if i in flasks:
+            f, c = flasks[i], charges.get(b["Id"], {})
+            kind = "charm" if cls == "Charms" else "flask"
+            base[kind] = {k: v for k, v in (("life", f["LifePerUse"]), ("mana", f["ManaPerUse"])) if v}
+            base[kind].update(duration=f["RecoveryTime"] / 10, chargesUsed=c.get("PerCharge"),
+                              chargesMax=c.get("MaxCharges"))
+            buff_stats = {}
+            for u in f["UtilityBuff"]:
+                ub = table("UtilityFlaskBuffs")[u]
+                bd = table("BuffDefinitions")[ub["BuffDefinition"]]
+                stats_t = table("Stats")
+                buff_stats.update({stats_t[s]["Id"]: v for s, v in zip(bd["GrantedStats"], ub["StatValues"])})
+                buff_stats.update({stats_t[s]["Id"]: 1 for s in bd["GrantedFlags"]})
+            if buff_stats:
+                base[kind]["buff"] = [l for l, _ in DESCRIBER.describe(buff_stats, "stat_descriptions")]
+        level = 1
+        if (i in weapons or i in armours or skills or i in attrs) and b["DropLevel"] > 4:
+            level = b["DropLevel"]
+        if i in flasks and b["DropLevel"] > 2:
+            level = b["DropLevel"]
+        level = max([level] + [math.floor(m["Level"] * 0.8) for m in implicits if m is not charm_slots])
+        req = {"level": level} if level > 1 else {}
+        if i in attrs:
+            req.update({k: attrs[i][col] for k, col in (("str", "ReqStr"), ("dex", "ReqDex"), ("int", "ReqInt"))
+                        if attrs[i][col]})
+        base["req"] = req
+        out.append(base)
     return out
 
 
-BASE_PLURALS = {"Body Armour": "Body Armours", "Boots": "Boots", "Gloves": "Gloves", "Staff": "Staves",
-                "Focus": "Foci", "TrapTool": "Traps", "Fishing Rod": "Fishing Rods", "Transcendent Limb":
-                "Transcendent Limbs", "Flask": "Flasks", "Charm": "Charms", "Jewel": "Jewels", "Quiver": "Quivers"}
-
-
 def base_group(b):
-    if b["type"] == "Staff" and b.get("subType") == "Warstaff":
-        return "Quarterstaves"
-    if b["type"] == "Shield" and (b.get("tags") or {}).get("buckler"):
-        return "Bucklers"
-    return BASE_PLURALS.get(b["type"], b["type"] + "s")
+    return b["group"]
 
 
 def req_text(b):
@@ -1057,7 +1299,7 @@ def _g(section, key, fmt="{:g}"):
 
 
 BASE_COLUMNS = [
-    ("Type", lambda b: b.get("subType") or "" if b.get("armour") else ""),
+    ("Type", lambda b: b.get("subType", "")),
     ("Requires", req_text),
     ("Damage", weapon_damage),
     ("Attacks/s", _g("weapon", "AttackRateBase")),
@@ -1081,10 +1323,14 @@ BASE_COLUMNS = [
 ]
 
 
+SOCKETS_NOTE = (" Sockets = augment sockets listed in the base's item type file; other sources can add more, and "
+                "the overall cap isn't in this data.")
+
+
 def build_bases(gems):
-    """items/bases/<group>.md from PoB2 bases. Returns skill name -> ['<group> bases (implicit)']."""
+    """items/bases/<group>.md from the game's bases. Returns skill name -> ['<group> bases (implicit)']."""
     groups = defaultdict(list)
-    for b in pob_bases():
+    for b in game_bases():
         groups[base_group(b)].append(b)
     grants = defaultdict(list)
     idx = []
@@ -1103,12 +1349,14 @@ def build_bases(gems):
         file = slug(group)
         write(f"items/bases/{file}.md", "\n".join([
             f"# {group}", "", f"{len(bases)} bases, by required level. Implicit = the base's built-in "
-            "modifier (charms: trigger; effect).", "",
+            "modifier (charms: trigger; effect)." + (SOCKETS_NOTE if any(h == "Sockets" for h, _ in cols) else ""), "",
             md_table(["Base"] + [h for h, _ in cols] + ["Implicit"], rows)]))
         idx.append([f"[{group}]({file}.md)", len(bases)])
     write("items/bases/_index.md", "\n".join([
-        "# Base items", "", "Equipment, flask and charm base types (from Path of Building PoE2; "
-        "unobtainable bases left out). Uniques: `../uniques/`.", "", md_table(["Item class", "Bases"], idx)]))
+        "# Base items", "", "Equipment, flask, charm and jewel base types from the game data. Bases marked "
+        "[DNT], unique-only by their id, or Runemastered are left out; the list can still include bases that exist "
+        "only on uniques (Golden Plate, Timeless Jewel ...) or don't drop. Uniques: `../uniques/`.", "",
+        md_table(["Item class", "Bases"], idx)]))
     return grants
 
 
@@ -1420,22 +1668,22 @@ def build_timeless_jewels():
             extra = veiled_with_tag("historic_abyss_jewel")
             if extra:
                 out += ["### Desecrated modifiers it can have", "",
-                        "From Path of Building's unveiled-mod list (tags historic_abyss_jewel_1/_2).", ""]
+                        "The game's desecrated modifiers with the spawn tags historic_abyss_jewel_1/_2.", ""]
                 out += [f"- {'; '.join(m['lines'])}" for m in extra] + [""]
     write("passives/timeless-jewels.md", "\n".join(out))
 
 
 def veiled_with_tag(prefix):
-    """Untyped mods in PoB2's veiled list whose spawn tag starts with prefix (jewel-specific mod pools)."""
-    return [m for m in pob_mods("ModVeiled").values()
+    """Untyped desecrated (veiled) mods whose spawn tag starts with prefix (jewel-specific mod pools)."""
+    return [m for m in game_mods("veiled")
             if not m["type"] and any(t.startswith(prefix) and w for t, w in m["weights"])]
 
 
 def heart_of_the_well():
-    """Heart of the Well is generated in code by Path of Building; its mod pool is in the veiled list."""
+    """Heart of the Well is generated in code by Path of Building; its mod pools are desecrated (veiled) mods."""
     out = ["# Heart of the Well", "", "Unique jewels · Base: jewel (Path of Building generates this unique in code)", "",
-           "Its modifiers come from these pools (Path of Building's lists, tags heart_unique_jewel_prefix / "
-           "_suffix; how many it gets isn't in this data):", ""]
+           "Its modifiers come from these pools (the game's desecrated modifiers with spawn tags "
+           "heart_unique_jewel_prefix / _suffix; how many it gets isn't in this data):", ""]
     for kind in ("prefix", "suffix"):
         pool = veiled_with_tag(f"heart_unique_jewel_{kind}")
         out += [f"{kind.title()}es:"] + [f"- {'; '.join(m['lines'])}" for m in pool] + [""]
@@ -1444,24 +1692,55 @@ def heart_of_the_well():
 
 # ---------------------------------------------------------------- mods
 
-MOD_FILES = {"Flasks": "ModFlask", "Charms": "ModCharm", "Jewels": "ModJewel"}  # every other class: ModItem
+MOD_KINDS = {"Flasks": "flask", "Charms": "charm", "Jewels": "jewel"}  # every other class: item
 RANGE = re.compile(r"\((-?[\d.]+)-(-?[\d.]+)\)|\d+(?:\.\d+)?")  # roll range or number -> "#"
 
 
+# ---------------------------------------------------------------- mods (game Mods table)
+
+DOMAIN = {"item": 1, "flask_charm": 2, "jewel": 11, "veiled": 28}
+GEN_TYPE = {1: "Prefix", 2: "Suffix", 3: "Intrinsic", 5: "Corrupted"}
+
+
 @cache
-def pob_mods(name):
-    """PoB2 Data/<name>.lua: mod id -> {type, affix, level, group, lines, weights [(tag, weight)]}."""
-    out = {}
-    for mod_id, m in lua_load(POB / "Data" / f"{name}.lua").items():
-        if not isinstance(m, dict):
+def game_mods(kind):
+    """Mods of one kind (item, flask, charm, jewel, veiled, corrupted), selected the way Path of Building splits
+    the game's Mods table: {id, type, affix, level, group, lines, weights [(spawn tag, weight)]}."""
+    families, mod_types, tags_t = table("ModFamily"), table("ModType"), table("Tags")
+    gen = lambda m: GEN_TYPE.get(m["GenerationType"], "")
+    affix = lambda m: gen(m) in ("Prefix", "Suffix")
+    fam_ids = lambda m: [families[f]["Id"] for f in m["Families"]]
+    select = {
+        "item": lambda m: m["Domain"] == DOMAIN["item"] and affix(m) and "AuraBonus" not in fam_ids(m)[:1]
+        and "Cowards" not in m["Id"] and "Master" not in m["Id"],
+        "flask": lambda m: m["Domain"] == DOMAIN["flask_charm"] and affix(m) and m["Id"].startswith("Flask"),
+        "charm": lambda m: m["Domain"] == DOMAIN["flask_charm"] and (
+            (gen(m) == "Prefix" and m["Id"].startswith("Charm")) or (gen(m) == "Suffix" and "Immunity" not in m["Id"])),
+        "jewel": lambda m: m["Domain"] == DOMAIN["jewel"] and affix(m),
+        "veiled": lambda m: m["Domain"] == DOMAIN["veiled"] and "Map" not in m["Id"],
+        "corrupted": lambda m: m["Domain"] in (DOMAIN["item"], DOMAIN["jewel"]) and (
+            (gen(m) == "Intrinsic" and "SpecialCorruption" in m["Id"]) or gen(m) == "Corrupted"),
+    }[kind]
+    out = []
+    for m in table("Mods"):
+        if not select(m):
             continue
-        lines = [m[i] for i in sorted(k for k in m if isinstance(k, int))]
-        keys, vals = m.get("weightKey") or [], m.get("weightVal") or []
-        keys = list(keys.values()) if isinstance(keys, dict) else keys
-        vals = list(vals.values()) if isinstance(vals, dict) else vals
-        out[mod_id] = {"id": mod_id, "type": m.get("type", ""), "affix": m.get("affix", ""),
-                       "level": m.get("level", 0), "group": m.get("group", mod_id), "lines": lines,
-                       "weights": list(zip(keys, vals))}
+        lines = [l for l, _ in DESCRIBER.describe(mod_stats(m), "stat_descriptions")]
+        if not lines:
+            continue
+        # A "nearby enemy" display stat isn't shown on the item (Path of Building drops that line too).
+        for index, fam in enumerate(fam_ids(m)):
+            if "LocalDisplayNearbyEnemy" in fam and len(lines) > index + 1:
+                del lines[index]
+                break
+        # Jewel-domain mods with the "default" spawn tag roll on any jewel; on other items they can't.
+        weights = [("jewel" if m["Domain"] == DOMAIN["jewel"] and tags_t[t]["Id"] == "default" else tags_t[t]["Id"], w)
+                   for t, w in zip(m["SpawnWeight_Tags"], m["SpawnWeight_Values"])]
+        kind_text = {"Corrupted": "Corrupted"}.get(gen(m), gen(m) if affix(m) else "")
+        if gen(m) == "Intrinsic" and "SpecialCorruption" in m["Id"]:
+            kind_text = "SpecialCorrupted"
+        out.append({"id": m["Id"], "type": kind_text, "affix": m["Name"] or "", "level": m["Level"],
+                    "group": mod_types[m["ModType"]]["Name"], "lines": lines, "weights": weights})
     return out
 
 
@@ -1479,7 +1758,7 @@ def template(lines):
 
 def base_label(b):
     """Armour pieces by defence type (Armour, Evasion/Energy Shield…), everything else by base name."""
-    return b["subType"] if b.get("armour") and b.get("subType") else b["name"]
+    return b.get("subType") or b["name"]
 
 
 def mod_section(title, mods, bases, intro=None, kind_label=str.lower):
@@ -1515,20 +1794,20 @@ def mod_section(title, mods, bases, intro=None, kind_label=str.lower):
 
 def build_mods():
     groups = defaultdict(list)
-    for b in pob_bases():
+    for b in game_bases():
         groups[base_group(b)].append(b)
-    veiled = list(pob_mods("ModVeiled").values())
-    corrupted = list(pob_mods("ModCorrupted").values())
+    veiled = game_mods("veiled")
+    corrupted = game_mods("corrupted")
     idx = []
     for group, bases in sorted(groups.items()):
-        regular = list(pob_mods(MOD_FILES.get(group, "ModItem")).values())
+        regular = game_mods(MOD_KINDS.get(group, "item"))
         out = [f"# {group} modifiers", "",
                f"Modifiers that can roll on {group.lower()}. One table per mod group (only one mod of a group per "
                "item); T1 = highest tier. Item level = minimum item level for that tier. \"Only on\" = the base types "
                "it's limited to.", ""]
         out += mod_section("Prefixes and suffixes", [m for m in regular if m["type"] in ("Prefix", "Suffix")], bases)
         out += mod_section("Desecrated modifiers", [m for m in veiled if m["type"] in ("Prefix", "Suffix")], bases,
-                           "Path of Building's unveiled (desecrated) modifier list.",
+                           "The game's desecrated (veiled) modifiers.",
                            lambda kind: f"desecrated {kind.lower()}")
         out += mod_section("Corrupted implicits", corrupted, bases,
                            "Implicits a corruption can add.", lambda kind: "corrupted implicit")
@@ -1802,15 +2081,82 @@ def unique_names_idx(idxs, mv):
     return out
 
 
+SPECTRE_EXCLUDED_IDS = ("NPC", "TestSpawn", "Mtx", "InsectTest", "TEMP", "GenericTest", "PhysicsTest", "Royale")
+
+
+def spawn_locations(name):
+    """Areas whose monster packs contain a monster of this name (as Path of Building's minion export finds them)."""
+    packs, areas, tags_t = table("MonsterPacks"), table("WorldAreas"), table("Tags")
+    mv = table("MonsterVarieties")
+    pack_ids = [e["MonsterPacksKey"] for e in table("MonsterPackEntries")
+                if e["MonsterPacksKey"] is not None and e["MonsterVarietiesKey"] is not None
+                and mv[e["MonsterVarietiesKey"]]["Name"] == name]
+    pack_ids += [p["_index"] for p in packs if any(mv[m]["Name"] == name for m in p["AdditionalMonsters"] + p["BossMonsters"])]
+    maps_by_pack = defaultdict(list)
+    for m in table("EndGameMaps"):
+        for p in m["MonsterPacks"]:
+            maps_by_pack[p].append(m["WorldArea"])
+
+    def label(area, map_suffix_only=False):
+        if not area["Name"] or area["Name"] == "NULL" or "DNT" in area["Name"]:
+            return None
+        if any(tags_t[t]["Id"] == "map" for t in area["Tags"]):
+            return f"{area['Name']} (Map)"
+        if not map_suffix_only and (m := re.match(r"Sanctum_(\d+)", area["Id"])):
+            return f"{area['Name']} (Floor {m.group(1)})"
+        if area["Act"] and area["Act"] != 10 and (map_suffix_only or area["Name"] != "Trial of the Sekhemas"):
+            return f"{area['Name']} (Act {area['Act']})"
+        return area["Name"]
+
+    names = []
+    for p in pack_ids:
+        found = [label(areas[a]) for a in packs[p]["WorldAreas"]]
+        found += [label(areas[a], True) for a in maps_by_pack[p] if a is not None]
+        for n in found:
+            if n and n not in names:
+                names.append(n)
+    return ["Found in Maps" if n == "The Ziggurat Refuge" else n for n in sorted(names)]
+
+
 @cache
-def pob_spectres():
-    src = (POB / "Data" / "Spectres.lua").read_text("utf-8")
-    out = []
-    for m in re.finditer(r'^minions\["(.+?)"\] = (\{.*?^\})', src, re.M | re.S):
-        body = re.sub(r"^\tmodList = \{.*?^\t\},?\n", "", m.group(2), flags=re.M | re.S)  # Lua code, not data
-        s = lua_parse("return " + body)
-        s["id"] = m.group(1)
-        out.append(s)
+def game_spectres():
+    """Monsters that can be bound as spectres: the game's spectre flag plus Path of Building's spectre-list filters
+    (no bosses except beasts, no summoned/test/NPC monsters, ...). Versions that render the same row are merged
+    by build_spectres."""
+    mv, types, res, cats = table("MonsterVarieties"), table("MonsterTypes"), table("MonsterResistances"), table("MonsterCategories")
+    mods, tags_t, ges = table("Mods"), table("Tags"), table("GrantedEffects")
+    override = {o["Monster"]: o["Spectre"] for o in table("SpectreOverrides") if o["Spectre"] is not None}
+    seen, out = set(), []
+    for m in mv:
+        beast = m["MonsterCategory"] is not None and cats[m["MonsterCategory"]]["Name"] == "Beast"
+        name = m["Name"] or ""
+        if (m.get("NotSpectre") is not False or (m["BossHealthBar"] and not beast)
+                or types[m["MonsterType"]]["IsSummoned"] or any(x in m["Id"] for x in SPECTRE_EXCLUDED_IDS)
+                or any(x in name for x in ("DNT", "Daemon", "Invisible")) or "NoAI" in (m["AISFile"] or "")
+                or not m["GrantedEffects"]
+                or any(mods[i]["Id"] == "CannotBeUsedAsMinion" for i in m["Mods"] + m["Mods2"])
+                or any(tags_t[t]["Id"] == "unusable_corpse" for t in m["Tags"])):
+            continue
+        s = mv[override.get(m["_index"], m["_index"])]  # the spectre version of this monster, if it has one
+        if s["_index"] in seen:
+            continue
+        seen.add(s["_index"])
+        t = types[s["MonsterType"]]
+        r = res[t["MonsterResistances"][0]] if t["MonsterResistances"] else None
+        resist = lambda col: (r[col] or [0])[0] if r else 0  # Fire1 = normal monsters, Fire3 = rare (companions)
+        xp = s["ExperienceMultiplier"] / 100
+        out.append({
+            "id": s["Id"], "name": s["Name"],
+            "monsterCategory": cats[s["MonsterCategory"]]["Name"] if s["MonsterCategory"] is not None else "",
+            "life": s["LifeMultiplier"] / 100, "damage": s["DamageMultiplier"] / 100,
+            "armour": t["Armour"] / 100, "evasion": t["Evasion"] / 100, "energyShield": t["EnergyShieldFromLife"] / 100,
+            **{f"{e}Resist": resist(f"{e.title()}1") for e in ("fire", "cold", "lightning", "chaos")},
+            **{f"companion{e}Resist": resist(f"{e}3") for e in ("Fire", "Cold", "Lightning", "Chaos")},
+            # Spirit costs: Path of Building's formulas from the experience multiplier (not in the game data)
+            "spectreReservation": math.floor(xp ** 0.75 * 50),
+            "companionReservation": float(f"{math.floor(math.sqrt(xp) * 100) / 100 * 30:.2f}"),
+            "spawnLocation": spawn_locations(s["Name"]), "skillList": [ges[g]["Id"] for g in s["GrantedEffects"]],
+        })
     return out
 
 
@@ -1832,22 +2178,24 @@ def build_spectres():
             "/".join(str(s.get(f"companion{e}Resist", 0)) for e in ("Fire", "Cold", "Lightning", "Chaos"))
 
     rows = []
-    for s in sorted(pob_spectres(), key=lambda s: (s.get("monsterCategory", ""), s["name"])):
+    for s in sorted(game_spectres(), key=lambda s: (s.get("monsterCategory", ""), s["name"])):
         defence = ", ".join(f"{k} ×{s[k]:g}" for k in ("armour", "evasion", "energyShield") if s.get(k))
         beast = s.get("monsterCategory") == "Beast"  # the Companion skill summons a "Beast Companion"
         row = [s["name"], s.get("monsterCategory", ""), f"×{s['life']:g}", f"×{s['damage']:g}", defence,
                res(s), res(s, "c") if beast else "—", s.get("spectreReservation", ""),
-               s.get("companionReservation", "") if beast else "—",
+               f"{s['companionReservation']:g}" if beast else "—",
                "; ".join(s.get("spawnLocation") or []), skills(s)]
         if row not in rows:  # several monster versions often share every listed value
             rows.append(row)
     write("monsters/spectres-and-companions.md", "\n".join([
         "# Spectres and companions", "",
-        f"{len(rows)} monsters that can be bound as a spectre, from Path of Building PoE2. Beasts can also be "
+        f"{len(rows)} monsters that can be bound as a spectre (the game's spectre flag, filtered the way Path of "
+        "Building's spectre list is: no bosses except beasts, no summoned, test or NPC monsters). Beasts can also be "
         "companions (the Companion skill summons a \"Beast Companion\"); companion columns are filled only for them. "
         "Life/damage × = multiplier over a normal monster; armour etc. × = fraction of a normal monster's value. "
         "Resists = fire/cold/lightning/chaos as a spectre and as a companion. Spirit = Spirit reserved as spectre / "
-        "as companion. Grep the monster name.", "",
+        "as companion, from Path of Building's formulas on the monster's experience multiplier (the game data has no "
+        "Spirit cost). Grep the monster name.", "",
         md_table(["Monster", "Category", "Life", "Damage", "Defences", "Resists (spectre)", "Resists (companion)",
                   "Spirit (spectre)", "Spirit (companion)", "Found in", "Skills"], rows)]))
 
@@ -1887,15 +2235,29 @@ CHARACTER_CONSTANTS = [
 ]
 
 
+def character_constants():
+    """`key = value` lines in the Stats and Pathfinding blocks of the game file Metadata/Characters/Character.ot."""
+    raw = (GAME_FILES / "metadata" / "characters" / "character.ot").read_bytes()
+    text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig")
+    consts, block = {}, False
+    for line in text.splitlines():
+        if line.startswith(("Stats", "Pathfinding")):
+            block = True
+        elif line.startswith("}"):
+            block = False
+        elif block and "=" in line:
+            key, _, value = re.sub(r"\s+", "", line).partition("=")
+            consts[key] = int(value) if re.fullmatch(r"-?\d+", value) else value
+    return consts
+
+
 def build_character():
-    src = (POB / "Data" / "Misc.lua").read_text("utf-8")
-    m = re.search(r"data\.characterConstants = (\{.*?^\})", src, re.M | re.S)
-    consts = lua_parse("return " + m.group(1)) if m else {}
+    consts = character_constants()
     rows = [[label, consts[k], f"`{k}`"] for k, label in CHARACTER_CONSTANTS if k in consts]
     classes = tree()["classes"]
     xp = sorted(table("ExperienceLevels"), key=lambda r: r["Level"])
     out = ["# Character basics", "",
-           "Base values every character starts from (game file Character.ot, via Path of Building) and the "
+           "Base values every character starts from (game file Character.ot) and the "
            "experience table. Attribute effects: see the glossary: " + ", ".join(glossary_link(a, "..") for a in ("Strength", "Dexterity", "Intelligence")) + ".", "",
            "## Constants", "", md_table(["Value", "Amount", "Game stat"], rows), "",
            "## Starting attributes", "",
@@ -1948,9 +2310,9 @@ def source_md():
     write("SOURCE.md", "\n".join([
         "# Source", "",
         f"- Game data: Steam build {manifest['steamBuildId']}, exported {manifest['exportedAt'][:10]} "
-        f"(`../game-data`, schema github.com/poe-tool-dev/dat-schema).",
-        f"- Path of Building PoE2 commit {commit} (`../pob2`): live gem list, passive tree "
-        f"{tree_version_dir().name.replace('_', '.')}, stat description texts.", "",
+        f"(`../game-data`, schema github.com/poe-tool-dev/dat-schema): every table, stat description file, the "
+        f"passive tree graph, item type files and Character.ot.",
+        f"- Path of Building PoE2 commit {commit} (`../pob2`): which gems are live, and uniques.", "",
         "Regenerate: `node ../tools/export_game_data.mjs`, `git -C ../pob2 pull`, then `python build_kb.py`."]))
 
 

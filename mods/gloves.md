@@ -531,13 +531,13 @@ Modifiers that can roll on gloves. One table per mod group (only one mod of a gr
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% chance for Attack Hits to apply Incision (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (15-25)% chance for Attack Hits to apply Incision | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T1 | desecrated suffix | of Ulaman | 65 | (15-25)% chance for Attack Hits to apply Incision | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Bracers |
 
 ### #% chance to Daze on Hit (desecrated suffix)
 
@@ -549,19 +549,19 @@ Path of Building's unveiled (desecrated) modifier list.
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Kurgal | 65 | (10-15)% chance to Gain Arcane Surge when you deal a Critical Hit | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T1 | desecrated suffix | of Kurgal | 65 | (10-15)% chance to Gain Arcane Surge when you deal a Critical Hit | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Bracers |
 
 ### #% increased Area of Effect of Curses (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (12-20)% increased Area of Effect of Curses | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T1 | desecrated suffix | of Amanamu | 65 | (12-20)% increased Area of Effect of Curses | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Golden Bracers |
 
 ### #% increased Cast Speed when on Full Life (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cast Speed when on Full Life | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cast Speed when on Full Life | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Bracers |
 
 ### #% increased chance to inflict Bleeding (desecrated suffix)
 
@@ -579,7 +579,7 @@ Path of Building's unveiled (desecrated) modifier list.
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% increased Immobilisation buildup | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield |
+| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% increased Immobilisation buildup | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Golden Bracers |
 
 ### #% increased Magnitude of Ailments you inflict (desecrated suffix)
 
@@ -597,7 +597,7 @@ Path of Building's unveiled (desecrated) modifier list.
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (8-12)% increased Skill Speed if you've consumed a Frenzy Charge Recently | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield |
+| T1 | desecrated suffix | of Ulaman | 65 | (8-12)% increased Skill Speed if you've consumed a Frenzy Charge Recently | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Bracers |
 
 ### +# to Dexterity and Intelligence (desecrated suffix)
 

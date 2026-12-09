@@ -256,7 +256,7 @@ Modifiers that can roll on foci. One table per mod group (only one mod of a grou
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Curse Magnitudes (desecrated prefix)
 

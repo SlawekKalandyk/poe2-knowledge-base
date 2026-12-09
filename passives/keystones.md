@@ -1,6 +1,6 @@
 # Keystones
 
-33 keystones on the passive tree (version 0.5). Near = closest class start and number of passives from it.
+33 keystones on the passive tree. Near = closest class start and number of passives from it.
 
 ## Ancestral Bond
 
@@ -11,7 +11,7 @@
 > A wooden construct, mute and blind.
 > But fear the wrath of shackled mind.
 
-Near: Witch/Sorceress, Druid start +17
+Near: Druid, Witch/Sorceress start +17
 
 ## Avatar of Fire
 
@@ -41,7 +41,7 @@ Near: Witch/Sorceress start +13
 
 > Lay open your veins, and draw power from your own spilled life.
 
-Near: Warrior, Druid start +14
+Near: Druid, Warrior start +14
 
 ## Bulwark
 
@@ -50,7 +50,7 @@ Near: Warrior, Druid start +14
 
 > In battle, certainty is worth a little pain.
 
-Near: Warrior, Mercenary start +12
+Near: Mercenary, Warrior start +12
 
 ## Chaos Inoculation
 
@@ -77,7 +77,7 @@ Near: Monk, Witch/Sorceress start +14
 
 > Each nick and cut brings death one step closer.
 
-Near: Ranger/Huntress, Mercenary start +12
+Near: Mercenary, Ranger/Huntress start +12
 
 ## Dance with Death
 
@@ -106,7 +106,7 @@ Near: Monk, Witch/Sorceress start +14
 
 > Balance is good in all things, but especially in the realm of magic.
 
-Near: Witch/Sorceress, Druid start +16
+Near: Druid, Witch/Sorceress start +16
 
 ## Eternal Youth
 
@@ -134,7 +134,7 @@ Near: Warrior start +16
 
 > Utter trust in your defence unleashes ultimate potential.
 
-Near: Ranger/Huntress, Mercenary start +14
+Near: Mercenary, Ranger/Huntress start +14
 
 ## Heartstopper
 
@@ -182,7 +182,7 @@ Near: Druid start +15
 
 > While the mind endures, so too will the body.
 
-Near: Witch/Sorceress, Druid start +13
+Near: Druid, Witch/Sorceress start +13
 
 ## Necromantic Talisman
 
@@ -199,7 +199,7 @@ Near: Witch/Sorceress start +16
 
 > The fewer there are, the less you have to share.
 
-Near: Ranger/Huntress, Mercenary start +11
+Near: Mercenary, Ranger/Huntress start +11
 
 ## Pain Attunement
 
@@ -219,7 +219,7 @@ Near: Druid start +15
 
 > The irrepressible spirit of the wilds burns within you, roaring to be let loose.
 
-Near: Warrior, Druid start +17
+Near: Druid, Warrior start +17
 
 ## Resolute Technique
 
@@ -279,7 +279,7 @@ Near: Ranger/Huntress start +16
 > Stand your ground, child, keep your senses.
 > The pain is fleeting, but victory is forever.
 
-Near: Warrior, Mercenary start +12
+Near: Mercenary, Warrior start +12
 
 ## Vaal Pact
 
@@ -312,7 +312,7 @@ Near: Witch/Sorceress start +15
 > The world is a pattern, moving in natural waves.
 > With enough force, those waves can be made to converge...
 
-Near: Witch/Sorceress, Druid start +11
+Near: Druid, Witch/Sorceress start +11
 
 ## Zealot's Oath
 

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, Trigger
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Steward of Kulemak (Abyssal Lich ascendancy)
 
 Consume a Power Charge when you cast a damaging Spell to trigger an Abyssal Apparition who will also cast that same Spell for you. Does not work with Channelling Spells, Spells with a Cooldown, Triggered Spells, Spells granted by items, or Spells which already consume a Power Charge. This Skill is not directly Supportable.
 

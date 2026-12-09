@@ -1,6 +1,6 @@
 # Jewels
 
-8 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect).
+9 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect).
 
 | Base | Implicit |
 |---|---|
@@ -12,3 +12,4 @@
 | Time-Lost Emerald |  |
 | Time-Lost Ruby |  |
 | Time-Lost Sapphire |  |
+| Timeless Jewel |  |

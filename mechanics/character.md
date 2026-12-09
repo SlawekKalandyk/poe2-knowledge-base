@@ -1,6 +1,6 @@
 # Character basics
 
-Base values every character starts from (game file Character.ot, via Path of Building) and the experience table. Attribute effects: see the glossary: [Strength](../mechanics/glossary/strength.md), [Dexterity](../mechanics/glossary/dexterity.md), [Intelligence](../mechanics/glossary/intelligence.md).
+Base values every character starts from (game file Character.ot) and the experience table. Attribute effects: see the glossary: [Strength](../mechanics/glossary/strength.md), [Dexterity](../mechanics/glossary/dexterity.md), [Intelligence](../mechanics/glossary/intelligence.md).
 
 ## Constants
 
@@ -28,14 +28,14 @@ Base values every character starts from (game file Character.ot, via Path of Bui
 
 | Class | Str | Dex | Int |
 |---|---|---|---|
-| Ranger | 7 | 15 | 7 |
-| Huntress | 7 | 15 | 7 |
-| Warrior | 15 | 7 | 7 |
-| Mercenary | 11 | 11 | 7 |
-| Druid | 11 | 7 | 11 |
 | Witch | 7 | 7 | 15 |
+| Ranger | 7 | 15 | 7 |
+| Warrior | 15 | 7 | 7 |
 | Sorceress | 7 | 7 | 15 |
+| Huntress | 7 | 15 | 7 |
+| Mercenary | 11 | 11 | 7 |
 | Monk | 7 | 11 | 11 |
+| Druid | 11 | 7 | 11 |
 
 ## Experience
 

@@ -129,7 +129,7 @@ One keystone per conqueror (numbered by the data's conqueror index; the variant 
 
 ### Desecrated modifiers it can have
 
-From Path of Building's unveiled-mod list (tags historic_abyss_jewel_1/_2).
+The game's desecrated modifiers with the spawn tags historic_abyss_jewel_1/_2.
 
 - Conquered Attribute Passive Skills also grant +(2-5) to Tribute
 - Conquered Attribute Passive Skills also grant +(4-8) to Strength

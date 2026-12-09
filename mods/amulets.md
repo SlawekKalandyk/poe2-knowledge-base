@@ -380,7 +380,7 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% chance for Skills to retain #% of Glory on use (desecrated prefix)
 

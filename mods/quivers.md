@@ -186,7 +186,7 @@ Modifiers that can roll on quivers. One table per mod group (only one mod of a g
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### Increases and Reductions to Projectile Speed also apply to Damage with Bows (desecrated prefix)
 

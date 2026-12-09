@@ -516,7 +516,7 @@ Modifiers that can roll on helmets. One table per mod group (only one mod of a g
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Critical Damage Bonus (desecrated suffix)
 
@@ -554,11 +554,11 @@ Path of Building's unveiled (desecrated) modifier list.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Amanamu | 65 | (25-35)% increased Presence Area of Effect |
 
-### #% increased Spirit Reservation Efficiency (desecrated suffix)
+### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (4-8)% increased Spirit Reservation Efficiency |
+| T1 | desecrated suffix | of Amanamu | 65 | (4-8)% increased Spirit Reservation Efficiency of Skills |
 
 ### #% of Damage taken Recouped as Life (desecrated suffix)
 

@@ -1,6 +1,6 @@
 # PoE2 knowledge base
 
-Markdown knowledge base for Path of Exile 2, generated from the game's own data files and Path of Building PoE2, for answering questions with Claude. See `CLAUDE.md` for the layout and how to read it, `SOURCE.md` for the data version.
+Markdown knowledge base for Path of Exile 2, generated from the game's own data files (plus Path of Building PoE2 for which gems are live and for uniques), for answering questions with Claude. See `CLAUDE.md` for the layout and how to read it, `SOURCE.md` for the data version.
 
 Regenerate: `node ../tools/export_game_data.mjs`, `git -C ../pob2 pull`, `python build_kb.py`.
 

@@ -336,7 +336,7 @@ Modifiers that can roll on staves. One table per mod group (only one mod of a gr
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### #% increased Magnitude of Damaging Ailments you inflict (desecrated prefix)
 

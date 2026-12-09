@@ -20,7 +20,7 @@ Modifiers that can roll on shields. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Impenetrable | 75 | (101-110)% increased Armour | Armour, Golden Flame |
+| T1 | prefix | Impenetrable | 75 | (101-110)% increased Armour | Armour, Golden Flame, Golden Shield |
 | T2 | prefix | Impregnable | 65 | (92-100)% increased Armour | Armour |
 | T3 | prefix | Girded | 60 | (80-91)% increased Armour | Armour |
 | T4 | prefix | Thickened | 54 | (68-79)% increased Armour | Armour |
@@ -33,7 +33,7 @@ Modifiers that can roll on shields. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Interpermeated | 75 | (101-110)% increased Armour and Energy Shield | Armour/Energy Shield, Golden Flame |
+| T1 | prefix | Interpermeated | 75 | (101-110)% increased Armour and Energy Shield | Armour/Energy Shield, Golden Flame, Golden Shield |
 | T2 | prefix | Inspired | 65 | (92-100)% increased Armour and Energy Shield | Armour/Energy Shield |
 | T3 | prefix | Interpolated | 60 | (80-91)% increased Armour and Energy Shield | Armour/Energy Shield |
 | T4 | prefix | Inculcated | 54 | (68-79)% increased Armour and Energy Shield | Armour/Energy Shield |
@@ -57,7 +57,7 @@ Modifiers that can roll on shields. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Victor's | 75 | (101-110)% increased Armour and Evasion | Armour/Evasion, Golden Flame |
+| T1 | prefix | Victor's | 75 | (101-110)% increased Armour and Evasion | Armour/Evasion, Golden Flame, Golden Shield |
 | T2 | prefix | Legend's | 65 | (92-100)% increased Armour and Evasion | Armour/Evasion |
 | T3 | prefix | Hero's | 60 | (80-91)% increased Armour and Evasion | Armour/Evasion |
 | T4 | prefix | Duelist's | 54 | (68-79)% increased Armour and Evasion | Armour/Evasion |
@@ -100,19 +100,19 @@ Modifiers that can roll on shields. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Unfaltering | 75 | (101-110)% increased Energy Shield | Golden Flame |
+| T1 | prefix | Unfaltering | 75 | (101-110)% increased Energy Shield | Golden Flame, Golden Shield |
 
 ### #% increased Evasion and Energy Shield (prefix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Incorporeal | 75 | (101-110)% increased Evasion and Energy Shield | Golden Flame |
+| T1 | prefix | Incorporeal | 75 | (101-110)% increased Evasion and Energy Shield | Golden Flame, Golden Shield |
 
 ### #% increased Evasion Rating (prefix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Illusion's | 75 | (101-110)% increased Evasion Rating | Golden Flame |
+| T1 | prefix | Illusion's | 75 | (101-110)% increased Evasion Rating | Golden Flame, Golden Shield |
 
 ### +# to Armour (prefix)
 
@@ -385,7 +385,7 @@ Modifiers that can roll on shields. One table per mod group (only one mod of a g
 
 ## Desecrated modifiers
 
-Path of Building's unveiled (desecrated) modifier list.
+The game's desecrated (veiled) modifiers.
 
 ### # Mana gained when you Block (desecrated suffix)
 
@@ -397,19 +397,19 @@ Path of Building's unveiled (desecrated) modifier list.
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Kurgal | 65 | (40-50)% increased Energy Shield Recharge Rate if you've Blocked Recently | Armour/Energy Shield, Golden Flame |
+| T1 | desecrated suffix | of Kurgal | 65 | (40-50)% increased Energy Shield Recharge Rate if you've Blocked Recently | Armour/Energy Shield, Golden Flame, Golden Shield |
 
 ### #% increased Parried Debuff Duration (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (25-35)% increased Parried Debuff Duration | Armour/Evasion, Golden Flame |
+| T1 | desecrated suffix | of Ulaman | 65 | (25-35)% increased Parried Debuff Duration | Armour/Evasion, Golden Flame, Golden Shield |
 
 ### #% increased Parried Debuff Magnitude (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (20-30)% increased Parried Debuff Magnitude | Armour/Evasion, Golden Flame |
+| T1 | desecrated suffix | of Ulaman | 65 | (20-30)% increased Parried Debuff Magnitude | Armour/Evasion, Golden Flame, Golden Shield |
 
 ### #% of Damage taken Recouped as Life (desecrated suffix)
 
@@ -427,7 +427,7 @@ Path of Building's unveiled (desecrated) modifier list.
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Kurgal | 65 | (10-20)% of Elemental Damage taken Recouped as Energy Shield | Armour/Energy Shield, Golden Flame |
+| T1 | desecrated suffix | of Kurgal | 65 | (10-20)% of Elemental Damage taken Recouped as Energy Shield | Armour/Energy Shield, Golden Flame, Golden Shield |
 
 ### #% of Physical Damage taken as Lightning while your Shield is raised; You take #% of damage from Blocked Hits with a raised Shield (desecrated suffix)
 
