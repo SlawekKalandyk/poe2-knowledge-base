@@ -3,9 +3,9 @@
 Support gem · Tier 4 · Attributes: Strength 100%
 Tags: Support
 Support family: Enduring Impact
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
+Adds skill types: GeneratesCharges
 
-Supports any skill that Hits enemies, giving it a chance to gain an Endurance Charge when causing a Heavy Stun.
+Supports any Skill that Hits, giving it a chance to grant an Endurance Charge when causing a Heavy Stun.
 
-- 30% chance to gain an Endurance Charge when Heavily Stunning a non-Unique Enemy with Supported Skills
-- Gain 3 Endurance Charges on Heavily Stunning a Unique Enemy with Supported Skill
+- 15% Surpassing Chance per enemy Power to gain an Endurance Charge on Heavy Stunning with Supported Skills

@@ -15,7 +15,7 @@ Reserves 30 Spirit
 - 5% chance to spawn a Lightning Remnant on
 - Shocking a non-Shocked target
 
-| Level | Req. level | Remnants created by Supported Skills can be collected from #% further away |
+| Level | Req. level | Remnants can be collected from #% further away |
 |---|---|---|
 | 1 |  | — |
 | 2 | 3 | 2 |

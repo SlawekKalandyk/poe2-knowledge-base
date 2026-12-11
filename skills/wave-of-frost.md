@@ -1,7 +1,7 @@
 # Wave of Frost
 
 Skill gem · Tier 7 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Cold
+Tags: Attack, Melee, AoE, Cold
 Weapon: Quarterstaff
 
 Flip backwards and send forth a Freezing wave in front of you, immediately Freezing enemies which are Primed for Freeze.
@@ -13,25 +13,25 @@ Attack speed 55% of base
 
 | Level | Req. level | Cost | Attack damage | #% more Magnitude of Chill inflicted | #% more Freeze Buildup |
 |---|---|---|---|---|---|
-| 1 |  | 14 Mana | 65% of base | 300 | 300 |
-| 2 | 3 | 17 Mana | 71% of base | 315 | 315 |
-| 3 | 6 | 19 Mana | 79% of base | 330 | 330 |
-| 4 | 10 | 22 Mana | 86% of base | 345 | 345 |
-| 5 | 14 | 25 Mana | 93% of base | 360 | 360 |
-| 6 | 18 | 28 Mana | 100% of base | 375 | 375 |
-| 7 | 22 | 31 Mana | 108% of base | 390 | 390 |
-| 8 | 26 | 35 Mana | 115% of base | 405 | 405 |
-| 9 | 31 | 38 Mana | 121% of base | 420 | 420 |
-| 10 | 36 | 42 Mana | 128% of base | 435 | 435 |
-| 11 | 41 | 47 Mana | 136% of base | 450 | 450 |
-| 12 | 46 | 51 Mana | 144% of base | 465 | 465 |
-| 13 | 52 | 56 Mana | 153% of base | 480 | 480 |
-| 14 | 58 | 61 Mana | 162% of base | 495 | 495 |
-| 15 | 64 | 67 Mana | 172% of base | 510 | 510 |
-| 16 | 66 | 73 Mana | 183% of base | 525 | 525 |
-| 17 | 72 | 79 Mana | 195% of base | 540 | 540 |
-| 18 | 78 | 86 Mana | 207% of base | 555 | 555 |
-| 19 | 84 | 93 Mana | 221% of base | 570 | 570 |
-| 20 | 90 | 100 Mana | 235% of base | 585 | 585 |
+| 1 |  | 14 Mana | 75% of base | 250 | 250 |
+| 2 | 3 | 17 Mana | 82% of base | 265 | 265 |
+| 3 | 6 | 19 Mana | 91% of base | 280 | 280 |
+| 4 | 10 | 22 Mana | 99% of base | 295 | 295 |
+| 5 | 14 | 25 Mana | 107% of base | 310 | 310 |
+| 6 | 18 | 28 Mana | 116% of base | 325 | 325 |
+| 7 | 22 | 31 Mana | 125% of base | 340 | 340 |
+| 8 | 26 | 35 Mana | 133% of base | 355 | 355 |
+| 9 | 31 | 38 Mana | 140% of base | 370 | 370 |
+| 10 | 36 | 42 Mana | 148% of base | 385 | 385 |
+| 11 | 41 | 47 Mana | 157% of base | 400 | 400 |
+| 12 | 46 | 51 Mana | 166% of base | 415 | 415 |
+| 13 | 52 | 56 Mana | 176% of base | 430 | 430 |
+| 14 | 58 | 61 Mana | 187% of base | 445 | 445 |
+| 15 | 64 | 67 Mana | 198% of base | 460 | 460 |
+| 16 | 66 | 73 Mana | 211% of base | 475 | 475 |
+| 17 | 72 | 79 Mana | 224% of base | 490 | 490 |
+| 18 | 78 | 86 Mana | 239% of base | 505 | 505 |
+| 19 | 84 | 93 Mana | 255% of base | 520 | 520 |
+| 20 | 90 | 100 Mana | 272% of base | 535 | 535 |
 
 At 20% quality: Penetrates 20% Cold Resistance

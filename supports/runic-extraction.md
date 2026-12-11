@@ -3,10 +3,10 @@
 Support gem · Attributes: none
 Tags: Support, Remnant
 Support family: Runic Extraction
-Supports skills of type: Damage or Attack or DamageOverTime or CrossbowAmmoSkill
+Supports skills of type: Hit or DamageOverTime
 No tier: not cut from an uncut gem
 
-Supports any Skill that deals damage. Enemies you kill with supported Skills have a chance to drop a Verisium Infusion Remnant.
+Supports any Skill that deals damage. Targets you kill with Supported Skills have a chance to drop a Verisium Infusion Remnant.
 
 - Remnants created by Supported Skills last for 8 seconds
 - Supported Skills Gain 20% of Life and Mana Cost as Extra Runic Ward Cost

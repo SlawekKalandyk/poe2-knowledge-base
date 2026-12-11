@@ -1,7 +1,7 @@
 # Primal Strikes
 
 Skill gem · Tier 9 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Strike, Lightning, Payoff
+Tags: Attack, Melee, Strike, AoE, Lightning, Payoff
 Weapon: Spear
 
 Perform a Lightning-charged stab that can be chained into a combination of up to three attacks. The first two attacks conjure a charging Wildwood spirit if they Hit a Shocked enemy and refresh Shock duration. The third attack is a large swipe that inflicts Elemental Exposure, and can Consume Shock to conjure a stampede of spirits.
@@ -34,7 +34,7 @@ Attack speed 80% of base
 | 19 | 84 | 36 Mana | 238% of base |
 | 20 | 90 | 38 Mana | 250% of base |
 
-- +1 metres to Melee Strike Range
+- +1 metre to Melee Strike Range
 
 ## Final Strike
 
@@ -43,28 +43,28 @@ Attack speed 80% of base
 - Converts 20% of Physical damage to Lightning damage
 - Consume Shock on Hit
 
-| Level | Req. level | Attack damage | +# metres to Melee Strike Range |
-|---|---|---|---|
-| 1 |  | 100% of base | 1 |
-| 2 | 3 | 110% of base | 1 |
-| 3 | 6 | 121% of base | 1 |
-| 4 | 10 | 132% of base | 1 |
-| 5 | 14 | 142% of base | 1.1 |
-| 6 | 18 | 153% of base | 1.1 |
-| 7 | 22 | 164% of base | 1.1 |
-| 8 | 26 | 174% of base | 1.1 |
-| 9 | 31 | 182% of base | 1.2 |
-| 10 | 36 | 191% of base | 1.2 |
-| 11 | 41 | 201% of base | 1.2 |
-| 12 | 46 | 211% of base | 1.2 |
-| 13 | 52 | 222% of base | 1.3 |
-| 14 | 58 | 233% of base | 1.3 |
-| 15 | 64 | 244% of base | 1.3 |
-| 16 | 66 | 257% of base | 1.3 |
-| 17 | 72 | 269% of base | 1.4 |
-| 18 | 78 | 283% of base | 1.4 |
-| 19 | 84 | 297% of base | 1.4 |
-| 20 | 90 | 312% of base | 1.5 |
+| Level | Req. level | Attack damage | +# metre to Melee Strike Range | +# metres to Melee Strike Range |
+|---|---|---|---|---|
+| 1 |  | 100% of base | 1 | — |
+| 2 | 3 | 110% of base | 1 | — |
+| 3 | 6 | 121% of base | 1 | — |
+| 4 | 10 | 132% of base | 1 | — |
+| 5 | 14 | 142% of base | — | 1.1 |
+| 6 | 18 | 153% of base | — | 1.1 |
+| 7 | 22 | 164% of base | — | 1.1 |
+| 8 | 26 | 174% of base | — | 1.1 |
+| 9 | 31 | 182% of base | — | 1.2 |
+| 10 | 36 | 191% of base | — | 1.2 |
+| 11 | 41 | 201% of base | — | 1.2 |
+| 12 | 46 | 211% of base | — | 1.2 |
+| 13 | 52 | 222% of base | — | 1.3 |
+| 14 | 58 | 233% of base | — | 1.3 |
+| 15 | 64 | 244% of base | — | 1.3 |
+| 16 | 66 | 257% of base | — | 1.3 |
+| 17 | 72 | 269% of base | — | 1.4 |
+| 18 | 78 | 283% of base | — | 1.4 |
+| 19 | 84 | 297% of base | — | 1.4 |
+| 20 | 90 | 312% of base | — | 1.5 |
 
 ## Spirits
 

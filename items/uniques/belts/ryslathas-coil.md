@@ -10,4 +10,4 @@ Mods:
 - +(80-100) to maximum Life
 - (30-50)% increased Flask Life Recovery rate
 - (30-40)% more maximum Physical Attack Damage
-- (30-40)% less minimum Physical Attack Damage
+- 30% less minimum Physical Attack Damage

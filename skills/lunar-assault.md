@@ -1,7 +1,7 @@
 # Lunar Assault
 
 Skill gem · Tier 1 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Shapeshift, Werewolf, AoE, Melee, Strike, Cold
+Tags: Attack, Shapeshift, Werewolf, Melee, Strike, AoE, Cold
 Weapon: Talisman
 
 Shapeshift into a Werewolf and swipe with your claws, projecting an arc of moonlight and ice forward in a crescent.
@@ -33,4 +33,4 @@ Attack speed 110% of base
 | 19 | 84 | 42 Mana | 119% of base | 492 | 492 |
 | 20 | 90 | 46 Mana | 125% of base | 506 | 506 |
 
-At 20% quality: Gains 10% of Physical damage as Cold damage
+At 20% quality: Gains 20% of Physical damage as Cold damage

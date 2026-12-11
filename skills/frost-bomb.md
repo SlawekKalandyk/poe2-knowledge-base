@@ -10,7 +10,8 @@ Cast time 0.8 s · Cooldown 6 s
 - Critical hit chance: 13%
 - Detonation Time is 4 seconds
 - Chills Enemies as though dealing 300% more damage
-- Initially applies 20% Elemental Exposure and 2% Exposure per pulse, up to a maximum of 50%
+- Infusion Remnants you create can be collected from any distance
+- Initially applies 30% Elemental Exposure and 2% Exposure per pulse, up to a maximum of 50%
 - Limit 1 Frost Bomb
 - Exposure duration is 8 seconds
 

@@ -1,7 +1,7 @@
 # Soaring Midnight
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Melee, Slam, Projectile, Physical, Cold, Travel
+Tags: Attack, Melee, Slam, Projectile, AoE, Physical, Cold, Travel
 Weapon: Any Shield or ThrownShield
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
@@ -10,9 +10,9 @@ Hurl your Shield as a Projectile which Returns to you at the end of its flight. 
 Cooldown 4 s
 
 - Critical hit chance: 10%
-- Converts 50% of Physical damage to Cold damage
 - Modifiers to number of Projectiles instead apply to number of targets Pierced
 - Pierces 3 targets
+- Converts 50% of Physical damage to Cold damage
 - Projectiles Return to you
 - Returning Projectiles Pierce all Targets
 - Projectiles cannot Fork
@@ -51,7 +51,6 @@ Teleport to your thrown Shield, appearing in the air and Slamming it into the gr
 
 - Critical hit chance: 15%
 - Converts 80% of Physical damage to Cold damage
-- +0.6 seconds to Total Attack Time
 - Impact radius is 3.7 metres
 - Hits destroy Ice Crystals
 
@@ -77,5 +76,3 @@ Teleport to your thrown Shield, appearing in the air and Slamming it into the gr
 | 18 | 78 | 283% of base | 147 / 220 | 12 / 20 / 15 |
 | 19 | 84 | 297% of base | 158 / 238 | 12 / 20 / 15 |
 | 20 | 90 | 312% of base | 171 / 256 | 14 / 22 / 15 |
-
-Cost: 0 Mana

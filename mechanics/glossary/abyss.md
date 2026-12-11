@@ -2,7 +2,7 @@
 
 An Abyss is a pit which leads deep underground with multiple fissures branching from it. Any monsters spawned near an Abyss will be weakened by it.
 Defeating these weakened monsters will cause the fissures to close.
-Once the fissures have closed all the way to the pit, the pit will activate and spawn a large number of Abyssal monsters. Defeating these monsters will close the pit. 
+Once the fissures have closed all the way to the pit, the pit will activate and spawn a large number of Abyssal monsters. Defeating these monsters will close the pit.
 
 Each closed pit has a chance to spawn an Abyssal Trove which can grant pieces of Preserved Bone to craft onto your Items. The final Abyss in the area has a chance to instead open an underground dungeon called an Abyssal Depths.
 

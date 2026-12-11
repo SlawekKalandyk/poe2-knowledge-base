@@ -7,4 +7,4 @@ Supports skills of type: CrossbowAmmoSkill or CrossbowSkill
 
 Supports Crossbow Ammunition Skills, causing them to Reload bolts significantly faster.
 
-- Supported Skills have 60% increased Crossbow Reload Speed
+- Supported Skills have 60% increased Crossbow Reload speed

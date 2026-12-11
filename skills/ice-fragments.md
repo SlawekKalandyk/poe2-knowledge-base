@@ -1,13 +1,15 @@
 # Ice Fragments
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Projectile, Trigger, Cold
+Tags: Attack, Trigger, Projectile, AoE, Cold, Fragment
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
+Projectiles which explode to deal Attack Cold Damage in an area after a short delay.
+
 - Detonation Time is 2.5 seconds
-- 60% more Projectile Speed
 - Converts 100% of Physical damage to Cold damage
 - Fires 3 Projectiles
+- 60% more Projectile Speed
 - Explosion radius is 1.8 metres
 
 | Level | Req. level | Attack damage |

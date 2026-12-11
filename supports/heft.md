@@ -3,9 +3,9 @@
 Support gem · Tier 5 · Attributes: Strength 100%
 Tags: Support, Physical
 Support family: Heft
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports Skills which deal Damage, increasing the maximum Physical Damage of their Hits.
+Supports Skills which deal damage, increasing the maximum Physical damage of their Hits.
 
 Cost multiplier 120%
 

@@ -8,6 +8,6 @@ Implicit:
 
 Mods:
 - (5-10)% increased Skill Speed
+- 100% of Cold Damage Converted to Lightning Damage
 - +(10-20) to Dexterity
 - (25-35)% increased Mana Regeneration Rate
-- 100% of Cold Damage Converted to Lightning Damage

@@ -4,64 +4,66 @@ Granted skill · Attributes: Intelligence 100%
 Tags: Spell, Projectile, Chaos, Duration, Repeatable
 Granted by: Staves bases (implicit)
 
-Fire a Piercing Projectile that seeks out enemies. Enemies hit are inflicted with a Debuff that Hinders them and deals Chaos damage over time for a short duration.
+Fire a Piercing Projectile that seeks out enemies. Enemies hit are inflicted with a Debuff that deals Chaos damage over time for a short duration. Removes Decay on the enemy to do massively increased Damage
 
 Cast time 0.8 s
 
-- Critical hit chance: 13%
+- Critical hit chance: 7%
+- Repeats 2 times
 - Pierces all Targets
 
 | Level | Req. level | Deals # to # Chaos Damage |
 |---|---|---|
-| 1 |  | 3 / 6 |
-| 2 | 3 | 5 / 9 |
-| 3 | 6 | 7 / 12 |
-| 4 | 10 | 9 / 16 |
-| 5 | 14 | 11 / 21 |
-| 6 | 18 | 14 / 27 |
-| 7 | 22 | 18 / 33 |
-| 8 | 26 | 22 / 40 |
-| 9 | 31 | 26 / 49 |
-| 10 | 36 | 32 / 59 |
-| 11 | 41 | 38 / 70 |
-| 12 | 46 | 44 / 82 |
-| 13 | 52 | 51 / 94 |
-| 14 | 58 | 58 / 109 |
-| 15 | 64 | 67 / 125 |
-| 16 | 66 | 77 / 143 |
-| 17 | 72 | 88 / 163 |
-| 18 | 78 | 100 / 186 |
-| 19 | 84 | 114 / 212 |
-| 20 | 90 | 130 / 242 |
+| 1 |  | 2 / 3 |
+| 2 | 3 | 2 / 4 |
+| 3 | 6 | 3 / 6 |
+| 4 | 10 | 4 / 7 |
+| 5 | 14 | 5 / 9 |
+| 6 | 18 | 6 / 11 |
+| 7 | 22 | 7 / 14 |
+| 8 | 26 | 9 / 16 |
+| 9 | 31 | 10 / 19 |
+| 10 | 36 | 12 / 23 |
+| 11 | 41 | 14 / 26 |
+| 12 | 46 | 16 / 31 |
+| 13 | 52 | 19 / 35 |
+| 14 | 58 | 22 / 41 |
+| 15 | 64 | 25 / 47 |
+| 16 | 66 | 29 / 54 |
+| 17 | 72 | 33 / 61 |
+| 18 | 78 | 38 / 70 |
+| 19 | 84 | 43 / 80 |
+| 20 | 90 | 49 / 91 |
 
 ## Damage over Time
 
+- Deals {0:+} Chaos damage per second if target has Decay
 - Modifiers to Spell Damage apply to Debuff's Damage over Time
-- Debuff duration is 0.6 seconds
+- Debuff duration is 0.8 seconds
 
-| Level | Req. level | Deals # Chaos damage per second |
-|---|---|---|
-| 1 |  | 10 |
-| 2 | 3 | 13.9 |
-| 3 | 6 | 19.4 |
-| 4 | 10 | 25.9 |
-| 5 | 14 | 33.5 |
-| 6 | 18 | 42.4 |
-| 7 | 22 | 52.9 |
-| 8 | 26 | 65.1 |
-| 9 | 31 | 79.4 |
-| 10 | 36 | 96.2 |
-| 11 | 41 | 116 |
-| 12 | 46 | 135.6 |
-| 13 | 52 | 158 |
-| 14 | 58 | 183.4 |
-| 15 | 64 | 212.3 |
-| 16 | 66 | 245.3 |
-| 17 | 72 | 282.9 |
-| 18 | 78 | 325.8 |
-| 19 | 84 | 374.8 |
-| 20 | 90 | 430.9 |
+| Level | Req. level | Deals # Chaos damage per second | Removes # Decay from targets per second |
+|---|---|---|---|
+| 1 |  | 1.7 | 17.2 |
+| 2 | 3 | 2.5 | 26.2 |
+| 3 | 6 | 3.6 | 39.7 |
+| 4 | 10 | 5 | 56.1 |
+| 5 | 14 | 6.5 | 76 |
+| 6 | 18 | 8.3 | 100.1 |
+| 7 | 22 | 10.4 | 129.1 |
+| 8 | 26 | 12.8 | 163.9 |
+| 9 | 31 | 15.5 | 205.7 |
+| 10 | 36 | 18.8 | 255.8 |
+| 11 | 41 | 22.5 | 315.6 |
+| 12 | 46 | 26.9 | 387.3 |
+| 13 | 52 | 31.9 | 472.9 |
+| 14 | 58 | 37.8 | 575.2 |
+| 15 | 64 | 44.7 | 697.5 |
+| 16 | 66 | 52.7 | 843.7 |
+| 17 | 72 | 62.1 | 1018.5 |
+| 18 | 78 | 73 | 1227.8 |
+| 19 | 84 | 85.9 | 1478.4 |
+| 20 | 90 | 101 | 1778.7 |
 
 Cost: 0 Mana
 
-At 20% quality: Debuff duration is 0.1 seconds
+At 20% quality: Debuff duration is 0.2 seconds

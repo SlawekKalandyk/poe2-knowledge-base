@@ -134,6 +134,8 @@ SPECIALS = {
     "milliseconds_to_seconds_2dp": (lambda x: _round(x / 1000, 2), "g"),
     "milliseconds_to_seconds_2dp_if_required": (lambda x: _round(x / 1000, 2), "g"),
     "deciseconds_to_seconds": (lambda x: x / 10, ".2f"),
+    # Seconds per full turn: Blade Vortex's description prints 360 degrees/second as "orbit you once per second".
+    "degrees_per_second_to_degrees_2dp_if_required": (lambda x: _round(360 / x, 2) if x else 0, "g"),
     "30%_of_value": (lambda x: x * 0.3, None),
     "60%_of_value": (lambda x: x * 0.6, None),
     "one_hundred_divide_by_value": (lambda x: _round(100 / x, 2) if x else 0, "g"),
@@ -151,6 +153,7 @@ SPECIALS = {
 }
 NO_OP_SPECIALS = {"reminderstring", "canonical_line", "canonical_stat"}
 unknown_specials = set()
+unmapped_classes = set()  # equipment item classes missing from BASE_CLASSES
 
 
 def fmt_num(v, fmt):
@@ -390,12 +393,25 @@ def tree():
     _, graph = parse_psg((GAME_FILES / "metadata" / "passiveskillgraph.psg").read_bytes())
     by_graph_id = {r["PassiveSkillGraphId"]: r for r in rows if r["PassiveSkillGraphId"] is not None}
 
+    def is_mastery(r):
+        return r["MasteryGroup"] is not None and not r["Stats"] and not r["IsNotable"] and not r["IsKeystone"]
+
     def released(r):
-        if not r or not r["Name"] or r["Name"].startswith("[DNT"):
+        # Free nodes without an icon are quest rewards (1.0's Boons) that GGG's tree export leaves out; a mastery
+        # needs no name (1.0 ships an unnamed one).
+        if not r or (not r["Name"] and not is_mastery(r)) or (r["Name"] or "").startswith("[DNT") \
+                or (r["IsFree"] and not r["Icon_DDSFile"]):
             return False
         return r["Ascendancy"] is None or released_ascendancy(ascs[r["Ascendancy"]])
 
     live = {skill for skill, _ in graph if released(by_graph_id.get(skill))}
+    # 1.0 variant nodes: the node's VariantType lists its picks, in game order. Generic attribute nodes carry one
+    # too but keep their own Str/Dex/Int choice.
+    variants = defaultdict(list)
+    for v in table("PassiveSkillVariants"):
+        r = rows[v["Variant"]] if v["Variant"] is not None else None
+        if v["Type"] is not None and r and r["PassiveSkillGraphId"] is not None and released(r):
+            variants[v["Type"]].append(r)
     recipes = {}
     results, items = table("BlightCraftingResults"), table("BlightCraftingItems")
     for rec in table("BlightCraftingRecipes"):
@@ -409,6 +425,8 @@ def tree():
             name = bases[gems[r["GrantedSkill"]]["BaseItemType"]]["Name"]
             if name:
                 lines.append(f"Grants Skill: {name}")
+        if r.get("GrantedItem") is not None and bases[r["GrantedItem"]]["Name"]:  # column named by the exporter
+            lines.append(f"Grants Item: {bases[r['GrantedItem']]['Name']}")
         if r["SkillPointsGranted"]:
             n = r["SkillPointsGranted"]
             lines.append(f"Grants {n} Passive Skill Point{'s' if n != 1 else ''}")
@@ -422,7 +440,7 @@ def tree():
             continue
         r = by_graph_id[skill]
         asc = ascs[r["Ascendancy"]] if r["Ascendancy"] is not None else None
-        mastery = r["MasteryGroup"] is not None and not r["Stats"] and not r["IsNotable"] and not r["IsKeystone"]
+        mastery = is_mastery(r)
         n = {"skill": skill, "stringId": r["Id"], "stats": node_stats(r),
              "name": asc["Name"] if r["IsAscendancyStartingNode"] and asc else clean(r["Name"]),
              "connections": [{"id": c} for c in conns if c in live]}
@@ -443,6 +461,8 @@ def tree():
             n["flavourText"] = clean(r["FlavourText"])
         if r["_index"] in recipes:
             n["recipe"] = recipes[r["_index"]]
+        if r["VariantType"] is not None and not r["IsAttribute"] and variants[r["VariantType"]]:
+            n["variants"] = [{"name": clean(v["Name"]), "stats": node_stats(v)} for v in variants[r["VariantType"]]]
         unlock = [rows[i]["PassiveSkillGraphId"] for i in r["UnlockedBy"] or []]
         if unlock:
             n["unlockConstraint"] = {"nodes": unlock}
@@ -625,9 +645,7 @@ def cost_text(ge, row):
     parts = []
     for t, amount in zip(ge["CostTypes"], row["CostAmounts"] if row else []):
         ct = types[t]
-        v = amount / (ct["Divisor"] or 1)
-        if ct["PerMinute"]:
-            v /= 60
+        v = amount / (ct["Divisor"] or 1)  # per-minute types have Divisor 60, which already gives per second
         parts.append((ct["FormatText"] or "{0} " + ct["Id"]).replace("{0}", fmt_num(_round(v, 2), "g")))
     return ", ".join(parts)
 
@@ -906,8 +924,11 @@ def build_passives(nodes, adj, near, gems):
         extra = [f"near {where(n['skill'])}"]
         if n.get("recipe"):
             extra.append("anoint " + " + ".join(n["recipe"]))
-        if n.get("unlockConstraint"):
-            extra.append(f"only for {n['unlockConstraint'].get('ascendancy')}")
+        uc = n.get("unlockConstraint")
+        if uc and uc.get("ascendancy"):
+            extra.append(f"only for {uc['ascendancy']}")
+        elif uc:  # 1.0: unlocked by other passives instead of an ascendancy
+            extra.append("unlocked by " + ", ".join(nodes[x]["name"] for x in uc["nodes"] if x in nodes))
         out.append(f"- **{n['name']}**: {node_text(n, gems)} · {' · '.join(extra)}")
     write("passives/notables.md", "\n".join(out))
 
@@ -967,9 +988,10 @@ def build_classes(nodes, adj, gems):
             out.append(f"- [{a}](../ascendancies/{slug(a)}.md)" + (f": {flav}" if flav else ""))
         write(f"classes/{slug(name)}.md", "\n".join(out))
         build_ascendancy(nodes, adj, name, a_list=ascs, gems=gems, asc_rows=asc_rows)
+    unplayable = ", ".join(sorted(set(starts) - {c["name"] for c in classes}))
     write("classes/_index.md", "\n".join(
         ["# Classes", "", "Playable classes (from the live passive tree). Leftover PoE1 classes in the game "
-         "data (Marauder, Duelist, Shadow, Templar) are not playable and not listed.", "",
+         f"data ({unplayable}) are not playable and not listed.", "",
          md_table(["Class", "Str", "Dex", "Int", "Ascendancies"], idx_rows)]))
     asc_idx = [[f"[{a['name']}]({slug(a['name'])}.md)", c["name"], clean(asc_rows.get(a["name"], {}).get("FlavourText"))]
                for c in classes for a in c["ascendancies"]]
@@ -1020,6 +1042,9 @@ def build_ascendancy(nodes, adj, class_name, a_list, gems, asc_rows):
                     out.append(f"- **{an[o]['name']}**: {node_text(an[o], gems)}")
             else:
                 out += [f"- {s}" for s in node_text(n, gems).split("; ") if s]
+            if n.get("variants"):
+                out += ([""] if out[-1] else []) + ["Choose one of:"]
+                out += [f"- **{v['name']}**: {node_text(v, gems)}" for v in n["variants"]]
             p = path(nid)
             out += ["", f"Path: {' → '.join(p) if p else 'directly from the start'}", ""]
         unconnected = [n for nid, n in an.items() if nid not in parent and n.get("isNotable") and nid not in choice_opts]
@@ -1037,7 +1062,7 @@ def passive_skill_grants(nodes):
     grants = defaultdict(list)
     for n in nodes.values():
         # Abyssal Lich swaps some Lich nodes for its own (options): those grants belong to Abyssal Lich
-        for v in [n] + list(n.get("options", {}).values()):
+        for v in [n] + list(n.get("options", {}).values()) + n.get("variants", []):
             for s in v.get("stats", []):
                 m = GRANTS_SKILL.match(s)
                 if m:
@@ -1117,8 +1142,8 @@ def item_type_sockets(path):
 BASE_CLASSES = {c: c for c in (
     "Amulets", "Belts", "Body Armours", "Boots", "Bows", "Bucklers", "Charms", "Claws", "Crossbows", "Daggers",
     "Fishing Rods", "Flails", "Foci", "Gloves", "Helmets", "Jewels", "One Hand Axes", "One Hand Maces",
-    "One Hand Swords", "Quarterstaves", "Quivers", "Rings", "Sceptres", "Shields", "Spears", "Staves", "Talismans",
-    "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords", "Wands")}
+    "One Hand Swords", "Quarterstaves", "Quivers", "Rings", "Sceptres", "Spears", "Staves", "Talismans", "Targes",
+    "Tower Shields", "Crest Shields", "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords", "Wands")}
 BASE_CLASSES.update({"Life Flasks": "Flasks", "Mana Flasks": "Flasks", "Transcendent Arm": "Transcendent Limbs",
                      "Transcendent Leg": "Transcendent Limbs"})
 DEFENCES = (("Armour", "Armour"), ("Evasion", "Evasion"), ("Energy Shield", "EnergyShield"))
@@ -1200,10 +1225,13 @@ def game_bases():
     xp_levels = Counter(r["ItemExperienceType"] for r in table("ItemExperiencePerLevel"))
     mod_types, tags_t = table("ModType"), table("Tags")
     charm_slots = next(m for m in mods if m["Id"] == "BeltImplicitCharmSlots3")
+    equipment = set(weapons) | set(armours) | set(shields) | set(attrs) | set(flasks)
     out = []
     for b in bt:
         cls = classes[b["ItemClass"]]["Name"] if b["ItemClass"] is not None else None
         name = (b["Name"] or "").strip()
+        if cls not in BASE_CLASSES and b["_index"] in equipment and name and "DNT" not in name:
+            unmapped_classes.add(cls)  # a patch added or renamed an equipment class: add it to BASE_CLASSES
         if cls not in BASE_CLASSES or not name or "DNT" in name or "Unique" in b["Id"] or "Runemastered" in name:
             continue
         i = b["_index"]
@@ -1212,6 +1240,8 @@ def game_bases():
             implicits.append(charm_slots)  # every belt has charm slots; some bases leave the mod out
         lines = implicit_lines(implicits)
         tags = set(item_type_tags(b["InheritsFrom"])) | {tags_t[t]["Id"] for t in b["Tags"]}
+        # Implicit mods can add tags, e.g. Grasping Mail's "Can roll Ring Modifiers" adds ring
+        tags |= {tags_t[t]["Id"] for m in b["Implicit_Mods"] for t in mods[m]["Tags"]}
         if tags & {"belt", "ring"}:  # granted at runtime by the Genesis Tree, so the game tables leave them out
             tags |= {"genesis_tree_minion", "genesis_tree_caster"}
         skills = inherent.get(i, {}).get("SkillsGranted") or []
@@ -1773,7 +1803,9 @@ def mod_section(title, mods, bases, intro=None, kind_label=str.lower):
     if not groups:
         return []
     out = [f"## {title}", ""] + ([intro, ""] if intro else [])
-    labels_all = {base_label(b) for b in bases}
+    names_by_label = defaultdict(set)
+    for b in bases:
+        names_by_label[base_label(b)].add(b["name"])
     for (kind, _), entries in sorted(groups.items(), key=lambda g: (g[0][0], template(max(
             g[1], key=lambda e: e[0]["level"])[0]["lines"]).lower())):
         entries.sort(key=lambda e: -e[0]["level"])
@@ -1782,8 +1814,13 @@ def mod_section(title, mods, bases, intro=None, kind_label=str.lower):
         out += [f"### {head}" + (f" ({label})" if label else ""), ""]
         rows = []
         for tier, (m, on) in enumerate(entries, 1):
-            labels = {base_label(b) for b, _ in on}
-            only = "" if labels == labels_all else ", ".join(sorted(labels))
+            on_by_label = defaultdict(set)
+            for b, _ in on:
+                on_by_label[base_label(b)].add(b["name"])
+            # a label stands for all its bases; name the bases when the mod rolls on only some (Grasping Mail)
+            full = {lab for lab, names in on_by_label.items() if names == names_by_label[lab]}
+            parts = sorted(full) + sorted(n for lab in on_by_label.keys() - full for n in on_by_label[lab])
+            only = "" if full == names_by_label.keys() else ", ".join(parts)
             rows.append({"Tier": f"T{tier}", "Type": label, "Affix": m["affix"], "Item level": m["level"],
                          "Effect": "; ".join(m["lines"]), "Only on": only})
         headers = ["Tier", "Type", "Affix", "Item level", "Effect", "Only on"]
@@ -1926,12 +1963,12 @@ def build_campaign():
         by_act[a["Act"]].append((i, a))
     quests = defaultdict(list)
     for qi, q in enumerate(table("Quest")):
-        if q["Name"] and "[" not in q["Name"]:
-            quests[q["Act"]].append((qi, q))
+        if q["Name"] and "[" not in q["Name"]:  # an act number missing from Acts is no act (league quests)
+            quests[q["Act"] if q["Act"] in titles or q["Act"] in by_act else 0].append((qi, q))
     reward_types = table("QuestRewardType")
     idx = []
     titles.setdefault(0, ("Other quests", "Quests the data files under no act (e.g. the Trial of the Sekhemas)."))
-    for act in sorted(set(by_act) | set(quests)):  # some acts have quests but no areas (Act 5, endgame)
+    for act in sorted(set(by_act) | set(quests)):  # some acts have quests but no areas (endgame)
         areas = by_act.get(act, [])
         title, desc = titles.get(act, (f"Act {act}", ""))
         file = slug(title)
@@ -1966,7 +2003,7 @@ def build_campaign():
         idx.append([f"[{title}]({file}.md)", len(areas), f"{min(levels)}–{max(levels)}" if levels else "",
                     ", ".join(towns), len(quests[act])])
     write("world/campaign/_index.md", "\n".join([
-        "# Campaign", "", "Acts and interludes: areas with level, waypoints, bosses and connections; quests with "
+        "# Campaign", "", "Acts: areas with level, waypoints, bosses and connections; quests with "
         "rewards.", "", md_table(["Act", "Areas", "Area levels", "Towns", "Quests"], idx)]))
 
 
@@ -2352,6 +2389,8 @@ def main():
           f"{len(list((KB / 'supports').glob('[!_]*.md')))} supports, {k} keystones, {n} notables")
     if unknown_specials:
         print("Unknown stat description functions (values left raw):", ", ".join(sorted(unknown_specials)))
+    if unmapped_classes:
+        print("Equipment item classes left out (not in BASE_CLASSES):", ", ".join(sorted(unmapped_classes)))
 
 
 if __name__ == "__main__":

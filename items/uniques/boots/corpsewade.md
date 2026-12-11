@@ -3,7 +3,7 @@
 Unique boots · Base: Iron Greaves
 
 Implicit:
-- Grants Skill: Level (1-20) [Decompose](../../../skills/decompose.md)
+- Grants Skill: Level (1-20) [Decompose](../../../skills/decompose-corpsecloud.md)
 
 Mods:
 - 10% increased Movement Speed

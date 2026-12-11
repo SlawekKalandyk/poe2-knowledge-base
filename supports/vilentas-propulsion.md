@@ -8,7 +8,7 @@ Supports skills of type: Spell + Projectile
 Can't support: FixedSpeedProjectile
 No tier: not cut from an uncut gem
 
-Supports Spell Skills that fire Projectiles, causing increases and reductions to cast speed to also apply to Projectile speed.
+Supports Spells that fire Projectiles, causing increases and reductions to cast speed to also apply to Projectile speed.
 
 > Day and night, she hammered away, obsessed with proving it
 > could be done; a vast ring of artifice under the earth, pushing

@@ -7,7 +7,7 @@ Support family: Vruun's Aftermath
 Supports skills of type: Warcry
 No tier: not cut from an uncut gem
 
-Supports Warcries, causing them to destroy Ice Crystals and Ice Fragments. Supported Skills empower additional Attacks if they destroy enough Ice Crystals and Ice Fragments.
+Supports Warcries, causing them to destroy Ice Crystals and Ice Fragments. Supported Skills Empower additional Attacks if they destroy enough Ice Crystals and Ice Fragments.
 
 > Vruun tore through Tul's preserved, shattering their
 > bodies with reckless malice. "The will of the Lords!"

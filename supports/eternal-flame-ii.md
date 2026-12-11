@@ -3,9 +3,9 @@
 Support gem · Tier 3 · Attributes: Strength 100%
 Tags: Support, Fire
 Support family: Eternal Flame
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports any skill that Hits enemies, causing its Ignites to last longer.
+Supports any Skill that Hits, causing its Ignites to last longer.
 
 Cost multiplier 120%
 

@@ -3,10 +3,10 @@
 Support gem · Attributes: Intelligence 100%
 Tags: Support, Lightning
 Support family: Shock Siphon
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, causing you to recover Energy Shield when it kills a Shocked enemy.
+Supports any Skill that Hits, causing you to recover Energy Shield when it kills a Shocked target.
 
 Cost multiplier 120%
 

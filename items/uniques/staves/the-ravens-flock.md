@@ -4,7 +4,7 @@ Unique staves · Base: Perching Staff
 League: Runes of Aldur
 
 Implicit:
-- Grants Skill: Level (1-20) [Spiraling Conspiracy](../../../skills/spiraling-conspiracy.md)
+- Grants Skill: Level (1-20) [Spiralling Conspiracy](../../../skills/spiralling-conspiracy.md)
 
 Mods:
 - (8-16)% increased Cast Speed

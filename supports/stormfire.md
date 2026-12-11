@@ -3,8 +3,8 @@
 Support gem · Tier 3 · Attributes: Intelligence 100%
 Tags: Support, Lightning, Fire
 Support family: Stormfire
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports any skill that Hits enemies. Enemies Shocked by Supported Skills take a percentage of damage from Ignite as Lightning damage as well as Fire damage.
+Supports any Skill that Hits. Targets Shocked by Supported Skills take additional Lightning damage when taking Fire damage from Ignite.
 
-- Enemies Shocked by Supported Skills take 20% of damage from Ignite as Lightning damage as well as Fire damage
+- Ignite on Targets Shocked by Supported Skills deals 25% of Fire damage as additional Lightning damage

@@ -3,7 +3,7 @@
 Support gem · Attributes: none
 Tags: Support, Attack, Physical
 Support family: Runic Infusion
-Supports skills of type: Attack or CrossbowAmmoSkill
+Supports skills of type: Attack
 Can't support: UsedByProxy or Persistent or Channel or Sustained or HasNoCost
 No tier: not cut from an uncut gem
 

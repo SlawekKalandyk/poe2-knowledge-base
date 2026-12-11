@@ -1,7 +1,7 @@
 # Lightning Spear
 
 Skill gem · Tier 3 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Lightning, Repeatable
+Tags: Attack, Projectile, AoE, Lightning, Repeatable
 Weapon: Spear
 
 Throw a single copy of your spear. When it hits an enemy it bursts, firing secondary lightning bolt Projectiles at multiple other enemies within a large area around it. Consumes a Frenzy Charge if possible to cause the main spear to split into multiple copies on impact, each of which then bursts.

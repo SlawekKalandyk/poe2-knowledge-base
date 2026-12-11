@@ -5,6 +5,6 @@ Tags: Support
 Support family: Efficiency
 Can't support: Persistent
 
-Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit.
+Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit.
 
 - Supported Skills have 40% less Cost

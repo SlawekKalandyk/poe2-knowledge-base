@@ -5,7 +5,7 @@ Tags: Support
 Support family: Sacrificial Offering
 Supports skills of type: Offering
 
-Supports Offering Skills. Supported Skills Sacrifice a portion of your life on use, but deal much more damage and have more powerful Buffs in return.
+Supports Offering Skills, causing them to Sacrifice a portion of your life, but deal much more damage and grant more powerful Buffs.
 
 - Supported Offering Skills have 30% increased Buff effect
 - Supported Skills Sacrifice 15% of Life on use

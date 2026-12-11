@@ -1,15 +1,15 @@
 # Glacial Lance
 
 Skill gem · Tier 7 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Cold, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Cold, Duration, Repeatable
 Weapon: Spear
 
 Throw a single Piercing lance that leaves icy fragments in its wake. The fragments Chill nearby enemies. Consumes a Frenzy Charge if possible to cause the glacial fragments created by the first Projectile to explode outwards after a short duration, peppering enemies with shrapnel.
 
 Attack speed 60% of base
 
-- Converts 80% of Physical damage to Cold damage
 - Number of Projectiles cannot be modified
+- Converts 80% of Physical damage to Cold damage
 - Pierces all Targets
 - Projectiles cannot Fork
 - Projectiles cannot Split
@@ -51,23 +51,23 @@ Attack speed 60% of base
 |---|---|---|
 | 1 |  | 185% of base |
 | 2 | 3 | 204% of base |
-| 3 | 6 | 224% of base |
-| 4 | 10 | 245% of base |
-| 5 | 14 | 265% of base |
-| 6 | 18 | 286% of base |
-| 7 | 22 | 307% of base |
-| 8 | 26 | 327% of base |
-| 9 | 31 | 346% of base |
-| 10 | 36 | 366% of base |
-| 11 | 41 | 387% of base |
-| 12 | 46 | 410% of base |
-| 13 | 52 | 434% of base |
-| 14 | 58 | 461% of base |
-| 15 | 64 | 490% of base |
-| 16 | 66 | 520% of base |
-| 17 | 72 | 554% of base |
-| 18 | 78 | 590% of base |
-| 19 | 84 | 628% of base |
-| 20 | 90 | 670% of base |
+| 3 | 6 | 225% of base |
+| 4 | 10 | 247% of base |
+| 5 | 14 | 268% of base |
+| 6 | 18 | 291% of base |
+| 7 | 22 | 314% of base |
+| 8 | 26 | 336% of base |
+| 9 | 31 | 357% of base |
+| 10 | 36 | 380% of base |
+| 11 | 41 | 405% of base |
+| 12 | 46 | 431% of base |
+| 13 | 52 | 461% of base |
+| 14 | 58 | 492% of base |
+| 15 | 64 | 527% of base |
+| 16 | 66 | 565% of base |
+| 17 | 72 | 606% of base |
+| 18 | 78 | 652% of base |
+| 19 | 84 | 701% of base |
+| 20 | 90 | 755% of base |
 
 At 20% quality: +0.4 metres to Chilling radius

@@ -1,7 +1,7 @@
 # Vivid Stampede
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Trigger, Lightning, Duration
+Tags: Attack, Trigger, AoE, Lightning, Duration
 Weapon: Any Martial Weapon and Unarmed
 Granted by: Vivid Stampede (Spirit Walker ascendancy)
 
@@ -9,8 +9,8 @@ Call upon Spirits of the Stag, sending them leaping forward. Each Stag releases 
 
 Cooldown 0.3 s
 
-- Converts 60% of Physical damage to Lightning damage
 - Triggered when you Attack, creating one Stag per Vivid Wisp
+- Converts 60% of Physical damage to Lightning damage
 - 50% more chance to Shock
 - Shockwave radius is 2 metres
 - Stags leap 4 times

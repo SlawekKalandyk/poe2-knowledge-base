@@ -1,7 +1,7 @@
 # Skeletal Storm Mage
 
 Skill gem · Tier 11 · Attributes: Intelligence 100%
-Tags: Minion, Persistent, Lightning
+Tags: Minion, Persistent, Lightning, Undead
 
 Activate to summon Reviving Skeletal Storm Mages that can call down a lightning strike on dead Skeletons on Command.
 

@@ -1,7 +1,7 @@
 # Lightning Rod
 
 Skill gem · Tier 1 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Sustained, Lightning, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Sustained, Lightning, Duration, Repeatable
 Weapon: Bow
 
 Fire an arrow that drops from above, creating a Lightning burst. The arrow remains in the ground, and any Chaining Lightning beams can Chain to it. When Chained to, the arrows charge up for a brief period before releasing another Lightning burst. The Lightning Arrow Skill reduces this delay, causing bursts to happen more quickly.

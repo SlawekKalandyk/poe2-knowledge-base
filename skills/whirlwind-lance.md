@@ -1,7 +1,7 @@
 # Whirlwind Lance
 
 Skill gem · Tier 11 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Duration, Repeatable, Wind
+Tags: Attack, Projectile, AoE, Duration, Repeatable, Wind
 Weapon: Spear
 
 Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback. Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.
@@ -38,7 +38,6 @@ Attack speed 60% of base
 - Maximum 3 stages
 - Collapse deals 150% more damage per additional stage
 - 10% more Knockback distance per stage
-- Collapse deals Melee damage
 - Whirlwind radius is 1.8 metres
 - Whirlwind duration is 15 seconds
 - +0.3m to Radius per additional stage

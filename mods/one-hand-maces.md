@@ -114,6 +114,12 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T8 | prefix | Burnished | 8 | Adds (4-6) to (7-11) Physical Damage |
 | T9 | prefix | Glinting | 1 | Adds (1-2) to (4-5) Physical Damage |
 
+### #% chance when you gain an Endurance Charge to gain an additional Endurance Charge (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Endurance | 50 | (30-50)% chance when you gain an Endurance Charge to gain an additional Endurance Charge |
+
 ### #% increased Attack Speed (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -127,16 +133,16 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T7 | suffix | of Ease | 11 | (8-10)% increased Attack Speed |
 | T8 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Stun Duration (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Concussion | 71 | (27-30)% increased Stun Duration |
-| T2 | suffix | of Staggering | 58 | (23-26)% increased Stun Duration |
-| T3 | suffix | of Slamming | 44 | (20-22)% increased Stun Duration |
-| T4 | suffix | of Stunning | 30 | (17-19)% increased Stun Duration |
-| T5 | suffix | of Dazing | 18 | (14-16)% increased Stun Duration |
-| T6 | suffix | of Impact | 5 | (11-13)% increased Stun Duration |
+| T1 | suffix | of Unmaking | 73 | (57-66)% increased Critical Hit Chance |
+| T2 | suffix | of Ruin | 59 | (47-56)% increased Critical Hit Chance |
+| T3 | suffix | of Calamity | 44 | (37-46)% increased Critical Hit Chance |
+| T4 | suffix | of Disaster | 30 | (27-36)% increased Critical Hit Chance |
+| T5 | suffix | of Havoc | 20 | (17-26)% increased Critical Hit Chance |
+| T6 | suffix | of Menace | 1 | (10-16)% increased Critical Hit Chance |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -147,6 +153,13 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T3 | suffix | of the Talented | 40 | 25% reduced Attribute Requirements |
 | T4 | suffix | of the Apt | 32 | 20% reduced Attribute Requirements |
 | T5 | suffix | of the Worthy | 24 | 15% reduced Attribute Requirements |
+
+### #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Earthquake | 70 | (21-30)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock |
+| T2 | suffix | of Tremors | 50 | (11-20)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock |
 
 ### +# to Accuracy Rating; #% increased Light Radius (suffix)
 
@@ -164,6 +177,13 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T2 | suffix | of Battle | 55 | +3 to Level of all Melee Skills |
 | T3 | suffix | of Conflict | 36 | +2 to Level of all Melee Skills |
 | T4 | suffix | of Dueling | 18 | +1 to Level of all Melee Skills |
+
+### +# to Maximum Rage (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Berserking | 75 | +(9-12) to Maximum Rage |
+| T2 | suffix | of Raging | 55 | +(5-8) to Maximum Rage |
 
 ### +# to Strength (suffix)
 
@@ -189,16 +209,12 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T5 | suffix | of Anger | 21 | +(12-13)% to Critical Damage Bonus |
 | T6 | suffix | of Ire | 8 | +(10-11)% to Critical Damage Bonus |
 
-### +#% to Critical Hit Chance (suffix)
+### Break #% increased Armour (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance |
-| T2 | suffix | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance |
-| T3 | suffix | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance |
-| T4 | suffix | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance |
-| T5 | suffix | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance |
-| T6 | suffix | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance |
+| T1 | suffix | of Shattering | 70 | Break (76-100)% increased Armour |
+| T2 | suffix | of Cracking | 55 | Break (50-75)% increased Armour |
 
 ### Causes #% increased Stun Buildup (suffix)
 
@@ -237,6 +253,13 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T7 | suffix | of Osmosis | 12 | Gain (4-5) Mana per enemy killed |
 | T8 | suffix | of Absorption | 1 | Gain (2-3) Mana per enemy killed |
 
+### Generate # Glory when you kill an enemy (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Champion | 75 | Generate 2 Glory when you kill an enemy |
+| T2 | suffix | of the Arena | 45 | Generate 1 Glory when you kill an enemy |
+
 ### Grants # Life per Enemy Hit (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -264,6 +287,18 @@ Modifiers that can roll on one hand maces. One table per mod group (only one mod
 | T3 | suffix | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana |
 | T4 | suffix | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana |
 
+### Skills which create Fissures have a #% chance to create an additional Fissure (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Earthshattering | 55 | Skills which create Fissures have a (40-60)% chance to create an additional Fissure |
+
+### Warcries Empower an additional Attack (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Roaring | 45 | Warcries Empower an additional Attack |
+
 ## Desecrated modifiers
 
 The game's desecrated (veiled) modifiers.
@@ -286,23 +321,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | (110-154)% increased Physical Damage; 15% reduced Attack Speed |
 
-### Attacks with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+### +# to maximum number of Summoned Totems which use Melee Attacks (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Attacks with this Weapon Penetrate (15-25)% Cold Resistance |
-
-### Attacks with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | Attacks with this Weapon Penetrate (15-25)% Fire Resistance |
-
-### Attacks with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Attacks with this Weapon Penetrate (15-25)% Lightning Resistance |
+| T1 | desecrated prefix | Ulaman's | 65 | +1 to maximum number of Summoned Totems which use Melee Attacks |
 
 ### Empowered Attacks deal #% increased Damage (desecrated prefix)
 
@@ -310,17 +333,23 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | Empowered Attacks deal (41-59)% increased Damage |
 
-### Melee Attack Skills have +# to maximum number of Summoned Totems (desecrated prefix)
+### Hits with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Melee Attack Skills have +1 to maximum number of Summoned Totems |
+| T1 | desecrated prefix | Kurgal's | 65 | Hits with this Weapon Penetrate (15-25)% Cold Resistance |
 
-### #% chance for Mace Slam Skills you use yourself to cause an additional Aftershock (desecrated suffix)
+### Hits with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (10-16)% chance for Mace Slam Skills you use yourself to cause an additional Aftershock |
+| T1 | desecrated prefix | Amanamu's | 65 | Hits with this Weapon Penetrate (15-25)% Fire Resistance |
+
+### Hits with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
 
 ### #% increased Cost Efficiency of Attacks (desecrated suffix)
 
@@ -353,6 +382,12 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Ulaman | 65 | (15-20)% of Skill Mana Costs Converted to Life Costs |
 
+### #% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | (14-20)% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock |
+
 ### Break Armour equal to #% of Physical Damage dealt (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -368,12 +403,6 @@ The game's desecrated (veiled) modifiers.
 ## Corrupted implicits
 
 Implicits a corruption can add.
-
-### #% chance to cause Bleeding on Hit (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to cause Bleeding on Hit |
 
 ### #% increased Attack Speed (corrupted implicit)
 

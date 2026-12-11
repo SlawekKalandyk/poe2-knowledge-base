@@ -3,9 +3,9 @@
 Support gem · Tier 1 · Attributes: Strength 100%
 Tags: Support, Attack
 Support family: Elemental Armament
-Supports skills of type: Attack or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
 
-Supports Attacks, causing them to deal more Elemental damage.
+Supports Attacks that Hit, causing them to deal more Elemental damage.
 
 Cost multiplier 120%
 

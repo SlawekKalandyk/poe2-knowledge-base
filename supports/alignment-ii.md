@@ -3,10 +3,10 @@
 Support gem · Tier 4 · Attributes: Dexterity 100%
 Tags: Support, Attack, Projectile
 Support family: Alignment
-Supports skills of type: Attack + Bow
+Supports skills of type: Attack + Bow + Hit
 Can't support: Channel
 
-Supports Bow Attacks. Supported Skills indicate one of four directions, changing indicated direction when an Attack with Supported Skill matches that direction. Attacks from Supported Skills which match the indicated direction deal much more Damage. Cannot Support Channelled Skills.
+Supports Bow Attacks that Hit. Supported Skills indicate one of four directions, changing indicated direction when an Attack with Supported Skill matches that direction. Attacks from Supported Skills which match the indicated direction deal much more damage. Cannot Support Channelled Skills.
 
 Cost multiplier 120%
 

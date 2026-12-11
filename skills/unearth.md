@@ -1,9 +1,9 @@
 # Unearth
 
 Skill gem · Tier 1 · Attributes: Intelligence 100%
-Tags: Spell, Minion, AoE, Physical, Duration, Repeatable
+Tags: Spell, Minion, AoE, Physical, Duration, Repeatable, Undead, Bone
 
-Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Minions that fight for you. Larger Corpses create more than one Bone Construct.
+Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Undead Minions that fight for you. Larger Corpses create more than one Bone Construct.
 
 Cast time 0.95 s
 

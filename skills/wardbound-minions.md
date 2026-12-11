@@ -1,7 +1,7 @@
 # Wardbound Minions
 
 Granted skill · Attributes: none
-Tags: Spell, Minion, Duration, Repeatable
+Tags: Spell, Minion, Cold, Duration
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Spend all your Runic Ward to summon Temporary Wardbound Casters. These Minions target nearby enemies with damaging Cold Spells.

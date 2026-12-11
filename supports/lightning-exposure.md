@@ -3,10 +3,10 @@
 Support gem · Tier 4 · Attributes: Dexterity 100%
 Tags: Support, Lightning, Duration
 Support family: Lightning Exposure
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
 Adds skill types: Duration
 
-Supports any skill that Hits enemies, causing it to inflict Exposure when inflicting Shock.
+Supports any Skill that Hits, causing it to inflict Exposure when it inflicts Shock.
 
 Cost multiplier 120%
 

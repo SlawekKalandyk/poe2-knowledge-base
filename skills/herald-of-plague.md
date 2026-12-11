@@ -9,7 +9,7 @@ While active, killing a Poisoned enemy spreads its Poison to other nearby enemie
 
 Cast time 1 s · Reserves 30 Spirit
 
-| Level | Req. level | Spreads the most Damaging Poison on enemies you kill in a # metre radius | #% chance to Hinder enemies on spreading Poison to them |
+| Level | Req. level | Each Poison affecting enemies you Kill is Spread to an enemy within # metres | #% chance to Hinder enemies on spreading Poison to them |
 |---|---|---|---|
 | 1 |  | 1.5 | 10 |
 | 2 | 3 | 1.5 | 11 |

@@ -1,7 +1,7 @@
 # Volatile Dead
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Fire, Repeatable
+Tags: Spell, AoE, Fire, Duration, Repeatable
 Granted by: Wands bases (implicit); Enezun's Charge (unique Volatile Wand)
 
 Consume a Corpse to create a volatile core that seeks out enemies and Ignites enemies near it. The core explodes at the end of its duration.

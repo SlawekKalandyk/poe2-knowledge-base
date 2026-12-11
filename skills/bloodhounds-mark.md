@@ -1,7 +1,7 @@
 # Bloodhound's Mark
 
 Skill gem · Tier 9 · Attributes: Dexterity 100%
-Tags: Mark, Attack, AoE, Trigger, Physical, Duration, Payoff
+Tags: Mark, Attack, Trigger, AoE, Physical, Duration, Payoff
 
 Mark a target, making them suffer Heavy Stun build up from Blood Loss. The Mark will Activate, Consuming itself to Trigger Blood Explosion, when they are Heavy Stunned, or when they are killed if they suffered enough Blood Loss. The Mark's duration does not expire while the Marked target is suffering Blood Loss.
 
@@ -45,7 +45,7 @@ At 20% quality: Marked target receives Heavy Stun buildup equal to; 50% of Blood
 A violent explosion of blood that deals Physical Attack damage which is not based on your Weapon's damage.
 
 - Critical hit chance: 5%
-- Cannot cause Bleeding
+- Cannot inflict Bleeding
 - Explosion radius is 2.6 metres
 - Gains up to 100% more damage and 100% more area of
 - effect based on the percentage of target's
@@ -73,5 +73,3 @@ A violent explosion of blood that deals Physical Attack damage which is not base
 | 18 | 78 | 352% of base | 169 / 253 |
 | 19 | 84 | 379% of base | 182 / 273 |
 | 20 | 90 | 408% of base | 196 / 294 |
-
-Cost: 0 Mana

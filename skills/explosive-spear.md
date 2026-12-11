@@ -1,7 +1,7 @@
 # Explosive Spear
 
 Skill gem · Tier 1 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Fire, Duration, Detonator, Repeatable
+Tags: Attack, Projectile, AoE, Fire, Duration, Detonator, Repeatable
 Weapon: Spear
 
 Hurl a single payload Spear that pierces through enemies and lodges in terrain where it lands. The Spear will explode at the end of its Detonation Time or if Detonated. Consumes a Frenzy Charge if you have one to explode immediately, dealing more damage in a cross-shaped area and creating Ignited Ground.
@@ -9,8 +9,8 @@ Hurl a single payload Spear that pierces through enemies and lodges in terrain w
 Attack speed 80% of base
 
 - Detonation Time is 2.5 seconds
-- Converts 60% of Physical damage to Fire damage
 - Number of Projectiles cannot be modified
+- Converts 60% of Physical damage to Fire damage
 - Pierces all Targets
 
 | Level | Req. level | Cost | Attack damage | Limit # lodged Spear | Limit # lodged Spears |
@@ -67,31 +67,31 @@ Attack speed 80% of base
 ## Frenzy-Charged
 
 - Converts 40% of Physical damage to Fire damage
-- 100% increased Ignite Magnitude
+- 100% more Ignite Magnitude
 - Explosion width is 1.5 metres
 - Ignited Ground radius is 2 metres
 - Ignited Ground duration is 8 seconds
-- Ignited Ground Ignites enemies as though dealing the explosion's damage
+- Ignited Ground Ignites targets as though dealing the explosion's damage
 
 | Level | Req. level | Attack damage | Explosion length is # metres |
 |---|---|---|---|
 | 1 |  | 200% of base | 4 |
-| 2 | 3 | 220% of base | 4.1 |
-| 3 | 6 | 242% of base | 4.2 |
-| 4 | 10 | 264% of base | 4.3 |
-| 5 | 14 | 286% of base | 4.4 |
-| 6 | 18 | 309% of base | 4.5 |
-| 7 | 22 | 332% of base | 4.6 |
-| 8 | 26 | 354% of base | 4.7 |
-| 9 | 31 | 374% of base | 4.8 |
-| 10 | 36 | 395% of base | 4.9 |
-| 11 | 41 | 418% of base | 5 |
-| 12 | 46 | 443% of base | 5.1 |
-| 13 | 52 | 470% of base | 5.2 |
-| 14 | 58 | 498% of base | 5.3 |
-| 15 | 64 | 529% of base | 5.4 |
-| 16 | 66 | 563% of base | 5.5 |
-| 17 | 72 | 599% of base | 5.6 |
-| 18 | 78 | 637% of base | 5.7 |
-| 19 | 84 | 679% of base | 5.8 |
-| 20 | 90 | 724% of base | 5.9 |
+| 2 | 3 | 221% of base | 4.1 |
+| 3 | 6 | 244% of base | 4.2 |
+| 4 | 10 | 267% of base | 4.3 |
+| 5 | 14 | 290% of base | 4.4 |
+| 6 | 18 | 314% of base | 4.5 |
+| 7 | 22 | 339% of base | 4.6 |
+| 8 | 26 | 363% of base | 4.7 |
+| 9 | 31 | 386% of base | 4.8 |
+| 10 | 36 | 411% of base | 4.9 |
+| 11 | 41 | 437% of base | 5 |
+| 12 | 46 | 466% of base | 5.1 |
+| 13 | 52 | 498% of base | 5.2 |
+| 14 | 58 | 532% of base | 5.3 |
+| 15 | 64 | 570% of base | 5.4 |
+| 16 | 66 | 611% of base | 5.5 |
+| 17 | 72 | 656% of base | 5.6 |
+| 18 | 78 | 705% of base | 5.7 |
+| 19 | 84 | 758% of base | 5.8 |
+| 20 | 90 | 817% of base | 5.9 |

@@ -5,7 +5,6 @@ Requires level: 60
 Source: Drops from Olroth, Origin of the Fall
 
 Implicit:
-- Grants Skill: [Raise Shield](../../../skills/raise-shield.md)
 - Grants Skill: Level (1-20) [Cast on Block](../../../skills/cast-on-block.md)
 
 Mods:

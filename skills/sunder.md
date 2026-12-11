@@ -1,21 +1,19 @@
 # Sunder
 
 Skill gem · Tier 9 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Duration, Payoff
+Tags: Attack, Melee, Slam, AoE, Duration, Payoff
 Weapon: Any Mace
 
 Slam the ground, creating a roiling fissure that damages enemies in a sequence of areas in front of you. A number of enemies hit by the wave will release a shockwave, damaging other enemies. Hitting an enemy with Fully Broken Armour applies Sundered Armour, making it take additional increased Physical damage.
 
-Attack speed 40% of base
-
 - +0.2 metres to wave length for each wave in the Sequence
-- While Dual Wielding, both weapons hit with 30% less damage
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
 - Wave length is 0.9 metres
 - Wave causes Shockwaves from up to 7 Enemies in each Area
 - Inflicts Sundered Armour on hitting
-- Fully Armour Broken targets, causing 20% additional
+- Fully Armour Broken targets, causing 25% additional
 - increased Physical damage taken
-- Sundered Armour has 6 second duration, or until Fully Broken Armour is removed
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|

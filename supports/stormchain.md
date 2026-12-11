@@ -8,6 +8,6 @@ Can't support: ProjectileNoCollision or CannotChain
 Adds skill types: SupportedByStormchain
 No tier: not cut from an uncut gem
 
-Supports Projectile Skills and Skills which can Chain. Supported Skills always Chain when initially Hitting a Shocked Enemy, but cannot themselves inflict Shock. Does not support Skills which cannot Chain.
+Supports Projectile Skills and Skills which can Chain. Supported Skills always Chain when initially Hitting a Shocked target, but cannot themselves inflict Shock. Does not Support Skills which cannot Chain.
 
 - Supported Skills Cannot inflict Shock

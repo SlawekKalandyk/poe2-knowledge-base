@@ -1,11 +1,12 @@
 # Incision
 
-Support gem · Tier 4 · Attributes: Strength 100%
+Support gem · Attributes: Strength 100%
 Tags: Support, Attack, Physical
 Support family: Incision
-Supports skills of type: Attack or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
+No tier: not cut from an uncut gem
 
-Supports Attack Skills. Supported Skills inflict Incision on Hit, which causes Enemies to be increasingly more likely to be inflicted with Bleeding. All Incision is removed from a target on inflicting it with Bleeding.
+Supports Attacks that Hit. Supported Skills inflict Incision on Hit, which causes targets to be increasingly more likely to be inflicted with Bleeding. All Incision is removed from a target on inflicting it with Bleeding.
 
 Cost multiplier 115%
 

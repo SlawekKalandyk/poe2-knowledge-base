@@ -114,6 +114,12 @@ Modifiers that can roll on one hand swords. One table per mod group (only one mo
 | T8 | prefix | Burnished | 8 | Adds (4-6) to (7-11) Physical Damage |
 | T9 | prefix | Glinting | 1 | Adds (1-2) to (4-5) Physical Damage |
 
+### #% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Frenzy | 50 | (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge |
+
 ### #% increased Attack Speed (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -127,16 +133,23 @@ Modifiers that can roll on one hand swords. One table per mod group (only one mo
 | T7 | suffix | of Ease | 11 | (8-10)% increased Attack Speed |
 | T8 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Stun Duration (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Concussion | 71 | (27-30)% increased Stun Duration |
-| T2 | suffix | of Staggering | 58 | (23-26)% increased Stun Duration |
-| T3 | suffix | of Slamming | 44 | (20-22)% increased Stun Duration |
-| T4 | suffix | of Stunning | 30 | (17-19)% increased Stun Duration |
-| T5 | suffix | of Dazing | 18 | (14-16)% increased Stun Duration |
-| T6 | suffix | of Impact | 5 | (11-13)% increased Stun Duration |
+| T1 | suffix | of Unmaking | 73 | (57-66)% increased Critical Hit Chance |
+| T2 | suffix | of Ruin | 59 | (47-56)% increased Critical Hit Chance |
+| T3 | suffix | of Calamity | 44 | (37-46)% increased Critical Hit Chance |
+| T4 | suffix | of Disaster | 30 | (27-36)% increased Critical Hit Chance |
+| T5 | suffix | of Havoc | 20 | (17-26)% increased Critical Hit Chance |
+| T6 | suffix | of Menace | 1 | (10-16)% increased Critical Hit Chance |
+
+### #% increased Magnitude of Damaging Ailments you inflict (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict |
+| T2 | suffix | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -178,6 +191,13 @@ Modifiers that can roll on one hand swords. One table per mod group (only one mo
 | T3 | suffix | of Conflict | 36 | +2 to Level of all Melee Skills |
 | T4 | suffix | of Dueling | 18 | +1 to Level of all Melee Skills |
 
+### +# to Maximum Rage (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Berserking | 75 | +(9-12) to Maximum Rage |
+| T2 | suffix | of Raging | 55 | +(5-8) to Maximum Rage |
+
 ### +# to Strength (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -202,16 +222,12 @@ Modifiers that can roll on one hand swords. One table per mod group (only one mo
 | T5 | suffix | of Anger | 21 | +(12-13)% to Critical Damage Bonus |
 | T6 | suffix | of Ire | 8 | +(10-11)% to Critical Damage Bonus |
 
-### +#% to Critical Hit Chance (suffix)
+### Break #% increased Armour (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance |
-| T2 | suffix | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance |
-| T3 | suffix | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance |
-| T4 | suffix | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance |
-| T5 | suffix | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance |
-| T6 | suffix | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance |
+| T1 | suffix | of Shattering | 70 | Break (76-100)% increased Armour |
+| T2 | suffix | of Cracking | 55 | Break (50-75)% increased Armour |
 
 ### Causes #% increased Stun Buildup (suffix)
 
@@ -250,6 +266,13 @@ Modifiers that can roll on one hand swords. One table per mod group (only one mo
 | T7 | suffix | of Osmosis | 12 | Gain (4-5) Mana per enemy killed |
 | T8 | suffix | of Absorption | 1 | Gain (2-3) Mana per enemy killed |
 
+### Generate # Glory when you kill an enemy (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Champion | 75 | Generate 2 Glory when you kill an enemy |
+| T2 | suffix | of the Arena | 45 | Generate 1 Glory when you kill an enemy |
+
 ### Grants # Life per Enemy Hit (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -281,23 +304,59 @@ Modifiers that can roll on one hand swords. One table per mod group (only one mo
 
 The game's desecrated (veiled) modifiers.
 
-### Attacks with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+### #% increased Attack Damage while Surrounded (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Attacks with this Weapon Penetrate (15-25)% Cold Resistance |
+| T1 | desecrated prefix | Amanamu's | 65 | (60-79)% increased Attack Damage while Surrounded |
 
-### Attacks with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | Attacks with this Weapon Penetrate (15-25)% Fire Resistance |
-
-### Attacks with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+### #% increased Damage if you have used a skill from Ready Stance Recently (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Attacks with this Weapon Penetrate (15-25)% Lightning Resistance |
+| T1 | desecrated prefix | Ulaman's | 65 | (60-79)% increased Damage if you have used a skill from Ready Stance Recently |
+
+### #% increased Damage while at least # Buried Blades are in your Presence (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | (60-79)% increased Damage while at least 5 Buried Blades are in your Presence |
+
+### #% increased Magnitude of Damaging Ailments you inflict (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | (30-42)% increased Magnitude of Damaging Ailments you inflict |
+
+### Channelling Skills deal #% increased Damage (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | Channelling Skills deal (60-79)% increased Damage |
+
+### Hits with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | Hits with this Weapon Penetrate (15-25)% Cold Resistance |
+
+### Hits with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Amanamu's | 65 | Hits with this Weapon Penetrate (15-25)% Fire Resistance |
+
+### Hits with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
+
+### Skills used while Readied have #% increased Area of Effect (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Amanamu's | 65 | Skills used while Readied have (7-15)% increased Area of Effect |
 
 ### #% increased Cost Efficiency of Attacks (desecrated suffix)
 
@@ -305,11 +364,35 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cost Efficiency of Attacks |
 
+### #% increased Duration of Damaging Ailments on Enemies (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Ulaman | 65 | (12-22)% increased Duration of Damaging Ailments on Enemies |
+
+### #% increased Mana Cost Efficiency of Channelling Skills (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Kurgal | 65 | (7-15)% increased Mana Cost Efficiency of Channelling Skills |
+
+### #% increased Movement Speed Penalty while Readied (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Ulaman | 65 | (14-22)% increased Movement Speed Penalty while Readied |
+
 ### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Amanamu | 65 | (5-10)% increased Spirit Reservation Efficiency of Skills |
+
+### #% increased Surrounded Area of Effect (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% increased Surrounded Area of Effect |
 
 ### #% of Skill Mana Costs Converted to Life Costs (desecrated suffix)
 
@@ -317,21 +400,21 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Ulaman | 65 | (15-20)% of Skill Mana Costs Converted to Life Costs |
 
+### +# to Buried Blade Limit (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Kurgal | 65 | +(1-3) to Buried Blade Limit |
+
+### Sword Skills used from Ready Stance have #% chance to be Echoed (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | Sword Skills used from Ready Stance have (12-15)% chance to be Echoed |
+
 ## Corrupted implicits
 
 Implicits a corruption can add.
-
-### #% chance to cause Bleeding on Hit (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to cause Bleeding on Hit |
-
-### #% chance to Poison on Hit with this weapon (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to Poison on Hit with this weapon |
 
 ### #% increased Attack Speed (corrupted implicit)
 

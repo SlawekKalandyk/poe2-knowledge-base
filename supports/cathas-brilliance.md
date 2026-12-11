@@ -7,7 +7,7 @@ Support family: Infernal Legion
 Supports skills of type: Companion
 No tier: not cut from an uncut gem
 
-Supports skills which create Companions, causing enemies near them to be Blinded and Ignited. The damage of the Ignite is based on the Life of the supported Minion.
+Supports Skills which summon Companions, causing enemies near those Companions to be Blinded and Ignited. The damage of the Ignite is based on the Life of the Supported Minion.
 
 > "The yellow sap... the Vivid flow... it is the energy of
 > harmony between disparate forces. They call it the

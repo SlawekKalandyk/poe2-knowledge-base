@@ -1,7 +1,7 @@
 # Magma Barrier
 
 Skill gem · Tier 4 · Attributes: Strength 100%
-Tags: Buff, Attack, Persistent, AoE, Melee, Trigger, Fire
+Tags: Buff, Attack, Persistent, Trigger, Melee, AoE, Fire
 Weapon: Any Shield
 Granted by: Amulets bases (implicit)
 
@@ -9,7 +9,9 @@ While active, increases your Block Chance passively and imbues your Shield with 
 
 Reserves 30 Spirit
 
-- Fully imbues Shield in 8 seconds
+- Fully imbues Shield in 4 seconds
+- Modifiers to Cooldown Recovery Rate also apply to
+- Imbuement rate
 - Grants 25% increased Block chance
 
 At 20% quality: +5% increased Block chance

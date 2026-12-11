@@ -5,7 +5,7 @@ Tags: Support, AoE, Curse
 Support family: Ritualistic Curse
 Supports skills of type: AppliesCurse
 
-Supports Curse skills, causing them to cover a larger area but take longer to Curse enemies.
+Supports Curse Skills, causing them to cover a larger area but take longer to Curse targets.
 
 - Supported Skills have 50% increased Area of Effect
 - Curse zones from Supported

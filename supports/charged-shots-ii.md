@@ -3,9 +3,9 @@
 Support gem · Tier 5 · Attributes: Dexterity 100%
 Tags: Support, Attack, Projectile
 Support family: Charged Shots
-Supports skills of type: Attack + Bow
+Supports skills of type: Attack + Bow + Hit
 
-Supports Bow Attacks. Every third shot with Supported Skills Gains Damage as extra Lightning Damage.
+Supports Bow Attacks that Hit. Every third shot with Supported Skills Gains damage as extra Lightning damage.
 
 Cost multiplier 120%
 

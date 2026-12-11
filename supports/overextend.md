@@ -3,11 +3,11 @@
 Support gem · Attributes: Dexterity 100%
 Tags: Support, Attack
 Support family: Overextend
-Supports skills of type: Attack
+Supports skills of type: Attack + Hit
 Can't support: UsedByProxy or Triggered or Persistent
 No tier: not cut from an uncut gem
 
-Supports Attack Skills you use yourself. Supported Skills deal more Damage with Critical Hits, but Critically Hitting an Enemy with them will Daze you for a short time.
+Supports Attacks you use yourself that Hit. Supported Skills deal more damage with Critical Hits, but Critically Hitting a target with them will Daze you for a short time.
 
 Cost multiplier 115%
 

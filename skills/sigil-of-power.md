@@ -12,6 +12,7 @@ Cast time 0.6 s · Cooldown 10 s
 - Sigil radius is 3 metres
 - Gains a Stage when you Spend a total of 50% of your Maximum Mana while in Area
 - Maximum 4 Stages
+- Limit 1 Sigil of Power
 
 | Level | Req. level | Sigil duration is # seconds | Buff grants #% more Spell damage per Stage |
 |---|---|---|---|

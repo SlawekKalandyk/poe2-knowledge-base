@@ -3,6 +3,10 @@
 Unique bows · Base: Heavy Bow
 League: Dawn of the Hunt
 
+Implicit:
+- Mark Skills have +1 to Limit
+
+Mods:
 - (150-240)% increased Physical Damage
 - +(300-500) to Accuracy Rating
 - 10% increased Attack Speed

@@ -1,7 +1,7 @@
 # Frostbolt
 
 Skill gem · Tier 5 · Attributes: Intelligence 100%
-Tags: Spell, AoE, Projectile, Cold, Repeatable
+Tags: Spell, Projectile, AoE, Cold, Repeatable
 
 Fire a slow-moving Piercing Projectile that is effective at Chilling enemies and explodes on colliding with terrain.
 

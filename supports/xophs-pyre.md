@@ -4,10 +4,10 @@ Support gem · Attributes: Strength 100%
 Tags: Support, Lineage, Fire, Chaos
 Lineage support
 Support family: Breachlord
-Supports skills of type: Damage or Attack
+Supports skills of type: Hit
 No tier: not cut from an uncut gem
 
-Supports Skills that can cause Damaging Hits, granting extra Chaos damage and causing Chaos damage to Contribute to Ignites.
+Supports Skills thatHit, granting extra Chaos damage and causing Chaos damage to Contribute to Ignite.
 
 > "They drank until only dust remained. Ate until their gums
 > bled rust. Such was their greed, the only thing that remains

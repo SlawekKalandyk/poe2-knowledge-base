@@ -8,20 +8,20 @@ Modifiers that can roll on quivers. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Impaling | 81 | (51-59)% increased Damage with Bow Skills |
-| T2 | prefix | Lacerating | 60 | (43-50)% increased Damage with Bow Skills |
-| T3 | prefix | Incisive | 46 | (37-42)% increased Damage with Bow Skills |
-| T4 | prefix | Perforating | 33 | (31-36)% increased Damage with Bow Skills |
-| T5 | prefix | Trenchant | 16 | (21-30)% increased Damage with Bow Skills |
+| T1 | prefix | Impaling | 81 | (41-45)% increased Damage with Bow Skills |
+| T2 | prefix | Lacerating | 60 | (36-40)% increased Damage with Bow Skills |
+| T3 | prefix | Incisive | 46 | (31-35)% increased Damage with Bow Skills |
+| T4 | prefix | Perforating | 33 | (26-30)% increased Damage with Bow Skills |
+| T5 | prefix | Trenchant | 16 | (21-25)% increased Damage with Bow Skills |
 | T6 | prefix | Acute | 1 | (11-20)% increased Damage with Bow Skills |
 
 ### #% increased Projectile Speed (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Nimble | 82 | (42-46)% increased Projectile Speed |
-| T2 | prefix | Rapid | 55 | (34-41)% increased Projectile Speed |
-| T3 | prefix | Quick | 41 | (26-33)% increased Projectile Speed |
+| T1 | prefix | Nimble | 82 | (36-40)% increased Projectile Speed |
+| T2 | prefix | Rapid | 55 | (31-35)% increased Projectile Speed |
+| T3 | prefix | Quick | 41 | (26-30)% increased Projectile Speed |
 | T4 | prefix | Brisk | 27 | (18-25)% increased Projectile Speed |
 | T5 | prefix | Darting | 14 | (10-17)% increased Projectile Speed |
 
@@ -43,43 +43,40 @@ Modifiers that can roll on quivers. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Entombing | 75 | Adds (21-24) to (32-37) Cold damage to Attacks |
-| T2 | prefix | Polar | 65 | Adds (16-20) to (25-31) Cold damage to Attacks |
-| T3 | prefix | Glaciated | 60 | Adds (14-15) to (22-24) Cold damage to Attacks |
-| T4 | prefix | Frozen | 54 | Adds (11-13) to (18-21) Cold damage to Attacks |
-| T5 | prefix | Freezing | 46 | Adds (9-10) to (15-17) Cold damage to Attacks |
-| T6 | prefix | Frigid | 33 | Adds (7-8) to (12-14) Cold damage to Attacks |
-| T7 | prefix | Icy | 16 | Adds (5-6) to (9-11) Cold damage to Attacks |
-| T8 | prefix | Chilled | 8 | Adds (3-4) to (5-8) Cold damage to Attacks |
-| T9 | prefix | Frosted | 1 | Adds 1 to (2-3) Cold damage to Attacks |
+| T1 | prefix | Polar | 65 | Adds (16-20) to (25-31) Cold damage to Attacks |
+| T2 | prefix | Glaciated | 60 | Adds (14-15) to (22-24) Cold damage to Attacks |
+| T3 | prefix | Frozen | 54 | Adds (11-13) to (18-21) Cold damage to Attacks |
+| T4 | prefix | Freezing | 46 | Adds (9-10) to (15-17) Cold damage to Attacks |
+| T5 | prefix | Frigid | 33 | Adds (7-8) to (12-14) Cold damage to Attacks |
+| T6 | prefix | Icy | 16 | Adds (5-6) to (9-11) Cold damage to Attacks |
+| T7 | prefix | Chilled | 8 | Adds (3-4) to (5-8) Cold damage to Attacks |
+| T8 | prefix | Frosted | 1 | Adds 1 to (2-3) Cold damage to Attacks |
 
 ### Adds # to # Fire damage to Attacks (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Cremating | 75 | Adds (25-29) to (37-45) Fire damage to Attacks |
-| T2 | prefix | Blasting | 65 | Adds (20-24) to (33-36) Fire damage to Attacks |
-| T3 | prefix | Incinerating | 60 | Adds (13-19) to (27-32) Fire damage to Attacks |
-| T4 | prefix | Scorching | 54 | Adds (11-16) to (21-26) Fire damage to Attacks |
-| T5 | prefix | Flaming | 46 | Adds (12-13) to (18-20) Fire damage to Attacks |
-| T6 | prefix | Burning | 33 | Adds (9-11) to (14-17) Fire damage to Attacks |
-| T7 | prefix | Smoking | 16 | Adds (6-8) to (10-13) Fire damage to Attacks |
-| T8 | prefix | Smouldering | 8 | Adds (3-5) to (6-9) Fire damage to Attacks |
-| T9 | prefix | Heated | 1 | Adds (1-2) to 3 Fire damage to Attacks |
+| T1 | prefix | Blasting | 65 | Adds (20-24) to (33-36) Fire damage to Attacks |
+| T2 | prefix | Incinerating | 60 | Adds (13-19) to (27-32) Fire damage to Attacks |
+| T3 | prefix | Scorching | 54 | Adds (11-16) to (21-26) Fire damage to Attacks |
+| T4 | prefix | Flaming | 46 | Adds (12-13) to (18-20) Fire damage to Attacks |
+| T5 | prefix | Burning | 33 | Adds (9-11) to (14-17) Fire damage to Attacks |
+| T6 | prefix | Smoking | 16 | Adds (6-8) to (10-13) Fire damage to Attacks |
+| T7 | prefix | Smouldering | 8 | Adds (3-5) to (6-9) Fire damage to Attacks |
+| T8 | prefix | Heated | 1 | Adds (1-2) to 3 Fire damage to Attacks |
 
 ### Adds # to # Lightning damage to Attacks (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Electrocuting | 75 | Adds (1-4) to (60-71) Lightning damage to Attacks |
-| T2 | prefix | Discharging | 65 | Adds (1-3) to (48-59) Lightning damage to Attacks |
-| T3 | prefix | Shocking | 60 | Adds (1-2) to (41-47) Lightning damage to Attacks |
-| T4 | prefix | Arcing | 54 | Adds (1-2) to (33-40) Lightning damage to Attacks |
-| T5 | prefix | Sparking | 46 | Adds 1 to (28-32) Lightning damage to Attacks |
-| T6 | prefix | Crackling | 33 | Adds 1 to (23-27) Lightning damage to Attacks |
-| T7 | prefix | Snapping | 16 | Adds 1 to (16-22) Lightning damage to Attacks |
-| T8 | prefix | Buzzing | 8 | Adds 1 to (10-15) Lightning damage to Attacks |
-| T9 | prefix | Humming | 1 | Adds 1 to (4-6) Lightning damage to Attacks |
+| T1 | prefix | Discharging | 65 | Adds (1-3) to (48-59) Lightning damage to Attacks |
+| T2 | prefix | Shocking | 60 | Adds (1-2) to (41-47) Lightning damage to Attacks |
+| T3 | prefix | Arcing | 54 | Adds (1-2) to (33-40) Lightning damage to Attacks |
+| T4 | prefix | Sparking | 46 | Adds 1 to (28-32) Lightning damage to Attacks |
+| T5 | prefix | Crackling | 33 | Adds 1 to (23-27) Lightning damage to Attacks |
+| T6 | prefix | Snapping | 16 | Adds 1 to (16-22) Lightning damage to Attacks |
+| T7 | prefix | Buzzing | 8 | Adds 1 to (10-15) Lightning damage to Attacks |
+| T8 | prefix | Humming | 1 | Adds 1 to (4-6) Lightning damage to Attacks |
 
 ### Adds # to # Physical Damage to Attacks (prefix)
 
@@ -94,16 +91,6 @@ Modifiers that can roll on quivers. One table per mod group (only one mod of a g
 | T7 | prefix | Polished | 16 | Adds (2-4) to (5-8) Physical Damage to Attacks |
 | T8 | prefix | Burnished | 8 | Adds (2-3) to (4-6) Physical Damage to Attacks |
 | T9 | prefix | Glinting | 1 | Adds (1-2) to 3 Physical Damage to Attacks |
-
-### #% chance to Pierce an Enemy (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of Penetrating | 77 | (24-26)% chance to Pierce an Enemy |
-| T2 | suffix | of Skewering | 61 | (21-23)% chance to Pierce an Enemy |
-| T3 | suffix | of Puncturing | 44 | (18-20)% chance to Pierce an Enemy |
-| T4 | suffix | of Drilling | 26 | (15-17)% chance to Pierce an Enemy |
-| T5 | suffix | of Piercing | 11 | (12-14)% chance to Pierce an Enemy |
 
 ### #% increased Attack Speed (suffix)
 
@@ -155,12 +142,22 @@ Modifiers that can roll on quivers. One table per mod group (only one mod of a g
 |---|---|---|---|---|
 | T1 | suffix | of the Archer | 5 | +1 to Level of all Projectile Skills |
 
-### +#% Surpassing chance to fire an additional Arrow (suffix)
+### +#% Surpassing chance to Pierce a target (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Splintering | 80 | +(41-60)% Surpassing chance to fire an additional Arrow |
-| T2 | suffix | of Surplus | 46 | +(25-40)% Surpassing chance to fire an additional Arrow |
+| T1 | suffix | of Penetrating | 77 | +(24-26)% Surpassing chance to Pierce a target |
+| T2 | suffix | of Skewering | 61 | +(21-23)% Surpassing chance to Pierce a target |
+| T3 | suffix | of Puncturing | 44 | +(18-20)% Surpassing chance to Pierce a target |
+| T4 | suffix | of Drilling | 26 | +(15-17)% Surpassing chance to Pierce a target |
+| T5 | suffix | of Piercing | 11 | +(12-14)% Surpassing chance to Pierce a target |
+
+### Bow Attacks have +#% Surpassing chance to fire an additional Projectile (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Splintering | 80 | Bow Attacks have +(41-60)% Surpassing chance to fire an additional Projectile |
+| T2 | suffix | of Surplus | 46 | Bow Attacks have +(25-40)% Surpassing chance to fire an additional Projectile |
 
 ### Gain # Life per enemy killed (suffix)
 
@@ -240,12 +237,6 @@ The game's desecrated (veiled) modifiers.
 
 Implicits a corruption can add.
 
-### #% chance to Pierce an Enemy (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (20-30)% chance to Pierce an Enemy |
-
 ### #% increased Critical Damage Bonus (corrupted implicit)
 
 | Tier | Type | Item level | Effect |
@@ -275,6 +266,12 @@ Implicits a corruption can add.
 | Tier | Type | Item level | Effect |
 |---|---|---|---|
 | T1 | corrupted implicit | 1 | +(20-25) to maximum Mana |
+
+### +#% Surpassing chance to Pierce a target (corrupted implicit)
+
+| Tier | Type | Item level | Effect |
+|---|---|---|---|
+| T1 | corrupted implicit | 1 | +(20-30)% Surpassing chance to Pierce a target |
 
 ### Gain # Life per enemy killed (corrupted implicit)
 

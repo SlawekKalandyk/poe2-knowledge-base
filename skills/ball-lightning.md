@@ -1,7 +1,7 @@
 # Ball Lightning
 
 Skill gem · Tier 11 · Attributes: Intelligence 100%
-Tags: Spell, AoE, Projectile, Sustained, Lightning, Duration, Chaining, Repeatable
+Tags: Spell, Projectile, AoE, Sustained, Lightning, Duration, Chaining, Repeatable
 
 Fire a slow-moving Projectile that moves through enemies. The Projectile itself does not Hit enemies, but repeatedly discharges bolts of Lightning at nearby enemies. Consumes a Fire Infusion if possible to slow down over time, create Ignited Ground as it travels, and explode dealing Fire damage in an Area after it dissipates.
 
@@ -9,7 +9,7 @@ Cast time 1 s
 
 - Critical hit chance: 9%
 - Hits enemies in range every 0.2 seconds
-- 375% more chance to Shock
+- 500% more chance to Shock
 - Bolts target enemies within 1.8 metres
 
 | Level | Req. level | Cost | Deals # to # Lightning Damage |
@@ -17,23 +17,23 @@ Cast time 1 s
 | 1 |  | 9 Mana | 1 / 4 |
 | 2 | 3 | 11 Mana | 1 / 5 |
 | 3 | 6 | 13 Mana | 1 / 7 |
-| 4 | 10 | 15 Mana | 1 / 9 |
+| 4 | 10 | 15 Mana | 1 / 10 |
 | 5 | 14 | 17 Mana | 1 / 12 |
-| 6 | 18 | 19 Mana | 1 / 14 |
-| 7 | 22 | 22 Mana | 1 / 17 |
+| 6 | 18 | 19 Mana | 1 / 15 |
+| 7 | 22 | 22 Mana | 1 / 18 |
 | 8 | 26 | 25 Mana | 1 / 21 |
-| 9 | 31 | 29 Mana | 1 / 24 |
-| 10 | 36 | 33 Mana | 1 / 28 |
-| 11 | 41 | 37 Mana | 2 / 33 |
-| 12 | 46 | 41 Mana | 2 / 38 |
-| 13 | 52 | 46 Mana | 2 / 44 |
-| 14 | 58 | 51 Mana | 3 / 50 |
-| 15 | 64 | 57 Mana | 3 / 57 |
-| 16 | 66 | 64 Mana | 3 / 64 |
-| 17 | 72 | 71 Mana | 4 / 73 |
-| 18 | 78 | 78 Mana | 4 / 83 |
-| 19 | 84 | 87 Mana | 5 / 93 |
-| 20 | 90 | 96 Mana | 6 / 105 |
+| 9 | 31 | 29 Mana | 1 / 25 |
+| 10 | 36 | 33 Mana | 2 / 30 |
+| 11 | 41 | 37 Mana | 2 / 35 |
+| 12 | 46 | 41 Mana | 2 / 40 |
+| 13 | 52 | 46 Mana | 2 / 47 |
+| 14 | 58 | 51 Mana | 3 / 54 |
+| 15 | 64 | 57 Mana | 3 / 62 |
+| 16 | 66 | 64 Mana | 4 / 70 |
+| 17 | 72 | 71 Mana | 4 / 81 |
+| 18 | 78 | 78 Mana | 5 / 92 |
+| 19 | 84 | 87 Mana | 6 / 105 |
+| 20 | 90 | 96 Mana | 6 / 119 |
 
 ## Fire-Infused
 

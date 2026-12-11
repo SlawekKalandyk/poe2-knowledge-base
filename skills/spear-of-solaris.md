@@ -1,16 +1,16 @@
 # Spear of Solaris
 
 Skill gem · Tier 13 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Sustained, Fire, Conditional
+Tags: Attack, Projectile, AoE, Sustained, Fire, Conditional
 Weapon: Spear
 
 Build Glory by inflicting Freeze, Shock or Ignite on enemies. When you have maximum Glory you may call forth the Azmeri goddess Solaris, jumping backwards and throwing your Spear in the air. On landing the spear deals heavy damage in an area, then calls a divine skybeam that pulses periodically and creates expanding Ignited Ground. Modifiers to number of Projectiles fired do not apply to this skill.
 
-- Converts 75% of Physical damage to Fire damage
-- +1.4 seconds to Total Attack Time
 - Requires 20 Glory to use
+- Converts 75% of Physical damage to Fire damage
 - Can't be Evaded
 - Impact radius is 2 metres
+- This Skill generates 1 Glory when you Shock or Ignite a target
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
@@ -42,26 +42,26 @@ Build Glory by inflicting Freeze, Shock or Ignite on enemies. When you have maxi
 
 | Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 27% of base |
-| 2 | 3 | 30% of base |
-| 3 | 6 | 33% of base |
-| 4 | 10 | 36% of base |
-| 5 | 14 | 39% of base |
-| 6 | 18 | 42% of base |
-| 7 | 22 | 46% of base |
-| 8 | 26 | 49% of base |
-| 9 | 31 | 52% of base |
-| 10 | 36 | 55% of base |
-| 11 | 41 | 59% of base |
-| 12 | 46 | 63% of base |
-| 13 | 52 | 67% of base |
-| 14 | 58 | 72% of base |
-| 15 | 64 | 77% of base |
-| 16 | 66 | 82% of base |
-| 17 | 72 | 89% of base |
-| 18 | 78 | 95% of base |
-| 19 | 84 | 102% of base |
-| 20 | 90 | 110% of base |
+| 1 |  | 30% of base |
+| 2 | 3 | 33% of base |
+| 3 | 6 | 37% of base |
+| 4 | 10 | 40% of base |
+| 5 | 14 | 44% of base |
+| 6 | 18 | 47% of base |
+| 7 | 22 | 51% of base |
+| 8 | 26 | 55% of base |
+| 9 | 31 | 58% of base |
+| 10 | 36 | 62% of base |
+| 11 | 41 | 66% of base |
+| 12 | 46 | 70% of base |
+| 13 | 52 | 75% of base |
+| 14 | 58 | 80% of base |
+| 15 | 64 | 85% of base |
+| 16 | 66 | 92% of base |
+| 17 | 72 | 98% of base |
+| 18 | 78 | 106% of base |
+| 19 | 84 | 114% of base |
+| 20 | 90 | 122% of base |
 
 ## Ignited Ground
 

@@ -5,7 +5,7 @@ Tags: Support, Curse
 Support family: Focused Curse
 Supports skills of type: AppliesCurse
 
-Supports Curse skills, causing them to Curse enemies more quickly after being cast.
+Supports Curse Skills, causing them to Curse targets more quickly after being cast.
 
 Cost multiplier 120%
 

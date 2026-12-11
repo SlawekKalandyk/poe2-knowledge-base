@@ -8,7 +8,7 @@ Supports skills of type: Cooldown or AffectedByCooldownRate
 Can't support: Triggered or Meta or UsedByProxy or Persistent
 No tier: not cut from an uncut gem
 
-Supports Skills you use yourself that have Cooldowns, dramatically increasing the rate at which those Cooldowns Recover, but causing you to lose Life, Mana, and Energy Shield when they are used. Cannot Support Meta Skills or Persistent Skills, or modify the Skills of Minions.
+Supports Skills you use yourself that have Cooldowns, dramatically increasing the rate at which those Cooldowns Recover, but causing you to lose Life, Mana, and Energy Shield when they are used. Cannot Support Meta Skills or Persistent Skills, or Skills used by Minions.
 
 > "Those who bored the Queen suffered an excessive punishment:
 > everyone they had ever known would be killed, effectively

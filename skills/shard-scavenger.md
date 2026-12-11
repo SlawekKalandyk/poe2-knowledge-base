@@ -5,11 +5,11 @@ Tags: Buff, Persistent, Physical, Lightning, Cold, Fire, Duration
 Weapon: Crossbow
 Granted by: Amulets bases (implicit)
 
-While active, Consuming Freeze, Shock, Ignite, or Fully Broken Armour on an enemy reloads your Crossbow, restores one cooldown use for your Grenades and grants a Buff causing Crossbow Attacks to not consume bolts for a duration. This can only occur once every few seconds.
+While active, Consuming Freeze, Shock, Ignite, or Fully Broken Armour on an enemy Reloads your Crossbow, restores one cooldown use for your Grenades and grants a Buff causing Crossbow Attacks to not consume bolts for a duration. This can only occur once every few seconds.
 
 Reserves 30 Spirit
 
-- Instantly reloads your Crossbow and restores one cooldown use for your Grenades upon Consuming
+- Instantly Reloads your Crossbow and restores one cooldown use for your Grenades upon Consuming
 - Freeze, Shock, Ignite, or Fully Broken Armour
 - Buff duration is 3 seconds
 

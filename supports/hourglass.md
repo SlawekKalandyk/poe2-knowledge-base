@@ -3,11 +3,11 @@
 Support gem · Tier 1 · Attributes: Intelligence 100%
 Tags: Support
 Support family: Grants Cooldown
-Supports skills of type: Attack or Damage or DegenOnlySpellDamage or CrossbowAmmoSkill or DamageOverTime
-Can't support: Cooldown + not SupportedByHourglass or UsedByProxy or Triggered or Persistent
+Supports skills of type: Hit or DamageOverTime
+Can't support: Cooldown + not SupportedByHourglass or UsedByProxy or Triggered or Persistent or CannotHaveCooldown
 Adds skill types: Cooldown or SupportedByHourglass
 
-Supports any damaging skill that you use yourself, causing it to deal significantly more damage but gain a long cooldown. Cannot support Skills which already have a cooldown.
+Supports any damaging Skill that you use yourself, causing it to deal significantly more damage but gain a long Cooldown. Cannot Support Skills which already have a Cooldown.
 
 Cooldown 10 s
 

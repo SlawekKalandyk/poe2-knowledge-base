@@ -4,95 +4,89 @@ Modifiers that can roll on staves. One table per mod group (only one mod of a gr
 
 ## Prefixes and suffixes
 
-### #% increased Chaos Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Malevolent | 81 | (209-238)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | prefix | Twisted | 70 | (189-208)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | prefix | Vile | 60 | (149-188)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | prefix | Malignant | 46 | (129-148)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | prefix | Darkened | 33 | (109-128)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T6 | prefix | Clouded | 16 | (89-108)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T7 | prefix | Tainted | 8 | (69-88)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T8 | prefix | Impure | 2 | (50-68)% increased Chaos Damage | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### #% increased Cold Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Cryomancer's | 81 | (209-238)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | prefix | Crystalline | 70 | (189-208)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | prefix | Arctic | 60 | (149-188)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | prefix | Hailing | 46 | (129-148)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | prefix | Snowy | 33 | (109-128)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T6 | prefix | Alpine | 16 | (89-108)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T7 | prefix | Biting | 8 | (69-88)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T8 | prefix | Bitter | 2 | (50-68)% increased Cold Damage | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### #% increased Fire Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Pyromancer's | 81 | (209-238)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | prefix | Volcanic | 70 | (189-208)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | prefix | Magmatic | 60 | (149-188)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | prefix | Smoldering | 46 | (129-148)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | prefix | Cauterising | 33 | (109-128)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T6 | prefix | Blistering | 16 | (89-108)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T7 | prefix | Sizzling | 8 | (69-88)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T8 | prefix | Searing | 2 | (50-68)% increased Fire Damage | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### #% increased Lightning Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Electromancer's | 81 | (209-238)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T2 | prefix | Ionising | 70 | (189-208)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T3 | prefix | Smiting | 60 | (149-188)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T4 | prefix | Striking | 46 | (129-148)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T5 | prefix | Coursing | 33 | (109-128)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T6 | prefix | Bolting | 16 | (89-108)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T7 | prefix | Hissing | 8 | (69-88)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T8 | prefix | Charged | 2 | (50-68)% increased Lightning Damage | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-
-### #% increased Spell Damage (prefix)
+### #% more Spell Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Runic | 80 | (209-238)% increased Spell Damage |
-| T2 | prefix | Glyphic | 70 | (189-208)% increased Spell Damage |
-| T3 | prefix | Incanter's | 60 | (149-188)% increased Spell Damage |
-| T4 | prefix | Occultist's | 46 | (129-148)% increased Spell Damage |
-| T5 | prefix | Professor's | 33 | (109-128)% increased Spell Damage |
-| T6 | prefix | Scholar's | 16 | (89-108)% increased Spell Damage |
-| T7 | prefix | Adept's | 8 | (69-88)% increased Spell Damage |
-| T8 | prefix | Apprentice's | 1 | (50-68)% increased Spell Damage |
+| T1 | prefix | Runic | 80 | (88-99)% more Spell Damage |
+| T2 | prefix | Glyphic | 70 | (77-87)% more Spell Damage |
+| T3 | prefix | Incanter's | 60 | (67-76)% more Spell Damage |
+| T4 | prefix | Occultist's | 46 | (58-66)% more Spell Damage |
+| T5 | prefix | Professor's | 33 | (51-57)% more Spell Damage |
+| T6 | prefix | Scholar's | 16 | (44-50)% more Spell Damage |
+| T7 | prefix | Adept's | 8 | (38-43)% more Spell Damage |
+| T8 | prefix | Apprentice's | 1 | (32-37)% more Spell Damage |
 
-### #% increased Spell Damage; +# to maximum Mana (prefix)
+### #% more Spell Damage; +# to maximum Mana (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Lich's | 79 | (89-98)% increased Spell Damage; +(83-90) to maximum Mana |
-| T2 | prefix | Archmage's | 63 | (79-88)% increased Spell Damage; +(75-82) to maximum Mana |
-| T3 | prefix | Mage's | 48 | (69-78)% increased Spell Damage; +(67-74) to maximum Mana |
-| T4 | prefix | Warlock's | 38 | (59-68)% increased Spell Damage; +(57-66) to maximum Mana |
-| T5 | prefix | Wizard's | 23 | (49-58)% increased Spell Damage; +(49-56) to maximum Mana |
-| T6 | prefix | Conjuror's | 11 | (39-48)% increased Spell Damage; +(41-48) to maximum Mana |
-| T7 | prefix | Caster's | 2 | (30-38)% increased Spell Damage; +(34-40) to maximum Mana |
+| T1 | prefix | Lich's | 79 | (35-40)% more Spell Damage; +(83-90) to maximum Mana |
+| T2 | prefix | Archmage's | 63 | (31-34)% more Spell Damage; +(75-82) to maximum Mana |
+| T3 | prefix | Mage's | 48 | (26-30)% more Spell Damage; +(67-74) to maximum Mana |
+| T4 | prefix | Warlock's | 38 | (22-25)% more Spell Damage; +(57-66) to maximum Mana |
+| T5 | prefix | Wizard's | 23 | (19-21)% more Spell Damage; +(49-56) to maximum Mana |
+| T6 | prefix | Conjuror's | 11 | (15-18)% more Spell Damage; +(41-48) to maximum Mana |
+| T7 | prefix | Caster's | 2 | (11-14)% more Spell Damage; +(34-40) to maximum Mana |
 
-### #% increased Spell Physical Damage (prefix)
+### +# to Level of all Chaos Spell Skills (prefix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Torturer's | 81 | (209-238)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | prefix | Oppressor's | 70 | (189-208)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | prefix | Agonising | 60 | (149-188)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | prefix | Pitiless | 46 | (129-148)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | prefix | Sadistic | 33 | (109-128)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T6 | prefix | Vengeful | 16 | (89-108)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T7 | prefix | Unforgiving | 8 | (69-88)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T8 | prefix | Punishing | 2 | (50-68)% increased Spell Physical Damage | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
+| T1 | prefix | Apocalyptic | 78 | +5 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+| T2 | prefix | Annihilating | 55 | +4 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+| T3 | prefix | Cataclysmic | 36 | +3 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+| T4 | prefix | Ruinous | 18 | +2 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+| T5 | prefix | Chaotic | 2 | +1 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+
+### +# to Level of all Cold Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Winter's | 78 | +5 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T2 | prefix | Glacial | 55 | +4 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T3 | prefix | Frostbitten | 36 | +3 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T4 | prefix | Snowing | 18 | +2 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T5 | prefix | Icy | 2 | +1 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+
+### +# to Level of all Fire Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Infernal | 78 | +5 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T2 | prefix | Immolating | 55 | +4 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T3 | prefix | Blazing | 36 | +3 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T4 | prefix | Searing | 18 | +2 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T5 | prefix | Scorching | 2 | +1 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+
+### +# to Level of all Lightning Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Thunderous | 78 | +5 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T2 | prefix | Storming | 55 | +4 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T3 | prefix | Electric | 36 | +3 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T4 | prefix | Static | 18 | +2 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T5 | prefix | Sparking | 2 | +1 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+
+### +# to Level of all Physical Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Ravaging | 78 | +5 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Druidic Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff |
+| T2 | prefix | Desolating | 55 | +4 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Druidic Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff |
+| T3 | prefix | Tormenting | 36 | +3 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Druidic Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff |
+| T4 | prefix | Torturous | 18 | +2 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Druidic Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff |
+| T5 | prefix | Agonising | 2 | +1 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Druidic Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff |
+
+### +# to Level of all Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | prefix | Sorceror's | 78 | +4 to Level of all Spell Skills |
+| T2 | prefix | Evoker's | 55 | +3 to Level of all Spell Skills |
+| T3 | prefix | Enchanter's | 33 | +2 to Level of all Spell Skills |
+| T4 | prefix | Mage's | 5 | +1 to Level of all Spell Skills |
 
 ### +# to maximum Mana (prefix)
 
@@ -143,27 +137,40 @@ Modifiers that can roll on staves. One table per mod group (only one mod of a gr
 | T5 | prefix | Lethal | 16 | Gain (31-36)% of Damage as Extra Lightning Damage |
 | T6 | prefix | Deadly | 5 | Gain (26-30)% of Damage as Extra Lightning Damage |
 
+### #% chance for Spell Skills to fire # additional Projectiles (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles |
+| T2 | suffix | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles |
+
+### #% chance when you gain a Power Charge to gain an additional Power Charge (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of Power | 50 | (30-50)% chance when you gain a Power Charge to gain an additional Power Charge | Chiming Staff, Dark Staff, Druidic Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff |
+
 ### #% increased Cast Speed (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Finesse | 80 | (50-52)% increased Cast Speed |
-| T2 | suffix | of Prestidigitation | 70 | (44-49)% increased Cast Speed |
-| T3 | suffix | of Legerdemain | 60 | (38-43)% increased Cast Speed |
-| T4 | suffix | of Sortilege | 45 | (32-37)% increased Cast Speed |
-| T5 | suffix | of Expertise | 30 | (26-31)% increased Cast Speed |
-| T6 | suffix | of Nimbleness | 15 | (20-25)% increased Cast Speed |
-| T7 | suffix | of Talent | 1 | (14-19)% increased Cast Speed |
+| T1 | suffix | of Finesse | 80 | (43-48)% increased Cast Speed |
+| T2 | suffix | of Prestidigitation | 70 | (38-42)% increased Cast Speed |
+| T3 | suffix | of Legerdemain | 60 | (34-37)% increased Cast Speed |
+| T4 | suffix | of Sortilege | 45 | (29-33)% increased Cast Speed |
+| T5 | suffix | of Expertise | 30 | (24-28)% increased Cast Speed |
+| T6 | suffix | of Nimbleness | 15 | (19-23)% increased Cast Speed |
+| T7 | suffix | of Talent | 1 | (14-18)% increased Cast Speed |
 
 ### #% increased chance to Shock (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of the Thunderbolt | 75 | (91-100)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T2 | suffix | of Voltages | 60 | (81-90)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T3 | suffix | of Electrocution | 45 | (71-80)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T4 | suffix | of Zapping | 30 | (61-70)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T5 | suffix | of Shocking | 15 | (51-60)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
+| T1 | suffix | of the Thunderbolt | 75 | (91-100)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T2 | suffix | of Voltages | 60 | (81-90)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T3 | suffix | of Electrocution | 45 | (71-80)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T4 | suffix | of Zapping | 30 | (61-70)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T5 | suffix | of Shocking | 15 | (51-60)% increased chance to Shock | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
 
 ### #% increased Critical Hit Chance for Spells (suffix)
 
@@ -187,25 +194,46 @@ Modifiers that can roll on staves. One table per mod group (only one mod of a gr
 | T5 | suffix | of Anger | 21 | (23-29)% increased Critical Spell Damage Bonus |
 | T6 | suffix | of Ire | 8 | (15-21)% increased Critical Spell Damage Bonus |
 
+### #% increased Curse Magnitudes (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Torment | 75 | (19-25)% increased Curse Magnitudes |
+| T2 | suffix | of Affliction | 45 | (13-18)% increased Curse Magnitudes |
+
+### #% increased Decay inflicted (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of Putrefaction | 75 | (41-57)% increased Decay inflicted | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+| T2 | suffix | of Rot | 45 | (31-37)% increased Decay inflicted | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+
+### #% increased Exposure Effect (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of the Storms | 70 | (41-55)% increased Exposure Effect | Ashen Staff, Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Paralysing Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T2 | suffix | of Decline | 40 | (25-40)% increased Exposure Effect | Ashen Staff, Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Paralysing Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+
 ### #% increased Flammability Magnitude (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Conflagration | 75 | (91-100)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | suffix | of Combustion | 60 | (81-90)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | suffix | of Incineration | 45 | (71-80)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | suffix | of Scorching | 30 | (61-70)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | suffix | of Ignition | 15 | (51-60)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
+| T1 | suffix | of Conflagration | 75 | (91-100)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T2 | suffix | of Combustion | 60 | (81-90)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T3 | suffix | of Incineration | 45 | (71-80)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T4 | suffix | of Scorching | 30 | (61-70)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T5 | suffix | of Ignition | 15 | (51-60)% increased Flammability Magnitude | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
 
 ### #% increased Freeze Buildup (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of the Arctic | 75 | (71-80)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | suffix | of the Hyperboreal | 60 | (61-70)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | suffix | of the Glacier | 45 | (51-60)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | suffix | of Bleakness | 30 | (41-50)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | suffix | of Freezing | 15 | (31-40)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
+| T1 | suffix | of the Arctic | 75 | (71-80)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T2 | suffix | of the Hyperboreal | 60 | (61-70)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T3 | suffix | of the Glacier | 45 | (51-60)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T4 | suffix | of Bleakness | 30 | (41-50)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
+| T5 | suffix | of Freezing | 15 | (31-40)% increased Freeze Buildup | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff |
 
 ### #% increased Mana Regeneration Rate (suffix)
 
@@ -225,6 +253,13 @@ Modifiers that can roll on staves. One table per mod group (only one mod of a gr
 | T1 | suffix | of the Hearth | 30 | (18-22)% increased Mana Regeneration Rate; 15% increased Light Radius |
 | T2 | suffix | of Kindling | 15 | (13-17)% increased Mana Regeneration Rate; 10% increased Light Radius |
 | T3 | suffix | of Warmth | 8 | (8-12)% increased Mana Regeneration Rate; 5% increased Light Radius |
+
+### #% increased Withered Magnitude (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of Entropy | 78 | (31-37)% increased Withered Magnitude | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
+| T2 | suffix | of Turmoil | 50 | (19-29)% increased Withered Magnitude | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -249,64 +284,12 @@ Modifiers that can roll on staves. One table per mod group (only one mod of a gr
 | T7 | suffix | of the Student | 11 | +(9-12) to Intelligence |
 | T8 | suffix | of the Pupil | 1 | +(5-8) to Intelligence |
 
-### +# to Level of all Chaos Spell Skills (suffix)
+### +# to maximum number of Elemental Infusions (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Armageddon | 81 | +7 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | suffix | of Havoc | 55 | +(5-6) to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | suffix | of Ruin | 36 | +(3-4) to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | suffix | of Turmoil | 18 | +2 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | suffix | of Anarchy | 2 | +1 to Level of all Chaos Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Rending Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### +# to Level of all Cold Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Frostbite | 81 | +7 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | suffix | of Rime | 55 | +(5-6) to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | suffix | of Ice | 36 | +(3-4) to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | suffix | of Sleet | 18 | +2 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | suffix | of Snow | 2 | +1 to Level of all Cold Spell Skills | Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### +# to Level of all Fire Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Inferno | 81 | +7 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | suffix | of Immolation | 55 | +(5-6) to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | suffix | of Flames | 36 | +(3-4) to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | suffix | of Cinders | 18 | +2 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | suffix | of Coals | 2 | +1 to Level of all Fire Spell Skills | Ashen Staff, Chiming Staff, Dark Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### +# to Level of all Lightning Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Thunder | 81 | +7 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T2 | suffix | of Voltage | 55 | +(5-6) to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T3 | suffix | of Electricity | 36 | +(3-4) to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T4 | suffix | of Static | 18 | +2 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-| T5 | suffix | of Sparks | 2 | +1 to Level of all Lightning Spell Skills | Chiming Staff, Dark Staff, Paralysing Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Spriggan Staff, Voltaic Staff |
-
-### +# to Level of all Physical Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Grief | 81 | +7 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T2 | suffix | of Desolation | 55 | +(5-6) to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T3 | suffix | of Torment | 36 | +(3-4) to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T4 | suffix | of Suffering | 18 | +2 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-| T5 | suffix | of Agony | 2 | +1 to Level of all Physical Spell Skills | Chiming Staff, Dark Staff, Ravenous Staff, Reaping Staff, Roaring Staff, Sanctified Staff, Spriggan Staff |
-
-### +# to Level of all Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of the Sorcerer | 78 | +(5-6) to Level of all Spell Skills |
-| T2 | suffix | of the Evoker | 55 | +4 to Level of all Spell Skills |
-| T3 | suffix | of the Enchanter | 25 | +3 to Level of all Spell Skills |
-| T4 | suffix | of the Mage | 5 | +2 to Level of all Spell Skills |
+| T1 | suffix | of Hording | 79 | +2 to maximum number of Elemental Infusions | Ashen Staff, Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Paralysing Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
+| T2 | suffix | of Collection | 65 | +1 to maximum number of Elemental Infusions | Ashen Staff, Chiming Staff, Dark Staff, Gelid Staff, Icicle Staff, Paralysing Staff, Pyrophyte Staff, Ravenous Staff, Roaring Staff, Sanctified Staff, Voltaic Staff |
 
 ### Gain # Life per enemy killed (suffix)
 
@@ -356,11 +339,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | (4-5)% increased Spell Damage per 100 maximum Mana |
 
-### #% increased Spell Damage with Spells that cost Life (desecrated prefix)
+### #% more Spell Damage with Spells that cost Life (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | (148-178)% increased Spell Damage with Spells that cost Life |
+| T1 | desecrated prefix | Amanamu's | 65 | (71-81)% more Spell Damage with Spells that cost Life |
 
 ### +# to maximum number of Elemental Infusions (desecrated prefix)
 

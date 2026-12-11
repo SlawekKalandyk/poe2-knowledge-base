@@ -1,7 +1,7 @@
 # Staggering Palm
 
 Skill gem · Tier 3 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, Buff, AoE, Melee, Strike, Projectile, Physical, Duration, Wind
+Tags: Attack, Buff, Melee, Strike, Projectile, AoE, Physical, Duration, Wind
 Weapon: Quarterstaff
 
 Dash to an enemy and Strike them, instantly Heavily Stunning enemies which are Primed for Stun and performing additional dashing Strikes to other Primed targets in range if your first target was Stunned. Heavy Stunning an enemy with this Skill grants you a Buff that causes your Quarterstaff Attacks to also fire Projectiles for a short duration. Heavy Stunning additional enemies adds to the Buff's duration.
@@ -9,8 +9,8 @@ Dash to an enemy and Strike them, instantly Heavily Stunning enemies which are P
 Attack speed 75% of base
 
 - Can't be Evaded
-- Dashes and Strikes additional valid targets
 - Buff duration is 7.5 seconds
+- Dashes and Strikes additional valid targets
 - Maximum Buff duration is 30 seconds
 
 | Level | Req. level | Cost | Attack damage |
@@ -63,4 +63,4 @@ Attack speed 75% of base
 | 19 | 84 | 189% of base |
 | 20 | 90 | 204% of base |
 
-At 20% quality: 40% chance to Blind Enemies
+At 20% quality: 40% chance to Blind targets Hit

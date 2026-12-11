@@ -1,10 +1,10 @@
 # Hyrri's Ire
 
-Unique body armours · Base: Armoured Vest
+Unique body armours · Base: Adorned Coat
 League: Dawn of the Hunt
 
 Implicit:
-- (30-40)% increased Elemental Ailment Threshold
+- You are Immune to Bleeding
 
 Mods:
 - (100-150)% increased Evasion Rating

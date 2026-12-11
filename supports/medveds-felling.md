@@ -14,7 +14,4 @@ Supports Melee Attacks you use yourself, causing them to attack faster the more 
 > to battle. He broke his own code, wielding weapons
 > long forbidden, to defend that which he loved."
 
-- Lose 1% of Maximum Life per 5 Rage when
-- you use Supported Skills
-- Supported Skills grant 10% of Maximum Rage on Melee hit
-- Supported Skills have 5% increased Attack Speed per 5 Rage
+- Supported Skills gain Medved's Felling if able to pay the cost of 1% of maximum Life per 5 Rage

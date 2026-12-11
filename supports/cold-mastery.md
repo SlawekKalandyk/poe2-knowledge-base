@@ -6,6 +6,6 @@ Support family: Mastery
 Supports skills of type: Cold
 Can't support: SingleLevelSkill
 
-Supports Cold skills, granting them an additional level. Does not support skills which do not have levels.
+Supports Cold Skills, granting them an additional level. Cannot Support Skills which do not have levels.
 
 - +1 to Level of Supported Cold Skills

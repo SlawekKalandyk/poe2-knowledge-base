@@ -3,10 +3,10 @@
 Support gem · Tier 4 · Attributes: Strength 100%
 Tags: Support, Fire, Duration
 Support family: Fire Exposure
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
 Adds skill types: Duration
 
-Supports any skill that Hits enemies, causing it to inflict Exposure when Igniting.
+Supports any Skill that Hits, causing it to inflict Exposure when it inflicts Ignite
 
 Cost multiplier 120%
 

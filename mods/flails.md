@@ -127,16 +127,16 @@ Modifiers that can roll on flails. One table per mod group (only one mod of a gr
 | T7 | suffix | of Ease | 11 | (8-10)% increased Attack Speed |
 | T8 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Stun Duration (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Concussion | 71 | (27-30)% increased Stun Duration |
-| T2 | suffix | of Staggering | 58 | (23-26)% increased Stun Duration |
-| T3 | suffix | of Slamming | 44 | (20-22)% increased Stun Duration |
-| T4 | suffix | of Stunning | 30 | (17-19)% increased Stun Duration |
-| T5 | suffix | of Dazing | 18 | (14-16)% increased Stun Duration |
-| T6 | suffix | of Impact | 5 | (11-13)% increased Stun Duration |
+| T1 | suffix | of Unmaking | 73 | (57-66)% increased Critical Hit Chance |
+| T2 | suffix | of Ruin | 59 | (47-56)% increased Critical Hit Chance |
+| T3 | suffix | of Calamity | 44 | (37-46)% increased Critical Hit Chance |
+| T4 | suffix | of Disaster | 30 | (27-36)% increased Critical Hit Chance |
+| T5 | suffix | of Havoc | 20 | (17-26)% increased Critical Hit Chance |
+| T6 | suffix | of Menace | 1 | (10-16)% increased Critical Hit Chance |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -201,17 +201,6 @@ Modifiers that can roll on flails. One table per mod group (only one mod of a gr
 | T4 | suffix | of Rage | 30 | +(14-16)% to Critical Damage Bonus |
 | T5 | suffix | of Anger | 21 | +(12-13)% to Critical Damage Bonus |
 | T6 | suffix | of Ire | 8 | +(10-11)% to Critical Damage Bonus |
-
-### +#% to Critical Hit Chance (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance |
-| T2 | suffix | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance |
-| T3 | suffix | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance |
-| T4 | suffix | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance |
-| T5 | suffix | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance |
-| T6 | suffix | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance |
 
 ### Causes #% increased Stun Buildup (suffix)
 
@@ -281,23 +270,23 @@ Modifiers that can roll on flails. One table per mod group (only one mod of a gr
 
 The game's desecrated (veiled) modifiers.
 
-### Attacks with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+### Hits with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Attacks with this Weapon Penetrate (15-25)% Cold Resistance |
+| T1 | desecrated prefix | Kurgal's | 65 | Hits with this Weapon Penetrate (15-25)% Cold Resistance |
 
-### Attacks with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | Attacks with this Weapon Penetrate (15-25)% Fire Resistance |
-
-### Attacks with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+### Hits with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Attacks with this Weapon Penetrate (15-25)% Lightning Resistance |
+| T1 | desecrated prefix | Amanamu's | 65 | Hits with this Weapon Penetrate (15-25)% Fire Resistance |
+
+### Hits with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
 
 ### #% increased Cost Efficiency of Attacks (desecrated suffix)
 
@@ -320,12 +309,6 @@ The game's desecrated (veiled) modifiers.
 ## Corrupted implicits
 
 Implicits a corruption can add.
-
-### #% chance to cause Bleeding on Hit (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to cause Bleeding on Hit |
 
 ### #% increased Attack Speed (corrupted implicit)
 

@@ -5,10 +5,10 @@ Tags: Support
 Support family: Crystalline Shards
 Supports skills of type: IceCrystal
 
-Supports Skills which create Ice Crystals. Damaging Explosions caused by Ice Crystals from Supported Skills will Impale Enemies.
+Supports Skills which create Ice Crystals. Damaging Explosions caused by Ice Crystals from Supported Skills will Impale targets.
 
 Cost multiplier 120%
 
 - Supported Skills cannot Extract Impale
 - Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical
-- Ice Crystals created by Supported Skills have 100% chance to Impale
+- Ice Crystals created by Supported Skills Impale on Hit

@@ -1,7 +1,7 @@
 # Skeletal Brute
 
 Skill gem · Tier 13 · Attributes: Intelligence 100%
-Tags: Minion, Warcry, Persistent, Physical, Payoff
+Tags: Minion, Warcry, Persistent, Physical, Payoff, Undead
 
 Activate to summon hard-hitting, Reviving Skeletal Brutes that can Stun Primed enemies and Warcry on Command. This Warcry Intimidates nearby enemies and Consumes Freeze on enemies and allies to deal damage in an Area around them.
 

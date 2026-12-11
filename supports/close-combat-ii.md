@@ -3,9 +3,9 @@
 Support gem · Tier 5 · Attributes: Dexterity 100%
 Tags: Support, Attack
 Support family: Close Combat
-Supports skills of type: Attack or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
 
-Supports Attacks, causing them to deal more damage to enemies based on how close they are to you.
+Supports Attacks that Hit, causing them to deal more damage to targets based on how close they are to you.
 
 Cost multiplier 120%
 

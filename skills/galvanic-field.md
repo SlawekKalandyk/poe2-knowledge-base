@@ -13,11 +13,11 @@ Cast time 0.65 s
 ## Orb
 
 - Critical hit chance: 9%
-- Chains 3 times
 - Cannot Shock
+- Chains 3 times
 - Field radius is 1.9 metres
 - Fires a bolt every 0.6 seconds
-- Orb duration is 6 seconds
+- Orb duration is 8 seconds
 - Limit 1 Galvanic Field
 
 | Level | Req. level | Deals # to # Lightning Damage |

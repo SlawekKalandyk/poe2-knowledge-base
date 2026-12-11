@@ -6,7 +6,7 @@ Support family: Meat Shield
 Supports skills of type: CreatesMinion
 Can't support: MinionsAreUndamagable
 
-Supports skills which create Minions, granting them less damage taken but making them deal less damage.
+Supports Skills which create damageable Minions, making those Minions both take and deal less damage.
 
 - Minions from Supported Skills deal 40% less Damage
 - Minions from Supported Skills take 40% less Damage

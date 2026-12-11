@@ -3,9 +3,9 @@
 Support gem · Tier 3 · Attributes: Dexterity 100%
 Tags: Support, Attack
 Support family: Longshot
-Supports skills of type: Attack or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
 
-Supports Attacks, causing them to deal more damage from farther away.
+Supports Attacks that Hit, causing them to deal more damage from farther away.
 
 Cost multiplier 120%
 

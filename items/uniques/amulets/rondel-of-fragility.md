@@ -6,7 +6,7 @@ Implicit:
 - +(20-30) to maximum Energy Shield
 
 Mods:
-- (15-30)% increased Skill Speed
-- (20-30)% increased Critical Hit Chance
-- -30% to all Elemental Resistances
-- (30-50)% increased Damage
+- 10% increased Skill Speed
+- (12-15)% increased Critical Hit Chance
+- -10% to all Elemental Resistances
+- (20-30)% increased Damage

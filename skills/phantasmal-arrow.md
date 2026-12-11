@@ -1,7 +1,7 @@
 # Phantasmal Arrow
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Projectile, Fire, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Fire, Duration, Repeatable
 Weapon: Bow
 Granted by: Fairgraves' Curse (unique Artillery Bow)
 
@@ -40,7 +40,7 @@ Attack speed 70% of base
 - Converts 80% of Physical damage to Fire damage
 - Inflicts 200% more Flammability Magnitude
 - Ignites inflicted by this Skill Spread to other
-- enemies that stay within 1.8 metres for 1 second
+- enemies that stay within 1.8 metres for 0.5 seconds
 
 | Level | Req. level | Attack damage | Explosion radius is # metres |
 |---|---|---|---|

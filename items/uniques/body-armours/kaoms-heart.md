@@ -3,7 +3,7 @@
 Unique body armours · Base: Conqueror Plate
 
 Implicit:
-- (30-40)% increased Stun Threshold
+- Intimidate enemies when they Hit you
 
 Mods:
 - +1500 to maximum Life

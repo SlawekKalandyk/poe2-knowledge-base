@@ -7,9 +7,9 @@ Granted by: Hollow Focus Technique (Martial Artist ascendancy)
 
 While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun. The bells are themselves always Primed for Stun, they can be Culled, and Hits against them are always Critical Hits.
 
-- Tempest Bells are destroyed after an additional 1 Hits
 - Bells appear within 3 metre radius of you
 - Bell duration is 21 seconds
+- Bells are destroyed after 1 Hit
 - Modifiers to Cooldown Recovery Rate also apply to
 - bell appearance frequency
 - Limit 3 active Bells
@@ -39,8 +39,9 @@ While active, ethereal bells periodically appear near you. Your Hits immediately
 
 ## Shockwave
 
-- Cannot cause Stun buildup
+- Cannot cause Stun Buildup
 - Shockwave radius is 2.3 metres
+- Shockwave can be triggered once every 0.3 seconds
 
 | Level | Req. level | Attack damage |
 |---|---|---|

@@ -11,27 +11,27 @@ Cast time 1 s · Reserves 30 Spirit
 - you have a Power Charge
 - Consumes one of each Charge every 10 seconds
 
-| Level | Req. level | #% more Critical Hit Chance while | #% more Armour, Evasion and Energy Shield while you have an Endurance Charge | #% increased Skill Speed while you have a Frenzy Charge |
+| Level | Req. level | #% increased Critical Hit Chance while | #% more Armour, Evasion and Energy Shield while you have an Endurance Charge | #% increased Skill Speed while you have a Frenzy Charge |
 |---|---|---|---|---|
-| 1 |  | 20 | 15 | 20 |
-| 2 | 3 | 20 | 15 | 21 |
-| 3 | 6 | 20 | 16 | 21 |
-| 4 | 10 | 21 | 16 | 21 |
-| 5 | 14 | 21 | 16 | 21 |
-| 6 | 18 | 21 | 16 | 22 |
-| 7 | 22 | 22 | 17 | 22 |
-| 8 | 26 | 22 | 17 | 22 |
-| 9 | 31 | 22 | 17 | 22 |
-| 10 | 36 | 23 | 17 | 23 |
-| 11 | 41 | 23 | 18 | 23 |
-| 12 | 46 | 23 | 18 | 23 |
-| 13 | 52 | 24 | 18 | 23 |
-| 14 | 58 | 24 | 18 | 24 |
-| 15 | 64 | 24 | 19 | 24 |
-| 16 | 66 | 25 | 19 | 24 |
-| 17 | 72 | 25 | 19 | 24 |
-| 18 | 78 | 25 | 19 | 25 |
-| 19 | 84 | 26 | 20 | 25 |
-| 20 | 90 | 26 | 20 | 25 |
+| 1 |  | 20 | 15 | 15 |
+| 2 | 3 | 21 | 15 | 15 |
+| 3 | 6 | 21 | 16 | 15 |
+| 4 | 10 | 22 | 16 | 15 |
+| 5 | 14 | 22 | 16 | 16 |
+| 6 | 18 | 23 | 16 | 16 |
+| 7 | 22 | 23 | 17 | 16 |
+| 8 | 26 | 24 | 17 | 16 |
+| 9 | 31 | 24 | 17 | 17 |
+| 10 | 36 | 25 | 17 | 17 |
+| 11 | 41 | 25 | 18 | 17 |
+| 12 | 46 | 26 | 18 | 17 |
+| 13 | 52 | 26 | 18 | 18 |
+| 14 | 58 | 27 | 18 | 18 |
+| 15 | 64 | 27 | 19 | 18 |
+| 16 | 66 | 28 | 19 | 18 |
+| 17 | 72 | 28 | 19 | 19 |
+| 18 | 78 | 29 | 19 | 19 |
+| 19 | 84 | 29 | 20 | 19 |
+| 20 | 90 | 30 | 20 | 19 |
 
 At 20% quality: Consumes one of each Charge every 2.4 seconds

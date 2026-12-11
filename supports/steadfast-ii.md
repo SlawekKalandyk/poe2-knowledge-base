@@ -6,7 +6,7 @@ Support family: Steadfast
 Supports skills of type: Channel
 Can't support: UsedByProxy or Triggered or Persistent
 
-Supports Channelling Skills you use yourself, granting you higher Stun Threshold and Ailment Threshold  while Channelling them.
+Supports Channelling Skills you use yourself, granting you higher Stun Threshold and Ailment Threshold while Channelling them.
 
 Cost multiplier 110%
 

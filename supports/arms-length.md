@@ -3,11 +3,11 @@
 Support gem · Attributes: Strength 100%
 Tags: Support
 Support family: Arms' Length
-Supports skills of type: Attack or Damage or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: DegenOnlySpellDamage
 No tier: not cut from an uncut gem
 
-Supports Skills which Hit Enemies, causing Knockback from those Hits to be significantly more effective.
+Supports Skills which Hit targets, causing Knockback from those Hits to be significantly more effective.
 
 Cost multiplier 110%
 

@@ -1,13 +1,13 @@
 # Thunderous Leap
 
 Skill gem · Tier 9 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Slam, Lightning, Detonator, Travel
+Tags: Attack, Melee, Slam, AoE, Lightning, Detonator, Travel
 Weapon: Spear
 
 Leap into the air and plunge your Spear into the ground at the target location, emitting a Lightning-charged shockwave.
 
 - Converts 70% of Physical damage to Lightning damage
-- +1.1 seconds to Total Attack Time
+- Minimum Use Time is 0.7 seconds
 - 100% more chance to Shock
 - Shockwave radius is 2.5 metres
 

@@ -34,6 +34,6 @@ Cost: 0 Mana
 
 ## Also grants: Basic Bolt
 
-Clear your active Bolt and reload any ammunition.
+Clear your active Bolt and Reload any ammunition.
 
 - +7 Bolts loaded per clip

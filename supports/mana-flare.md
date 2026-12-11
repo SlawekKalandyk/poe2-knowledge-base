@@ -1,16 +1,16 @@
 # Mana Flare
 
 Support gem · Tier 2 · Attributes: Intelligence 100%
-Tags: Support, Spell, AoE, Trigger, Fire
+Tags: Support, Spell, Attack, Trigger, AoE, Fire
 Support family: Mana Flare
-Supports skills of type: Spell + Damage
-Can't support: SkillGrantedBySupport
+Supports skills of type: Hit
+Can't support: UsedByProxy or Triggered or Persistent or SkillGrantedBySupport
 
-Supports any Spell that Hits enemies, causing it to trigger a Mana Flare on Critical Hit. The Mana Flare consumes your Mana to deal Fire damage. Cannot support the skills of Minions.
+Supports Skills you use yourself that Hit, causing them to trigger a Mana Flare on Critical Hit. The Mana Flare consumes your Mana to deal Fire damage.
 
-- Supported Skills trigger Mana Flare on Critical Hit
+- Supported Skills Trigger the Matching Mana Flare skill on Critical Hit
 
-## Also grants: Mana Flare
+## Also grants: Mana Flare ()
 
 Cast time 1 s · Cooldown 1 s
 
@@ -18,4 +18,10 @@ Cast time 1 s · Cooldown 1 s
 - Flare radius is 2 metres
 - Consumes 25% of current Mana to deal that much Fire damage
 
-Cost: 0 Mana
+## Also grants: Mana Flare()
+
+Cooldown 1 s
+
+- Critical hit chance: 7%
+- Flare radius is 2 metres
+- Consumes 25% of current Mana to deal that much Fire damage

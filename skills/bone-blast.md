@@ -1,7 +1,7 @@
 # Bone Blast
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Physical, Duration, Repeatable
+Tags: Spell, AoE, Physical, Duration, Repeatable, Bone
 Granted by: Wands bases (implicit); Sanguine Diviner (unique Bone Wand)
 
 Conjure a circle of ritual inscriptions that last for a short duration. When the duration ends, spikes of bone erupt from enemies in the area, damaging them and potentially causing Bleeding.
@@ -9,7 +9,7 @@ Conjure a circle of ritual inscriptions that last for a short duration. When the
 Cast time 0.75 s
 
 - Critical hit chance: 14%
-- 40% chance to inflict Bleeding on Hit
+- 40% chance to inflict Bleeding
 - Ritual radius is 1 metre
 - Ritual duration is 1 second
 

@@ -14,6 +14,6 @@
 | Ring Flail | Lv 38, 54 Str, 23 Int | Physical 23–44 | 1.45 | 10% | 1 |  |
 | Guarded Flail | Lv 45, 63 Str, 26 Int | Physical 31–57 | 1.4 | 10% | 1 |  |
 | Icicle Flail | Lv 47, 66 Str, 27 Int | Cold 24–55 | 1.45 | 10% | 1 |  |
-| Tearing Flail | Lv 52, 72 Str, 29 Int | Physical 27–56 | 1.4 | 12.5% | 1 |  |
-| Great Flail | Lv 58, 80 Str, 32 Int | Physical 35–58 | 1.45 | 10% | 1 |  |
-| Abyssal Flail | Lv 65, 89 Str, 36 Int | Physical 36–66 | 1.45 | 10% | 1 |  |
+| Tearing Flail | Lv 54, 75 Str, 30 Int | Physical 28–58 | 1.4 | 12.5% | 1 |  |
+| Great Flail | Lv 57, 79 Str, 32 Int | Physical 35–58 | 1.45 | 10% | 1 |  |
+| Abyssal Flail | Lv 61, 84 Str, 34 Int | Physical 34–63 | 1.45 | 10% | 1 |  |

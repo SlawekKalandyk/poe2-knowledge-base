@@ -1,11 +1,12 @@
 # Volatility
 
-Support gem · Tier 3 · Attributes: Intelligence 100%
+Support gem · Attributes: Intelligence 100%
 Tags: Support, Physical, Chaos
 Support family: Volatility
-Supports skills of type: Attack or Damage or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: UsedByProxy or Triggered or Persistent
+No tier: not cut from an uncut gem
 
-Supports Skills you use yourself which can cause Damaging Hits. Supported Skills grant Volatility on Critical Hit.
+Supports any Skill that Hits. Supported Skills grant Volatility on Critical Hit.
 
 - Supported Skills grant Volatility on Critical Hit

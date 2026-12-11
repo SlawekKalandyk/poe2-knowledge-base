@@ -8,6 +8,10 @@
 | [Abyssal Lich](abyssal-lich.md) | Witch | The Well of Souls is yours to command. |
 | [Deadeye](deadeye.md) | Ranger | A woman can change the world with a single well-placed arrow. |
 | [Pathfinder](pathfinder.md) | Ranger | There are venoms and virtues aplenty in the wilds, if you know where to look. |
+| [Master at Arms](master-at-arms.md) | Duelist | You've travelled far and wide to hone your craft: in your hands, all the world is a weapon. |
+| [Knight](knight.md) | Duelist | You will deliver the righteous justice this cruel world did not afford you. |
+| [Assassin](assassin.md) | Shadow | The Silent Brotherhood taught  you the fine art of murder.  Prospero shall have the  souls you owe. |
+| [Infiltrator](infiltrator.md) | Shadow | Wraeclast holds many secrets, begging to be stolen. |
 | [Titan](titan.md) | Warrior | Incredible might has always laid buried within you. Now is the time to rise. |
 | [Warbringer](warbringer.md) | Warrior | Your home has been threatened. A good man must be roused to war. |
 | [Smith of Kitava](smith-of-kitava.md) | Warrior | You hunger for power, and by force of arms, you will take it. |

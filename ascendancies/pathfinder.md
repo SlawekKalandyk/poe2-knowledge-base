@@ -36,25 +36,25 @@ Path: Poison Effect (12% increased Magnitude of Poison you inflict)
 
 ## Sustainable Practices
 
-- 50% of Evasion Rating also grants Elemental Damage reduction
+- 60% of Evasion Rating also grants Elemental Damage reduction
 
 Path: Evasion (20% increased Evasion Rating)
 
 ## Brew Concoction
 
 Choose one of:
-- **Bleeding Concoction**: Grants Skill: [Bleeding Concoction](../skills/bleeding-concoction.md)
-- **Shattering Concoction**: Grants Skill: [Shattering Concoction](../skills/shattering-concoction.md)
 - **Explosive Concoction**: Grants Skill: [Explosive Concoction](../skills/explosive-concoction.md)
+- **Shattering Concoction**: Grants Skill: [Shattering Concoction](../skills/shattering-concoction.md)
 - **Fulminating Concoction**: Grants Skill: [Fulminating Concoction](../skills/fulminating-concoction.md)
 - **Acidic Concoction**: Grants Skill: [Acidic Concoction](../skills/acidic-concoction.md)
+- **Bleeding Concoction**: Grants Skill: [Bleeding Concoction](../skills/bleeding-concoction.md)
 
 Path: Mana Flask Charges (20% increased Mana Flask Charges gained)
 
 ## Running Assault
 
 - Cannot be Heavy Stunned while Sprinting
-- 30% less Movement Speed Penalty from using Skills while moving
+- 40% less Movement Speed Penalty from using Skills while moving
 
 Path: Skill Speed (4% increased Skill Speed) → Relentless Pursuit (Your speed is unaffected by Slows) → Skill Speed (4% increased Skill Speed)
 

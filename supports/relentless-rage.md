@@ -3,11 +3,11 @@
 Support gem · Attributes: Strength 100%
 Tags: Support
 Support family: Relentless Rage
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: UsedByProxy or Triggered or Persistent
 No tier: not cut from an uncut gem
 
-Supports Skills you use yourself. On spending Rage with any skill you will gain a Buff. Using Supported Skills consumes this Buff to grant you Rage.
+Supports Skills you use yourself. On spending Rage with any Skill you will gain a Buff. Using Supported Skills consumes this Buff to grant you Rage.
 
 Cost multiplier 115%
 

@@ -8,7 +8,7 @@ Consume all Power Charges to master the elements, gaining Elemental Damage and t
 
 Cooldown 4 s
 
-- Buff duration is 5 seconds per Power Charge Consumed
+- Buff duration is 12 seconds
 - 15% more Elemental Damage per Power Charge Consumed
 - Buff causes all Elemental Damage to Contribute to Flammability and Ignite Magnitudes, Shock chance, and Freeze buildup
 

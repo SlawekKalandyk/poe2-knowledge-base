@@ -1,7 +1,7 @@
 # Infernal Cry
 
 Skill gem · Tier 3 · Attributes: Strength 100%
-Tags: Warcry, AoE, Trigger, Fire, Duration, Nova
+Tags: Attack, Warcry, Trigger, AoE, Fire, Duration, Nova
 
 Perform a Warcry, Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge.
 
@@ -41,31 +41,29 @@ At 20% quality: Empowered Attacks Gain 10% of damage as extra Fire damage
 
 The enemy's Corpse violently explodes, dealing Fire damage in an area around it.
 
-Cast time 1 s
-
-- Critical hit chance: 7%
+- Converts 100% of Physical damage to Fire damage
 - Deals 10% more Fire Damage per 1 Power of exploding Corpse
 - Explosion radius is 1.6 metres
 
-| Level | Req. level | Deals # to # Fire Damage |
+| Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 3 / 5 |
-| 2 | 3 | 4 / 7 |
-| 3 | 6 | 6 / 9 |
-| 4 | 10 | 8 / 12 |
-| 5 | 14 | 10 / 15 |
-| 6 | 18 | 12 / 19 |
-| 7 | 22 | 15 / 23 |
-| 8 | 26 | 18 / 27 |
-| 9 | 31 | 22 / 32 |
-| 10 | 36 | 26 / 38 |
-| 11 | 41 | 30 / 45 |
-| 12 | 46 | 35 / 53 |
-| 13 | 52 | 41 / 61 |
-| 14 | 58 | 47 / 71 |
-| 15 | 64 | 55 / 82 |
-| 16 | 66 | 64 / 95 |
-| 17 | 72 | 73 / 110 |
-| 18 | 78 | 84 / 127 |
-| 19 | 84 | 97 / 146 |
-| 20 | 90 | 112 / 167 |
+| 1 |  | 50% of base |
+| 2 | 3 | 55% of base |
+| 3 | 6 | 61% of base |
+| 4 | 10 | 66% of base |
+| 5 | 14 | 72% of base |
+| 6 | 18 | 77% of base |
+| 7 | 22 | 83% of base |
+| 8 | 26 | 88% of base |
+| 9 | 31 | 93% of base |
+| 10 | 36 | 99% of base |
+| 11 | 41 | 105% of base |
+| 12 | 46 | 111% of base |
+| 13 | 52 | 117% of base |
+| 14 | 58 | 125% of base |
+| 15 | 64 | 132% of base |
+| 16 | 66 | 141% of base |
+| 17 | 72 | 150% of base |
+| 18 | 78 | 159% of base |
+| 19 | 84 | 170% of base |
+| 20 | 90 | 181% of base |

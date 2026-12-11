@@ -1,12 +1,12 @@
 # Wind Wave
 
 Support gem · Attributes: Dexterity 100%
-Tags: Support, AoE, Trigger
+Tags: Support, Trigger, AoE
 Support family: Wind Wave
 Can't support: Instant or Persistent
 No tier: not cut from an uncut gem
 
-Supports any skill that you can use, triggering a blast of wind that Knocks Back enemies if you are Stunned while using it.
+Supports any Skill you use yourself, Triggering a blast of wind that Knocks Back targets if you are Stunned while using it.
 
 - Trigger Wind Wave when Stunned while using Supported Skills
 

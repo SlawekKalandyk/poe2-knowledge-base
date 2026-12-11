@@ -4,7 +4,7 @@ Unique body armours · Base: Revered Vestments
 League: Runes of Aldur
 
 Implicit:
-- +1% to all Maximum Elemental Resistances
+- Immune to Curses
 
 Mods:
 - (150-250)% increased Armour and Energy Shield

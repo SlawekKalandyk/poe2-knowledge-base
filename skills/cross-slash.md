@@ -1,16 +1,16 @@
 # Cross Slash
 
 Skill gem · Tier 7 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Shapeshift, Werewolf, AoE, Melee
+Tags: Attack, Shapeshift, Werewolf, Melee, AoE
 Weapon: Talisman
 
-Shapeshift into a Werewolf and leap backwards as you gouge the ground with both claws. Enemies can be Hit separately by both gouges. Hitting a Marked enemy with both gouges will Activate the Mark and cause an additional shockwave. Ice Fragments will be pulled into the location where the gouges cross and explode. immediately. This skill can be used while using other skills to interrupt them.
+Shapeshift into a Werewolf and leap backwards as you gouge the ground with both claws. Enemies can be Hit separately by both gouges. Hitting a Marked enemy with both gouges will Activate the Mark and cause an additional shockwave. Fragments will be pulled into the location where the gouges cross and explode immediately. This skill can be used while using other skills to interrupt them.
 
 Attack speed 110% of base · Cooldown 2 s
 
 - Gouge length is 4.7 metres
 - Gouge width is 1.6 metres
-- Flings Ice Fragments within 7 metres
+- Flings Fragments within 7 metres
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
@@ -43,23 +43,23 @@ Attack speed 110% of base · Cooldown 2 s
 |---|---|---|
 | 1 |  | 130% of base |
 | 2 | 3 | 143% of base |
-| 3 | 6 | 157% of base |
-| 4 | 10 | 172% of base |
-| 5 | 14 | 186% of base |
-| 6 | 18 | 201% of base |
-| 7 | 22 | 216% of base |
-| 8 | 26 | 230% of base |
-| 9 | 31 | 243% of base |
-| 10 | 36 | 257% of base |
-| 11 | 41 | 272% of base |
-| 12 | 46 | 288% of base |
-| 13 | 52 | 305% of base |
-| 14 | 58 | 324% of base |
-| 15 | 64 | 344% of base |
-| 16 | 66 | 366% of base |
-| 17 | 72 | 389% of base |
-| 18 | 78 | 414% of base |
-| 19 | 84 | 441% of base |
-| 20 | 90 | 471% of base |
+| 3 | 6 | 158% of base |
+| 4 | 10 | 173% of base |
+| 5 | 14 | 189% of base |
+| 6 | 18 | 204% of base |
+| 7 | 22 | 221% of base |
+| 8 | 26 | 236% of base |
+| 9 | 31 | 251% of base |
+| 10 | 36 | 267% of base |
+| 11 | 41 | 284% of base |
+| 12 | 46 | 303% of base |
+| 13 | 52 | 324% of base |
+| 14 | 58 | 346% of base |
+| 15 | 64 | 370% of base |
+| 16 | 66 | 397% of base |
+| 17 | 72 | 426% of base |
+| 18 | 78 | 458% of base |
+| 19 | 84 | 493% of base |
+| 20 | 90 | 531% of base |
 
 At 20% quality: +0.4 metres to gouge width

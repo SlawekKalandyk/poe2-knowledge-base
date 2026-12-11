@@ -3,12 +3,12 @@
 Support gem · Attributes: Dexterity 100%
 Tags: Support, Lineage, Attack
 Lineage support
-Support family: Rigwald's Ferocity
+Support family: Rapid Attacks
 Supports skills of type: Attack
 Can't support: NoAttackOrCastTime or Instant
 No tier: not cut from an uncut gem
 
-Supports Attack skills, granting them Attack Speed at the cost of Damage or Damage at the cost of Attack Speed depending on Weapon Set they are used in. Does not modify skills used by Minions.
+Supports Attacks, granting them Attack speed at the cost of damage or damage at the cost of Attack speed depending on the Weapon Set they are used in. Cannot Support Skills used by Minions.
 
 > "Skothe kept us idle, sitting safe on these islands, while our
 > brethren remain slaves. We are one and the same! We must

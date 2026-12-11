@@ -1,7 +1,7 @@
 # Fangs of Frost
 
 Skill gem · Tier 3 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Strike, Cold
+Tags: Attack, Melee, Strike, AoE, Cold, Duration
 Weapon: Spear
 
 Perform an icy stab that exploits enemies who are already off balance. Hitting a Parried target Consumes the Debuff to cause an explosion of frost and leave Chilled Ground.

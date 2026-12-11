@@ -8,7 +8,7 @@ Supports skills of type: Wall
 Adds skill types: CreatesFissure
 No tier: not cut from an uncut gem
 
-Supports skills that create walls in a line, causing them to instead be created along a fissure.
+Supports Skills that create walls in a line, causing them to instead be created along a fissure.
 
 > As possessed golems ravaged the land, Aul - crowned Ahn
 > by blood and tyranny - began the last ritual, causing azurite

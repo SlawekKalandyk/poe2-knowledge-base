@@ -7,7 +7,7 @@ Support family: Uhtred of Kalguur
 Can't support: SingleLevelSkill
 No tier: not cut from an uncut gem
 
-Supports Skills which can gain levels, granting them additional levels provided exactly one other support is used with the supported Skill. Does not support skills which do not have levels.
+Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.
 
 > Day and night, his priests followed each of the Kalguuran
 > heroes. When Medved disappeared, Uhtred grew even more

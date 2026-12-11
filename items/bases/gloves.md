@@ -4,10 +4,10 @@
 
 | Base | Type | Requires | Armour | Evasion | Energy Shield | Sockets | Implicit |
 |---|---|---|---|---|---|---|---|
-| Fists of Stone | Evasion/Energy Shield |  |  |  |  | 1 | Has +3 to Evasion Rating per player level; Has +1 to maximum Energy Shield per player level |
+| Fists of Stone | Evasion/Energy Shield |  |  |  |  | 1 | Has +3 to Evasion Rating per 2 player levels; Has +1 to maximum Energy Shield per 2 player levels |
 | Gauze Wraps | Evasion/Energy Shield | 6 Dex, 6 Int |  | 9 | 6 | 1 |  |
 | Golden Bracers |  |  |  |  |  | 1 |  |
-| Runeforged Fists of Stone | Evasion/Energy Shield |  |  |  |  | 1 | Has +2 to Evasion Rating per player level; Has +1 to maximum Energy Shield per player level; Has +1 to maximum Runic Ward per player level |
+| Runeforged Fists of Stone | Evasion/Energy Shield |  |  |  |  | 1 | Has +2 to Evasion Rating per 2 player levels; Has +1 to maximum Energy Shield per 2 player levels; Has +1 to maximum Runic Ward per 2 player levels |
 | Runeforged Gauze Wraps | Evasion/Energy Shield | 6 Dex, 6 Int |  | 9 | 6 | 1 |  |
 | Runeforged Stocky Mitts | Armour |  | 15 |  |  | 1 |  |
 | Runeforged Suede Bracers | Evasion |  |  | 10 |  | 1 |  |
@@ -80,24 +80,24 @@
 | Embellished Gloves | Energy Shield | Lv 51, 64 Int |  |  | 37 | 1 |  |
 | Heirloom Cuffs | Armour/Energy Shield | Lv 51, 35 Str, 35 Int | 72 |  | 21 | 1 |  |
 | Swift Bracers | Evasion | Lv 51, 64 Dex |  | 118 |  | 1 |  |
-| Burnished Gauntlets | Armour/Evasion | Lv 52, 36 Str, 36 Dex | 73 | 66 |  | 1 |  |
-| Embroidered Gloves | Energy Shield | Lv 52, 64 Int |  |  | 38 | 1 |  |
-| Furtive Wraps | Evasion/Energy Shield | Lv 52, 36 Dex, 36 Int |  | 66 | 21 | 1 |  |
-| Hardened Bracers | Evasion | Lv 52, 64 Dex |  | 120 |  | 1 |  |
-| Righteous Cuffs | Armour/Energy Shield | Lv 52, 36 Str, 36 Int | 73 |  | 21 | 1 |  |
-| Runeforged Burnished Gauntlets | Armour/Evasion | Lv 52, 36 Str, 36 Dex |  |  |  | 1 |  |
-| Runeforged Embroidered Gloves | Energy Shield | Lv 52, 64 Int |  |  |  | 1 |  |
-| Runeforged Furtive Wraps | Evasion/Energy Shield | Lv 52, 36 Dex, 36 Int |  |  |  | 1 |  |
-| Runeforged Hardened Bracers | Evasion | Lv 52, 64 Dex |  |  |  | 1 |  |
-| Runeforged Righteous Cuffs | Armour/Energy Shield | Lv 52, 36 Str, 36 Int |  |  |  | 1 |  |
-| Runeforged Titan Mitts | Armour | Lv 52, 64 Str |  |  |  | 1 |  |
-| Titan Mitts | Armour | Lv 52, 64 Str | 132 |  |  | 1 |  |
 | Ancient Mitts | Armour | Lv 54, 67 Str | 137 |  |  | 1 |  |
 | Baroque Gloves | Energy Shield | Lv 54, 67 Int |  |  | 39 | 1 |  |
+| Burnished Gauntlets | Armour/Evasion | Lv 54, 37 Str, 37 Dex | 75 | 68 |  | 1 |  |
+| Embroidered Gloves | Energy Shield | Lv 54, 67 Int |  |  | 39 | 1 |  |
+| Furtive Wraps | Evasion/Energy Shield | Lv 54, 37 Dex, 37 Int |  | 68 | 21 | 1 |  |
+| Hardened Bracers | Evasion | Lv 54, 67 Dex |  | 124 |  | 1 |  |
 | Refined Bracers | Evasion | Lv 54, 67 Dex |  | 124 |  | 1 |  |
+| Righteous Cuffs | Armour/Energy Shield | Lv 54, 37 Str, 37 Int | 75 |  | 21 | 1 |  |
 | Runeforged Ancient Mitts | Armour | Lv 54, 67 Str | 110 |  |  | 1 |  |
 | Runeforged Baroque Gloves | Energy Shield | Lv 54, 67 Int |  |  | 34 | 1 |  |
+| Runeforged Burnished Gauntlets | Armour/Evasion | Lv 54, 37 Str, 37 Dex | 75 | 68 |  | 1 |  |
+| Runeforged Embroidered Gloves | Energy Shield | Lv 54, 67 Int |  |  | 39 | 1 |  |
+| Runeforged Furtive Wraps | Evasion/Energy Shield | Lv 54, 37 Dex, 37 Int |  | 68 | 21 | 1 |  |
+| Runeforged Hardened Bracers | Evasion | Lv 54, 67 Dex |  | 124 |  | 1 |  |
 | Runeforged Refined Bracers | Evasion | Lv 54, 67 Dex |  | 119 |  | 1 |  |
+| Runeforged Righteous Cuffs | Armour/Energy Shield | Lv 54, 37 Str, 37 Int | 75 |  | 21 | 1 |  |
+| Runeforged Titan Mitts | Armour | Lv 54, 67 Str | 137 |  |  | 1 |  |
+| Titan Mitts | Armour | Lv 54, 67 Str | 137 |  |  | 1 |  |
 | Adorned Wraps | Evasion/Energy Shield | Lv 59, 41 Dex, 41 Int |  | 74 | 23 | 1 |  |
 | Feathered Mitts | Armour | Lv 59, 73 Str | 149 |  |  | 1 |  |
 | Gold Gloves | Energy Shield | Lv 59, 73 Int |  |  | 42 | 1 |  |
@@ -110,31 +110,31 @@
 | Runeforged Zealot Gauntlets | Armour/Evasion | Lv 59, 41 Str, 41 Dex | 78 | 71 |  | 1 |  |
 | Spiked Bracers | Evasion | Lv 59, 73 Dex |  | 135 |  | 1 |  |
 | Zealot Gauntlets | Armour/Evasion | Lv 59, 41 Str, 41 Dex | 82 | 74 |  | 1 |  |
-| Adorned Gloves | Energy Shield | Lv 65, 80 Int |  |  | 45 | 1 |  |
+| Adorned Gloves | Energy Shield | Lv 61, 76 Int |  |  | 43 | 1 |  |
+| Destroyer Mitts | Armour | Lv 61, 76 Str | 153 |  |  | 1 |  |
+| Engraved Bracers | Evasion | Lv 61, 76 Dex |  | 139 |  | 1 |  |
+| Ornate Gauntlets | Armour/Evasion | Lv 61, 42 Str, 42 Dex | 84 | 77 |  | 1 |  |
+| Runeforged Adorned Gloves | Energy Shield | Lv 61, 76 Int |  |  | 39 | 1 |  |
+| Runeforged Destroyer Mitts | Armour | Lv 61, 76 Str | 141 |  |  | 1 |  |
+| Runeforged Engraved Bracers | Evasion | Lv 61, 76 Dex |  | 128 |  | 1 |  |
+| Runeforged Ornate Gauntlets | Armour/Evasion | Lv 61, 42 Str, 42 Dex | 78 | 70 |  | 1 |  |
+| Runeforged Signet Cuffs | Armour/Energy Shield | Lv 61, 42 Str, 42 Int | 78 |  | 22 | 1 |  |
+| Runeforged Utility Wraps | Evasion/Energy Shield | Lv 61, 42 Dex, 42 Int |  | 70 | 22 | 1 |  |
+| Signet Cuffs | Armour/Energy Shield | Lv 61, 42 Str, 42 Int | 84 |  | 24 | 1 |  |
+| Utility Wraps | Evasion/Energy Shield | Lv 61, 42 Dex, 42 Int |  | 77 | 24 | 1 |  |
 | Bound Cuffs | Armour/Energy Shield | Lv 65, 44 Str, 44 Int | 89 |  | 25 | 1 |  |
-| Engraved Bracers | Evasion | Lv 65, 80 Dex |  | 148 |  | 1 |  |
 | Grand Manchettes | Armour/Evasion/Energy Shield | Lv 65, 32 Str, 32 Dex, 32 Int | 60 | 54 | 17 | 1 |  |
-| Grand Mitts | Armour | Lv 65, 80 Str | 162 |  |  | 1 |  |
 | Grim Gloves | Energy Shield | Lv 65, 80 Int |  |  | 45 | 1 |  |
 | Knightly Mitts | Armour | Lv 65, 80 Str | 162 |  |  | 1 |  |
-| Ornate Gauntlets | Armour/Evasion | Lv 65, 44 Str, 44 Dex | 89 | 81 |  | 1 |  |
-| Runeforged Adorned Gloves | Energy Shield | Lv 65, 80 Int |  |  |  | 1 |  |
 | Runeforged Bound Cuffs | Armour/Energy Shield | Lv 65, 44 Str, 44 Int | 84 |  | 23 | 1 |  |
-| Runeforged Engraved Bracers | Evasion | Lv 65, 80 Dex |  | 133 |  | 1 |  |
 | Runeforged Grand Manchettes | Armour/Evasion/Energy Shield | Lv 65, 32 Str, 32 Dex, 32 Int | 15 | 14 | 4 | 1 |  |
-| Runeforged Grand Mitts | Armour | Lv 65, 80 Str |  |  |  | 1 |  |
 | Runeforged Grim Gloves | Energy Shield | Lv 65, 80 Int |  |  | 42 | 1 |  |
 | Runeforged Knightly Mitts | Armour | Lv 65, 80 Str | 153 |  |  | 1 |  |
-| Runeforged Ornate Gauntlets | Armour/Evasion | Lv 65, 44 Str, 44 Dex |  |  |  | 1 |  |
-| Runeforged Signet Cuffs | Armour/Energy Shield | Lv 65, 44 Str, 44 Int |  |  |  | 1 |  |
 | Runeforged Stalking Bracers | Evasion | Lv 65, 80 Dex |  | 139 |  | 1 |  |
 | Runeforged Steelmail Gauntlets | Armour/Evasion | Lv 65, 44 Str, 44 Dex | 84 | 76 |  | 1 |  |
-| Runeforged Utility Wraps | Evasion/Energy Shield | Lv 65, 44 Dex, 44 Int |  |  |  | 1 |  |
 | Runeforged War Wraps | Evasion/Energy Shield | Lv 65, 44 Dex, 44 Int |  | 76 | 23 | 1 |  |
-| Signet Cuffs | Armour/Energy Shield | Lv 65, 44 Str, 44 Int | 89 |  | 25 | 1 |  |
 | Stalking Bracers | Evasion | Lv 65, 80 Dex |  | 148 |  | 1 |  |
 | Steelmail Gauntlets | Armour/Evasion | Lv 65, 44 Str, 44 Dex | 89 | 81 |  | 1 |  |
-| Utility Wraps | Evasion/Energy Shield | Lv 65, 44 Dex, 44 Int |  | 81 | 25 | 1 |  |
 | War Wraps | Evasion/Energy Shield | Lv 65, 44 Dex, 44 Int |  | 94 | 29 | 1 |  |
 | Ancient Cuffs | Armour/Energy Shield | Lv 70, 48 Str, 48 Int | 89 |  | 25 | 1 |  |
 | Commander Gauntlets | Armour/Evasion | Lv 70, 48 Str, 48 Dex | 94 | 85 |  | 1 |  |

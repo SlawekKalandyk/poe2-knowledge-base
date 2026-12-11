@@ -1,7 +1,7 @@
 # Spear Stab (PlayerDefaultSpear)
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Melee, Strike
+Tags: Attack, Melee, Strike, AoE
 Weapon: Spear
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 

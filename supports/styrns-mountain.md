@@ -7,11 +7,11 @@ Support family: Styrn's Mountain
 Supports skills of type: ActiveBlock
 No tier: not cut from an uncut gem
 
-Supports Skills that Raise your Shield causing your other melee skills to deal more damage if you block.
+Supports Blocking Skills, causing your other Melee Attacks to deal more damage for a duration after you Block Hits with Supported Skills.
 
 > Bound by his oath to the Runefathers, Styrn the
 > Indomitable refused to bow to Cadigan the First.
 > His resistance laid the seeds for future defiance.
 
-- Melee Skills that don't raise a Shield deal 20% more Damage if you've Blocked while using Supported Skills Recently
-- 50% more Stun Threshold for Heavy Stuns while using Supported Skills
+- Non-Blocking Melee Skills deal 20% more Damage if you've Blocked a Hit with Supported Skills Recently
+- 25% more Stun Threshold for Heavy Stuns while using Supported Skills

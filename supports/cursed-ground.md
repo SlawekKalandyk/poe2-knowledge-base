@@ -6,7 +6,7 @@ Support family: Cursed Ground
 Supports skills of type: AppliesCurse
 Adds skill types: Limit
 
-Supports Curse Skills. Supported Curse Skills create areas which Curse Enemies so long as they are within them.
+Supports Curse Skills. Supported Curse Skills create areas which Curse targets so long as they are within them.
 
 - Supported Skills create Cursed Ground
 - Enemies on the Cursed Ground from a Supported Skill are Cursed while within it

@@ -13,9 +13,7 @@ Cast time 0.9 s
 - Storm duration is 12 seconds
 - Hits one target every 0.35 seconds
 - Can Hit each enemy only once every 0.5 seconds
-- Drenched enemies receive 25% more Freeze buildup
-- Drenched enemies have 50% more chance to be Shocked
-- Drenched lingers for 2 second duration
+- Drenched lingers on targets for a 2 second duration
 - Limit 1 Thunderstorm
 
 | Level | Req. level | Cost | Deals # to # Lightning Damage | Cannot Drench enemies above level # |
@@ -41,4 +39,4 @@ Cast time 0.9 s
 | 19 | 84 | 117 Mana | 4 / 155 | — |
 | 20 | 90 | 129 Mana | 5 / 179 | — |
 
-At 20% quality: Drenched enemies receive 5% more Freeze buildup; Drenched enemies have 10% more chance to be Shocked
+At 20% quality: 20% more Drenched Magnitudes

@@ -1,16 +1,13 @@
 # Armour Breaker
 
 Skill gem · Tier 3 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Strike, Physical
+Tags: Attack, Melee, Strike, AoE, Physical
 Weapon: Any Mace
 
 Strike with a forceful blow, knocking enemies back and weakening their Armour.
 
-Attack speed 80% of base
-
-- +0.2 metres to Melee Strike Range
+- 30% more attack speed while Dual Wielding
 - Knocks Back Enemies
-- 40% more attack speed while Dual Wielding
 
 | Level | Req. level | Cost | Attack damage | Hits Break # Armour |
 |---|---|---|---|---|
@@ -35,4 +32,4 @@ Attack speed 80% of base
 | 19 | 84 | 35 Mana | 170% of base | 4120 |
 | 20 | 90 | 38 Mana | 181% of base | 4918 |
 
-At 20% quality: Break 20% increased Armour
+At 20% quality: Breaks 20% more Armour

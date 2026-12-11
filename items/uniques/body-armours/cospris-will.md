@@ -5,7 +5,6 @@ League: Rise of the Abyssal
 
 Implicit:
 - Grants Skill: Level (1-20) [Withering Presence](../../../skills/withering-presence.md)
-- 5% increased Movement Speed
 
 Mods:
 - (150-200)% increased Evasion and Energy Shield

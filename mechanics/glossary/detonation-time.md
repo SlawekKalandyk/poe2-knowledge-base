@@ -1,3 +1,3 @@
 # Detonation Time
 
-Skills with a Detonation Time Detonate once this time has elapsed. This time is not affected by duration modifiers.
+Skills with a Detonation Time detonate once this time has elapsed. This time is not affected by duration modifiers.

@@ -5,6 +5,6 @@ Tags: Support, Storm
 Support family: Advancing Storm
 Supports skills of type: Storm
 
-Supports Storm skills, causing them to appear at the user's location and move towards the target location.
+Supports Storm Skills, causing them to appear at the user's location and move towards the target location.
 
 - Supported Skills originate from the player and move towards the target location

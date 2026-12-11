@@ -10,7 +10,7 @@ Cast time 1 s · Reserves 30 Spirit
 
 - Elemental Ailment Threshold
 
-| Level | Req. level | Enemies in your Presence have #% reduced | Enemies in your Presence have #% reduced Stun Threshold |
+| Level | Req. level | Enemies in your Presence have #% less | Enemies in your Presence have #% less Stun Threshold |
 |---|---|---|---|
 | 1 |  | 15 | 15 |
 | 2 | 3 | 15 | 16 |

@@ -1,7 +1,7 @@
 # Walking Calamity
 
 Skill gem · Tier 13 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Shapeshift, Buff, Bear, AoE, Trigger, Fire, Duration, Conditional
+Tags: Attack, Shapeshift, Buff, Bear, Trigger, AoE, Fire, Duration, Conditional
 Weapon: Talisman
 
 Build Glory by gaining Rage while already at maximum Rage. When you have maximum Glory, roar to the heavens to bring them down upon your enemies. For the duration of the Skill, meteors rain down around you and you Gain Fire damage and Rage regeneration. This Skill's effects are suppressed if you leave Bear form, but will resume if you return to Bear form before the duration expires.

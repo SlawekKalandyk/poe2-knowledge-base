@@ -1,7 +1,7 @@
 # Shockchain Arrow
 
 Skill gem · Tier 11 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Lightning, Chaining, Payoff, Repeatable
+Tags: Attack, Projectile, AoE, Lightning, Duration, Chaining, Payoff, Repeatable
 Weapon: Bow
 
 Fire a Lightning-charged arrow that homes in on enemies afflicted by Lightning Ailments. Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain, the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits, but not Electrocution.

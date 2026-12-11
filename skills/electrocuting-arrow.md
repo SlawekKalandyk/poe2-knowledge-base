@@ -1,7 +1,7 @@
 # Electrocuting Arrow
 
 Skill gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Lightning, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Lightning, Duration, Repeatable
 Weapon: Bow
 
 Fire an electrifying arrow that explodes in an Area on Hit. Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution. This rod is removed when the enemy is next Electrocuted.
@@ -11,6 +11,7 @@ Attack speed 110% of base
 - Converts 80% of Physical damage to Lightning damage
 - Cannot Chain
 - Cannot Pierce
+- Hits against targets with attached Rods Gain 20% of Damage as extra Lightning Damage
 - Arrow duration is 25 seconds
 
 | Level | Req. level | Cost | Attack damage |
@@ -36,4 +37,4 @@ Attack speed 110% of base
 | 19 | 84 | 42 Mana | 238% of base |
 | 20 | 90 | 46 Mana | 250% of base |
 
-At 20% quality: Hits against targets with attached Rods gain 10% of Damage as extra Lightning Damage
+At 20% quality: Hits against targets with attached Rods Gain 10% of Damage as extra Lightning Damage

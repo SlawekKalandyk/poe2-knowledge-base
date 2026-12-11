@@ -1,14 +1,15 @@
 # Stampede
 
 Skill gem · Tier 11 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Duration, Travel
+Tags: Attack, Melee, Slam, AoE, Duration, Travel
 Weapon: Any Mace
 
-Charges forward, cracking the earth and leaving a patch of Jagged Ground with every footstep. At the end of your charge, a massive leaping Slam damages enemies and causes all nearby patches of Jagged Ground to explode, damaging enemies standing on them. Once you begin your charge, the use speed of this Skill is affected by movement speed instead of Attack speed.
+Charge forward, cracking the earth and leaving a patch of Jagged Ground with every footstep. At the end of your charge, a massive leaping Slam damages enemies and causes all nearby patches of Jagged Ground to explode, damaging enemies standing on them. The speed of this Skill is affected by movement speed instead of Attack speed.
 
-- While Dual Wielding, both weapons hit with 30% less damage
 - Run speed is affected by movement speed modifiers instead of Attack speed modifiers
-- Jagged Ground duration is 6 seconds
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
+- Creates Jagged Ground with base 6 seconds duration
 - Impact and Jagged Ground radius are 1.2 metres
 
 | Level | Req. level | Cost | Attack damage |
@@ -65,4 +66,4 @@ Charges forward, cracking the earth and leaving a patch of Jagged Ground with ev
 
 - Attack damage: 40% of base
 
-At 20% quality: 20% chance to cause an additional Aftershock
+At 20% quality: 20% Surpassing chance to cause an Aftershock

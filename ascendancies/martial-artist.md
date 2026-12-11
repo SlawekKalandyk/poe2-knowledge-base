@@ -34,7 +34,7 @@ Path: Additional Power Charge Chance (10% chance when you gain a Power Charge to
 - 100% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy, up to a maximum of 30
 - Lose a Mountain's Teaching when you are Hit, or when you use or Sustain an Attack that benefits from Mountain's Teachings
 
-Path: Immobilisation Buildup (20% increased Immobilisation buildup)
+Path: Immobilisation Buildup (20% increased Immobilisation Buildup)
 
 ## Way of the Stonefist
 

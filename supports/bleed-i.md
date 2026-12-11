@@ -1,11 +1,12 @@
 # Bleed I
 
-Support gem · Tier 1 · Attributes: Strength 100%
+Support gem · Attributes: Strength 100%
 Tags: Support, Physical
 Support family: Bleed
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
+No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, giving it a chance to inflict Bleeding.
+Supports any Skill that Hits, giving it a chance to inflict Bleeding.
 
 Cost multiplier 120%
 

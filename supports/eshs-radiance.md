@@ -4,10 +4,10 @@ Support gem · Attributes: Intelligence 100%
 Tags: Support, Lineage, Lightning, Chaos
 Lineage support
 Support family: Breachlord
-Supports skills of type: Damage or Attack
+Supports skills of type: Hit
 No tier: not cut from an uncut gem
 
-Supports Skills that can cause Damaging Hits, granting extra Chaos damage and causing Chaos damage to Contribute to Shock.
+Supports Skills that Hit, granting extra Chaos damage and causing Chaos damage to Contribute to Shock.
 
 > "Where life once thrived, now only metal grows, inching
 > like endless worms through the ash. Where silence fell,

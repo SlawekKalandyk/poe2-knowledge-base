@@ -6,6 +6,7 @@ League: Dawn of the Hunt
 Implicit:
 - Grants Skill: [Spear Throw](../../../skills/spear-throw.md)
 - Grants Skill: Level (1-20) [Chaotic Surge](../../../skills/chaotic-surge.md)
+- Physical Damage with Hits is Lucky
 
 Mods:
 - (15-20)% increased Attack Speed

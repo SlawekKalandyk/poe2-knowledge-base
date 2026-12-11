@@ -1,15 +1,12 @@
 # Hand of Chayula
 
 Skill gem · Tier 9 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Strike, Chaos, Meta
+Tags: Attack, Melee, Strike, AoE, Chaos, Meta
 Weapon: Quarterstaff
 
 Dash to an enemy and Strike them, triggering socketed Marks with increased effect and applying socketed Curses with increased duration.
 
-Attack speed 89% of base
-
 - Converts 73% of Physical damage to Chaos damage
-- +0.35 seconds to Total Attack Time
 - Can't be Evaded
 
 | Level | Req. level | Cost | Attack damage |

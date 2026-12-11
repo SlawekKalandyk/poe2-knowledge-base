@@ -1,7 +1,7 @@
 # Skeletal Arsonist
 
 Skill gem · Tier 3 · Attributes: Intelligence 100%
-Tags: Minion, Persistent, Fire, Detonator
+Tags: Minion, Persistent, Fire, Detonator, Undead
 
 Activate to summon bomb-throwing, Reviving Skeletal Arsonists that can detonate other Minions on Command.
 

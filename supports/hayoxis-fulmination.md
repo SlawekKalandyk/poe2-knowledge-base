@@ -1,15 +1,15 @@
 # Hayoxi's Fulmination
 
 Support gem · Attributes: Intelligence 100%
-Tags: Support, Lineage, Spell, AoE, Trigger, Physical, Lightning, Cold, Fire, Chaos, Curse
+Tags: Support, Lineage, Spell, Trigger, AoE, Physical, Lightning, Cold, Fire, Chaos, Curse
 Lineage support
 Support family: Cursed Ground
 Supports skills of type: AppliesCurse
-Can't support: Cooldown + not SupportedByHayoxi or SummonsTotem or UsedByTotem or Trapped or RemoteMined or Vaal or Channel or Attack or Triggered
+Can't support: Cooldown + not SupportedByHayoxi or UsedByProxy or Vaal or Channel or Attack or Triggered or CannotHaveCooldown
 Adds skill types: Cooldown or SupportedByHayoxi or Limit
 No tier: not cut from an uncut gem
 
-Supports Curse Skills, giving them a short cooldown but causing them to create areas which Curse enemies so long as they are within them. Cursed areas from Supported Skills gather power before erupting in a column of annihilating light after a moderate delay.
+Supports Curse Skills you use yourself, giving them a short Cooldown but causing them to create areas which Curse targets so long as they are within them. Cursed areas from Supported Skills gather power before Triggering Annihilation after a moderate delay.
 
 > The Architect of Destruction slipped explosive powder
 > under the royal temple one pinch at a time. For years,
@@ -23,6 +23,8 @@ Cooldown 2 s
 - Trigger Annihilation when Cursed Ground from Supported Skills have persisted for 7 seconds
 
 ## Also grants: Annihilation
+
+A column of annihilating light erupts from Cursed Ground, repeatedly damaging enemies.
 
 - Critical hit chance: 9%
 - Impact radius is 1.7 metres
@@ -51,5 +53,3 @@ Cooldown 2 s
 | 18 |  | 643 / 964 |
 | 19 |  | 739 / 1109 |
 | 20 |  | 850 / 1275 |
-
-Cost: 0 Mana

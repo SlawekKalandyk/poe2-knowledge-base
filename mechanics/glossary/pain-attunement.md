@@ -1,4 +1,4 @@
 # Pain Attunement
 
-30% less Critical Damage Bonus when on Full Life
-30% more Critical Damage Bonus when on Low Life
+Deal 20% more Damage for 8 seconds when you are Hit by an Enemy while on Low Life
+Hits against you have 50% more Critical Damage Bonus

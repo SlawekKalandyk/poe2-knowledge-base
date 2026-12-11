@@ -7,7 +7,7 @@ Support family: Uhtred of Kalguur
 Can't support: SingleLevelSkill
 No tier: not cut from an uncut gem
 
-Supports Skills which can gain levels, granting them additional levels provided exactly two other supports are used with the supported Skill. Does not support skills which do not have levels.
+Supports Skills which have levels, granting them many additional levels as long as exactly two other Support Gems are Supporting the Skill.
 
 > Studying the ill omens of the stars, Uhtred came to suspect
 > something was very wrong among the first Kalguurans.

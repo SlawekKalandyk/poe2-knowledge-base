@@ -59,60 +59,66 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Crystalising | 81 | Adds (112-124) to (168-189) Cold Damage |
-| T2 | prefix | Entombing | 75 | Adds (84-107) to (126-161) Cold Damage |
-| T3 | prefix | Polar | 65 | Adds (60-80) to (92-121) Cold Damage |
-| T4 | prefix | Glaciated | 60 | Adds (46-57) to (70-88) Cold Damage |
-| T5 | prefix | Frozen | 54 | Adds (32-43) to (49-66) Cold Damage |
-| T6 | prefix | Freezing | 46 | Adds (25-30) to (38-46) Cold Damage |
-| T7 | prefix | Frigid | 33 | Adds (16-23) to (25-35) Cold Damage |
-| T8 | prefix | Icy | 16 | Adds (10-14) to (15-23) Cold Damage |
-| T9 | prefix | Chilled | 8 | Adds (5-8) to (9-14) Cold Damage |
+| T1 | prefix | Crystalising | 81 | Adds (102-114) to (154-173) Cold Damage |
+| T2 | prefix | Entombing | 75 | Adds (77-98) to (115-148) Cold Damage |
+| T3 | prefix | Polar | 65 | Adds (55-74) to (84-111) Cold Damage |
+| T4 | prefix | Glaciated | 60 | Adds (42-53) to (64-81) Cold Damage |
+| T5 | prefix | Frozen | 54 | Adds (29-40) to (45-61) Cold Damage |
+| T6 | prefix | Freezing | 46 | Adds (23-28) to (35-43) Cold Damage |
+| T7 | prefix | Frigid | 33 | Adds (15-22) to (23-32) Cold Damage |
+| T8 | prefix | Icy | 16 | Adds (9-13) to (14-22) Cold Damage |
+| T9 | prefix | Chilled | 8 | Adds (5-8) to (8-13) Cold Damage |
 | T10 | prefix | Frosted | 1 | Adds (2-3) to (4-6) Cold Damage |
 
 ### Adds # to # Fire Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Carbonising | 81 | Adds (135-156) to (205-236) Fire Damage |
-| T2 | prefix | Cremating | 75 | Adds (102-130) to (155-198) Fire Damage |
-| T3 | prefix | Blasting | 65 | Adds (73-97) to (112-149) Fire Damage |
-| T4 | prefix | Incinerating | 60 | Adds (56-70) to (84-107) Fire Damage |
-| T5 | prefix | Scorching | 54 | Adds (39-53) to (59-80) Fire Damage |
-| T6 | prefix | Flaming | 46 | Adds (30-37) to (45-56) Fire Damage |
-| T7 | prefix | Burning | 33 | Adds (19-27) to (30-42) Fire Damage |
-| T8 | prefix | Smoking | 16 | Adds (11-17) to (19-28) Fire Damage |
-| T9 | prefix | Smouldering | 8 | Adds (6-9) to (10-16) Fire Damage |
+| T1 | prefix | Carbonising | 81 | Adds (123-143) to (187-216) Fire Damage |
+| T2 | prefix | Cremating | 75 | Adds (93-119) to (142-182) Fire Damage |
+| T3 | prefix | Blasting | 65 | Adds (67-89) to (102-137) Fire Damage |
+| T4 | prefix | Incinerating | 60 | Adds (51-64) to (77-98) Fire Damage |
+| T5 | prefix | Scorching | 54 | Adds (36-49) to (54-74) Fire Damage |
+| T6 | prefix | Flaming | 46 | Adds (27-34) to (41-52) Fire Damage |
+| T7 | prefix | Burning | 33 | Adds (17-25) to (27-39) Fire Damage |
+| T8 | prefix | Smoking | 16 | Adds (10-16) to (17-26) Fire Damage |
+| T9 | prefix | Smouldering | 8 | Adds (5-9) to (9-15) Fire Damage |
 | T10 | prefix | Heated | 1 | Adds (2-4) to (5-7) Fire Damage |
 
 ### Adds # to # Lightning Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Vapourising | 81 | Adds (1-19) to (310-358) Lightning Damage |
-| T2 | prefix | Electrocuting | 75 | Adds (1-16) to (239-300) Lightning Damage |
-| T3 | prefix | Discharging | 65 | Adds (1-13) to (168-231) Lightning Damage |
-| T4 | prefix | Shocking | 60 | Adds (1-8) to (128-162) Lightning Damage |
-| T5 | prefix | Arcing | 54 | Adds (1-6) to (93-122) Lightning Damage |
-| T6 | prefix | Sparking | 46 | Adds (1-4) to (80-88) Lightning Damage |
-| T7 | prefix | Crackling | 33 | Adds (1-4) to (53-76) Lightning Damage |
-| T8 | prefix | Snapping | 16 | Adds (1-3) to (31-43) Lightning Damage |
-| T9 | prefix | Buzzing | 8 | Adds (1-2) to (19-27) Lightning Damage |
-| T10 | prefix | Humming | 1 | Adds 1 to (7-10) Lightning Damage |
+| T1 | prefix | Vapourising | 81 | Adds (1-18) to (283-328) Lightning Damage |
+| T2 | prefix | Electrocuting | 75 | Adds (1-15) to (219-275) Lightning Damage |
+| T3 | prefix | Discharging | 65 | Adds (1-12) to (154-212) Lightning Damage |
+| T4 | prefix | Shocking | 60 | Adds (1-8) to (117-149) Lightning Damage |
+| T5 | prefix | Arcing | 54 | Adds (1-6) to (85-112) Lightning Damage |
+| T6 | prefix | Sparking | 46 | Adds (1-4) to (73-81) Lightning Damage |
+| T7 | prefix | Crackling | 33 | Adds (1-4) to (48-70) Lightning Damage |
+| T8 | prefix | Snapping | 16 | Adds (1-3) to (28-40) Lightning Damage |
+| T9 | prefix | Buzzing | 8 | Adds (1-2) to (17-25) Lightning Damage |
+| T10 | prefix | Humming | 1 | Adds 1 to (6-10) Lightning Damage |
 
 ### Adds # to # Physical Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Flaring | 75 | Adds (37-55) to (63-94) Physical Damage |
-| T2 | prefix | Tempered | 65 | Adds (29-44) to (50-75) Physical Damage |
-| T3 | prefix | Razor-sharp | 60 | Adds (23-35) to (39-59) Physical Damage |
-| T4 | prefix | Annealed | 54 | Adds (19-29) to (33-49) Physical Damage |
-| T5 | prefix | Gleaming | 46 | Adds (14-21) to (25-37) Physical Damage |
-| T6 | prefix | Honed | 33 | Adds (11-17) to (20-30) Physical Damage |
-| T7 | prefix | Polished | 16 | Adds (8-12) to (15-22) Physical Damage |
-| T8 | prefix | Burnished | 8 | Adds (5-8) to (10-15) Physical Damage |
+| T1 | prefix | Flaring | 75 | Adds (34-51) to (58-86) Physical Damage |
+| T2 | prefix | Tempered | 65 | Adds (27-41) to (46-69) Physical Damage |
+| T3 | prefix | Razor-sharp | 60 | Adds (21-32) to (36-54) Physical Damage |
+| T4 | prefix | Annealed | 54 | Adds (17-27) to (30-45) Physical Damage |
+| T5 | prefix | Gleaming | 46 | Adds (13-20) to (23-34) Physical Damage |
+| T6 | prefix | Honed | 33 | Adds (10-16) to (18-28) Physical Damage |
+| T7 | prefix | Polished | 16 | Adds (7-11) to (14-21) Physical Damage |
+| T8 | prefix | Burnished | 8 | Adds (5-8) to (9-14) Physical Damage |
 | T9 | prefix | Glinting | 1 | Adds (2-3) to (5-7) Physical Damage |
+
+### #% chance when you gain an Endurance Charge to gain an additional Endurance Charge (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Endurance | 50 | (30-50)% chance when you gain an Endurance Charge to gain an additional Endurance Charge |
 
 ### #% increased Attack Speed (suffix)
 
@@ -127,16 +133,16 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 | T7 | suffix | of Ease | 11 | (8-10)% increased Attack Speed |
 | T8 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Stun Duration (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Concussion | 71 | (27-30)% increased Stun Duration |
-| T2 | suffix | of Staggering | 58 | (23-26)% increased Stun Duration |
-| T3 | suffix | of Slamming | 44 | (20-22)% increased Stun Duration |
-| T4 | suffix | of Stunning | 30 | (17-19)% increased Stun Duration |
-| T5 | suffix | of Dazing | 18 | (14-16)% increased Stun Duration |
-| T6 | suffix | of Impact | 5 | (11-13)% increased Stun Duration |
+| T1 | suffix | of Unmaking | 73 | (57-66)% increased Critical Hit Chance |
+| T2 | suffix | of Ruin | 59 | (47-56)% increased Critical Hit Chance |
+| T3 | suffix | of Calamity | 44 | (37-46)% increased Critical Hit Chance |
+| T4 | suffix | of Disaster | 30 | (27-36)% increased Critical Hit Chance |
+| T5 | suffix | of Havoc | 20 | (17-26)% increased Critical Hit Chance |
+| T6 | suffix | of Menace | 1 | (10-16)% increased Critical Hit Chance |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -147,6 +153,13 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 | T3 | suffix | of the Talented | 40 | 25% reduced Attribute Requirements |
 | T4 | suffix | of the Apt | 32 | 20% reduced Attribute Requirements |
 | T5 | suffix | of the Worthy | 24 | 15% reduced Attribute Requirements |
+
+### #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Earthquake | 70 | (21-30)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock |
+| T2 | suffix | of Tremors | 50 | (11-20)% Surpassing chance for Slam Skills you use yourself to cause an Aftershock |
 
 ### +# to Accuracy Rating; #% increased Light Radius (suffix)
 
@@ -164,6 +177,13 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 | T2 | suffix | of Battle | 55 | +4 to Level of all Melee Skills |
 | T3 | suffix | of Conflict | 36 | +3 to Level of all Melee Skills |
 | T4 | suffix | of Dueling | 18 | +2 to Level of all Melee Skills |
+
+### +# to Maximum Rage (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Berserking | 75 | +(13-18) to Maximum Rage |
+| T2 | suffix | of Raging | 55 | +(8-12) to Maximum Rage |
 
 ### +# to Strength (suffix)
 
@@ -189,16 +209,12 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 | T5 | suffix | of Anger | 21 | +(12-13)% to Critical Damage Bonus |
 | T6 | suffix | of Ire | 8 | +(10-11)% to Critical Damage Bonus |
 
-### +#% to Critical Hit Chance (suffix)
+### Break #% increased Armour (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance |
-| T2 | suffix | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance |
-| T3 | suffix | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance |
-| T4 | suffix | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance |
-| T5 | suffix | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance |
-| T6 | suffix | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance |
+| T1 | suffix | of Shattering | 70 | Break (76-100)% increased Armour |
+| T2 | suffix | of Cracking | 55 | Break (50-75)% increased Armour |
 
 ### Causes #% increased Stun Buildup (suffix)
 
@@ -237,6 +253,13 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 | T7 | suffix | of Osmosis | 12 | Gain (4-5) Mana per enemy killed |
 | T8 | suffix | of Absorption | 1 | Gain (2-3) Mana per enemy killed |
 
+### Generate # Glory when you kill an enemy (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Champion | 75 | Generate 2 Glory when you kill an enemy |
+| T2 | suffix | of the Arena | 45 | Generate 1 Glory when you kill an enemy |
+
 ### Grants # Life per Enemy Hit (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -264,6 +287,18 @@ Modifiers that can roll on two hand maces. One table per mod group (only one mod
 | T3 | suffix | of the Arid | 38 | Leeches (6-6.9)% of Physical Damage as Mana |
 | T4 | suffix | of the Parched | 21 | Leeches (5-5.9)% of Physical Damage as Mana |
 
+### Skills which create Fissures have a #% chance to create an additional Fissure (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Earthshattering | 55 | Skills which create Fissures have a (40-60)% chance to create an additional Fissure |
+
+### Warcries Empower an additional Attack (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Roaring | 45 | Warcries Empower an additional Attack |
+
 ## Desecrated modifiers
 
 The game's desecrated (veiled) modifiers.
@@ -286,23 +321,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | (110-154)% increased Physical Damage; 15% reduced Attack Speed |
 
-### Attacks with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+### +# to maximum number of Summoned Totems which use Melee Attacks (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Attacks with this Weapon Penetrate (15-25)% Cold Resistance |
-
-### Attacks with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | Attacks with this Weapon Penetrate (15-25)% Fire Resistance |
-
-### Attacks with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Attacks with this Weapon Penetrate (15-25)% Lightning Resistance |
+| T1 | desecrated prefix | Ulaman's | 65 | +1 to maximum number of Summoned Totems which use Melee Attacks |
 
 ### Empowered Attacks deal #% increased Damage (desecrated prefix)
 
@@ -310,17 +333,23 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | Empowered Attacks deal (86-99)% increased Damage |
 
-### Melee Attack Skills have +# to maximum number of Summoned Totems (desecrated prefix)
+### Hits with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Melee Attack Skills have +1 to maximum number of Summoned Totems |
+| T1 | desecrated prefix | Kurgal's | 65 | Hits with this Weapon Penetrate (15-25)% Cold Resistance |
 
-### #% chance for Mace Slam Skills you use yourself to cause an additional Aftershock (desecrated suffix)
+### Hits with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (16-23)% chance for Mace Slam Skills you use yourself to cause an additional Aftershock |
+| T1 | desecrated prefix | Amanamu's | 65 | Hits with this Weapon Penetrate (15-25)% Fire Resistance |
+
+### Hits with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
 
 ### #% increased Cost Efficiency of Attacks (desecrated suffix)
 
@@ -353,6 +382,12 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Ulaman | 65 | (15-20)% of Skill Mana Costs Converted to Life Costs |
 
+### #% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | (20-27)% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock |
+
 ### Break Armour equal to #% of Physical Damage dealt (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -368,12 +403,6 @@ The game's desecrated (veiled) modifiers.
 ## Corrupted implicits
 
 Implicits a corruption can add.
-
-### #% chance to cause Bleeding on Hit (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to cause Bleeding on Hit |
 
 ### #% increased Attack Speed (corrupted implicit)
 

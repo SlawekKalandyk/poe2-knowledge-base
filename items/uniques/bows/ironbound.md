@@ -4,7 +4,7 @@ Unique bows · Base: Warden Bow
 League: Runes of Aldur
 
 Implicit:
-- (25-35)% chance to Chain an additional time
+- Projectile Attacks have (25-35)% chance to Chain
 
 Mods:
 - +(100-150) to Armour

@@ -4,7 +4,7 @@ Unique body armours · Base: Corvus Mantle
 League: Dawn of the Hunt
 
 Implicit:
-- +(20-30) to Spirit
+- Temporary Minion Skills have +(1-2) to Limit of Minions summoned
 
 Mods:
 - (80-120)% increased Armour and Energy Shield

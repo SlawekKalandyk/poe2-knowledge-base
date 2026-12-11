@@ -3,7 +3,7 @@
 You've got a weapon, I'll wield it. Just tell me where to point it. I've seen the highs and horrors of war, and I'll do whatever it takes to survive. If you've got coin, I'm your man.
 
 - Base attributes: Str 11, Dex 11, Int 7
-- Shares its passive tree start with: Duelist (not a playable class)
+- Shares its passive tree start with: Duelist
 
 ## Ascendancies
 

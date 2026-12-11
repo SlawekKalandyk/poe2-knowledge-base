@@ -2,11 +2,11 @@
 
 Support gem · Tier 5 · Attributes: Strength 100%
 Tags: Support, Attack, Melee, Strike
-Support family: Ancestral Call
-Supports skills of type: MeleeSingleTarget or SpecialAncestralBoost
-Can't support: CannotSpiritStrike or Channel or UsedByProxy or Triggered or Persistent
+Support family: Boosted Strike
+Supports skills of type: Strike or SpecialAncestralBoost
+Can't support: CannotSpiritStrike or UsedByProxy or Triggered or Persistent or HasUsageCondition + not IsTempestBell
 
-Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Channelled Skills and does not modify Skills used by Minions.
+Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Skills used by Minions or Skills with a Usage Condition.
 
 Cost multiplier 120%
 

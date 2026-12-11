@@ -8,8 +8,7 @@ Can't support: MinionsAreUndamagable
 Adds skill types: CausesBurning
 No tier: not cut from an uncut gem
 
-Supports skills which create Minions which can be damaged, causing them and enemies near them to Ignite. The damage of the Ignite is based on the Life of the supported Minion.
+Supports Skills which create damageable Minions, causing them and targets near them to Ignite. The damage of the Ignite is based on the Life of the Supported Minion.
 
-- Minions from Supported Skills take 10% of their maximum Life as Fire Damage per second
-- Minions from Supported Skills have +20% to Fire Resistance
-- Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life
+- Minions from Supported Skills take 20% of their maximum Life as Fire Damage per second
+- Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 15% of Minion's Maximum Life

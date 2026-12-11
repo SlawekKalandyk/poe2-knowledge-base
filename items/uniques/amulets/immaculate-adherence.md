@@ -11,5 +11,5 @@ Mods:
 - Cannot have Energy Shield
 - Convert 100% of maximum Energy Shield to maximum Divinity
 - (0-100)% increased maximum Divinity
-- 20% reduced maximum Divinity per Corrupted Item Equipped
+- 50% reduced maximum Divinity per Corrupted Item Equipped
 - Skills Cost Divinity instead of Mana or Life

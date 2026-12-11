@@ -8,5 +8,5 @@ Implicit:
 Mods:
 - (80-100)% increased Spell Damage
 - Gain (10-15) Life per enemy killed
-- 25% chance to inflict Bleeding on Hit
+- 25% chance to inflict Bleeding
 - 25% of Spell Mana Cost Converted to Life Cost

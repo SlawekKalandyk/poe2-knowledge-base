@@ -3,11 +3,11 @@
 Support gem · Attributes: Strength 100%
 Tags: Support
 Support family: Rusted Spikes
-Supports skills of type: Damage or Attack or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: DegenOnlySpellDamage
 No tier: not cut from an uncut gem
 
-Supports Skills which deal Damage with Hits. When Supported Skills Pin an Enemy, they also Aggravate Bleeding on that Enemy.
+Supports Skills which deal damage with Hits. When Supported Skills Pin a target, they also Aggravate Bleeding on that target.
 
 Cost multiplier 110%
 

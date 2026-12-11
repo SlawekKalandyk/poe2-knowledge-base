@@ -4,7 +4,7 @@ Support gem · Tier 4 · Attributes: Strength 100%
 Tags: Support, Warcry, AoE, Conditional
 Support family: Echoing Cry
 Supports skills of type: Warcry
-Can't support: HasUsageCondition + not SupportedByEchoingCry
+Can't support: HasUsageCondition + not SupportedByEchoingCry or CannotHaveUsageCondition
 Adds skill types: HasUsageCondition or SupportedByEchoingCry
 
 Supports Warcries. Supported Skills Echo twice, and their area grows larger each time, but are less effective and require you to have travelled a certain distance before use.

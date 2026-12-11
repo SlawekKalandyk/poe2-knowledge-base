@@ -233,11 +233,11 @@ Modifiers that can roll on boots. One table per mod group (only one mod of a gro
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Athlete's | 60 | +(120-149) to maximum Life |
-| T2 | prefix | Virile | 54 | +(100-119) to maximum Life |
-| T3 | prefix | Rotund | 46 | +(85-99) to maximum Life |
-| T4 | prefix | Robust | 38 | +(70-84) to maximum Life |
-| T5 | prefix | Stout | 33 | +(60-69) to maximum Life |
+| T1 | prefix | Athlete's | 60 | +(140-159) to maximum Life |
+| T2 | prefix | Virile | 54 | +(120-139) to maximum Life |
+| T3 | prefix | Rotund | 46 | +(100-119) to maximum Life |
+| T4 | prefix | Robust | 38 | +(80-99) to maximum Life |
+| T5 | prefix | Stout | 33 | +(60-79) to maximum Life |
 | T6 | prefix | Stalwart | 24 | +(40-59) to maximum Life |
 | T7 | prefix | Sanguine | 16 | +(30-39) to maximum Life |
 | T8 | prefix | Healthy | 6 | +(20-29) to maximum Life |

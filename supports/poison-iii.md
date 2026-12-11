@@ -1,11 +1,12 @@
 # Poison III
 
-Support gem · Tier 5 · Attributes: Dexterity 100%
+Support gem · Attributes: Dexterity 100%
 Tags: Support, Chaos
 Support family: Poison
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
+No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, giving it a chance to Poison enemies and causing it to inflict more powerful Poisons against Bleeding Enemies.
+Supports any Skill that Hits, giving it a chance to Poison targets and causing it to inflict more powerful Poisons against Bleeding targets.
 
 Cost multiplier 120%
 

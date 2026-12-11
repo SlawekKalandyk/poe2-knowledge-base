@@ -1,7 +1,7 @@
 # Tempest Bell
 
 Skill gem · Tier 3 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Sustained, Duration, Conditional
+Tags: Attack, Melee, AoE, Sustained, Duration, Conditional
 Weapon: Quarterstaff
 
 Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo, use this skill to cause the Bell on your staff to grow to massive size as you drop it on the ground. The Bell damages enemies on impact and can be Hit by your skills, creating a damaging shockwave. Elemental Ailments applied to the Bell cause its shockwaves to deal extra damage of the corresponding type, and Hits which would have caused Knockback increase the area of effect of the shockwaves.
@@ -9,7 +9,6 @@ Build Combo by successfully Striking Enemies with other skills. After reaching m
 Attack speed 120% of base · Cooldown 0.5 s
 
 - Requires 4 Combo to use
-- This Skill loses Combo if it generates no Combo for 8 seconds
 - Bell duration is 6 seconds
 - Bell is destroyed after 10 Hits
 - Can be Ancestrally Boosted as though a Strike

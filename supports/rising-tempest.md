@@ -3,12 +3,11 @@
 Support gem · Tier 2 · Attributes: Intelligence 100%
 Tags: Support
 Support family: Rising Tempest
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
-Can't support: Minion or Persistent
+Supports skills of type: Hit
 
-Supports Skills which deal Damage, raising Elemental Damage dealt for each Skill used Recently of a different Elemental type. Cannot support Minion Skills.
+Supports Skills which deal damage, raising Elemental damage dealt for each Elemental Type of Skills used in the past 8 seconds. Cannot Support Skills used by Minions.
 
 Cost multiplier 120%
 
 - Supported Skills deal 12% more Elemental Damage for each
-- Skill used Recently of a different Elemental type
+- Elemental Type of Skills used in the past 8 seconds

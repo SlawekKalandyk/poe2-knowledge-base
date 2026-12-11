@@ -6,7 +6,7 @@ Variants: Helmet, Body Armour, Gloves, Boots, Shield
 
 Implicit:
 - Has (1-3) Charm Slot
-- Flasks gain 0.17 charges per Second
+- Flasks gain (0.25-0.33) charges per Second
 
 Mods:
 - (50-100)% increased effect of Socketed Augment Items

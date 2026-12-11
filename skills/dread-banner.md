@@ -14,32 +14,33 @@ At 20% quality: 10% increased Reservation Efficiency
 
 Cast time 0.5 s
 
-- Generates 100% of Monster Power as Glory for this Skill on Hitting with an Attack
-- Requires 200 Glory to use
-- Banner Aura radius is 6 metres
+- This skill generates 50% less Glory from Unique Monsters
+- Requires 100 Glory to use
+- This skill generates 100% of Monster Power as Glory when you Hit with an Attack
 - Aura grants +4% to all Maximum Elemental Resistances
 - Aura grants 60% more Elemental Ailment Threshold
 - Aura grants 0.5 Flask charges per second
+- Banner duration is 10 seconds
 
-| Level | Req. level | Banner duration is # seconds |
+| Level | Req. level | Banner Aura radius is # metres |
 |---|---|---|
-| 1 |  | 6 |
-| 2 | 3 | 6.2 |
-| 3 | 6 | 6.4 |
-| 4 | 10 | 6.6 |
-| 5 | 14 | 6.8 |
-| 6 | 18 | 7 |
-| 7 | 22 | 7.2 |
-| 8 | 26 | 7.4 |
-| 9 | 31 | 7.6 |
-| 10 | 36 | 7.8 |
-| 11 | 41 | 8 |
-| 12 | 46 | 8.2 |
-| 13 | 52 | 8.4 |
-| 14 | 58 | 8.6 |
-| 15 | 64 | 8.8 |
-| 16 | 66 | 9 |
-| 17 | 72 | 9.2 |
-| 18 | 78 | 9.4 |
-| 19 | 84 | 9.6 |
-| 20 | 90 | 9.8 |
+| 1 |  | 4.5 |
+| 2 | 3 | 4.5 |
+| 3 | 6 | 4.5 |
+| 4 | 10 | 4.5 |
+| 5 | 14 | 4.6 |
+| 6 | 18 | 4.7 |
+| 7 | 22 | 4.8 |
+| 8 | 26 | 4.9 |
+| 9 | 31 | 5 |
+| 10 | 36 | 5.1 |
+| 11 | 41 | 5.2 |
+| 12 | 46 | 5.3 |
+| 13 | 52 | 5.4 |
+| 14 | 58 | 5.5 |
+| 15 | 64 | 5.6 |
+| 16 | 66 | 5.7 |
+| 17 | 72 | 5.8 |
+| 18 | 78 | 5.9 |
+| 19 | 84 | 6 |
+| 20 | 90 | 6.1 |

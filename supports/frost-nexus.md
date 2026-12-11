@@ -3,10 +3,10 @@
 Support gem · Tier 2 · Attributes: Intelligence 100%
 Tags: Support, AoE, Cold
 Support family: Frost Nexus
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 Adds skill types: CreatesGroundEffect
 
-Supports any skill that Hits enemies, causing it to create patches of Chilled Ground around Frozen enemies.
+Supports any Skill that Hits, causing it to create patches of Chilled Ground around Frozen targets.
 
 Cost multiplier 120%
 

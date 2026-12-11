@@ -5,7 +5,7 @@ Tags: Support
 Support family: Charge Profusion
 Supports skills of type: GeneratesCharges
 
-Supports skills that can generate Charges, giving them a chance to generate an additional Charge when they do so, as well as a chance to generate an additional Charge of a random type.
+Supports Skills that can generate Charges, giving them a chance to generate an additional Charge when they do so, as well as a chance to generate an additional Charge of a random type.
 
 Cost multiplier 120%
 

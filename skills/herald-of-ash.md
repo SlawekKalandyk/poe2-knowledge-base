@@ -1,7 +1,7 @@
 # Herald of Ash
 
 Skill gem · Tier 4 · Attributes: Strength 100%
-Tags: Buff, Persistent, AoE, Fire, Duration, Herald
+Tags: Attack, Buff, Persistent, AoE, Fire, Herald
 Weapon: Any Martial Weapon
 Granted by: Amulets bases (implicit); The Coming Calamity (unique Heroic Armour)
 
@@ -13,30 +13,31 @@ Reserves 30 Spirit
 
 ## Explosion
 
+- Always Ignites
 - Explosion radius is 1.2 metres
-- Ignite duration is 3 seconds
+- Overkill damage as unscalable Fire damage
 
-| Level | Req. level | An additional +#% of Overkill damage contributes to base Ignite damage |
+| Level | Req. level | Ignites as though dealing #% of |
 |---|---|---|
-| 1 |  | 16.67 |
-| 2 | 3 | 17 |
-| 3 | 6 | 17.33 |
-| 4 | 10 | 17.67 |
-| 5 | 14 | 18 |
-| 6 | 18 | 18.33 |
-| 7 | 22 | 18.67 |
-| 8 | 26 | 19 |
-| 9 | 31 | 19.33 |
-| 10 | 36 | 19.67 |
-| 11 | 41 | 20 |
-| 12 | 46 | 20.33 |
-| 13 | 52 | 20.67 |
-| 14 | 58 | 21 |
-| 15 | 64 | 21.33 |
-| 16 | 66 | 21.67 |
-| 17 | 72 | 22 |
-| 18 | 78 | 22.33 |
-| 19 | 84 | 22.67 |
-| 20 | 90 | 23 |
+| 1 |  | 30 |
+| 2 | 3 | 31 |
+| 3 | 6 | 32 |
+| 4 | 10 | 33 |
+| 5 | 14 | 34 |
+| 6 | 18 | 35 |
+| 7 | 22 | 36 |
+| 8 | 26 | 37 |
+| 9 | 31 | 38 |
+| 10 | 36 | 39 |
+| 11 | 41 | 40 |
+| 12 | 46 | 41 |
+| 13 | 52 | 42 |
+| 14 | 58 | 43 |
+| 15 | 64 | 44 |
+| 16 | 66 | 45 |
+| 17 | 72 | 46 |
+| 18 | 78 | 47 |
+| 19 | 84 | 48 |
+| 20 | 90 | 49 |
 
-At 20% quality: An additional +5% of Overkill damage contributes to base Ignite damage
+At 20% quality: Ignites as though dealing +5% of; Overkill damage as unscalable Fire damage

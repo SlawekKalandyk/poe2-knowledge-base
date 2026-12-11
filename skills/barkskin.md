@@ -34,4 +34,4 @@ Cast time 1 s · Reserves 30 Spirit
 | 19 | 84 | 61 |
 | 20 | 90 | 62 |
 
-At 20% quality: When Hit by an enemy, gain Armour equal to 5% of; Energy Shield lost
+At 20% quality: When Hit by an enemy, gain Armour equal to 15% of; Energy Shield lost

@@ -1,14 +1,14 @@
 # Trail of Caltrops
 
 Skill gem · Tier 8 · Attributes: Dexterity 100%
-Tags: Attack, Buff, Persistent, AoE, Projectile, Trigger, Physical, Duration, Hazard
+Tags: Attack, Buff, Persistent, Trigger, Projectile, AoE, Physical, Duration, Hazard
 Granted by: Amulets bases (implicit)
 
-While active, scatters caltrops in your wake when you dodge.
+While active, scatters caltrops in your wake when you dodge or use a Travel Skill.
 
 Reserves 30 Spirit
 
-- Scatters 3 caltrops when you dodge
+- Scatters 3 caltrops when you dodge or use a Travel Skill
 
 ## Also grants: Caltrops
 
@@ -42,7 +42,5 @@ Maims and deals Attack area damage when triggered by an Enemy. Caltrops are dest
 | 18 | 78 | 123% of base | 136 / 205 |
 | 19 | 84 | 133% of base | 147 / 221 |
 | 20 | 90 | 143% of base | 159 / 238 |
-
-Cost: 0 Mana
 
 At 20% quality: +5 to maximum number of Caltrops allowed

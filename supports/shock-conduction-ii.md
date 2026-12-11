@@ -3,10 +3,10 @@
 Support gem · Attributes: Intelligence 100%
 Tags: Support, AoE, Lightning
 Support family: Shock Conduction
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, giving it a chance to also Shock nearby enemies when you Shock an enemy. Always Shocks enemies which are Drenched.
+Supports any Skill that Hits, giving it a chance to also Shock nearby targets when you Shock a target. Always Shocks targets which are Drenched.
 
 Cost multiplier 120%
 

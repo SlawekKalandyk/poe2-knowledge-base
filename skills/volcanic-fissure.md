@@ -1,16 +1,14 @@
 # Volcanic Fissure
 
 Skill gem · Tier 7 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Sustained, Fire, Duration
+Tags: Attack, Melee, Slam, AoE, Sustained, Fire, Duration
 Weapon: Any Mace
 
 Slam the ground, creating a branching Molten Fissure that deals damage as it travels and remains for a duration. Using a different Slam on a Molten Fissure creates a spreading Aftershock.
 
-Attack speed 80% of base
-
 - Converts 80% of Physical damage to Fire damage
-- While Dual Wielding, both weapons hit with
-- 30% less attack speed
+- Aftershocks deal 70% less damage
+- While Dual Wielding, 30% less attack speed and both weapons Hit separately
 - Fissures branch 2 times
 - Fissure duration is 12 seconds
 - Limit 8 Fissures
@@ -38,4 +36,4 @@ Attack speed 80% of base
 | 19 | 84 | 38 Mana | 161% of base |
 | 20 | 90 | 41 Mana | 166% of base |
 
-At 20% quality: 20% chance to cause an additional Aftershock
+At 20% quality: 20% Surpassing chance to cause an Aftershock

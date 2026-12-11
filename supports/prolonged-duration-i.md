@@ -5,7 +5,7 @@ Tags: Support, Duration
 Support family: Prolonged Duration
 Supports skills of type: Duration
 
-Supports any skill that has a duration, making that duration longer.
+Supports any Skill with a duration, making that duration longer.
 
 Cost multiplier 120%
 

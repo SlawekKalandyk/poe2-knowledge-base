@@ -11,4 +11,4 @@ Cost multiplier 120%
 
 - Final Strike of Supported Skills can
 - be performed twice in succession
-- Attacks with Supported Skills that are not Final Strikes have 15% more Attack Speed
+- Attacks with Supported Skills that are not Final Strikes have 25% increased Attack Speed

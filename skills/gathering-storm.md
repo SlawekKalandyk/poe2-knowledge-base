@@ -1,37 +1,37 @@
 # Gathering Storm
 
 Skill gem · Tier 13 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Lightning, Duration, Channelling, Travel
+Tags: Attack, Melee, AoE, Lightning, Duration, Channelling, Travel
 Weapon: Quarterstaff
 
 Flip backward and Channel to charge your Quarterstaff with Lightning. Releasing causes you to dash towards the target location, damaging enemies along the way. Releasing with Perfect Timing performs a Lightning-assisted dash that releases shockwaves from enemies you dash through. Perfectly Timed dash also explodes Tempest Bells on hit creating a shockwave that deals more damage and has a larger area, leaving Shocked Ground in its wake. This skill cannot be Ancestrally Boosted.
 
 - Converts 20% of Physical damage to Lightning damage
-- +0.8 seconds to Total Attack Time
-- +1 metres to Melee Strike Range
+- +1 metre to Melee Strike Range
+- Modifiers to Attack speed also affect this Skill's cost
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
-| 1 |  | 0.13 Mana per second | 120% of base |
-| 2 | 3 | 0.15 Mana per second | 132% of base |
-| 3 | 6 | 0.17 Mana per second | 145% of base |
-| 4 | 10 | 0.2 Mana per second | 159% of base |
-| 5 | 14 | 0.22 Mana per second | 172% of base |
-| 6 | 18 | 0.25 Mana per second | 185% of base |
-| 7 | 22 | 0.28 Mana per second | 199% of base |
-| 8 | 26 | 0.31 Mana per second | 212% of base |
-| 9 | 31 | 0.34 Mana per second | 224% of base |
-| 10 | 36 | 0.38 Mana per second | 237% of base |
-| 11 | 41 | 0.42 Mana per second | 251% of base |
-| 12 | 46 | 0.46 Mana per second | 266% of base |
-| 13 | 52 | 0.5 Mana per second | 282% of base |
-| 14 | 58 | 0.55 Mana per second | 299% of base |
-| 15 | 64 | 0.6 Mana per second | 318% of base |
-| 16 | 66 | 0.65 Mana per second | 338% of base |
-| 17 | 72 | 0.7 Mana per second | 359% of base |
-| 18 | 78 | 0.76 Mana per second | 382% of base |
-| 19 | 84 | 0.82 Mana per second | 407% of base |
-| 20 | 90 | 0.89 Mana per second | 435% of base |
+| 1 |  | 7.9 Mana per second | 120% of base |
+| 2 | 3 | 9.13 Mana per second | 132% of base |
+| 3 | 6 | 10.47 Mana per second | 145% of base |
+| 4 | 10 | 11.88 Mana per second | 159% of base |
+| 5 | 14 | 13.42 Mana per second | 172% of base |
+| 6 | 18 | 15.05 Mana per second | 185% of base |
+| 7 | 22 | 16.8 Mana per second | 199% of base |
+| 8 | 26 | 18.67 Mana per second | 212% of base |
+| 9 | 31 | 20.65 Mana per second | 224% of base |
+| 10 | 36 | 22.78 Mana per second | 237% of base |
+| 11 | 41 | 25.05 Mana per second | 251% of base |
+| 12 | 46 | 27.47 Mana per second | 266% of base |
+| 13 | 52 | 30.05 Mana per second | 282% of base |
+| 14 | 58 | 32.8 Mana per second | 299% of base |
+| 15 | 64 | 35.72 Mana per second | 318% of base |
+| 16 | 66 | 38.83 Mana per second | 338% of base |
+| 17 | 72 | 42.15 Mana per second | 359% of base |
+| 18 | 78 | 45.67 Mana per second | 382% of base |
+| 19 | 84 | 49.4 Mana per second | 407% of base |
+| 20 | 90 | 53.38 Mana per second | 435% of base |
 
 ## Perfect Dash
 
@@ -117,4 +117,4 @@ Flip backward and Channel to charge your Quarterstaff with Lightning. Releasing 
 | 19 | 84 | 815% of base |
 | 20 | 90 | 869% of base |
 
-At 20% quality: 20% longer Perfect Timing window
+At 20% quality: Skills have a 20% longer Perfect Timing window

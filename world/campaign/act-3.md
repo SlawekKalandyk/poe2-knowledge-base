@@ -151,3 +151,9 @@ Reward: Magic Utility Flask, Spirit Draught
 ### Savage Wilds
 
 ### Blood Offerings
+
+### A Call to Arms
+
+### Leading the Lost
+
+### Blood Among the Filth

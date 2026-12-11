@@ -1,13 +1,13 @@
 # Rolling Slam
 
 Skill gem · Tier 1 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam
+Tags: Attack, Melee, Slam, AoE
 Weapon: Any Mace
 
 Slam the ground to Stun enemies and knock them away, then continue forward and perform a devastating second Slam.
 
-- +1 second to Total Attack Time
-- While Dual Wielding, both weapons hit with 30% less damage
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
 
 | Level | Req. level | Cost |
 |---|---|---|

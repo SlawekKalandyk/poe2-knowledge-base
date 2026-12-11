@@ -1,13 +1,13 @@
 # Fist Of Kalguur
 
 Support gem · Attributes: none
-Tags: Support, Attack, AoE, Melee, Slam, Trigger, Physical, Duration
+Tags: Support, Attack, Trigger, Melee, Slam, AoE, Physical, Duration
 Support family: Fist of War
 Supports skills of type: Slam
 Can't support: Persistent or Triggered or UsedByProxy or Channel
 No tier: not cut from an uncut gem
 
-Supports Slams you use yourself, allowing them to spend large amounts of Runic Ward to become Runically Boosted. Runically Boosted Slams are Empowered with extra Physical damage and create a rune the first time they hit an enemy. The rune erupts in an Aftershock after a duration. Cannot support Channelling Skills.
+Supports Slams you use yourself, allowing them to spend large amounts of Runic Ward to become Runically Boosted. Runically Boosted Slams are Empowered with extra Physical damage and create a rune the first time they hit a target. The rune erupts in an Aftershock after a duration. Cannot Support Channelling Skills.
 
 - Limit 1 active rune
 - Runically Boosted Skills Gain 20% of

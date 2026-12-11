@@ -15,5 +15,5 @@
 | Dousing Charm | Lv 32 | 3 s | 30/40 | Used when you become Ignited; Immune to Ignite |
 | Grounding Charm | Lv 32 | 3 s | 30/40 | Used when you become Shocked; Immune to Shock |
 | Amethyst Charm | Lv 40 | 4 s | 30/40 | Used when you take Chaos damage from a Hit; +18% to Chaos Resistance |
-| Cleansing Charm | Lv 40 | 3 s | 20/40 | Used when you become Cursed |
+| Cleansing Charm | Lv 40 | 3 s | 20/40 | Used when you become Cursed; Immune to Curses |
 | Golden Charm | Lv 50 | 1 s | 80/80 | Used when you kill a Rare or Unique enemy; 15% increased Rarity of Items found |

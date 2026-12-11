@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Attack, AoE, Lightning, Duration, Hazard
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Target: Cadigan's Forge (Infiltrator ascendancy)
 
 Spend Runic Ward to create a number of Hazardous Runes in a cone in front of you, which arm after a time. After arming, these Runes will activate when enemies step on them, exploding to deal Attack damage that is not based on your Weapon's damage and apply Electrocution buildup.
 

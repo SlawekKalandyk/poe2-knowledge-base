@@ -11,9 +11,8 @@ Cooldown 12 s
 - Gain Unbound Fury when you inflict an Elemental Ailment with a Hit on an Enemy
 - Maximum 100 Unbound Fury
 - Cannot gain Unbound Fury while Unbound
-- 40% more Elemental Damage while Unbound
-- 80% more chance to inflict Elemental Ailments while Unbound
-- 40% more Elemental Ailment Buildup while Unbound
+- All Damage from Hits Contributes to Shock, Ignite, Chill and Freeze while Unbound
+- 50% more Elemental Damage while Unbound
 
 | Level | Req. level | Unbound duration is # seconds |
 |---|---|---|

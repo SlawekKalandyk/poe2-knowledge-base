@@ -8,4 +8,4 @@ Can't support: UsedByProxy or Triggered or Persistent
 
 Supports Slams you use yourself, giving them a chance to create an Aftershock.
 
-- Supported skills have 35% chance to cause an additional Aftershock
+- Supported skills have 35% Surpassing chance to cause an Aftershock

@@ -1,7 +1,7 @@
 # Rapid Assault
 
 Skill gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Strike, Physical, Duration
+Tags: Attack, Melee, Strike, AoE, Physical, Duration
 Weapon: Spear
 
 Perform a series of six rapid stabs. The final stab inflicts Bleeding and leaves a spearhead stuck in the target, Maiming them for a duration. Detonator Skills will cause the stuck spearheads to explode, dealing further damage to the target and other nearby enemies.
@@ -37,7 +37,7 @@ Attack speed 40% of base
 
 - Limit 5 Spearheads stuck in each Target
 - +0.6 metres to Melee Strike Range
-- Inflicts Bleeding on Hit
+- Inflicts Bleeding
 - Knocks Back Enemies
 - Spearhead duration is 30 seconds
 
@@ -66,7 +66,7 @@ Attack speed 40% of base
 
 ## Explosion
 
-- Inflicts Bleeding on Hit
+- Inflicts Bleeding
 - Explosion radius is 2.4 metres
 
 | Level | Req. level | Attack damage |

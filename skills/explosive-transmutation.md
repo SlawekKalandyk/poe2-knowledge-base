@@ -1,7 +1,7 @@
 # Explosive Transmutation
 
 Granted skill · Attributes: none
-Tags: Buff, Spell, Persistent, AoE, Trigger, Physical, Lightning, Cold, Fire, Chaos
+Tags: Buff, Spell, Persistent, Trigger, AoE, Physical, Lightning, Cold, Fire, Chaos
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 While active, picking up Remnants Triggers a deadly explosion, dealing damage at the location of the Remnant based on the type of Remnant picked up.

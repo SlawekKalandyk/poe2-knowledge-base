@@ -1,7 +1,7 @@
 # Bone Cage
 
 Skill gem · Tier 3 · Attributes: Intelligence 100%
-Tags: Spell, AoE, Physical, Duration, Nova, Repeatable
+Tags: Spell, AoE, Physical, Duration, Nova, Repeatable, Bone
 
 Raise a ring of bone spikes around you. The spikes are destroyed when enemies touch them, damaging and Pinning those enemies. Raising a new ring of spikes destroys the previous one.
 

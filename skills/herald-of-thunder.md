@@ -5,7 +5,7 @@ Tags: Buff, Attack, Persistent, AoE, Lightning, Herald, Payoff
 Weapon: Any Martial Weapon
 Granted by: Amulets bases (implicit); The Coming Calamity (unique Heroic Armour)
 
-While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which dealAttack damage to all surrounding enemies.
+While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which deal Attack damage to all surrounding enemies.
 
 Reserves 30 Spirit
 

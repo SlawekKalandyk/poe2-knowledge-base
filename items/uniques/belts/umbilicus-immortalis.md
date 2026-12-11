@@ -5,8 +5,8 @@ Requires level: 24
 League: Rise of the Abyssal
 
 Implicit:
-- (20-30)% increased Mana Recovery from Flasks
 - Has (1-3) Charm Slot
+- (30-40)% increased Mana Recovery from Flasks
 
 Mods:
 - (30-40)% reduced Flask Effect Duration

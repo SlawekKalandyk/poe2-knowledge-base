@@ -1,16 +1,14 @@
 # Rake
 
 Skill gem · Tier 3 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Strike, Physical
+Tags: Attack, Melee, Strike, AoE, Physical
 Weapon: Spear
 
 Dash towards an enemy and perform a lacerating slash, inflicting Bleeding on all enemies struck.
 
-- +0.4 seconds to Total Attack Time
 - +0.2 metres to Melee Strike Range
-- 100% more Magnitude of Bleeding inflicted
 - Deals up to 100% more Damage, based on the distance travelled
-- Inflicts Bleeding on Hit
+- Inflicts Bleeding
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
@@ -35,4 +33,4 @@ Dash towards an enemy and perform a lacerating slash, inflicting Bleeding on all
 | 19 | 84 | 37 Mana | 170% of base |
 | 20 | 90 | 40 Mana | 181% of base |
 
-At 20% quality: Deals up to an additional +30% more Damage, based on the distance travelled
+At 20% quality: Deals up to an additional +40% more Damage, based on the distance travelled

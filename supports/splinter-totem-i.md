@@ -15,8 +15,5 @@ Cost multiplier 120%
 - Totems created by Supported Skills have 20% less
 - area of effect for each time they have splintered
 - Totems created by Supported Skills deal 20% less damage for each time they have splintered
-- Totems created by Supported Skills have 20% less maximum
-- Life for each time they have splintered
-- Totems created by Supported Skills have 10% less Skill Speed for each time they have splintered
 - Totems created by Supported Skills splinter after
 - performing 1 action

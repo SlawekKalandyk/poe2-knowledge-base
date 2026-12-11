@@ -1,6 +1,6 @@
 # Delirium
 
-Maps containing a Delirium Mirror can have the mirror walked through to unleash the rolling Delirium fog ring across the current area. 
+Maps containing a Delirium Mirror can have the mirror walked through to unleash the rolling Delirium fog ring across the current area.
 You must stay within this fog as it expands to maintain the Delirium or it will disappear.
 
 Magic monsters are able to gain Delirium specific Modifiers while inside the fog.

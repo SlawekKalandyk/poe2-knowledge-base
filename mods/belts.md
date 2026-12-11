@@ -42,7 +42,7 @@ Modifiers that can roll on belts. One table per mod group (only one mod of a gro
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | prefix | Inspiring | 63 | (35-40)% increased Flask Mana Recovery rate |
-| T2 | prefix | Galvanizing | 54 | (29-34)% increased Flask Mana Recovery rate |
+| T2 | prefix | Galvanising | 54 | (29-34)% increased Flask Mana Recovery rate |
 | T3 | prefix | Exciting | 36 | (23-28)% increased Flask Mana Recovery rate |
 | T4 | prefix | Heartening | 26 | (17-22)% increased Flask Mana Recovery rate |
 | T5 | prefix | Stirring | 11 | (11-16)% increased Flask Mana Recovery rate |
@@ -102,12 +102,12 @@ Modifiers that can roll on belts. One table per mod group (only one mod of a gro
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Fecund | 65 | +(150-174) to maximum Life |
-| T2 | prefix | Athlete's | 60 | +(120-149) to maximum Life |
-| T3 | prefix | Virile | 54 | +(100-119) to maximum Life |
-| T4 | prefix | Rotund | 46 | +(85-99) to maximum Life |
-| T5 | prefix | Robust | 38 | +(70-84) to maximum Life |
-| T6 | prefix | Stout | 33 | +(60-69) to maximum Life |
+| T1 | prefix | Fecund | 65 | +(160-179) to maximum Life |
+| T2 | prefix | Athlete's | 60 | +(140-159) to maximum Life |
+| T3 | prefix | Virile | 54 | +(120-139) to maximum Life |
+| T4 | prefix | Rotund | 46 | +(100-119) to maximum Life |
+| T5 | prefix | Robust | 38 | +(80-99) to maximum Life |
+| T6 | prefix | Stout | 33 | +(60-79) to maximum Life |
 | T7 | prefix | Stalwart | 24 | +(40-59) to maximum Life |
 | T8 | prefix | Sanguine | 16 | +(30-39) to maximum Life |
 | T9 | prefix | Healthy | 6 | +(20-29) to maximum Life |
@@ -126,6 +126,16 @@ Modifiers that can roll on belts. One table per mod group (only one mod of a gro
 | T7 | prefix | Azure | 16 | +(25-34) to maximum Mana |
 | T8 | prefix | Cobalt | 6 | +(15-24) to maximum Mana |
 | T9 | prefix | Beryl | 1 | +(10-14) to maximum Mana |
+
+### Flasks gain # charges per Second (prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | prefix | Sylvan | 75 | Flasks gain (0.57-0.62) charges per Second |
+| T2 | prefix | Verdant | 55 | Flasks gain (0.5-0.55) charges per Second |
+| T3 | prefix | Fecund | 32 | Flasks gain (0.43-0.48) charges per Second |
+| T4 | prefix | Flourishing | 16 | Flasks gain (0.37-0.42) charges per Second |
+| T5 | prefix | Lush | 1 | Flasks gain (0.3-0.35) charges per Second |
 
 ### Minions deal #% increased Damage with Command Skills (prefix)
 
@@ -166,7 +176,7 @@ Modifiers that can roll on belts. One table per mod group (only one mod of a gro
 | T2 | prefix | Trailblazing | 59 | Spells have (16-20)% increased Cooldown Recovery Rate |
 | T3 | prefix | Pioneering | 41 | Spells have (11-15)% increased Cooldown Recovery Rate |
 | T4 | prefix | Inventive | 28 | Spells have (6-10)% increased Cooldown Recovery Rate |
-| T5 | prefix | Imagninative | 12 | Spells have (2-4)% increased Cooldown Recovery Rate |
+| T5 | prefix | Imaginative | 12 | Spells have (2-4)% increased Cooldown Recovery Rate |
 
 ### # Life Regeneration per second (suffix)
 
@@ -192,14 +202,14 @@ Modifiers that can roll on belts. One table per mod group (only one mod of a gro
 | T4 | suffix | of Proliferation | 37 | (7-9)% chance for Remnants you pick up to count as picking up an additional Remnant |
 | T5 | suffix | of Accumulation | 24 | (4-6)% chance for Remnants you pick up to count as picking up an additional Remnant |
 
-### #% increased Cast Speed during any Flask Effect (suffix)
+### #% increased Cast Speed during any Mana Flask Effect (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Accelerating | 76 | (17-19)% increased Cast Speed during any Flask Effect |
-| T2 | suffix | of Hastening | 59 | (14-16)% increased Cast Speed during any Flask Effect |
-| T3 | suffix | of Quickening | 41 | (11-13)% increased Cast Speed during any Flask Effect |
-| T4 | suffix | of Hurrying | 22 | (8-10)% increased Cast Speed during any Flask Effect |
+| T1 | suffix | of Accelerating | 76 | (17-19)% increased Cast Speed during any Mana Flask Effect |
+| T2 | suffix | of Hastening | 59 | (14-16)% increased Cast Speed during any Mana Flask Effect |
+| T3 | suffix | of Quickening | 41 | (11-13)% increased Cast Speed during any Mana Flask Effect |
+| T4 | suffix | of Hurrying | 22 | (8-10)% increased Cast Speed during any Mana Flask Effect |
 
 ### #% increased Charm Charges gained (suffix)
 

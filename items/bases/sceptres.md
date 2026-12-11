@@ -16,6 +16,6 @@
 | Clasped Sceptre | Lv 36, 65 Int | 100 | 1 | Grants Skill: Level (1-20) [Heart of Ice](../../skills/heart-of-ice.md) |
 | Devotional Sceptre | Lv 45, 26 Str, 63 Int | 100 | 1 | Grants Skill: Level (1-20) [Skeletal Warrior Minion](../../skills/skeletal-warrior.md) |
 | Wrath Sceptre | Lv 49, 87 Int | 100 | 1 | Grants Skill: Level (1-20) [Fulmination](../../skills/fulmination.md) |
-| Aromatic Sceptre | Lv 52, 92 Int | 100 | 1 | Grants Skill: Level (1-20) [Skeletal Warrior Minion](../../skills/skeletal-warrior.md) |
-| Pious Sceptre | Lv 58, 102 Int | 100 | 1 | Grants Skill: Level (1-20) [Skeletal Warrior Minion](../../skills/skeletal-warrior.md) |
-| Hallowed Sceptre | Lv 65, 114 Int | 100 | 1 | Grants Skill: Level (1-20) [Skeletal Warrior Minion](../../skills/skeletal-warrior.md) |
+| Aromatic Sceptre | Lv 54, 96 Int | 100 | 1 | Grants Skill: Level (1-20) [Skeletal Warrior Minion](../../skills/skeletal-warrior.md) |
+| Chronal Sceptre | Lv 58, 102 Int | 100 | 1 | Grants Skill: Level (1-20) [Transience](../../skills/transience.md) |
+| Hallowed Sceptre | Lv 61, 108 Int | 100 | 1 | Grants Skill: Level (1-20) [Skeletal Warrior Minion](../../skills/skeletal-warrior.md) |

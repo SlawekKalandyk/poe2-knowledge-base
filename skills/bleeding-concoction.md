@@ -1,7 +1,7 @@
 # Bleeding Concoction
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Projectile, Physical
+Tags: Attack, Projectile, AoE, Physical
 Weapon: Unarmed
 Granted by: Bleeding Concoction (Pathfinder ascendancy)
 
@@ -10,7 +10,7 @@ Consume charges from your Mana Flask to throw a flask that explodes, dealing Phy
 Attack speed 85% of base
 
 - Critical hit chance: 5%
-- Inflicts Bleeding on Hit
+- Inflicts Bleeding
 - Consumes 5 Charges from your Mana Flask
 - Explosion radius is 1.8 metres
 - Aggravate Bleeding on Hit
@@ -19,24 +19,24 @@ Attack speed 85% of base
 |---|---|---|---|
 | 1 |  | 70% of base | 11 / 21 |
 | 2 | 3 | 77% of base | 19 / 35 |
-| 3 | 6 | 84% of base | 29 / 55 |
+| 3 | 6 | 85% of base | 29 / 55 |
 | 4 | 10 | 92% of base | 41 / 75 |
-| 5 | 14 | 99% of base | 52 / 97 |
-| 6 | 18 | 105% of base | 65 / 120 |
-| 7 | 22 | 112% of base | 78 / 145 |
-| 8 | 26 | 118% of base | 92 / 171 |
-| 9 | 31 | 123% of base | 106 / 198 |
-| 10 | 36 | 128% of base | 122 / 226 |
-| 11 | 41 | 134% of base | 138 / 256 |
-| 12 | 46 | 139% of base | 154 / 287 |
-| 13 | 52 | 144% of base | 172 / 319 |
-| 14 | 58 | 150% of base | 190 / 353 |
-| 15 | 64 | 155% of base | 209 / 388 |
-| 16 | 66 | 161% of base | 228 / 424 |
-| 17 | 72 | 167% of base | 249 / 462 |
-| 18 | 78 | 173% of base | 270 / 501 |
-| 19 | 84 | 179% of base | 291 / 541 |
-| 20 | 90 | 185% of base | 314 / 582 |
+| 5 | 14 | 100% of base | 52 / 97 |
+| 6 | 18 | 107% of base | 65 / 120 |
+| 7 | 22 | 115% of base | 78 / 145 |
+| 8 | 26 | 122% of base | 92 / 171 |
+| 9 | 31 | 128% of base | 106 / 198 |
+| 10 | 36 | 134% of base | 122 / 226 |
+| 11 | 41 | 141% of base | 138 / 256 |
+| 12 | 46 | 148% of base | 154 / 287 |
+| 13 | 52 | 155% of base | 172 / 319 |
+| 14 | 58 | 163% of base | 190 / 353 |
+| 15 | 64 | 171% of base | 209 / 388 |
+| 16 | 66 | 180% of base | 228 / 424 |
+| 17 | 72 | 189% of base | 249 / 462 |
+| 18 | 78 | 198% of base | 270 / 501 |
+| 19 | 84 | 208% of base | 291 / 541 |
+| 20 | 90 | 218% of base | 314 / 582 |
 
 Cost: 0 Mana
 

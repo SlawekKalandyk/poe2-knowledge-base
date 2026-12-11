@@ -55,7 +55,7 @@ Path: Spirit (8% increased Spirit) → A Solid Plan (Persistent Buffs have 50% l
 ## Whoever Pays Best
 
 - Banners gain 5 Glory per second
-- There is no Limit on the number of Banners you can place
+- Skills can store up to double their maximum Glory
 
 Path: Spirit (8% increased Spirit) → A Solid Plan (Persistent Buffs have 50% less Reservation) → Banner Area (Banner Skills have 16% increased Area of Effect)
 

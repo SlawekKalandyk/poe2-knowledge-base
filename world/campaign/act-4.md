@@ -43,7 +43,7 @@ Connects to: Kingsmarch, Singing Caverns
 ### Singing Caverns
 
 Area level 47 · waypoint
-Bosses: Diamora, Song of Death
+Bosses: Diamora, the Song of Death
 Connects to: Whakapanu Island
 
 ### Eye of Hinekora
@@ -161,6 +161,7 @@ Connects to: Kingsmarch
 
 ### Tribal Medicine
 
+Reward: Permanent Benefit Consumable
 - Choose one: Kaom's Lesson | Rakiata's Lesson
 
 ### Dark Mists
@@ -175,6 +176,7 @@ Reward: Gold, Book of Specialisation, Uncut Skill Gem
 
 ### The Runeseeker
 
+Reward: Verisium Anvil Unlock
 - Verisium (×300)
 
 ### Trial of the Ancestors
@@ -202,11 +204,6 @@ Reward: Book of Specialisation
 
 - Pearlescent Amulet
 
-### Siege of Oriath
-
-Reward: Book of Specialisation
-- Book of Specialisation
-
 ### Hostile Takeover
 
 ### Follow Tavakai
@@ -218,3 +215,11 @@ Areas: Vaal Ruins
 ### Blood in the Water
 
 ### Tidal Omens
+
+### A Call to Arms
+
+### March of the Kinfolk
+
+### The Way of War
+
+### Blood Behind Bars

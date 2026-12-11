@@ -4,7 +4,7 @@ Support gem · Attributes: none
 Tags: Support, Lineage, Physical
 Lineage support
 Support family: Armour Break
-Supports skills of type: Attack or Damage) + RequiresShield
+Supports skills of type: Attack or Hit) + ShieldSkill
 No tier: not cut from an uncut gem
 
 Supports Shield Skills that Hit, causing those Hits to Crush their targets, and Physical Hits against those targets while Crushed to Break their Armour.

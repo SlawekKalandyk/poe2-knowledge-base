@@ -4,9 +4,9 @@ Support gem · Tier 3 · Attributes: Intelligence 100%
 Tags: Support, Spell, Trigger, Chaos, Duration, Curse
 Support family: Decaying Hex
 Supports skills of type: AppliesCurse
-Adds skill types: Chaos or Damage or DamageOverTime
+Adds skill types: Chaos or AppliesDecay
 
-Supports Curse skills. Supported skill Trigger Profane Decay on each target they curse to inflict a damaging Debuff.
+Supports Curse Skills. Supported Skills Trigger Profane Decay on each target they curse to inflict a non-damaging Debuff that inflicts Decay.
 
 Cost multiplier 130%
 
@@ -14,33 +14,31 @@ Cost multiplier 130%
 
 ## Also grants: Profane Decay
 
-Inflicts Decay on the target, dealing Chaos Damage over time.
+Inflicts Decay on the target over time.
 
 Cast time 1 s
 
-- Decay duration is 8 seconds
+- Debuff duration is 8 seconds
 
-| Level | Req. level | Decay deals # Chaos damage per second |
+| Level | Req. level | Debuff inflicts # Decay per second |
 |---|---|---|
-| 1 |  | 5.9 |
-| 2 |  | 8.6 |
-| 3 |  | 12.5 |
-| 4 |  | 16.9 |
-| 5 |  | 21.9 |
-| 6 |  | 27.7 |
-| 7 |  | 34.3 |
-| 8 |  | 41.8 |
-| 9 |  | 50.4 |
-| 10 |  | 60.3 |
-| 11 |  | 71.5 |
-| 12 |  | 84.4 |
-| 13 |  | 99.2 |
-| 14 |  | 116.1 |
-| 15 |  | 135.6 |
-| 16 |  | 158 |
-| 17 |  | 183.7 |
-| 18 |  | 213.3 |
-| 19 |  | 247.5 |
-| 20 |  | 286.9 |
-
-Cost: 0 Mana
+| 1 |  | 4.1 |
+| 2 |  | 5.9 |
+| 3 |  | 8.6 |
+| 4 |  | 11.6 |
+| 5 |  | 15.1 |
+| 6 |  | 19.1 |
+| 7 |  | 23.7 |
+| 8 |  | 28.9 |
+| 9 |  | 34.8 |
+| 10 |  | 41.6 |
+| 11 |  | 49.4 |
+| 12 |  | 58.3 |
+| 13 |  | 68.5 |
+| 14 |  | 80.2 |
+| 15 |  | 93.7 |
+| 16 |  | 109.1 |
+| 17 |  | 126.9 |
+| 18 |  | 147.4 |
+| 19 |  | 171 |
+| 20 |  | 198.2 |

@@ -1,16 +1,16 @@
 # Voltaic Barrier
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Trigger, Lightning, Chaining
+Tags: Attack, Trigger, AoE, Lightning, Duration, Chaining
 Weapon: Non-Talisman Martial Weapon
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
-Spend Runic Ward to raise a pair of electrified pylons in front of you which project a wall of electricity between them, damaging and Electrocuting enemies caught between them. Projectiles you fire through the wall become energised, and discharge that energy on Hit as Chaining Lightning beams.
+Spend Runic Ward to raise a pair of electrified pylons in front of you which project a wall of electricity between them, damaging and Electrocuting enemies caught between them. Projectiles you fire through the wall become energised, and Trigger Voltaic Beam on Hit.
 
 - Converts 100% of Physical damage to Lightning damage
-- 300% more Electrocution buildup
 - Lightning damage from this skill Contributes to
 - Electrocution Buildup
+- 300% more Electrocution buildup
 - Cannot Shock
 - Wall length is 6 metres
 - Wall duration is 6 seconds
@@ -41,7 +41,9 @@ Spend Runic Ward to raise a pair of electrified pylons in front of you which pro
 
 At 20% quality: 40% increased Skill Effect Duration
 
-## Also grants: VoltaicBarrierTriggeredChainLightningPlayer
+## Also grants: Voltaic Beam
+
+Chaining Lightning beams Triggered by Energised Projectiles.
 
 - Converts 100% of Physical damage to Lightning damage
 - Chains 3 times

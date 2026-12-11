@@ -8,23 +8,23 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Vile | 75 | (27-30)% increased Chaos Damage |
-| T2 | prefix | Malignant | 65 | (23-26)% increased Chaos Damage |
-| T3 | prefix | Darkened | 46 | (18-22)% increased Chaos Damage |
-| T4 | prefix | Clouded | 33 | (13-17)% increased Chaos Damage |
-| T5 | prefix | Tainted | 16 | (8-12)% increased Chaos Damage |
-| T6 | prefix | Impure | 8 | (3-7)% increased Chaos Damage |
+| T1 | prefix | Vile | 75 | (35-40)% increased Chaos Damage |
+| T2 | prefix | Malignant | 65 | (29-34)% increased Chaos Damage |
+| T3 | prefix | Darkened | 46 | (23-28)% increased Chaos Damage |
+| T4 | prefix | Clouded | 33 | (18-22)% increased Chaos Damage |
+| T5 | prefix | Tainted | 16 | (13-17)% increased Chaos Damage |
+| T6 | prefix | Impure | 8 | (8-12)% increased Chaos Damage |
 
 ### #% increased Cold Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Crystalline | 75 | (27-30)% increased Cold Damage |
-| T2 | prefix | Hailing | 65 | (23-26)% increased Cold Damage |
-| T3 | prefix | Snowy | 46 | (18-22)% increased Cold Damage |
-| T4 | prefix | Alpine | 33 | (13-17)% increased Cold Damage |
-| T5 | prefix | Biting | 16 | (8-12)% increased Cold Damage |
-| T6 | prefix | Bitter | 8 | (3-7)% increased Cold Damage |
+| T1 | prefix | Crystalline | 75 | (35-40)% increased Cold Damage |
+| T2 | prefix | Hailing | 65 | (29-34)% increased Cold Damage |
+| T3 | prefix | Snowy | 46 | (23-28)% increased Cold Damage |
+| T4 | prefix | Alpine | 33 | (18-22)% increased Cold Damage |
+| T5 | prefix | Biting | 16 | (13-17)% increased Cold Damage |
+| T6 | prefix | Bitter | 8 | (8-12)% increased Cold Damage |
 
 ### #% increased Curse Magnitudes (prefix)
 
@@ -48,23 +48,23 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Magmatic | 75 | (27-30)% increased Fire Damage |
-| T2 | prefix | Volcanic | 65 | (23-26)% increased Fire Damage |
-| T3 | prefix | Cauterising | 46 | (18-22)% increased Fire Damage |
-| T4 | prefix | Blistering | 33 | (13-17)% increased Fire Damage |
-| T5 | prefix | Sizzling | 16 | (8-12)% increased Fire Damage |
-| T6 | prefix | Searing | 8 | (3-7)% increased Fire Damage |
+| T1 | prefix | Magmatic | 75 | (35-40)% increased Fire Damage |
+| T2 | prefix | Volcanic | 65 | (29-34)% increased Fire Damage |
+| T3 | prefix | Cauterising | 46 | (23-28)% increased Fire Damage |
+| T4 | prefix | Blistering | 33 | (18-22)% increased Fire Damage |
+| T5 | prefix | Sizzling | 16 | (13-17)% increased Fire Damage |
+| T6 | prefix | Searing | 8 | (8-12)% increased Fire Damage |
 
 ### #% increased Lightning Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Smiting | 75 | (27-30)% increased Lightning Damage |
-| T2 | prefix | Striking | 65 | (23-26)% increased Lightning Damage |
-| T3 | prefix | Coursing | 46 | (18-22)% increased Lightning Damage |
-| T4 | prefix | Bolting | 33 | (13-17)% increased Lightning Damage |
-| T5 | prefix | Hissing | 16 | (8-12)% increased Lightning Damage |
-| T6 | prefix | Charged | 8 | (3-7)% increased Lightning Damage |
+| T1 | prefix | Smiting | 75 | (35-40)% increased Lightning Damage |
+| T2 | prefix | Striking | 65 | (29-34)% increased Lightning Damage |
+| T3 | prefix | Coursing | 46 | (23-28)% increased Lightning Damage |
+| T4 | prefix | Bolting | 33 | (18-22)% increased Lightning Damage |
+| T5 | prefix | Hissing | 16 | (13-17)% increased Lightning Damage |
+| T6 | prefix | Charged | 8 | (8-12)% increased Lightning Damage |
 
 ### #% increased Mana Cost Efficiency of Spells (prefix)
 
@@ -129,10 +129,10 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Virile | 54 | +(100-119) to maximum Life |
-| T2 | prefix | Rotund | 46 | +(85-99) to maximum Life |
-| T3 | prefix | Robust | 38 | +(70-84) to maximum Life |
-| T4 | prefix | Stout | 33 | +(60-69) to maximum Life |
+| T1 | prefix | Virile | 54 | +(120-139) to maximum Life |
+| T2 | prefix | Rotund | 46 | +(100-119) to maximum Life |
+| T3 | prefix | Robust | 38 | +(80-99) to maximum Life |
+| T4 | prefix | Stout | 33 | +(60-79) to maximum Life |
 | T5 | prefix | Stalwart | 24 | +(40-59) to maximum Life |
 | T6 | prefix | Sanguine | 16 | +(30-39) to maximum Life |
 | T7 | prefix | Healthy | 6 | +(20-29) to maximum Life |
@@ -251,10 +251,10 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Legerdemain | 60 | (22-24)% increased Cast Speed |
-| T2 | suffix | of Sortilege | 51 | (19-21)% increased Cast Speed |
-| T3 | suffix | of Expertise | 35 | (16-18)% increased Cast Speed |
-| T4 | suffix | of Nimbleness | 18 | (13-15)% increased Cast Speed |
+| T1 | suffix | of Legerdemain | 60 | (19-20)% increased Cast Speed |
+| T2 | suffix | of Sortilege | 51 | (17-18)% increased Cast Speed |
+| T3 | suffix | of Expertise | 35 | (15-16)% increased Cast Speed |
+| T4 | suffix | of Nimbleness | 18 | (13-14)% increased Cast Speed |
 | T5 | suffix | of Talent | 1 | (9-12)% increased Cast Speed |
 
 ### #% increased Critical Hit Chance for Spells (suffix)

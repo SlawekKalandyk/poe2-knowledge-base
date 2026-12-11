@@ -1,18 +1,22 @@
 # Void Illusion
 
 Granted skill · Attributes: none
-Tags: Attack, Buff, Persistent, AoE, Trigger, Duration
+Tags: Attack, Buff, Persistent, Trigger, AoE, Duration
 Weapon: Any Martial Weapon and Unarmed
 Granted by: Grasp of the Void (Acolyte of Chayula ascendancy)
 
-While active, creates a short-lived illusory copy of yourself whenever you dodge roll. The copy can be damaged by enemies, and copies that are destroyed by an enemy will cause damaging explosions. Copies created this way have 1 Life.
+While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit.
 
 ## Also grants: VoidIllusionSpawnPlayer
 
-Cooldown 4 s (3 uses)
+Cast time 1 s · Cooldown 4 s (3 uses)
+
+- Shade duration is 2 seconds
+
+## Also grants: ExplodeVoidIllusionPlayer
 
 - Explosion radius is 3 metres
-- Illusion duration is 2 seconds
+- Modifiers to Shade damage apply to explosion damage
 
 | Level | Req. level | Attack damage |
 |---|---|---|
@@ -37,4 +41,4 @@ Cooldown 4 s (3 uses)
 | 19 | 84 | 1189% of base |
 | 20 | 90 | 1268% of base |
 
-At 20% quality: +0.4 metre to explosion radius
+At 20% quality: +0.4 metres to explosion radius

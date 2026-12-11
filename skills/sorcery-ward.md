@@ -9,7 +9,7 @@ Passively manifests a protective barrier which takes Elemental Damage from Hits 
 Cast time 1 s
 
 - Elemental Damage from Hits is taken from the Barrier before your Life, Mana or Energy Shield
-- Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 32,000
+- Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 5000
 
 | Level | Req. level | Barrier recharges after # seconds |
 |---|---|---|

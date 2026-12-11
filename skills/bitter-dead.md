@@ -1,10 +1,10 @@
 # Bitter Dead
 
 Granted skill · Attributes: none
-Tags: Spell, AoE, Cold, Repeatable
+Tags: Spell, AoE, Cold, Duration, Repeatable
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
-Spend Ward and target an area, transforming Corpses into bitter cores that seek out enemies and Chill enemies near them. The cores explode at the end of their duration, creating runes which deal additional Cold damage over time.
+Spend Runic Ward and target an area, transforming Corpses into bitter cores that seek out enemies and Chill enemies near them. The cores explode at the end of their duration, creating runes which deal additional Cold damage over time.
 
 Cast time 0.75 s
 
@@ -68,26 +68,26 @@ Cast time 0.75 s
 
 | Level | Req. level | Chills enemies as though dealing # to # Cold damage |
 |---|---|---|
-| 1 |  | 26 / 39 |
-| 2 | 3 | 35 / 53 |
-| 3 | 6 | 48 / 72 |
-| 4 | 10 | 63 / 94 |
-| 5 | 14 | 79 / 119 |
-| 6 | 18 | 98 / 148 |
-| 7 | 22 | 120 / 180 |
-| 8 | 26 | 144 / 217 |
-| 9 | 31 | 172 / 258 |
-| 10 | 36 | 203 / 305 |
-| 11 | 41 | 239 / 359 |
-| 12 | 46 | 280 / 420 |
-| 13 | 52 | 326 / 489 |
-| 14 | 58 | 378 / 567 |
-| 15 | 64 | 438 / 657 |
-| 16 | 66 | 506 / 759 |
-| 17 | 72 | 583 / 875 |
-| 18 | 78 | 672 / 1007 |
-| 19 | 84 | 773 / 1159 |
-| 20 | 90 | 888 / 1332 |
+| 1 |  | 50 / 75 |
+| 2 | 3 | 72 / 108 |
+| 3 | 6 | 105 / 157 |
+| 4 | 10 | 142 / 212 |
+| 5 | 14 | 184 / 276 |
+| 6 | 18 | 232 / 348 |
+| 7 | 22 | 287 / 431 |
+| 8 | 26 | 351 / 526 |
+| 9 | 31 | 423 / 634 |
+| 10 | 36 | 505 / 758 |
+| 11 | 41 | 600 / 899 |
+| 12 | 46 | 708 / 1061 |
+| 13 | 52 | 831 / 1247 |
+| 14 | 58 | 973 / 1460 |
+| 15 | 64 | 1137 / 1705 |
+| 16 | 66 | 1324 / 1986 |
+| 17 | 72 | 1539 / 2309 |
+| 18 | 78 | 1788 / 2682 |
+| 19 | 84 | 2074 / 3111 |
+| 20 | 90 | 2404 / 3606 |
 
 ## Rune
 

@@ -6,6 +6,6 @@ Support family: Mastery
 Supports skills of type: Chaos
 Can't support: SingleLevelSkill
 
-Supports Chaos skills, granting them an additional level. Does not support skills which do not have levels.
+Supports Chaos Skills, granting them an additional level. Cannot Support Skills which do not have levels.
 
 - +1 to Level of Supported Chaos Skills

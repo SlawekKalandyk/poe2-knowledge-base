@@ -4,7 +4,7 @@ Unique belts · Base: Fine Belt
 
 Implicit:
 - Has (1-3) Charm Slot
-- Flasks gain 0.17 charges per Second
+- Flasks gain (0.25-0.33) charges per Second
 
 Mods:
 - (20-30)% reduced Flask Life Recovery rate

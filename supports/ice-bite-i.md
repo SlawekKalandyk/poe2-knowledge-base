@@ -1,12 +1,15 @@
 # Ice Bite I
 
 Support gem · Tier 1 · Attributes: Intelligence 100%
-Tags: Support, Warcry, Cold, Duration
+Tags: Support, Warcry, Buff, Cold, Duration
 Support family: Ice Bite
-Supports skills of type: Attack or CrossbowAmmoSkill or Warcry or Damage
-Can't support: UsedByProxy or Triggered or Persistent
+Supports skills of type: Hit or Warcry
+Can't support: UsedByProxy or Persistent
 Adds skill types: Duration
 
-Supports damaging skills and Warcries you use yourself. Freezing an enemy with supported skills infuses your damage with Cold damage for a short time.
+Supports damaging Skills and Warcries you use or Trigger yourself. Freezing a target with Supported Skills grants a Buff that infuses your damage with Cold for a short time.
 
-- Gain 25% of Damage as Cold Damage for 5 seconds on Freezing an enemy with Supported Skills
+- Supported Skills grant Ice Bite Buff when Freezing a target
+- Ice Bite grants 25% of Damage Gained as Extra Cold Damage
+- 50% more Ice Bite duration when Freezing a Unique target
+- Ice Bite duration is 6 seconds

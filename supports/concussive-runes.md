@@ -1,12 +1,12 @@
 # Concussive Runes
 
 Support gem · Attributes: none
-Tags: Support, Attack, AoE, Melee, Slam, Trigger
+Tags: Support, Attack, Trigger, Melee, Slam, AoE
 Support family: Concussive Runes
-Supports skills of type: Attack or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
 No tier: not cut from an uncut gem
 
-Supports Attacks, causing a Runic Shockwave to erupt under enemies they Heavy Stun. The Shockwave costs Runic Ward, and will not Trigger if you do not have enough Runic Ward.
+Supports Attacks that Hit, causing a Runic Shockwave to erupt under targets they Heavy Stun. The Shockwave costs Runic Ward, and will not Trigger if you do not have enough Runic Ward.
 
 Cast time 1 s
 

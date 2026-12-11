@@ -3,12 +3,15 @@
 Skill gem · Tier 7 · Attributes: Dexterity 100%
 Tags: Mark, Duration
 
-Mark a target. The next Critical Hit the target receives Activates the Mark, Consuming it to deal extra damage and grant you a Frenzy Charge.
+Mark a target. The next Critical Hit the target receives Activates the Mark, Consuming it to deal extra damage and grant you a Frenzy Charge, with higher Rarity monsters granting additional Charges.
 
 Cast time 0.5 s · Cooldown 6 s
 
 - Limit 1 Marked target
 - Maximum Mark duration is 8 seconds
+- Normal and Magic monsters grant 1 Frenzy Charge
+- Rare monsters grant 2 Frenzy Charges
+- Unique monsters grant 3 Frenzy Charges
 
 | Level | Req. level | Cost | Next Critical Hit against Marked Enemy has #% increased Critical Damage Bonus |
 |---|---|---|---|

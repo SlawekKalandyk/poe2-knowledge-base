@@ -1,7 +1,7 @@
 # Maul
 
 Granted skill · Attributes: none
-Tags: Attack, Shapeshift, Bear, AoE, Melee, Strike
+Tags: Attack, Shapeshift, Bear, Melee, Strike, AoE
 Weapon: Talisman
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 

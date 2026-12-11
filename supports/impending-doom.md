@@ -1,16 +1,16 @@
 # Impending Doom
 
 Support gem · Tier 1 · Attributes: Intelligence 100%
-Tags: Support, Spell, AoE, Trigger, Chaos
-Support family: Impending Doom
+Tags: Support, Spell, Trigger, AoE, Chaos
+Support family: Doom
 Supports skills of type: AppliesCurse
 Can't support: UsedByProxy or Triggered or Persistent or Aura
 
-Supports Curse skills you cast yourself, causing them to trigger Doom Blast on Cursed enemies when the Curse expires.
+Supports Curse Skills you cast yourself, causing them to trigger Doom Blast when Cursed targets die.
 
 Cost multiplier 130%
 
-- Trigger Doom Blast when Curses from Supported Skills expire
+- Trigger Doom Blast when targets Cursed by Supported Skills are killed
 
 ## Also grants: Doom Blast
 
@@ -19,7 +19,7 @@ Deal Chaos damage in an area around the previously Cursed enemy.
 Cast time 1 s · Cooldown 0.15 s (3 uses)
 
 - Critical hit chance: 7%
-- Blast radius is 2 metres
+- Blast radius is 2.5 metres
 
 | Level | Req. level | Deals # to # Chaos Damage |
 |---|---|---|

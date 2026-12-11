@@ -1,6 +1,6 @@
 # Persistent Ground II
 
-Support gem · Tier 3 · Attributes: Strength 100%
+Support gem · Tier 5 · Attributes: Strength 100%
 Tags: Support
 Support family: Persistent Ground
 Supports skills of type: CreatesGroundEffect

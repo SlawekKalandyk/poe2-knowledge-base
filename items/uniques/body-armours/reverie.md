@@ -16,4 +16,4 @@ Mods:
 - (Current) Non-Unique Life Flasks apply their Effects constantly
 - (Current) Recovery from Life Flasks cannot be Instant
 - (Current) Recovery from your Life Flasks cannot be applied to anything other than you
-- (Current) (40-60)% less Life Flask Recovery
+- (Current) (60-70)% less Life Flask Recovery

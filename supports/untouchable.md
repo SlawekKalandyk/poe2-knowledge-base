@@ -7,7 +7,7 @@ Supports skills of type: Attack
 Can't support: Channel or UsedByProxy or Triggered or Persistent
 No tier: not cut from an uncut gem
 
-Supports Attack Skills you use yourself. While using Supported Skills, you gain increased Evasion Rating, with the increase scaling higher the longer the Attack time of the supported Skill. Cannot Support Channelling Skills.
+Supports Attacks you use yourself. While using Supported Skills, you gain increased Evasion Rating, with the increase scaling higher the longer the Attack time of the Supported Skill. Cannot Support Channelling Skills.
 
 Cost multiplier 120%
 

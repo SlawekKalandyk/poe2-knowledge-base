@@ -1,14 +1,14 @@
 # Pounce
 
 Skill gem · Tier 3 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Minion, Shapeshift, Werewolf, AoE, Melee, Slam, Trigger, Mark, Duration, Travel, Meta
+Tags: Attack, Minion, Shapeshift, Werewolf, Trigger, Melee, Slam, AoE, Mark, Duration, Travel, Meta
 Weapon: Talisman
 
 Shapeshift into a Werewolf and leap to a target location, damaging enemies in an area around where you land. Predator's Mark will be Triggered targeting the highest Rarity enemy Hit, or if a Mark gem is socketed into this Skill, that Mark will be Triggered instead. Using this Skill allows any Wolf Minions you have to leap immediately.
 
 Cooldown 6 s
 
-- +0.2 seconds to Total Attack Time
+- Minimum Use Time is 0.5 seconds
 - Impact radius is 2 metres
 
 | Level | Req. level | Cost | Attack damage |
@@ -76,5 +76,3 @@ Cast time 1 s
 | 18 | 78 | 6 |
 | 19 | 84 | 6 |
 | 20 | 90 | 6 |
-
-Cost: 0 Mana

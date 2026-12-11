@@ -23,7 +23,7 @@ Mods:
 - (Elemental Damage and Ailment Duration) (100-160)% increased Elemental Damage (desecrated)
 - (Chaos Damage and Explode) Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage (desecrated)
 - (Chaos Damage and Curse) Enemies you Curse have -(8-5)% to Chaos Resistance (desecrated)
-- (Spell Physical Damage and Bleed Chance) (20-30)% chance to inflict Bleeding on Hit (desecrated)
 - (Spirit and Spirit Reservation Efficiency) (6-10)% increased Spirit Reservation Efficiency (desecrated)
 - (Unholy Might) (28-56)% increased Magnitude of Unholy Might buffs you grant (desecrated)
 - (Unholy Might) You have Unholy Might (desecrated)
+- (Spell Physical Damage and Bleed Chance) (40-50)% increased Pin Buildup (desecrated)

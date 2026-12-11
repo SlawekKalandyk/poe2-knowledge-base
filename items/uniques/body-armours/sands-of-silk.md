@@ -4,7 +4,7 @@ Unique body armours · Base: Shrouded Vest
 League: Dawn of the Hunt
 
 Implicit:
-- Grants Skill: Level (1-20) [Blink](../../../skills/blink.md)
+- Grants Skill: Level (1-20) [Sand Blink](../../../skills/sand-blink.md)
 
 Mods:
 - (50-100)% increased Evasion Rating

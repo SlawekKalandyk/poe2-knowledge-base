@@ -4,10 +4,10 @@ Support gem · Attributes: Dexterity 100%
 Tags: Support, Lineage
 Lineage support
 Support family: Arakaali's Lust
-Supports skills of type: Damage or Attack or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Hit
 No tier: not cut from an uncut gem
 
-Supports any Skill that Hits Enemies, causing it to deal increasingly higher damage the more Poisons are on the target.
+Supports any Skill that Hits, causing it to deal more damage the more Poisons are on the target.
 
 > She flashed a smile full of wicked teeth. "Sin, my darling.
 > Forget your Maraketh woes." She bit and tore and reveled;

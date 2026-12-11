@@ -35,6 +35,6 @@ Cast time 0.6 s · Cooldown 1 s
 | 19 | 84 | 76 | — | 2 |
 | 20 | 90 | 78 | — | 3 |
 
-Cost: 0.02% Mana per second
+Cost: 1% Mana per second
 
 At 20% quality: Effects of Mana Tempest linger for 2 seconds after leaving the Tempest

@@ -1,7 +1,7 @@
 # Tempest Flurry
 
 Skill gem · Tier 5 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Strike, Lightning
+Tags: Attack, Melee, Strike, AoE, Lightning
 Weapon: Quarterstaff
 
 Perform a series of aggressive Strikes. When used in quick succession, the third use Strikes three times, and the fourth use performs a Final Strike that calls down a powerful Shocking bolt.
@@ -36,7 +36,6 @@ Attack speed 140% of base
 
 ## Third Strike
 
-- Attack damage: 90% of base
 - 35% less Attack Speed
 
 ## Fourth Strike
@@ -49,25 +48,25 @@ Attack speed 140% of base
 
 | Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 135% of base |
-| 2 | 3 | 149% of base |
-| 3 | 6 | 163% of base |
-| 4 | 10 | 178% of base |
-| 5 | 14 | 192% of base |
-| 6 | 18 | 207% of base |
-| 7 | 22 | 221% of base |
-| 8 | 26 | 234% of base |
-| 9 | 31 | 246% of base |
-| 10 | 36 | 258% of base |
-| 11 | 41 | 271% of base |
-| 12 | 46 | 285% of base |
-| 13 | 52 | 299% of base |
-| 14 | 58 | 314% of base |
-| 15 | 64 | 330% of base |
-| 16 | 66 | 346% of base |
-| 17 | 72 | 364% of base |
-| 18 | 78 | 382% of base |
-| 19 | 84 | 401% of base |
-| 20 | 90 | 421% of base |
+| 1 |  | 145% of base |
+| 2 | 3 | 160% of base |
+| 3 | 6 | 175% of base |
+| 4 | 10 | 191% of base |
+| 5 | 14 | 207% of base |
+| 6 | 18 | 222% of base |
+| 7 | 22 | 238% of base |
+| 8 | 26 | 252% of base |
+| 9 | 31 | 264% of base |
+| 10 | 36 | 278% of base |
+| 11 | 41 | 292% of base |
+| 12 | 46 | 306% of base |
+| 13 | 52 | 321% of base |
+| 14 | 58 | 337% of base |
+| 15 | 64 | 354% of base |
+| 16 | 66 | 372% of base |
+| 17 | 72 | 391% of base |
+| 18 | 78 | 410% of base |
+| 19 | 84 | 431% of base |
+| 20 | 90 | 452% of base |
 
 At 20% quality: +0.4 metres to Melee Strike Range

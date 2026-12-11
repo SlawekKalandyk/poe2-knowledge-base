@@ -1,6 +1,7 @@
 # Horror's Flight
 
 Unique gloves · Base: Engraved Bracers
+Requires level: 65
 League: Runes of Aldur
 
 Implicit:

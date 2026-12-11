@@ -51,24 +51,13 @@ Modifiers that can roll on charms. One table per mod group (only one mod of a gr
 | T7 | prefix | Soaked | 14 | Recover (33-50) Mana when Used |
 | T8 | prefix | Drizzling | 1 | Recover (16-24) Mana when Used |
 
-### #% Chance to gain a Charge when you kill an enemy (suffix)
+### #% Chance to gain a charge when you kill an enemy (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Surgeon | 45 | (31-35)% Chance to gain a Charge when you kill an enemy |
-| T2 | suffix | of the Doctor | 26 | (26-30)% Chance to gain a Charge when you kill an enemy |
-| T3 | suffix | of the Medic | 8 | (21-25)% Chance to gain a Charge when you kill an enemy |
-
-### #% increased Charges (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of the Ample | 81 | (63-70)% increased Charges |
-| T2 | suffix | of the Abundant | 62 | (55-62)% increased Charges |
-| T3 | suffix | of the Bountiful | 47 | (47-54)% increased Charges |
-| T4 | suffix | of the Plentiful | 32 | (39-46)% increased Charges |
-| T5 | suffix | of the Copious | 12 | (31-38)% increased Charges |
-| T6 | suffix | of the Wide | 1 | (23-30)% increased Charges |
+| T1 | suffix | of the Surgeon | 45 | (31-35)% Chance to gain a charge when you kill an enemy |
+| T2 | suffix | of the Doctor | 26 | (26-30)% Chance to gain a charge when you kill an enemy |
+| T3 | suffix | of the Medic | 8 | (21-25)% Chance to gain a charge when you kill an enemy |
 
 ### #% increased Charges gained (suffix)
 
@@ -80,6 +69,17 @@ Modifiers that can roll on charms. One table per mod group (only one mod of a gr
 | T4 | suffix | of the Endless | 33 | (39-46)% increased Charges gained |
 | T5 | suffix | of the Continuous | 13 | (31-38)% increased Charges gained |
 | T6 | suffix | of the Constant | 1 | (23-30)% increased Charges gained |
+
+### #% increased maximum Charges (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Ample | 81 | (63-70)% increased maximum Charges |
+| T2 | suffix | of the Abundant | 62 | (55-62)% increased maximum Charges |
+| T3 | suffix | of the Bountiful | 47 | (47-54)% increased maximum Charges |
+| T4 | suffix | of the Plentiful | 32 | (39-46)% increased maximum Charges |
+| T5 | suffix | of the Copious | 12 | (31-38)% increased maximum Charges |
+| T6 | suffix | of the Wide | 1 | (23-30)% increased maximum Charges |
 
 ### #% reduced Charges per use (suffix)
 

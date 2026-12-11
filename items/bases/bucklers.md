@@ -4,46 +4,46 @@
 
 | Base | Type | Requires | Evasion | Block | Sockets | Implicit |
 |---|---|---|---|---|---|---|
-| Leather Buckler | Evasion |  | 10 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Leather Buckler | Evasion |  | 10 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Wooden Buckler | Evasion | Lv 5, 10 Dex | 18 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Wooden Buckler | Evasion | Lv 5, 10 Dex | 18 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Plated Buckler | Evasion | Lv 11, 18 Dex | 31 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Plated Buckler | Evasion | Lv 11, 18 Dex | 31 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Iron Buckler | Evasion | Lv 16, 25 Dex | 42 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Iron Buckler | Evasion | Lv 16, 25 Dex | 42 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Ridged Buckler | Evasion | Lv 22, 33 Dex | 55 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Ridged Buckler | Evasion | Lv 22, 33 Dex | 55 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Spiked Buckler | Evasion | Lv 26, 38 Dex | 64 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Spiked Buckler | Evasion | Lv 26, 38 Dex | 64 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Ringed Buckler | Evasion | Lv 33, 48 Dex | 79 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Ringed Buckler | Evasion | Lv 33, 48 Dex | 79 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Edged Buckler | Evasion | Lv 39, 56 Dex | 92 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Edged Buckler | Evasion | Lv 39, 56 Dex | 92 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Laminate Buckler | Evasion | Lv 45, 64 Dex | 105 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Oak Buckler | Evasion | Lv 45, 64 Dex | 105 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Laminate Buckler | Evasion | Lv 45, 64 Dex | 105 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Painted Buckler | Evasion | Lv 48, 69 Dex | 111 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Pearl Buckler | Evasion | Lv 50, 71 Dex | 116 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Pearl Buckler | Evasion | Lv 50, 71 Dex | 116 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Coiled Buckler | Evasion | Lv 51, 73 Dex | 118 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Ornate Buckler | Evasion | Lv 52, 74 Dex | 120 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Ornate Buckler | Evasion | Lv 52, 74 Dex |  | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Spikeward Buckler | Evasion | Lv 54, 77 Dex | 104 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Spikeward Buckler | Evasion | Lv 54, 77 Dex | 124 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Array Buckler | Evasion | Lv 55, 78 Dex | 126 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Array Buckler | Evasion | Lv 55, 78 Dex |  | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Jingling Buckler | Evasion | Lv 59, 83 Dex | 135 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Jingling Buckler | Evasion | Lv 59, 83 Dex | 124 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Bladeguard Buckler | Evasion | Lv 61, 86 Dex | 139 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Bladeguard Buckler | Evasion | Lv 61, 86 Dex | 111 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Aegis Buckler | Evasion | Lv 65, 91 Dex | 148 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Ornate Buckler | Evasion | Lv 65, 91 Dex | 148 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Aegis Buckler | Evasion | Lv 65, 91 Dex |  | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Ornate Buckler | Evasion | Lv 65, 91 Dex | 141 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Gutspike Buckler | Evasion | Lv 70, 99 Dex | 163 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Gutspike Buckler | Evasion | Lv 70, 99 Dex | 114 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Ancient Buckler | Evasion | Lv 75, 107 Dex | 178 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Ancient Buckler | Evasion | Lv 75, 107 Dex | 155 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Desert Buckler | Evasion | Lv 80, 115 Dex | 192 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
-| Runeforged Desert Buckler | Evasion | Lv 80, 115 Dex | 87 | 20% | 1 | Grants Skill: [Parry](../../skills/parry.md) |
+| Leather Buckler | Evasion |  | 10 | 20% | 1 |  |
+| Runeforged Leather Buckler | Evasion |  | 10 | 20% | 1 |  |
+| Runeforged Wooden Buckler | Evasion | Lv 5, 10 Dex | 18 | 20% | 1 |  |
+| Wooden Buckler | Evasion | Lv 5, 10 Dex | 18 | 20% | 1 |  |
+| Plated Buckler | Evasion | Lv 11, 18 Dex | 31 | 20% | 1 |  |
+| Runeforged Plated Buckler | Evasion | Lv 11, 18 Dex | 31 | 20% | 1 |  |
+| Iron Buckler | Evasion | Lv 16, 25 Dex | 42 | 20% | 1 |  |
+| Runeforged Iron Buckler | Evasion | Lv 16, 25 Dex | 42 | 20% | 1 |  |
+| Ridged Buckler | Evasion | Lv 22, 33 Dex | 55 | 20% | 1 |  |
+| Runeforged Ridged Buckler | Evasion | Lv 22, 33 Dex | 55 | 20% | 1 |  |
+| Runeforged Spiked Buckler | Evasion | Lv 26, 38 Dex | 64 | 20% | 1 |  |
+| Spiked Buckler | Evasion | Lv 26, 38 Dex | 64 | 20% | 1 |  |
+| Ringed Buckler | Evasion | Lv 33, 48 Dex | 79 | 20% | 1 |  |
+| Runeforged Ringed Buckler | Evasion | Lv 33, 48 Dex | 79 | 20% | 1 |  |
+| Edged Buckler | Evasion | Lv 39, 56 Dex | 92 | 20% | 1 |  |
+| Runeforged Edged Buckler | Evasion | Lv 39, 56 Dex | 92 | 20% | 1 |  |
+| Laminate Buckler | Evasion | Lv 45, 64 Dex | 105 | 20% | 1 |  |
+| Oak Buckler | Evasion | Lv 45, 64 Dex | 105 | 20% | 1 |  |
+| Runeforged Laminate Buckler | Evasion | Lv 45, 64 Dex | 105 | 20% | 1 |  |
+| Painted Buckler | Evasion | Lv 48, 69 Dex | 111 | 20% | 1 |  |
+| Pearl Buckler | Evasion | Lv 50, 71 Dex | 116 | 20% | 1 |  |
+| Runeforged Pearl Buckler | Evasion | Lv 50, 71 Dex | 116 | 20% | 1 |  |
+| Coiled Buckler | Evasion | Lv 51, 73 Dex | 118 | 20% | 1 |  |
+| Ornate Buckler | Evasion | Lv 54, 77 Dex | 124 | 20% | 1 |  |
+| Runeforged Ornate Buckler | Evasion | Lv 54, 77 Dex | 124 | 20% | 1 |  |
+| Runeforged Spikeward Buckler | Evasion | Lv 54, 77 Dex | 104 | 20% | 1 |  |
+| Spikeward Buckler | Evasion | Lv 54, 77 Dex | 124 | 20% | 1 |  |
+| Array Buckler | Evasion | Lv 59, 83 Dex | 135 | 20% | 1 |  |
+| Jingling Buckler | Evasion | Lv 59, 83 Dex | 135 | 20% | 1 |  |
+| Runeforged Array Buckler | Evasion | Lv 59, 83 Dex | 122 | 20% | 1 |  |
+| Runeforged Jingling Buckler | Evasion | Lv 59, 83 Dex | 124 | 20% | 1 |  |
+| Aegis Buckler | Evasion | Lv 61, 86 Dex | 139 | 20% | 1 |  |
+| Bladeguard Buckler | Evasion | Lv 61, 86 Dex | 139 | 20% | 1 |  |
+| Runeforged Aegis Buckler | Evasion | Lv 61, 86 Dex | 111 | 20% | 1 |  |
+| Runeforged Bladeguard Buckler | Evasion | Lv 61, 86 Dex | 111 | 20% | 1 |  |
+| Ornate Buckler | Evasion | Lv 65, 91 Dex | 148 | 20% | 1 |  |
+| Runeforged Ornate Buckler | Evasion | Lv 65, 91 Dex | 141 | 20% | 1 |  |
+| Gutspike Buckler | Evasion | Lv 70, 99 Dex | 163 | 20% | 1 |  |
+| Runeforged Gutspike Buckler | Evasion | Lv 70, 99 Dex | 114 | 20% | 1 |  |
+| Ancient Buckler | Evasion | Lv 75, 107 Dex | 178 | 20% | 1 |  |
+| Runeforged Ancient Buckler | Evasion | Lv 75, 107 Dex | 155 | 20% | 1 |  |
+| Desert Buckler | Evasion | Lv 80, 115 Dex | 192 | 20% | 1 |  |
+| Runeforged Desert Buckler | Evasion | Lv 80, 115 Dex | 87 | 20% | 1 |  |

@@ -5,7 +5,7 @@ Tags: Support, AoE
 Support family: Increased Area of Effect
 Supports skills of type: Area or MinionsCanExplode
 
-Supports any skill with an area of effect, making it larger.
+Supports any Skill with an area of effect, making it larger.
 
 Cost multiplier 130%
 

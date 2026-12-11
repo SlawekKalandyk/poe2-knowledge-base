@@ -7,3 +7,5 @@ Magic: 2
 Rare: 5
 
 Unique monsters always have 20 Power.
+
+In the extremely unusual case of a player character's Power being relevant, they have 1 Power.

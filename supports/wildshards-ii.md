@@ -8,4 +8,6 @@ Can't support: ProjectilesNumberModifiersNotApplied
 
 Supports Projectile Spells. Supported Spells have a chance to fire many additional Projectiles in a circle.
 
+Cost multiplier 120%
+
 - Supported Skills have a 25% chance to fire 8 additional Projectiles in a circle

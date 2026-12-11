@@ -5,14 +5,14 @@ Tags: Buff, Persistent, Trigger, Duration, Meta
 Weapon: SpearBowCrossbow
 Granted by: Mirage Deadeye (Deadeye ascendancy)
 
-While active, firing a ranged Projectile Attack will create a Mirage that uses socketed ranged Attacks for a short duration, then vanish.
+While active, firing a Projectile Attack will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.
 
 ## Also grants: Support effect
 
 - Supported Skills cannot consume Charges
 - Mirages deal 50% less Damage
 
-## Also grants: MirageDeadeyeSpawnPlayer
+## Also grants: Mirage Deadeye
 
 Cooldown 10 s
 

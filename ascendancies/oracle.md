@@ -16,6 +16,7 @@ Path: Passive Point (Grants 1 Passive Skill Point)
 
 - +1 to maximum number of Summoned Totems
 - Totems die 6 seconds after their Life is reduced to 0
+- 50% increased Cost Efficiency of Skills used by Totems
 
 Path: Totem Cast and Attack Speed (Spells Cast by Totems have 5% increased Cast Speed; Attacks used by Totems have 5% increased Attack Speed)
 
@@ -44,7 +45,7 @@ Path: Spell Damage (12% increased Spell Damage)
 
 - Grants Skill: [Moment of Vulnerability](../skills/moment-of-vulnerability.md)
 
-Path: Immobilisation Buildup (20% increased Immobilisation buildup)
+Path: Immobilisation Buildup (20% increased Immobilisation Buildup)
 
 ## Entwined Realities
 
@@ -65,9 +66,9 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Ally Damage**: Allies in your Presence deal 20% increased Damage; 10% reduced Damage
 - **Ally Damage**: Allies in your Presence deal 20% increased Damage; 10% reduced Damage
 - **Anger Management**: +15 to Maximum Rage; 200% faster start of inherent Rage loss
-- **Archon Duration and Critical Damage**: 15% increased Critical Damage Bonus; 10% increased Archon Buff duration
-- **Archon Duration and Critical Damage**: 15% increased Critical Damage Bonus; 10% increased Archon Buff duration
-- **Archon Duration and Critical Damage**: 15% increased Critical Damage Bonus; 10% increased Archon Buff duration
+- **Archon Duration and Critical Damage**: 10% increased Critical Damage Bonus; 10% increased Archon Buff duration
+- **Archon Duration and Critical Damage**: 10% increased Critical Damage Bonus; 10% increased Archon Buff duration
+- **Archon Duration and Critical Damage**: 10% increased Critical Damage Bonus; 10% increased Archon Buff duration
 - **Armour**: 30% increased Armour while stationary
 - **Armour**: 30% increased Armour while stationary
 - **Armour**: 30% increased Armour while stationary
@@ -79,8 +80,8 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Armour while Bleeding**: 30% increased Armour while Bleeding
 - **Attack Added Lighting Damage**: Adds 1 to 7 Lightning damage to Attacks
 - **Attack Added Lighting Damage**: Adds 1 to 7 Lightning damage to Attacks
-- **Bleed Duration**: 10% increased Bleeding Duration; 20% chance for Attack Hits to apply Incision
-- **Bleed Duration**: 10% increased Bleeding Duration; 20% chance for Attack Hits to apply Incision
+- **Bleed Duration**: 10% increased Bleeding Duration
+- **Bleed Duration**: 10% increased Bleeding Duration
 - **Bleed Mastery**: 
 - **Block Chance**: 8% increased Block chance
 - **Block Chance**: 8% increased Block chance
@@ -92,11 +93,8 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Bow Damage**: 16% increased Damage with Bows
 - **Bow Damage**: 16% increased Damage with Bows
 - **Bow Mastery**: 
-- **Calculated Hunter**: 5% reduced Skill Speed; 50% increased Critical Hit Chance
+- **Calculated Hunter**: 5% reduced Skill Speed; 50% increased Critical Damage Bonus against Unique Enemies
 - **Call Upon the Deep**: Damage Penetrates 20% Elemental Resistances for each time you've used a Skill that Requires Glory in the past 6 seconds
-- **Chance to Poison and Spell Damage**: 12% increased Spell Damage; 8% chance to Poison on Hit
-- **Chance to Poison and Spell Damage**: 12% increased Spell Damage; 8% chance to Poison on Hit
-- **Chance to Poison and Spell Damage**: 12% increased Spell Damage; 8% chance to Poison on Hit
 - **Channelling Life Recoup**: 10% of Damage taken Recouped as Life while Channelling
 - **Channelling Life Recoup**: 10% of Damage taken Recouped as Life while Channelling
 - **Channelling Stun Threshold**: 25% increased Stun Threshold while Channelling
@@ -122,7 +120,7 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Damage and Minion Damage**: 15% increased Damage; Minions deal 15% increased Damage
 - **Damage and Minion Damage**: 15% increased Damage; Minions deal 15% increased Damage
 - **Deadly Thorns**: 35% increased Physical Damage
-- **Echoes of Ferocity**: 15% chance for Shapeshift Slam Skills you use yourself to cause an additional Aftershock
+- **Echoes of Ferocity**: 15% Surpassing chance for Shapeshift Slam Skills you use yourself to cause an Aftershock
 - **Elemental Damage**: 16% increased Elemental Damage
 - **Elemental Damage**: 16% increased Elemental Damage
 - **Elemental Mastery**: 
@@ -132,10 +130,10 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Energy**: Meta Skills gain 20% increased Energy
 - **Energy**: Meta Skills gain 20% increased Energy
 - **Everlasting Bloom**: 30% increased Skill Effect Duration
-- **Exhaust All Power**: Archon recovery period expires 30% slower; Archon Buffs also grant 50% increased Critical Damage Bonus; Archon Buffs also grant 30% increased Critical Hit Chance
+- **Exhaust All Power**: Archon recovery period expires 30% slower; 15% increased effect of Archon Buffs on you; Archon Buffs also grant 30% increased Critical Damage Bonus
 - **Fire Damage**: 20% increased Fire Damage
-- **First Sting**: 30% chance to Poison on Hit against Enemies that are not Poisoned; 80% increased Magnitude of Poison you inflict on targets that are not Poisoned
-- **Flesh Withstands**: 30% increased Mana Regeneration Rate while Shocked; +500 to Armour while Frozen; 21% increased Stun Threshold; 21% increased Elemental Ailment Threshold; 30% increased Life Regeneration rate while Ignited
+- **First Sting**: 50% chance to Poison on Hit against Enemies that are not Poisoned; 30% increased Magnitude of Poison you inflict on targets that are not Poisoned
+- **Flesh Withstands**: 21% increased Stun Threshold; 21% increased Elemental Ailment Threshold; 30% increased Mana Regeneration Rate while Shocked; +500 to Armour while Frozen; 30% increased Life Regeneration rate while Ignited
 - **Forbidden Path**: 5% reduced maximum Life; -10% to all Elemental Resistances; Minions Recoup 30% of Damage taken as Life; Minions Gain 20% of Elemental Damage as Extra Chaos Damage
 - **Friend to Many**: Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence
 - **Gain Maximum Endurance Charges on Gaining Endurance Charge**: 2% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges
@@ -147,13 +145,12 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Gain Maximum Power Charges on Gaining Power Charge**: 2% chance that if you would gain Power Charges, you instead gain up to; your maximum number of Power Charges
 - **Gain Maximum Power Charges on Gaining Power Charge**: 2% chance that if you would gain Power Charges, you instead gain up to; your maximum number of Power Charges
 - **Gain Maximum Power Charges on Gaining Power Charge**: 2% chance that if you would gain Power Charges, you instead gain up to; your maximum number of Power Charges
-- **Gift of the Plains**: 2% chance that if you would gain Power Charges, you instead gain up to; your maximum number of Power Charges; +1 to Maximum Power Charges
+- **Gift of the Plains**: 10% chance that if you would gain Power Charges, you instead gain up to; your maximum number of Power Charges
 - **Give Up Your Essence**: Allies in your Presence Regenerate 2% of your Maximum Life per second; 30% increased Life Cost of Skills
 - **Glory Generation**: 20% increased Glory generation
 - **Glory Generation**: 20% increased Glory generation
 - **Her Final Bite**: 20% increased Physical Damage with Bows; Bow Attacks have Culling Strike
 - **Hidden Forms**: Gain 8% of Damage as Extra Damage of a random Element while Shapeshifted
-- **Impale Chance**: 30% chance to Impale on Spell Hit
 - **Increased Duration**: 15% increased Skill Effect Duration
 - **Innate Rune**: Adds 1 to 37 Lightning damage to Attacks
 - **Invocation Mastery**: 
@@ -213,22 +210,26 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Physical Damage and Increased Duration**: 5% increased Skill Effect Duration; 12% increased Physical Damage
 - **Physical Mastery**: 
 - **Physical and Lightning Damage**: 12% increased Lightning Damage; 12% increased Physical Damage
-- **Poison Chance**: 10% chance to Poison on Hit
-- **Poison Chance**: 10% chance to Poison on Hit
+- **Plant Skill Damage**: 20% increased Damage with Plant Skills
 - **Poison Damage**: 12% increased Magnitude of Poison you inflict
 - **Poison Damage**: 12% increased Magnitude of Poison you inflict
+- **Poison Duration**: 12% increased Poison Duration
+- **Poison Duration**: 12% increased Poison Duration
 - **Poison Mastery**: 
+- **Poison and Spell Damage**: 12% increased Spell Damage; 8% increased Magnitude of Poison you inflict
+- **Poison and Spell Damage**: 12% increased Spell Damage; 8% increased Magnitude of Poison you inflict
+- **Poison and Spell Damage**: 12% increased Spell Damage; 8% increased Magnitude of Poison you inflict
 - **Power of the Storm**: 50% increased Damage if you've Triggered a Skill Recently
 - **Powerful Casting**: 2% increased Spell Damage per 10 Strength
-- **Prize of the Hunt**: 2% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges; +1 to Maximum Frenzy Charges
+- **Prize of the Hunt**: 10% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges
 - **Reduced Movement Penalty**: 6% reduced Movement Speed Penalty from using Skills while moving
 - **Reduced Movement Penalty**: 6% reduced Movement Speed Penalty from using Skills while moving
-- **Relinquish Your Life**: 53% increased Life Cost of Skills; Gain 21% of Damage as Extra Chaos Damage
+- **Relinquish Your Life**: Gain 21% of Damage as Extra Chaos Damage; 53% increased Life Cost of Skills
 - **Rough Carapace**: Gain Physical Thorns damage equal to 8% of maximum Life while Shapeshifted
 - **Rustle of the Leaves**: 40% increased Totem Placement speed; Spells Cast by Totems have 6% increased Cast Speed; Attacks used by Totems have 6% increased Attack Speed
-- **Scent of Blood**: 3% increased Movement Speed; 20% increased Bleeding Duration; 40% chance for Attack Hits to apply Incision
+- **Scent of Blood**: 5% increased Movement Speed; 20% increased Bleeding Duration; 40% increased Magnitude of Bleeding you inflict with Critical Hits
 - **Self Sacrificing**: 20% reduced Spirit Reservation Efficiency of Skills; 40% increased Reservation Efficiency of Minion Skills
-- **Shapeshifted Aftershock Chance**: 10% chance for Shapeshift Slam Skills you use yourself to cause an additional Aftershock
+- **Shapeshifted Aftershock Chance**: 10% Surpassing chance for Shapeshift Slam Skills you use yourself to cause an Aftershock
 - **Shapeshifted Elemental Damage**: 12% increased Elemental Damage while Shapeshifted
 - **Shapeshifted Elemental Damage**: 12% increased Elemental Damage while Shapeshifted
 - **Shapeshifted Mana Regeneration**: 20% increased Mana Regeneration Rate while Shapeshifted
@@ -237,7 +238,7 @@ Path: Critical Damage Bonus on You (Hits against you have 12% reduced Critical D
 - **Strength and Spell Damage**: 10% increased Spell Damage; +10 to Strength
 - **Strength and Spell Damage**: 10% increased Spell Damage; +10 to Strength
 - **Strength and Spell Damage**: 10% increased Spell Damage; +10 to Strength
-- **Strength of the Deep**: 2% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges; +1 to Maximum Endurance Charges
+- **Strength of the Deep**: 10% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges
 - **Stun Threshold**: 17% increased Stun Threshold
 - **Stun Threshold**: 17% increased Stun Threshold
 - **Stun Threshold**: 17% increased Stun Threshold

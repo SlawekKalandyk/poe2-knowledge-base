@@ -1,14 +1,14 @@
 # Doedre's Undoing
 
 Support gem · Attributes: Intelligence 100%
-Tags: Support, Lineage, Spell, AoE, Trigger, Chaos, Curse
+Tags: Support, Lineage, Spell, Trigger, AoE, Chaos, Curse
 Lineage support
 Support family: Cursed Ground
 Supports skills of type: AppliesCurse
 Adds skill types: Limit
 No tier: not cut from an uncut gem
 
-Supports Curse Skills. Supported Skills create an area which Curses Enemies within it, and spawns Witchtoads in that area. Witchtoads leap at enemies that get close, and seek out Cursed enemies with higher aggression. Dark Consequences will be Triggered when they hit enemies with their leap, violently exploding the Witchtoad.
+Supports Curse Skills. Supported Skills create an area which Curses targets within it, and spawns Witchtoads in that area. Witchtoads leap at targets that get close, and seek out Cursed targets with higher aggression. Witchtoads violently explode when they land on a target, Triggering Dark Consequences.
 
 > Doedre's depravity knew no limits. She stretched and
 > broke and rebuilt herself until she forgot her own shape.
@@ -51,5 +51,3 @@ Cast time 1 s
 | 18 |  | 141 / 261 |
 | 19 |  | 162 / 300 |
 | 20 |  | 186 / 345 |
-
-Cost: 0 Mana

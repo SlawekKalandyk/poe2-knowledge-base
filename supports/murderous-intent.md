@@ -6,7 +6,7 @@ Support family: Murderous Intent
 Supports skills of type: EmpowersOtherSkill
 No tier: not cut from an uncut gem
 
-Supports skills that can Empower skills other than themselves, causing skills they Empower to Cull enemies.
+Supports Skills that can Empower Skills other than themselves, causing Skills they Empower to Cull targets.
 
 Cost multiplier 120%
 

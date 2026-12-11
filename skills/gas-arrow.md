@@ -1,10 +1,10 @@
 # Gas Arrow
 
 Skill gem · Tier 7 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Fire, Chaos, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Fire, Chaos, Duration, Repeatable
 Weapon: Bow
 
-Fire a noxious arrow at the ground, creating a cloud of flammable poisonous gas at the end of its flight. The cloud will detonate if hit by a Detonator skill or if an Ignited enemy touches it, creating a fiery explosion.
+Fire a noxious arrow at the ground, creating a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. The cloud will detonate if hit by a Detonator Skill, creating a fiery blast.
 
 - Impact radius is 1.8 metres
 
@@ -31,35 +31,34 @@ Fire a noxious arrow at the ground, creating a cloud of flammable poisonous gas 
 | 19 | 84 | 57 Mana | 89% of base |
 | 20 | 90 | 62 Mana | 94% of base |
 
-## Poison Cloud
+## Gas Cloud
 
-- Limit 6 Poison Clouds
-- Does not Hit, but Poisons enemies as though Hitting them
+- Inflicts Necrotic Poison on targets within the cloud as though Hitting them
 - Gains +20% more Radius per second, up to a maximum of +80%
 - Cloud duration is 4 seconds
 
 | Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 70% of base |
-| 2 | 3 | 77% of base |
-| 3 | 6 | 85% of base |
-| 4 | 10 | 92% of base |
-| 5 | 14 | 100% of base |
-| 6 | 18 | 107% of base |
-| 7 | 22 | 115% of base |
-| 8 | 26 | 122% of base |
-| 9 | 31 | 128% of base |
-| 10 | 36 | 134% of base |
-| 11 | 41 | 141% of base |
-| 12 | 46 | 148% of base |
-| 13 | 52 | 155% of base |
-| 14 | 58 | 163% of base |
-| 15 | 64 | 171% of base |
-| 16 | 66 | 180% of base |
-| 17 | 72 | 189% of base |
-| 18 | 78 | 198% of base |
-| 19 | 84 | 208% of base |
-| 20 | 90 | 218% of base |
+| 1 |  | 160% of base |
+| 2 | 3 | 176% of base |
+| 3 | 6 | 194% of base |
+| 4 | 10 | 213% of base |
+| 5 | 14 | 232% of base |
+| 6 | 18 | 252% of base |
+| 7 | 22 | 273% of base |
+| 8 | 26 | 294% of base |
+| 9 | 31 | 314% of base |
+| 10 | 36 | 337% of base |
+| 11 | 41 | 362% of base |
+| 12 | 46 | 390% of base |
+| 13 | 52 | 422% of base |
+| 14 | 58 | 457% of base |
+| 15 | 64 | 496% of base |
+| 16 | 66 | 540% of base |
+| 17 | 72 | 590% of base |
+| 18 | 78 | 645% of base |
+| 19 | 84 | 708% of base |
+| 20 | 90 | 779% of base |
 
 ## Explosion
 
@@ -67,25 +66,25 @@ Fire a noxious arrow at the ground, creating a cloud of flammable poisonous gas 
 
 | Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 90% of base |
-| 2 | 3 | 99% of base |
-| 3 | 6 | 109% of base |
-| 4 | 10 | 119% of base |
-| 5 | 14 | 128% of base |
-| 6 | 18 | 138% of base |
-| 7 | 22 | 147% of base |
-| 8 | 26 | 156% of base |
-| 9 | 31 | 164% of base |
-| 10 | 36 | 172% of base |
-| 11 | 41 | 181% of base |
-| 12 | 46 | 190% of base |
-| 13 | 52 | 199% of base |
-| 14 | 58 | 209% of base |
-| 15 | 64 | 220% of base |
-| 16 | 66 | 231% of base |
-| 17 | 72 | 242% of base |
-| 18 | 78 | 255% of base |
-| 19 | 84 | 267% of base |
-| 20 | 90 | 281% of base |
+| 1 |  | 180% of base |
+| 2 | 3 | 198% of base |
+| 3 | 6 | 218% of base |
+| 4 | 10 | 239% of base |
+| 5 | 14 | 260% of base |
+| 6 | 18 | 283% of base |
+| 7 | 22 | 307% of base |
+| 8 | 26 | 330% of base |
+| 9 | 31 | 353% of base |
+| 10 | 36 | 379% of base |
+| 11 | 41 | 407% of base |
+| 12 | 46 | 439% of base |
+| 13 | 52 | 474% of base |
+| 14 | 58 | 514% of base |
+| 15 | 64 | 558% of base |
+| 16 | 66 | 608% of base |
+| 17 | 72 | 663% of base |
+| 18 | 78 | 726% of base |
+| 19 | 84 | 797% of base |
+| 20 | 90 | 876% of base |
 
 At 20% quality: +0.4 metres to impact radius

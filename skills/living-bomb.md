@@ -8,6 +8,7 @@ Plant a seed of Fire inside an enemy. Dealing enough damage to the enemy, or kil
 Cast time 0.6 s
 
 - Critical hit chance: 7%
+- Infusion Remnants you create can be collected from any distance
 - Explosion radius is 2.5 metres
 - Seed duration is 15 seconds
 - Limit 1 active Seed

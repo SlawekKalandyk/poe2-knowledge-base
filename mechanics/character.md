@@ -30,6 +30,8 @@ Base values every character starts from (game file Character.ot) and the experie
 |---|---|---|---|
 | Witch | 7 | 7 | 15 |
 | Ranger | 7 | 15 | 7 |
+| Duelist | 11 | 11 | 7 |
+| Shadow | 7 | 11 | 11 |
 | Warrior | 15 | 7 | 7 |
 | Sorceress | 7 | 7 | 15 |
 | Huntress | 7 | 15 | 7 |

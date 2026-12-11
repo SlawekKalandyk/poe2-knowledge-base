@@ -1,7 +1,7 @@
 # Tawhoa's Tending
 
 Support gem · Attributes: Strength 100%
-Tags: Support, Lineage, Totem, AoE, Trigger, Physical
+Tags: Support, Lineage, Totem, Trigger, AoE, Physical
 Lineage support
 Support family: Hardy Totems
 Supports skills of type: SummonsTotem
@@ -28,5 +28,3 @@ Cast time 1 s
 - Critical hit chance: 5%
 - Explosion radius is 3 metres
 - Explosion deals base Physical Damage equal to 20% of Totem's maximum Life
-
-Cost: 0 Mana

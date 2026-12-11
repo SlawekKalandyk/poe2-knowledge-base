@@ -8,5 +8,6 @@ Can't support: GroundTargetedProjectile
 
 Supports Skills which fire Projectiles that are not ground targeted. Projectiles from Supported Skills randomly Fork, Chain or Pierce.
 
+Cost multiplier 120%
+
 - Projectiles fired by Supported Skills Fork, Chain an additional time, or Pierce an additional time at random
-- Projectiles from Supported Skills deal 15% less Damage

@@ -1,6 +1,6 @@
 # Citadel
 
-There are three types of Citadels, each located in different cities throughout Wraeclast. 
+There are three types of Citadels, each located in different cities throughout Wraeclast.
 
 Copper Citadels in Faridun Cities, Iron Citadels in Ezomyte Cities and Stone Citadels in Vaal Cities.
 

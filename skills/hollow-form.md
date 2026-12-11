@@ -12,6 +12,7 @@ Attack speed 70% of base
 - Images can be created within 6 metre radius of you
 - Creating an Image spends 80% of Socketed Skill's Cost
 - Consumes a Power Charge to create 2 additional Images
+- You cannot gain Power Charges while using this Skill
 
 At 20% quality: 10% chance to not remove a Power Charge but still count as consuming it
 

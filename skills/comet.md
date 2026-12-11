@@ -5,10 +5,9 @@ Tags: Spell, AoE, Cold, Repeatable
 
 Call down a mass of ice from the sky, dealing high damage at the targeted location. Targeting close to you will cause you to jump back as you cast. Consumes a Fire Infusion if possible to cause a devastating blast of ice and fire.
 
-Cast time 1 s
+Cast time 2.4 s
 
 - Critical hit chance: 13%
-- +1 second to Total Cast Time
 - Impact radius is 2.8 metres
 
 | Level | Req. level | Cost | Deals # to # Cold Damage |

@@ -1,11 +1,12 @@
 # Fire Penetration II
 
-Support gem · Tier 5 · Attributes: Strength 100%
+Support gem · Attributes: Strength 100%
 Tags: Support, Fire
 Support family: Fire Penetration
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
+No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, making those Hits ignore enemy Fire resistance.
+Supports any Skill that Hits, making those Hits ignore the target's Fire resistance.
 
 Cost multiplier 120%
 

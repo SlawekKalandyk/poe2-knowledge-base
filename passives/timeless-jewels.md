@@ -33,7 +33,7 @@ One keystone per conqueror (numbered by the data's conqueror index; the variant 
 - **Fight as One**: 8% increased Accuracy Rating; Minions deal 40% increased Damage
 - **Firedancer**: 40% increased Evasion Rating; +10% to Fire Resistance
 - **Force of Will**: 2% increased maximum Mana; 30% increased Stun Buildup
-- **Forceful Energies**: 10% increased Cast Speed; 10% chance to Pierce an Enemy
+- **Forceful Energies**: 10% increased Cast Speed; +10% Surpassing chance to Pierce a target
 - **Furs and Leather**: +2% to Maximum Cold Resistance; 10% reduced Shock duration on you
 - **Guerilla Warfare**: 40% increased chance to Shock; 15% increased Totem Life
 - **Kalguuran Forged**: +2% to Maximum Fire Resistance; 10% reduced Freeze Duration on you
@@ -49,7 +49,7 @@ One keystone per conqueror (numbered by the data's conqueror index; the variant 
 - **Siege Mentality**: 10% faster start of Energy Shield Recharge; Break 40% increased Armour
 - **Spider's Lesson**: 37% increased Chaos Damage; Projectiles have 6% chance to Chain an additional time from terrain
 - **Steel Bastion**: 40% increased Elemental Damage; 20% increased Armour, Evasion and Energy Shield from Equipped Shield
-- **Steel and Sorcery**: 10% increased effect of Arcane Surge on you; 20% increased Magnitude of Bleeding you inflict
+- **Steel and Sorcery**: 20% increased Magnitude of Bleeding you inflict; 10% increased effect of Arcane Surge on you
 - **Stormtossed Voyager**: +2% to Maximum Lightning Resistance; 10% reduced Ignite Duration on you
 - **Sudden Hail**: 8% increased Projectile Speed; 30% increased Freeze Buildup
 - **Summer Meadows**: 15% increased Evasion Rating; Minions have 30% increased maximum Life
@@ -99,7 +99,7 @@ One keystone per conqueror (numbered by the data's conqueror index; the variant 
 - **Creature of Death**: 1% of damage taken Recouped as Life per 10 Tribute; Recover 1% of maximum Life on Kill per 50 Tribute
 - **Creature of Magic**: 1% of damage taken Recouped as Mana per 10 Tribute; Recover 1% of maximum Mana on Kill per 50 Tribute
 - **Cruel Strength**: +2 to Strength per 25 Tribute; 2% increased Stun Buildup per 10 Tribute
-- **Deformed Steel**: 2% increased Armour per 10 Tribute; 5% increased Stun Threshold per 25 Tribute
+- **Deformed Steel**: 5% increased Stun Threshold per 25 Tribute; 2% increased Armour per 10 Tribute
 - **Derogatory Gaze**: 3% reduced Accuracy Rating per 25 Tribute; 5% increased Attack Critical Hit Chance per 10 Tribute
 - **Disciple of Darkness**: 20% increased Tribute
 - **Domineering Commands**: Empowered Attacks deal 2% increased damage per 10 Tribute; 4% increased Warcry Speed per 25 Tribute

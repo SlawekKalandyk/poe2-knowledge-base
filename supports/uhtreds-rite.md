@@ -8,14 +8,14 @@ Supports skills of type: Cooldown
 Adds skill types: Duration or Buff
 No tier: not cut from an uncut gem
 
-Supports skills with Cooldowns, causing them to grant Overflowing Chalice when used. Supported skills deal more damage during the effect of your Life Flask and have increased Mana Cost Efficiency during the effect of your Mana Flask.
+Supports Skills with Cooldowns, causing them to grant Overflowing Chalice when used. Supported Skills deal more damage during the effect of your Life Flask and have increased Mana Cost Efficiency during the effect of your Mana Flask.
 
 > "To control the stars, we swallow the firmament.
 > We imbibe the truth. We are filled with the void.
 > We embrace the vast emptiness, or we die."
 
-- Supported Skills grant Overflowing Chalice when used, for 1 second per 1 second of their cooldown
-- Supported Skills deal 20% more damage during
-- effect of any Life Flask
-- Supported Skills have 20% increased Mana
-- Cost Efficiency during effect of any Mana Flask
+- Supported Skills grant Overflowing Chalice for 1 second per 1 second of their cooldown
+- Supported Skills deal 20% more damage if you've
+- used a Life Flask in the past 8 seconds
+- Supported Skills have 20% increased Mana Cost Efficiency if
+- you've used a Mana Flask in the past 8 seconds

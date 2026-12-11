@@ -8,28 +8,24 @@ Notables in order of distance from the start. "Path" = the passives you must tak
 
 ## Altered Flesh
 
-- 20% of Physical Damage taken as Chaos Damage
+- 15% of Physical Damage taken as Fire Damage
 - 20% of Lightning Damage taken as Fire Damage
 - 20% of Cold Damage taken as Fire Damage
 
 Path: Life (3% increased maximum Life)
 
+## Vassal of K'Tash
+
+- Grants Skill: [Demon Magus](../skills/demon-magus.md)
+
+Path: Minion Damage (Minions deal 15% increased Damage)
+
 ## Pyromantic Pact
 
-- Maximum Mana is replaced by twice as much Maximum Infernal Flame
-- Gain Infernal Flame instead of spending Mana for Skill costs
-- Take maximum Life and Energy Shield as Fire Damage when Infernal Flame reaches maximum
-- Lose all Infernal Flame on reaching maximum Infernal Flame
-- 25% of Infernal Flame lost per second if none was gained in the past 2 seconds
+- Gain 5% of Damage as Extra Fire Damage
+- Grants Skill: [Pyromantic Pact](../skills/pyromantic-pact.md)
 
 Path: Mana (3% increased maximum Mana)
-
-## Grinning Immolation
-
-- Become Ignited when you deal a Critical Hit, taking 15% of your maximum Life and Energy Shield as Fire Damage per second
-- 50% more Critical Damage Bonus
-
-Path: Critical Chance (12% increased Critical Hit Chance)
 
 ## Loyal Hellhound
 
@@ -37,12 +33,14 @@ Path: Critical Chance (12% increased Critical Hit Chance)
 
 Path: Minion Life (Minions have 12% increased maximum Life)
 
-## Bringer of Flame
+## Infernal Covenant
 
-- All Damage from you and Allies in your Presence
-- contributes to Flammability and Ignite Magnitudes
+Choose one of:
+- **Surrender to Beidat**: Grants Skill: [Covenant of Beidat](../skills/covenant-of-beidat.md)
+- **Surrender to Ghorr**: Grants Skill: [Covenant of Ghorr](../skills/covenant-of-ghorr.md)
+- **Surrender to K'Tash**: Grants Skill: [Covenant of K'Tash](../skills/covenant-of-ktash.md)
 
-Path: Flammability Magnitude (40% increased Flammability Magnitude)
+Path: Cooldown Recovery Rate (6% increased Cooldown Recovery Rate)
 
 ## Demonic Possession
 
@@ -52,32 +50,30 @@ Path: Spell Damage (12% increased Spell Damage)
 
 ## Beidat's Will
 
-- Reserves 25% of Life
+- Reserves 33% of Life
 - +1 to Maximum Spirit per 25 Maximum Life
 
-Path: Life (3% increased maximum Life) → Altered Flesh (20% of Physical Damage taken as Chaos Damage; 20% of Lightning Damage taken as Fire Damage; 20% of Cold Damage taken as Fire Damage) → Life (3% increased maximum Life)
+Path: Life (3% increased maximum Life) → Altered Flesh (15% of Physical Damage taken as Fire Damage; 20% of Lightning Damage taken as Fire Damage; 20% of Cold Damage taken as Fire Damage) → Life (3% increased maximum Life)
 
 ## Beidat's Gaze
 
-- Reserves 25% of Life
+- Reserves 33% of Life
 - +1 to Maximum Mana per 6 Maximum Life
 
-Path: Life (3% increased maximum Life) → Altered Flesh (20% of Physical Damage taken as Chaos Damage; 20% of Lightning Damage taken as Fire Damage; 20% of Cold Damage taken as Fire Damage) → Life (3% increased maximum Life)
+Path: Life (3% increased maximum Life) → Altered Flesh (15% of Physical Damage taken as Fire Damage; 20% of Lightning Damage taken as Fire Damage; 20% of Cold Damage taken as Fire Damage) → Life (3% increased maximum Life)
 
 ## Beidat's Hand
 
-- Reserves 25% of Life
+- Reserves 33% of Life
 - +1 to Maximum Energy Shield per 8 Maximum Life
 
-Path: Life (3% increased maximum Life) → Altered Flesh (20% of Physical Damage taken as Chaos Damage; 20% of Lightning Damage taken as Fire Damage; 20% of Cold Damage taken as Fire Damage) → Life (3% increased maximum Life)
+Path: Life (3% increased maximum Life) → Altered Flesh (15% of Physical Damage taken as Fire Damage; 20% of Lightning Damage taken as Fire Damage; 20% of Cold Damage taken as Fire Damage) → Life (3% increased maximum Life)
 
-## Seething Body
+## Loyal Pack
 
-- Gain Elemental Archon when you cast a Spell while on High Infernal Flame
-- Elemental Archon does not expire while on High Infernal Flame
-- Lose Elemental Archon on reaching maximum Infernal Flame
+- Summon 2 additional Infernal Hounds
 
-Path: Mana (3% increased maximum Mana) → Pyromantic Pact (Maximum Mana is replaced by twice as much Maximum Infernal Flame; Gain Infernal Flame instead of spending Mana for Skill costs; Take maximum Life and Energy Shield as Fire Damage when Infernal Flame reaches maximum; Lose all Infernal Flame on reaching maximum Infernal Flame; 25% of Infernal Flame lost per second if none was gained in the past 2 seconds) → Mana (3% increased maximum Mana)
+Path: Minion Life (Minions have 12% increased maximum Life) → Loyal Hellhound (Grants Skill: Summon Infernal Hound) → Minion Revive Speed (Minions Revive 10% faster)
 
 ## Mastered Darkness
 

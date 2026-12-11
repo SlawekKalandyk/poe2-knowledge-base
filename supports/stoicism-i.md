@@ -3,12 +3,12 @@
 Support gem · Tier 3 · Attributes: Strength 100%
 Tags: Support
 Support family: Stoicism
-Supports skills of type: Damage or Attack or CrossbowSkill
+Supports skills of type: Attack + Hit
 Can't support: UsedByProxy or Triggered or Persistent or Spell
 
-Supports Attack Skills you use yourself. Supported Skills steadily gain more Damage, up to a cap. This Damage bonus is reset if you Dodge Roll or use a Travel Skill.
+Supports Attacks you use yourself that Hit. Supported Skills steadily gain more damage, up to a cap. This damage bonus is reset if you Dodge Roll or use a Travel Skill.
 
-- Supported Skills gain 1% more Damage
+- Supported Skills gain 4% more Damage
 - every second, up to 20%
 - This Damage Bonus resets if you
 - Dodge Roll or use a Travel Skill

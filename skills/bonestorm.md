@@ -1,40 +1,40 @@
 # Bonestorm
 
 Skill gem · Tier 5 · Attributes: Intelligence 100%
-Tags: Spell, AoE, Projectile, Physical, Channelling
+Tags: Spell, Projectile, AoE, Physical, Channelling, Bone
 
 Channel to conjure a swarm of bone spikes in the air, then release to fire them at enemies and explode. Shrapnel Impales enemies Hit, causing subsequent Attack Hits against those targets to deal extra damage. Consumes your Power Charges to cause much larger explosions.
 
 Cast time 0.125 s
 
 - Critical hit chance: 15%
+- Impales on Hit
 - 200% more Impale Magnitude
-- Impale on Spell Hit
 - Modifiers to cast speed also affect this skill's cost
 - Can fire up to 20 Projectiles
 
 | Level | Req. level | Cost | Deals # to # Physical Damage |
 |---|---|---|---|
-| 1 |  | 0.1 Mana per second | 4 / 7 |
-| 2 | 3 | 0.12 Mana per second | 6 / 9 |
-| 3 | 6 | 0.14 Mana per second | 8 / 12 |
-| 4 | 10 | 0.16 Mana per second | 10 / 16 |
-| 5 | 14 | 0.18 Mana per second | 13 / 20 |
-| 6 | 18 | 0.21 Mana per second | 16 / 24 |
-| 7 | 22 | 0.24 Mana per second | 19 / 29 |
-| 8 | 26 | 0.27 Mana per second | 23 / 34 |
-| 9 | 31 | 0.31 Mana per second | 27 / 40 |
-| 10 | 36 | 0.35 Mana per second | 31 / 47 |
-| 11 | 41 | 0.39 Mana per second | 36 / 55 |
-| 12 | 46 | 0.44 Mana per second | 42 / 63 |
-| 13 | 52 | 0.49 Mana per second | 48 / 72 |
-| 14 | 58 | 0.54 Mana per second | 55 / 83 |
-| 15 | 64 | 0.61 Mana per second | 63 / 94 |
-| 16 | 66 | 0.67 Mana per second | 71 / 107 |
-| 17 | 72 | 0.75 Mana per second | 81 / 121 |
-| 18 | 78 | 0.83 Mana per second | 91 / 137 |
-| 19 | 84 | 0.91 Mana per second | 103 / 155 |
-| 20 | 90 | 1.01 Mana per second | 116 / 175 |
+| 1 |  | 5.92 Mana per second | 4 / 7 |
+| 2 | 3 | 7 Mana per second | 6 / 9 |
+| 3 | 6 | 8.18 Mana per second | 8 / 12 |
+| 4 | 10 | 9.52 Mana per second | 10 / 16 |
+| 5 | 14 | 10.97 Mana per second | 13 / 20 |
+| 6 | 18 | 12.57 Mana per second | 16 / 24 |
+| 7 | 22 | 14.35 Mana per second | 19 / 29 |
+| 8 | 26 | 16.28 Mana per second | 23 / 34 |
+| 9 | 31 | 18.43 Mana per second | 27 / 40 |
+| 10 | 36 | 20.77 Mana per second | 31 / 47 |
+| 11 | 41 | 23.35 Mana per second | 36 / 55 |
+| 12 | 46 | 26.17 Mana per second | 42 / 63 |
+| 13 | 52 | 29.25 Mana per second | 48 / 72 |
+| 14 | 58 | 32.63 Mana per second | 55 / 83 |
+| 15 | 64 | 36.33 Mana per second | 63 / 94 |
+| 16 | 66 | 40.37 Mana per second | 71 / 107 |
+| 17 | 72 | 44.78 Mana per second | 81 / 121 |
+| 18 | 78 | 49.6 Mana per second | 91 / 137 |
+| 19 | 84 | 54.85 Mana per second | 103 / 155 |
+| 20 | 90 | 60.57 Mana per second | 116 / 175 |
 
 ## Explosion
 
