@@ -1,12 +1,12 @@
 # Glacial Cascade
 
 Skill gem · Tier 1 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Cold, Payoff
+Tags: Attack, Melee, AoE, Cold, Payoff
 Weapon: Quarterstaff
 
 Sweep your Quarterstaff upwards, releasing an icy fissure which deals damage in a series of bursts culminating in a large spike. Frozen enemies hit by the final spike are dealt heavy damage but the Freeze is Consumed. Ice Crystals hit by the final spike explode.
 
-Attack speed 75% of base
+Attack speed 80% of base
 
 - Converts 80% of Physical damage to Cold damage
 - Burst radius is 0.6 metres
@@ -39,32 +39,30 @@ Attack speed 75% of base
 ## Final Burst
 
 - Converts 20% of Physical damage to Cold damage
-- Consumes Freeze on Non-Unique enemies to deal 250% more Damage
-- Consumes Freeze on Unique enemies to deal 425% more Damage
 - Cannot Knock Enemies Back
 - Burst radius is 0.3 metres
 
-| Level | Req. level | Attack damage |
-|---|---|---|
-| 1 |  | 120% of base |
-| 2 | 3 | 132% of base |
-| 3 | 6 | 145% of base |
-| 4 | 10 | 158% of base |
-| 5 | 14 | 171% of base |
-| 6 | 18 | 184% of base |
-| 7 | 22 | 197% of base |
-| 8 | 26 | 208% of base |
-| 9 | 31 | 219% of base |
-| 10 | 36 | 230% of base |
-| 11 | 41 | 241% of base |
-| 12 | 46 | 253% of base |
-| 13 | 52 | 266% of base |
-| 14 | 58 | 279% of base |
-| 15 | 64 | 293% of base |
-| 16 | 66 | 308% of base |
-| 17 | 72 | 323% of base |
-| 18 | 78 | 339% of base |
-| 19 | 84 | 356% of base |
-| 20 | 90 | 374% of base |
+| Level | Req. level | Attack damage | Consumes Freeze on enemies to deal #% more Damage |
+|---|---|---|---|
+| 1 |  | 120% of base | 250 |
+| 2 | 3 | 132% of base | 255 |
+| 3 | 6 | 145% of base | 260 |
+| 4 | 10 | 158% of base | 265 |
+| 5 | 14 | 171% of base | 270 |
+| 6 | 18 | 184% of base | 275 |
+| 7 | 22 | 197% of base | 280 |
+| 8 | 26 | 208% of base | 285 |
+| 9 | 31 | 219% of base | 290 |
+| 10 | 36 | 230% of base | 295 |
+| 11 | 41 | 241% of base | 300 |
+| 12 | 46 | 253% of base | 305 |
+| 13 | 52 | 266% of base | 310 |
+| 14 | 58 | 279% of base | 315 |
+| 15 | 64 | 293% of base | 320 |
+| 16 | 66 | 308% of base | 325 |
+| 17 | 72 | 323% of base | 330 |
+| 18 | 78 | 339% of base | 335 |
+| 19 | 84 | 356% of base | 340 |
+| 20 | 90 | 374% of base | 345 |
 
-At 20% quality: Gains 15% of Physical damage as Cold damage
+At 20% quality: Gains 20% of Physical damage as Cold damage

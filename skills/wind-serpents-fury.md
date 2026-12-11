@@ -1,7 +1,7 @@
 # Wind Serpent's Fury
 
 Skill gem · Tier 13 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Sustained, Conditional, Wind
+Tags: Attack, Melee, AoE, Sustained, Conditional, Wind
 Weapon: Spear
 
 Consume all Frenzy Charges to perform a gigantic spear thrust that Knocks Back enemies. For each Frenzy Charge consumed, a Wind Serpent follows in the spear's wake. Each Serpent also damages and Knocks Back enemies.
@@ -44,25 +44,25 @@ Attack speed 40% of base
 
 | Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 55% of base |
-| 2 | 3 | 60% of base |
-| 3 | 6 | 67% of base |
-| 4 | 10 | 73% of base |
-| 5 | 14 | 79% of base |
-| 6 | 18 | 85% of base |
-| 7 | 22 | 91% of base |
-| 8 | 26 | 97% of base |
-| 9 | 31 | 103% of base |
-| 10 | 36 | 109% of base |
-| 11 | 41 | 115% of base |
-| 12 | 46 | 122% of base |
-| 13 | 52 | 129% of base |
-| 14 | 58 | 137% of base |
-| 15 | 64 | 146% of base |
-| 16 | 66 | 155% of base |
-| 17 | 72 | 165% of base |
-| 18 | 78 | 175% of base |
-| 19 | 84 | 187% of base |
-| 20 | 90 | 199% of base |
+| 1 |  | 110% of base |
+| 2 | 3 | 121% of base |
+| 3 | 6 | 133% of base |
+| 4 | 10 | 145% of base |
+| 5 | 14 | 158% of base |
+| 6 | 18 | 170% of base |
+| 7 | 22 | 183% of base |
+| 8 | 26 | 195% of base |
+| 9 | 31 | 206% of base |
+| 10 | 36 | 217% of base |
+| 11 | 41 | 230% of base |
+| 12 | 46 | 244% of base |
+| 13 | 52 | 258% of base |
+| 14 | 58 | 274% of base |
+| 15 | 64 | 291% of base |
+| 16 | 66 | 309% of base |
+| 17 | 72 | 329% of base |
+| 18 | 78 | 351% of base |
+| 19 | 84 | 374% of base |
+| 20 | 90 | 398% of base |
 
 At 20% quality: 30% more Knockback Distance

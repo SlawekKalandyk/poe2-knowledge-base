@@ -60,7 +60,7 @@ Path: Skill Gem Quality (+2% to Quality of all Skills) → Essence of Virtue (Gr
 
 Choose one of:
 - **Bolstering Implants**: +2 to Level of all Skills with a Strength requirement
-- **Neurological Implants**: +2 to Level of all Skills with an Intelligence requirement
 - **Motoric Implants**: +2 to Level of all Skills with a Dexterity requirement
+- **Neurological Implants**: +2 to Level of all Skills with an Intelligence requirement
 
 Path: Skill Gem Quality (+2% to Quality of all Skills) → Essence of Virtue (Grants Skill: Virtuous Barrier) → Skill Gem Quality (+2% to Quality of all Skills)

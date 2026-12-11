@@ -1,7 +1,7 @@
 # Rain of Blades
 
 Granted skill · Attributes: none
-Tags: Attack, Buff, AoE, Trigger, Duration
+Tags: Attack, Buff, Trigger, AoE, Duration
 Weapon: Any Martial Weapon
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 

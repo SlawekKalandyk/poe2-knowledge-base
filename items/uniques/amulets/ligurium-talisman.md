@@ -8,6 +8,6 @@ Implicit:
 
 Mods:
 - +(30-40) to maximum Energy Shield
-- +(25-35) to Spirit
+- +(30-35) to Spirit
 - +(20-30) to Intelligence
 - Life Regeneration is applied to Energy Shield instead

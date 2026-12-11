@@ -1,7 +1,7 @@
 # Skeletal Frost Mage
 
 Skill gem · Tier 5 · Attributes: Intelligence 100%
-Tags: Minion, Persistent, Cold
+Tags: Minion, Persistent, Cold, Undead
 
 Activate to summon Reviving Skeletal Frost Mages that can envelop your Minions in an icy shield on Command.
 

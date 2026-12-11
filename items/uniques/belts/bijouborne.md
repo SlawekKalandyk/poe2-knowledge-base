@@ -11,6 +11,6 @@ Implicit:
 Mods:
 - +(50-100) to maximum Mana
 - (10-50)% reduced Charm Effect Duration
-- +2 Charm Slots
 - +(15-25) to Dexterity
+- Has +2 Charm Slots
 - (20-30)% increased Charm Charges gained

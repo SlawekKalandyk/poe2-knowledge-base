@@ -4,7 +4,7 @@ Unique staves · Base: Voltaic Staff
 
 Implicit:
 - Grants Skill: Level (1-20) [Lightning Bolt](../../../skills/lightning-bolt-lightningbolt.md)
-- Grants Skill: Level (1-20) [Spark](../../../skills/spark.md)
+- Grants Skill: Level (1-20) [Spark](../../../skills/spark-uniqueearthboundtriggeredspark.md)
 
 Mods:
 - (80-120)% increased Spell Damage

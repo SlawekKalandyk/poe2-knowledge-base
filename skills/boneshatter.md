@@ -1,16 +1,17 @@
 # Boneshatter
 
 Skill gem · Tier 1 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Strike
+Tags: Attack, Melee, Strike, AoE
 Weapon: Any Mace
 
-Attack enemies with a melee Strike. The Strike will cause a Heavy Stun on enemies that are Primed for Stun. Upon causing a Heavy Stun it will also create a Shockwave, dealing a large amount of damage in an area.
+Attack enemies with a melee Strike. The Strike will cause a Heavy Stun on enemies that are Primed for Stun. Heavy Stunning enemies creates a Shockwave, dealing a large amount of damage in an area and granting an Endurance Charge, with higher Rarity monsters granting additional Charges.
 
-Attack speed 60% of base
-
-- +0.2 metres to Melee Strike Range
-- While Dual Wielding, both weapons hit with 30% less damage
-- Cannot cause Stun buildup
+- Cannot cause Stun Buildup
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
+- Normal and Magic monsters grant 1 Endurance Charge
+- Rare monsters grant 2 Endurance Charges
+- Unique monsters grant 3 Endurance Charges
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
@@ -64,4 +65,4 @@ Attack speed 60% of base
 | 19 | 84 | 679% of base |
 | 20 | 90 | 724% of base |
 
-At 20% quality: 20% increased Attack Speed
+At 20% quality: Deals 20% more Physical damage

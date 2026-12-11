@@ -1,7 +1,7 @@
 # Lightning Bolt (UniqueBreachLightningBolt)
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Trigger, Lightning, Repeatable
+Tags: Spell, Trigger, AoE, Lightning, Repeatable
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Call down a Shocking bolt of Lightning to strike enemies in a small area.

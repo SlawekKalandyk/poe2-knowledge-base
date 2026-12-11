@@ -7,4 +7,4 @@ Supports skills of type: GeneratesRemnants
 
 Supports Skills which create Remnants, allowing those Remnants to be collected from further away.
 
-- Remnants created by Supported Skills can be collected from 35% further away
+- Remnants created by Supported Skills can be collected from 40% further away

@@ -1,7 +1,7 @@
 # Apocalypse
 
 Granted skill · Attributes: none
-Tags: Buff, Spell, AoE, Trigger, Lightning, Cold, Fire, Duration, Conditional, Storm
+Tags: Buff, Spell, Trigger, AoE, Lightning, Cold, Fire, Duration, Conditional, Storm
 Granted by: Bringer of the Apocalypse (Shaman ascendancy)
 
 Build Glory by Hitting enemies with Elemental damage. When you have maximum Glory, you may become the walking Apocalypse for a duration, Triggering one of multiple powerful Elemental Skills at an interval while this Buff lasts.
@@ -69,8 +69,6 @@ Targets an area or an enemy, causing a series of icy hailstones to rain down in 
 | 19 | 84 | 110 / 165 |
 | 20 | 90 | 128 / 192 |
 
-Cost: 0 Mana
-
 ## Also grants: Meteor
 
 Targets an area or an enemy, calling down a massive meteor to strike an area, dealing Fire damage and contributing to your enemies' extinction.
@@ -101,8 +99,6 @@ Targets an area or an enemy, calling down a massive meteor to strike an area, de
 | 18 | 78 | 670 / 1006 |
 | 19 | 84 | 778 / 1167 |
 | 20 | 90 | 902 / 1352 |
-
-Cost: 0 Mana
 
 ## Also grants: Crash Lightning
 
@@ -160,5 +156,3 @@ Targets an area or an enemy, causing a rapid buildup of pulsing Lightning damage
 | 18 | 78 | 126 / 712 |
 | 19 | 84 | 146 / 826 |
 | 20 | 90 | 169 / 958 |
-
-Cost: 0 Mana

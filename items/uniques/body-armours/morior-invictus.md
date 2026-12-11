@@ -5,6 +5,9 @@ Source: Drops from Arbiter of Ash in The Burning Monolith
 Variants: Spirit (Pre 0.2.0), Spirit (Pre 0.4.0), Spirit, Life (Pre 0.2.0), Life (Pre 0.4.0), Life, Mana (Pre 0.2.0), Mana (Pre 0.4.0), Mana, Global Defences (Pre 0.2.0), Global Defences (Pre 0.4.0), Global Defences, Item Rarity (Pre 0.2.0), All Resistances (Pre 0.2.0), All Resistances (Pre 0.4.0), All Resistances, Attributes (Pre 0.2.0), Attributes (Pre 0.4.0), Attributes, Chaos Resistance (Pre 0.4.0), Chaos Resistance, Stun Threshold (Pre 0.4.0), Stun Threshold, Life Regeneration (Pre 0.4.0), Life Regeneration, Reduced Crit Damage (Pre 0.4.0), Reduced Crit Damage, Current
 
 - (Current) (300-400)% increased Armour, Evasion and Energy Shield
+- (Spirit (Pre 0.2.0)) +10 to Spirit per Socket filled
+- (Spirit (Pre 0.4.0)) +(6-10) to Spirit per Socket filled
+- (Spirit) +(10-14) to Spirit per Socket filled
 - (Attributes (Pre 0.4.0)) +(4-6) to all Attributes per Socket filled
 - (Attributes) +(5-7) to all Attributes per Socket filled
 - (Attributes (Pre 0.2.0)) 5% increased Attributes per Socket filled
@@ -27,8 +30,5 @@ Variants: Spirit (Pre 0.2.0), Spirit (Pre 0.4.0), Spirit, Life (Pre 0.2.0), Life
 - (All Resistances (Pre 0.2.0)) +10% to all Elemental Resistances per Socket filled
 - (All Resistances (Pre 0.4.0)) +(5-7)% to all Elemental Resistances per Socket filled
 - (All Resistances) +(8-10)% to all Elemental Resistances per Socket filled
-- (Spirit (Pre 0.2.0)) +10 to Spirit per Socket filled
-- (Spirit (Pre 0.4.0)) +(6-10) to Spirit per Socket filled
-- (Spirit) +(10-14) to Spirit per Socket filled
 - (Stun Threshold (Pre 0.4.0)) +(40-60) to Stun Threshold per Socket filled
 - (Stun Threshold) +(70-90) to Stun Threshold per Socket filled

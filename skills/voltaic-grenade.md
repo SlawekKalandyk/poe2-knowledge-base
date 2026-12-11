@@ -1,7 +1,7 @@
 # Voltaic Grenade
 
 Skill gem · Tier 7 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Projectile, Grenade, Lightning, Duration
+Tags: Attack, Projectile, AoE, Grenade, Lightning, Duration
 Weapon: Crossbow
 
 Fire a bouncing Grenade that discharges an Electrocuting Lightning blast when its fuse expires, causing all Lightning Hits against enemies to contribute to Electrocution buildup for a duration.
@@ -9,6 +9,7 @@ Fire a bouncing Grenade that discharges an Electrocuting Lightning blast when it
 Attack speed 75% of base · Cooldown 4 s (3 uses)
 
 - Detonation Time is 2.5 seconds
+- Spends a Cooldown use per Projectile fired
 - Projectiles cannot Fork
 - Converts 80% of Physical Damage to Lightning Damage
 - Lightning damage from Hits with this skill Contributes to Electrocution Buildup

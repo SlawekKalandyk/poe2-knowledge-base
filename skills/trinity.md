@@ -30,5 +30,3 @@ Reserves 100 Spirit
 | 18 | 78 | 5 / 30 | 12 / 3 |
 | 19 | 84 | 5 / 30 | 13 / 3 |
 | 20 | 90 | 6 / 30 | 13 / 3 |
-
-At 20% quality: 15% increased Skill Speed while total Affinity is over 250

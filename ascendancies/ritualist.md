@@ -27,6 +27,8 @@ Path: Movement Speed (3% increased Movement Speed)
 
 ## Wildwood Persistence
 
+- Elemental Damage also Contributes to Bleeding Magnitude
+- Immune to Corrupted Blood
 - 10% increased Life Recovery rate per 5% missing Unreserved Life
 
 Path: Life Recovery Rate (10% increased Life Recovery rate)
@@ -52,6 +54,6 @@ Path: Movement Speed (3% increased Movement Speed) → As the Whispers Demand (G
 
 ## Mind Phylacteries
 
-- Can instead consume 25% of maximum Mana to trigger Charms with insufficient charges
+- Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges
 
 Path: Charm Charges (15% increased Charm Charges gained) → Intricate Sigils (+1 Charm Slot; 20% more Charm Charges gained) → Charm Charges (15% increased Charm Charges gained)

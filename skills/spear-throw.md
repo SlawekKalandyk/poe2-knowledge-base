@@ -1,7 +1,7 @@
 # Spear Throw
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Projectile, Repeatable
+Tags: Attack, Projectile, AoE, Repeatable
 Weapon: Spear
 Granted by: Spears bases (implicit); Atziri's Contempt (unique Pronged Spear); Chainsting (unique Hunting Spear); Daevata's Wind (unique War Spear); Saitha's Spear (unique Barbed Spear); Skysliver (unique Winged Spear); Spire of Ire (unique Helix Spear); Splinter of Lorrata (unique Hardwood Spear); Tangletongue (unique Forked Spear); The Ordained (unique Grand Spear); Tyranny's Grip (unique Ironhead Spear)
 
@@ -58,3 +58,5 @@ Attack speed 70% of base
 | 18 | 78 | 656% of base |
 | 19 | 84 | 689% of base |
 | 20 | 90 | 724% of base |
+
+Cost: 0 Mana

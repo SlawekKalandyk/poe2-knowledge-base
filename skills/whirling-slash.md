@@ -1,7 +1,7 @@
 # Whirling Slash
 
 Skill gem · Tier 1 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Strike, Staged, Wind
+Tags: Attack, Melee, Strike, AoE, Staged, Wind
 Weapon: Spear
 
 Perform a circular slash that kicks up a Whirlwind around you, Slowing enemies and Blinding them in its area of effect. Leaving the area collapses the storm, dealing damage and causing Knockback.

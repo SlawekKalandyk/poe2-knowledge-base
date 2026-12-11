@@ -5,7 +5,7 @@ League: Dawn of the Hunt
 Variants: Elemental Weakness, Vulnerability, Despair, Enfeeble, Temporal Chains
 
 Implicit:
-- Grants Skill: Level (1-20) [Decompose](../../../skills/decompose.md)
+- Grants Skill: Level (1-20) [Decompose](../../../skills/decompose-corpsecloud.md)
 
 Mods:
 - (80-100)% increased Spell Damage

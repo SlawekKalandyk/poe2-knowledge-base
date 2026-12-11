@@ -3,10 +3,6 @@
 Unique shields · Base: Fortress Tower Shield
 League: Runes of Aldur
 
-Implicit:
-- Grants Skill: [Raise Shield](../../../skills/raise-shield.md)
-
-Mods:
 - +150 Strength Requirement
 - (10-20)% increased Block chance
 - (350-450)% increased Armour

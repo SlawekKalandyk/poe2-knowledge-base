@@ -1,17 +1,17 @@
 # Shield Wall
 
 Skill gem · Tier 7 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Physical, Duration
-Weapon: Shield
+Tags: Attack, Melee, AoE, Physical, Duration
+Weapon: Any ArmouredShield
 
-Ram your Shield into the ground, throwing up a wall of earth. Enemies can attack your wall segments, and your Slams, Warcries, and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.
+Ram your Shield into the ground, throwing up an Earthen wall. Enemies can attack your wall segments, and your Slams, Warcries, and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.
 
 - Critical hit chance: 5%
 - 5 to 7 Added Physical Damage per 15 Armour on Shield
 - 80% less damage if destroyed within 0.5 seconds by something other than you
 - 100% more Damage if destroyed by your Skills
 - Explosion length is 4 metres
-- Limit 2 active Shield Walls
+- Limit 2 active Earthen Shield Walls
 - Wall duration is 6 seconds
 
 | Level | Req. level | Cost | Attack damage | # to # Base Off Hand Physical Damage | Wall Segments have # maximum Life |

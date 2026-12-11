@@ -6,6 +6,6 @@ Support family: Mastery
 Supports skills of type: Fire
 Can't support: SingleLevelSkill
 
-Supports Fire skills, granting them an additional level. Does not support skills which do not have levels.
+Supports Fire Skills, granting them an additional level. Cannot Support Skills which do not have levels.
 
 - +1 to Level of Supported Fire Skills

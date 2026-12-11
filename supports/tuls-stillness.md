@@ -4,10 +4,10 @@ Support gem · Attributes: Dexterity 100%
 Tags: Support, Lineage, Cold, Chaos
 Lineage support
 Support family: Breachlord
-Supports skills of type: Damage or Attack
+Supports skills of type: Hit
 No tier: not cut from an uncut gem
 
-Supports Skills that can cause Damaging Hits, granting extra Chaos damage and causing Chaos damage to Contribute to Freeze Buildup.
+Supports Skills that Hit, granting extra Chaos damage and causing Chaos damage to Contribute to Freeze Buildup.
 
 > "Countless graves glow silently in endless rows that stretch
 > on unseen. The living lie within, but do not decay, do not

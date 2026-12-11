@@ -1,10 +1,11 @@
 # Crackling Barrier
 
-Support gem · Tier 2 · Attributes: Intelligence 100%
+Support gem · Attributes: Intelligence 100%
 Tags: Support, Lightning, Channelling
 Support family: Crackling Barrier
 Supports skills of type: Channel
 Can't support: Minion or UsedByTotem
+No tier: not cut from an uncut gem
 
 Supports Channelling Skills. While Channelling Supported Skills, you gain Lightning Thorns based off of your maximum Mana.
 

@@ -1,11 +1,12 @@
 # Armour Break II
 
-Support gem · Tier 3 · Attributes: Strength 100%
+Support gem · Attributes: Strength 100%
 Tags: Support, Physical
-Support family: Armour Break
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Support family: Break Endurance
+Supports skills of type: Hit
+Adds skill types: GeneratesCharges
+No tier: not cut from an uncut gem
 
-Supports Skills that Hit Enemies, causing those Hits to Break Armour based on a portion of Physical Damage dealt. On Fully Breaking Armour with Supported Skills, you have a chance to gain an Endurance Charge.
+Supports Skills that Hit, causing those Hits to Break Armour based on a portion of Physical damage dealt. On Fully Breaking Armour with Supported Skills, you have a chance to gain an Endurance Charge.
 
-- Break Armour equal to 15% of Physical Damage dealt by Supported Skill
-- 15% chance to gain an Endurance Charge when Supported Skills Fully Break Armour
+- 10% Surpassing Chance to gain an Endurance Charge per Power of enemies Fully Armour Broken by Supported Skills

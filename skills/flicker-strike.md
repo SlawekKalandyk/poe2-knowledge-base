@@ -1,14 +1,14 @@
 # Flicker Strike
 
 Skill gem · Tier 13 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Strike
+Tags: Attack, Melee, Strike, AoE
 Weapon: Quarterstaff
 
 Teleport to an enemy and Strike them. Consumes Power Charges to perform additional teleporting Strikes on nearby enemies.
 
 Attack speed 50% of base
 
-- Teleports and Strikes 2 additional times per Power Charge, with 285% more Attack Speed
+- Teleports and Strikes 2 additional times per Power Charge, with 185% more Attack Speed
 - You cannot gain Power Charges while using this Skill
 
 | Level | Req. level | Cost | Attack damage |

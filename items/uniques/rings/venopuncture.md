@@ -10,7 +10,7 @@ Implicit:
 Mods:
 - Adds (5-7) to (9-13) Physical Damage to Attacks
 - +(20-30) to Strength
+- (10-20)% chance to inflict Bleeding
+- (15-25)% increased Magnitude of Bleeding you inflict
 - All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you
 - All Damage from Hits against Bleeding targets Contributes to Chill Magnitude
-- (10-20)% chance to inflict Bleeding on Hit
-- (15-25)% increased Magnitude of Bleeding you inflict

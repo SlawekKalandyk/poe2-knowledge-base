@@ -52,9 +52,9 @@ Path: Companion Life and Area (Companions have 10% increased Area of Effect; Com
 - Expend an Owl Feather when you Dodge to trigger Primal Bounty
 - Grants Skill: [Primal Bounty](../skills/primal-bounty.md)
 
-Path: Critical Chance (12% increased Critical Hit Chance)
+Path: Projectile Damage (12% increased Projectile Damage)
 
-## The Mórrigan's Guidance
+## The Catha's Guidance
 
 - Gain a Vivid Wisp when Vivid Stampede ends
 - Stags deal 20% more damage per leap
@@ -62,7 +62,7 @@ Path: Critical Chance (12% increased Critical Hit Chance)
 
 Path: Movement Speed (2% increased Movement Speed) → Vivid Stampede (Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3; Expend all Vivid Wisps to trigger Vivid Stampede when you Attack; Grants Skill: Vivid Stampede) → Movement Speed (2% increased Movement Speed)
 
-## The Catha's Balance
+## The Mórrigan's Balance
 
 - Companions gain added Attack damage equal to 60% of your main hand Weapon's damage
 
@@ -74,4 +74,4 @@ Path: Shared Companion Damage (Companions deal 10% increased Damage; 10% increas
 - Empowerment effect per additional Feather expended
 - Gain Owl Feathers 50% faster
 
-Path: Critical Chance (12% increased Critical Hit Chance) → Primal Bounty (Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3; Expend an Owl Feather when you Dodge to trigger Primal Bounty; Grants Skill: Primal Bounty) → Critical Chance (12% increased Critical Hit Chance)
+Path: Projectile Damage (12% increased Projectile Damage) → Primal Bounty (Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3; Expend an Owl Feather when you Dodge to trigger Primal Bounty; Grants Skill: Primal Bounty) → Projectile Damage (12% increased Projectile Damage)

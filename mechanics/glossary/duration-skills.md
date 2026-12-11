@@ -1,3 +1,3 @@
 # Duration Skills
 
-This Skill has a Duration that can be modified.
+Duration Skills have a Duration that can be modified.

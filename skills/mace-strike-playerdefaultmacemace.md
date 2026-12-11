@@ -1,14 +1,13 @@
 # Mace Strike (PlayerDefaultMaceMace)
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Melee, Strike
+Tags: Attack, Melee, Strike, AoE
 Weapon: Any Mace
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
-Strike with your Maces.
+Strike quickly with your Maces, alternating between them.
 
-- While Dual Wielding, both weapons hit with
-- 30% less attack speed
+Attack speed 130% of base
 
 | Level | Req. level | Attack damage |
 |---|---|---|

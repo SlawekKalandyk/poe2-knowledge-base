@@ -1,14 +1,12 @@
 # Triskelion Cascade
 
 Granted skill · Attributes: none
-Tags: Spell, Buff, Duration
+Tags: Spell, Buff
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
-Tap into the power of the Triskelion Flame to Empower the next Cascadable Spell you cast. The Empowered Spell becomes centred on your location, and Cascades to six areas around you in a Triskelion pattern.
+Tap into the power of the Triskelion Flame to Empower the next Cascadable Spell you cast at the cost of Runic Ward. The Empowered Spell becomes centred on your location, and Cascades to six areas around you in a Triskelion pattern.
 
 Cast time 0.45 s · Cooldown 1 s
-
-- Maximum Buff duration is 4 seconds
 
 | Level | Req. level | Cost | #% of Empowered Skill's cast time is added to this Skill's cooldown | Empowered Skill has #% less area of effect | Empowered Skill deals #% less damage |
 |---|---|---|---|---|---|

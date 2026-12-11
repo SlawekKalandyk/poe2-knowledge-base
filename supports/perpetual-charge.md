@@ -5,7 +5,7 @@ Tags: Support
 Support family: Perpetual Charge
 Supports skills of type: ConsumesCharges
 
-Supports skills that consume Power, Frenzy or Endurance Charges on use, giving them a chance not to remove each Charge while still gaining the benefits of consuming them.
+Supports Skills that consume Power, Frenzy or Endurance Charges on use, giving them a chance not to remove each Charge while still gaining the benefits of consuming them.
 
 Cost multiplier 130%
 

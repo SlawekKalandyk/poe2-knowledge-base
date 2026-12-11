@@ -8,37 +8,39 @@ Random modifiers (prefixes and suffixes) that can roll on each item class, with 
 
 | Item class | Mod groups |
 |---|---|
-| [Amulets](amulets.md) | 76 |
-| [Belts](belts.md) | 65 |
-| [Body Armours](body-armours.md) | 71 |
+| [Amulets](amulets.md) | 77 |
+| [Belts](belts.md) | 66 |
+| [Body Armours](body-armours.md) | 134 |
 | [Boots](boots.md) | 69 |
-| [Bows](bows.md) | 50 |
+| [Bows](bows.md) | 52 |
 | [Bucklers](bucklers.md) | 40 |
 | [Charms](charms.md) | 9 |
-| [Claws](claws.md) | 37 |
-| [Crossbows](crossbows.md) | 52 |
-| [Daggers](daggers.md) | 42 |
+| [Claws](claws.md) | 36 |
+| [Crest Shields](crest-shields.md) | 48 |
+| [Crossbows](crossbows.md) | 53 |
+| [Daggers](daggers.md) | 55 |
 | [Fishing Rods](fishing-rods.md) | 7 |
-| [Flails](flails.md) | 42 |
+| [Flails](flails.md) | 40 |
 | [Flasks](flasks.md) | 14 |
-| [Foci](foci.md) | 44 |
-| [Gloves](gloves.md) | 77 |
+| [Foci](foci.md) | 39 |
+| [Gloves](gloves.md) | 73 |
 | [Helmets](helmets.md) | 76 |
-| [Jewels](jewels.md) | 218 |
-| [One Hand Axes](one-hand-axes.md) | 41 |
-| [One Hand Maces](one-hand-maces.md) | 51 |
-| [One Hand Swords](one-hand-swords.md) | 43 |
-| [Quarterstaves](quarterstaves.md) | 48 |
+| [Jewels](jewels.md) | 217 |
+| [One Hand Axes](one-hand-axes.md) | 39 |
+| [One Hand Maces](one-hand-maces.md) | 56 |
+| [One Hand Swords](one-hand-swords.md) | 57 |
+| [Quarterstaves](quarterstaves.md) | 47 |
 | [Quivers](quivers.md) | 33 |
 | [Rings](rings.md) | 80 |
 | [Sceptres](sceptres.md) | 28 |
-| [Shields](shields.md) | 65 |
-| [Spears](spears.md) | 54 |
-| [Staves](staves.md) | 57 |
-| [Talismans](talismans.md) | 50 |
-| [Traps](traps.md) | 19 |
-| [Two Hand Axes](two-hand-axes.md) | 41 |
-| [Two Hand Maces](two-hand-maces.md) | 51 |
-| [Two Hand Swords](two-hand-swords.md) | 43 |
-| [Wands](wands.md) | 58 |
+| [Spears](spears.md) | 55 |
+| [Staves](staves.md) | 59 |
+| [Talismans](talismans.md) | 55 |
+| [Targes](targes.md) | 48 |
+| [Tower Shields](tower-shields.md) | 53 |
+| [Traps](traps.md) | 50 |
+| [Two Hand Axes](two-hand-axes.md) | 39 |
+| [Two Hand Maces](two-hand-maces.md) | 56 |
+| [Two Hand Swords](two-hand-swords.md) | 57 |
+| [Wands](wands.md) | 60 |
 | [Waystones](waystones.md) | 32 |

@@ -1,7 +1,7 @@
 # Storm Wave
 
 Skill gem · Tier 7 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Lightning
+Tags: Attack, Melee, AoE, Lightning
 Weapon: Quarterstaff
 
 Sweep your Quarterstaff, projecting a bolt of Lightning through the ground in a long fissure ahead of you.

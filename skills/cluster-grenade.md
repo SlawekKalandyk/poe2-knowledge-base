@@ -1,7 +1,7 @@
 # Cluster Grenade
 
 Skill gem · Tier 13 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Projectile, Grenade, Fire
+Tags: Attack, Projectile, AoE, Grenade, Fire
 Weapon: Crossbow
 
 Fire a bouncing Grenade that explodes when its fuse expires, throwing out a ring of mini Grenades that explode when they come to a stop.
@@ -10,8 +10,9 @@ Attack speed 75% of base · Cooldown 10 s
 
 - Detonation Time is 2 seconds
 - Converts 20% of Physical damage to Fire damage
-- Consumes 15 Heat if possible to
+- Consumes 5 Heat if possible to
 - Gain 50% of damage as Fire damage
+- Spends a Cooldown use per Projectile fired
 - Projectiles cannot Fork
 - Explosion radius is 2.5 metres
 
@@ -41,8 +42,8 @@ Attack speed 75% of base · Cooldown 10 s
 ## Mini Grenades
 
 - Detonation Time is 3 seconds
-- Converts 40% of Physical damage to Fire damage
 - Number of Projectiles cannot be modified
+- Converts 40% of Physical damage to Fire damage
 - Fires 18 Projectiles
 - Projectiles cannot Fork
 - Explosion radius is 1.4 metres

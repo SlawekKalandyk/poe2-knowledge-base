@@ -135,7 +135,6 @@ Reward: Book of Specialisation
 
 ### Sorrow Among Stones
 
-Reward: Uncut Skill Gem
 - Uncut Support Gem
 
 ### Ominous Altars
@@ -158,6 +157,10 @@ Reward: Uncut Skill Gem
 
 - Choose one: Lesser Desert Rune | Lesser Glacial Rune | Lesser Storm Rune | Lesser Iron Rune
 
+### Blank Runes
+
+- Choose one: Lesser Desert Rune | Lesser Glacial Rune | Lesser Storm Rune | Lesser Iron Rune
+
 ### Cracks in the Earth
 
 Reward: Uncut Support Gem, Gold
@@ -172,3 +175,19 @@ Reward: Uncut Support Gem, Gold
 ### Grim Portents
 
 ### Grave Tidings
+
+### A Call to Arms
+
+- Choose one: Crimson Copper | Crimson Leather
+
+### The Restless Dead
+
+### Forged in Blood
+
+Reward: Reforging Bench Unlock
+- Crimson Copper
+- Choose one: Bone Wand | Shortbow | Clay Trap | Crone Knife | Broadsword | Bastard Sword | Tense Crossbow | Smithing Hammer | Oak Greathammer | Long Quarterstaff | Ironhead Spear | Nettle Talisman | Gelid Staff
+
+### Prospero's Offer
+
+- Prospero's Coin

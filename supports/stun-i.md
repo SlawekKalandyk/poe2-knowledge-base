@@ -3,9 +3,9 @@
 Support gem · Tier 2 · Attributes: Strength 100%
 Tags: Support
 Support family: Stun
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports any skill that Hits Enemies, causing it to build up Stun more quickly.
+Supports any Skill that Hits, causing it to build up Stun more quickly.
 
 Cost multiplier 120%
 

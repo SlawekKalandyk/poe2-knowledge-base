@@ -13,7 +13,7 @@ Prefixes:
 - (4-8)% increased Skill Speed
 - (8-16)% increased Mana Cost Efficiency
 - (10-18)% increased Cooldown Recovery Rate
-- (30-50)% chance to Pierce an Enemy
+- +(30-50)% Surpassing chance to Pierce a target
 - (10-15)% increased Skill Effect Duration
 - Minions gain (10-15)% of their maximum Life as Extra maximum Energy Shield
 - Minions Regenerate (1-3)% of maximum Life per second
@@ -61,12 +61,8 @@ Suffixes:
 - (5-10)% reduced Slowing Potency of Debuffs on You
 - (4-8)% increased Flask Charges gained
 - (4-8)% increased Flask Effect Duration
-- (5-10)% chance to Poison on Hit
-- (5-10)% chance to inflict Bleeding on Hit
 - (2-3)% increased Cast Speed
-- (4-8)% increased Critical Hit Chance
 - (6-12)% increased Critical Damage Bonus
-- (6-12)% increased Critical Spell Damage Bonus
 - (4-8)% increased Critical Hit Chance for Spells
 - (2-3)% of Damage is taken from Mana before Life
 - Recover (1-2)% of maximum Life on Kill
@@ -77,5 +73,5 @@ Suffixes:
 - Minions have (2-3)% increased Attack and Cast Speed
 - Minions have (6-12)% increased Critical Hit Chance
 - Minions have +(3-4)% to all Elemental Resistances
-- Gain additional Stun Threshold equal to (4-10)% of maximum Energy Shield
-- Gain additional Ailment Threshold equal to (4-10)% of maximum Energy Shield
+- Add (4-10)% of maximum Energy Shield to your Stun Threshold
+- Add (4-10)% of maximum Energy Shield to your Ailment Threshold

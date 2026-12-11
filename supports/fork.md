@@ -6,7 +6,7 @@ Support family: Fork
 Supports skills of type: Projectile
 Can't support: ProjectileNoCollision
 
-Supports Projectile skills, making their Projectiles Fork.
+Supports Projectile Skills, making their Projectiles Fork.
 
 Cost multiplier 110%
 

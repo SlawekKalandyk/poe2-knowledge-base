@@ -29,6 +29,15 @@ Modifiers that can roll on sceptres. One table per mod group (only one mod of a 
 | T6 | prefix | Counselor's | 11 | (15-18)% increased Spirit; +(21-24) to maximum Mana |
 | T7 | prefix | Advisor's | 2 | (10-14)% increased Spirit; +(17-20) to maximum Mana |
 
+### +# to Level of all Minion Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | prefix | Slavedriver's | 78 | +4 to Level of all Minion Skills |
+| T2 | prefix | Overseer's | 55 | +3 to Level of all Minion Skills |
+| T3 | prefix | Despot's | 25 | +2 to Level of all Minion Skills |
+| T4 | prefix | Taskmaster's | 2 | +1 to Level of all Minion Skills |
+
 ### +# to maximum Mana (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -164,15 +173,6 @@ Modifiers that can roll on sceptres. One table per mod group (only one mod of a 
 | T6 | suffix | of the Prodigy | 22 | +(13-16) to Intelligence |
 | T7 | suffix | of the Student | 11 | +(9-12) to Intelligence |
 | T8 | suffix | of the Pupil | 1 | +(5-8) to Intelligence |
-
-### +# to Level of all Minion Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of the Slavedriver | 78 | +4 to Level of all Minion Skills |
-| T2 | suffix | of the Overseer | 55 | +3 to Level of all Minion Skills |
-| T3 | suffix | of the Despot | 25 | +2 to Level of all Minion Skills |
-| T4 | suffix | of the Taskmaster | 2 | +1 to Level of all Minion Skills |
 
 ### +# to Strength (suffix)
 

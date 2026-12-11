@@ -5,7 +5,7 @@ League: Dawn of the Hunt
 
 Implicit:
 - Grants Skill: Level (1-20) [Bursting Fen Toad](../../../skills/bursting-fen-toad.md)
-- (20-30)% chance to Poison on Hit with Attacks
+- (15-25)% increased Magnitude of Poison you inflict
 
 Mods:
 - Adds (6-10) to (13-17) Physical Damage to Attacks

@@ -5,7 +5,7 @@ Source: Drops from Atziri's Vault in Vaal Temple
 League: Fate of the Vaal
 
 Implicit:
-- 100% chance to Pierce an Enemy
+- +100% Surpassing chance to Pierce a target
 
 Mods:
 - +(60-90) to maximum Life

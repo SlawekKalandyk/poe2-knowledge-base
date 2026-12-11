@@ -1,7 +1,7 @@
 # Barrage
 
 Skill gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Spell, Buff, Duration
+Tags: Spell, Buff
 Weapon: SpearBow
 
 Ready a volley of arrows or spears, Empowering your next Repeatable Bow or Projectile Spear Attack to Repeat multiple times. Consumes your Frenzy Charges on use to add additional repeats.
@@ -10,7 +10,6 @@ Cast time 0.7 s · Cooldown 2 s
 
 - Empowered Attacks Repeat +2 times, and a further +1 time per Frenzy Charge consumed
 - Repeats deal 50% less Damage
-- Maximum Buff duration is 5 seconds
 
 | Level | Req. level | Cost | #% of Empowered Skill's attack time is added to this skill's cooldown, to a maximum of # seconds |
 |---|---|---|---|

@@ -5,6 +5,6 @@ Tags: Support, Warcry
 Support family: Enraged Warcry
 Supports skills of type: Warcry
 
-Supports Warcries, causing them to spend Rage to bypass their usual Cooldown.
+Supports Warcries, causing them to spend Rage to bypass their Cooldown.
 
 - Supported Warcries spend 15 Rage to bypass their Cooldown, instead of an Endurance Charge

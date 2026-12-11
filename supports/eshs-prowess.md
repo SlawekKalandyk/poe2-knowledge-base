@@ -4,7 +4,7 @@ Support gem · Attributes: none
 Tags: Support, Lineage, Lightning
 Lineage support
 Support family: Mastery
-Supports skills of type: Lightning or Damage
+Supports skills of type: Lightning + Hit
 Can't support: SingleLevelSkill
 No tier: not cut from an uncut gem
 

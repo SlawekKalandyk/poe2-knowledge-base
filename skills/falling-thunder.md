@@ -1,7 +1,7 @@
 # Falling Thunder
 
 Skill gem · Tier 1 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Slam, Projectile, Lightning
+Tags: Attack, Melee, Slam, Projectile, AoE, Lightning
 Weapon: Quarterstaff
 
 Suffuse your Quarterstaff with electrical energy, then Slam the ground to deal damage in a large cone in front of you. Consumes your Power Charges to fire Lightning Projectiles forwards from the impact.
@@ -42,4 +42,4 @@ Attack speed 60% of base
 - 100% more Damage if a Power Charge was Consumed
 - Fires 3 Projectiles per Power Charge Consumed
 
-At 20% quality: 20% more Damage per Power Charge Consumed
+At 20% quality: 30% more Damage per Power Charge Consumed

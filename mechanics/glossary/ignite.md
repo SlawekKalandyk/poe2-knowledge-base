@@ -1,6 +1,6 @@
 # Ignite
 
-Ignite is an Ailment that deals Fire damage over time, and lasts for 4 seconds by default.
+Ignite is an Ailment that deals Fire damage over time, and lasts for 5 seconds by default.
 
 The chance for a Hit to Ignite a target is determined by the total Magnitude of Flammability on the target, including the amount added by that Hit.
 

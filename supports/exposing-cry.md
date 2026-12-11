@@ -6,7 +6,7 @@ Support family: Exposing Cry
 Supports skills of type: Warcry
 Adds skill types: Duration
 
-Supports Warcries. Supported Skills apply Exposure on Hitting enemies.
+Supports Warcries, causing them to apply Exposure on Hit.
 
 Cost multiplier 130%
 

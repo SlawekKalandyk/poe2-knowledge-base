@@ -1,6 +1,6 @@
 # Warrior
 
-I wanted very little for myself. A forge, a bed. They took that all away when they burned down my home. Give me one good hammer, and they will find that there is nothing more dangerous than a man of peace roused to war.
+I wanted very little for myself. A forge, a bed. They took that all away. Give me a hammer, and they will learn there is nothing more dangerous than a man of peace roused to war.
 
 - Base attributes: Str 15, Dex 7, Int 7
 - Shares its passive tree start with: Marauder (not a playable class)

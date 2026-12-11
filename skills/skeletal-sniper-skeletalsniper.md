@@ -1,7 +1,7 @@
 # Skeletal Sniper (SkeletalSniper)
 
 Skill gem · Tier 1 · Attributes: Intelligence 100%
-Tags: Minion, Persistent, Physical, Fire, Chaos
+Tags: Minion, Persistent, Physical, Fire, Chaos, Undead
 
 Activate to summon long-ranged, Reviving Skeletal Snipers that can fire a gas arrow on Command.
 

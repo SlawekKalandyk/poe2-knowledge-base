@@ -5,8 +5,9 @@ Tags: Support
 Support family: Acrimony
 Supports skills of type: DegenOnlySpellDamage or DamageOverTime
 
-Supports Skills which can Damage Enemies. Enemies affected by Damage over time from Supported Skills which was not caused by a Damaging Ailment have reduced Life regeneration rate. Only the strongest instance of this Debuff will apply. Does not Support Skills used by Minions.
+Supports Skills which deal damage. Non-Ailment damage over time from Supported Skills deals more damage and cause targets to have reduced Life regeneration rate. Cannot Support Skills used by Minions.
 
-Cost multiplier 110%
+Cost multiplier 120%
 
-- Enemies affected by non-Ailment Damage over time from Supported Skills have 50% reduced Life regeneration rate
+- Enemies affected by non-Ailment Damage over time from Supported Skills have 100% reduced Life regeneration rate
+- Supported Skills deal 20% more non-Ailment Damage over Time

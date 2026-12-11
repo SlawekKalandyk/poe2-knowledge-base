@@ -2,7 +2,7 @@
 
 Skill gem · Tier 8 · Attributes: Intelligence 100%
 Tags: Buff, Spell, Persistent, Travel
-Granted by: Amulets bases (implicit); Sands of Silk (unique Shrouded Vest)
+Granted by: Amulets bases (implicit)
 
 While active, replaces your dodge roll with a short-cooldown Spell that allows you to tunnel through space, instantly reappearing a medium distance away.
 

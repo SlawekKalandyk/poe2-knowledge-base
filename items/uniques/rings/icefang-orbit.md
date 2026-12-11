@@ -13,4 +13,4 @@ Mods:
 - (10-20)% chance to Poison on Hit
 - All Damage taken from Hits while Poisoned Contributes to Magnitude of Chill on you
 - All Damage from Hits against Poisoned targets Contributes to Chill Magnitude
-- (15-25)% increased Magnitude of Poison you inflict
+- (25-35)% increased Magnitude of Poison you inflict

@@ -1,7 +1,7 @@
 # Storm Lance
 
 Skill gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Sustained, Lightning, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Sustained, Lightning, Duration, Repeatable
 Weapon: Spear
 
 Throw an electrified Spear that lodges in the ground and periodically zaps nearby enemies with Lightning bolts. If the Spear is Detonated by another Skill, it immediately unleashes a volley of bolts and expires. Consumes a Frenzy Charge if possible to fire bolts more frequently for a shorter duration, automatically Detonate at the end of its duration, and create Shocked Ground on Detonation.
@@ -44,25 +44,25 @@ Attack speed 60% of base
 | Level | Req. level | Attack damage |
 |---|---|---|
 | 1 |  | 25% of base |
-| 2 | 3 | 27% of base |
+| 2 | 3 | 28% of base |
 | 3 | 6 | 30% of base |
 | 4 | 10 | 33% of base |
 | 5 | 14 | 36% of base |
 | 6 | 18 | 39% of base |
 | 7 | 22 | 42% of base |
-| 8 | 26 | 44% of base |
-| 9 | 31 | 47% of base |
-| 10 | 36 | 49% of base |
-| 11 | 41 | 52% of base |
-| 12 | 46 | 55% of base |
-| 13 | 52 | 59% of base |
-| 14 | 58 | 62% of base |
-| 15 | 64 | 66% of base |
-| 16 | 66 | 70% of base |
-| 17 | 72 | 75% of base |
-| 18 | 78 | 80% of base |
-| 19 | 84 | 85% of base |
-| 20 | 90 | 91% of base |
+| 8 | 26 | 45% of base |
+| 9 | 31 | 48% of base |
+| 10 | 36 | 51% of base |
+| 11 | 41 | 55% of base |
+| 12 | 46 | 58% of base |
+| 13 | 52 | 62% of base |
+| 14 | 58 | 67% of base |
+| 15 | 64 | 71% of base |
+| 16 | 66 | 76% of base |
+| 17 | 72 | 82% of base |
+| 18 | 78 | 88% of base |
+| 19 | 84 | 95% of base |
+| 20 | 90 | 102% of base |
 
 ## Lodged Spear
 
@@ -99,21 +99,21 @@ Attack speed 60% of base
 |---|---|---|
 | 1 |  | 130% of base |
 | 2 | 3 | 143% of base |
-| 3 | 6 | 157% of base |
-| 4 | 10 | 171% of base |
-| 5 | 14 | 185% of base |
-| 6 | 18 | 199% of base |
-| 7 | 22 | 213% of base |
-| 8 | 26 | 226% of base |
-| 9 | 31 | 237% of base |
-| 10 | 36 | 249% of base |
-| 11 | 41 | 261% of base |
-| 12 | 46 | 274% of base |
-| 13 | 52 | 288% of base |
-| 14 | 58 | 303% of base |
-| 15 | 64 | 318% of base |
-| 16 | 66 | 334% of base |
-| 17 | 72 | 350% of base |
-| 18 | 78 | 368% of base |
-| 19 | 84 | 386% of base |
-| 20 | 90 | 405% of base |
+| 3 | 6 | 158% of base |
+| 4 | 10 | 173% of base |
+| 5 | 14 | 189% of base |
+| 6 | 18 | 204% of base |
+| 7 | 22 | 221% of base |
+| 8 | 26 | 236% of base |
+| 9 | 31 | 251% of base |
+| 10 | 36 | 267% of base |
+| 11 | 41 | 284% of base |
+| 12 | 46 | 303% of base |
+| 13 | 52 | 324% of base |
+| 14 | 58 | 346% of base |
+| 15 | 64 | 370% of base |
+| 16 | 66 | 397% of base |
+| 17 | 72 | 426% of base |
+| 18 | 78 | 458% of base |
+| 19 | 84 | 493% of base |
+| 20 | 90 | 531% of base |

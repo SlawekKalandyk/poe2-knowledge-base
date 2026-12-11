@@ -1,14 +1,14 @@
 # Flame Pillar
 
 Support gem · Attributes: Strength 100%
-Tags: Support, AoE, Trigger, Fire
+Tags: Support, Trigger, AoE, Fire
 Support family: Flame Pillar
-Supports skills of type: Attack or Damage or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: SkillConsumesIgnite + not SupportedByFlamePillar or UsedByProxy or Triggered or Persistent
 Adds skill types: SkillConsumesIgnite or SupportedByFlamePillar
 No tier: not cut from an uncut gem
 
-Supports any Skill you use yourself which can cause Damaging Hits. Supported Skills Consume Ignite on Hit to create pillars of flame, but cannot themselves inflict Ignite. Cannot Support Skills which already Consume Ignite, and does not modify the Skills of Minions.
+Supports any Skill you use yourself which Hits. Supported Skills Consume Ignite on Hit to create pillars of flame, but cannot themselves inflict Ignite. Cannot Support Skills which already Consume Ignite, or Skills used by Minions.
 
 Cost multiplier 115%
 
@@ -24,6 +24,4 @@ Cast time 1 s
 
 - Pillar radius is 1.5 metres
 - Cannot Ignite
-- Flame Pillars deal Damage equal to 25% of the highest expected remaining Damage of the Consumed Ignites
-
-Cost: 0 Mana
+- Flame Pillars deal unscalable Fire damage equal to 25% of the highest expected remaining damage of the Consumed Ignites

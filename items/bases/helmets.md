@@ -109,36 +109,34 @@
 | Skulking Mask | Evasion/Energy Shield | Lv 51, 40 Dex, 40 Int |  | 129 | 41 | 1 |  |
 | Soldier Helm | Armour/Evasion | Lv 51, 40 Str, 40 Dex | 143 | 129 |  | 1 |  |
 | Zealot Crown | Armour/Energy Shield | Lv 51, 40 Str, 40 Int | 143 |  | 41 | 1 |  |
-| Decorated Helm | Armour/Evasion | Lv 52, 41 Str, 41 Dex | 146 | 132 |  | 1 |  |
-| Lavish Crown | Armour/Energy Shield | Lv 52, 41 Str, 41 Int | 146 |  | 42 | 1 |  |
-| Noble Circlet | Energy Shield | Lv 52, 74 Int |  |  | 76 | 1 |  |
-| Runeforged Decorated Helm | Armour/Evasion | Lv 52, 41 Str, 41 Dex |  |  |  | 1 |  |
-| Runeforged Lavish Crown | Armour/Energy Shield | Lv 52, 41 Str, 41 Int |  |  |  | 1 |  |
-| Runeforged Noble Circlet | Energy Shield | Lv 52, 74 Int |  |  |  | 1 |  |
-| Runeforged Sentinel Greathelm | Armour | Lv 52, 74 Str |  |  |  | 1 |  |
-| Runeforged Shaded Mask | Evasion/Energy Shield | Lv 52, 41 Dex, 41 Int |  |  |  | 1 |  |
-| Runeforged Velvet Cap | Evasion | Lv 52, 74 Dex |  |  |  | 1 |  |
-| Sentinel Greathelm | Armour | Lv 52, 74 Str | 265 |  |  | 1 |  |
-| Shaded Mask | Evasion/Energy Shield | Lv 52, 41 Dex, 41 Int |  | 132 | 42 | 1 |  |
-| Velvet Cap | Evasion | Lv 52, 74 Dex |  | 240 |  | 1 |  |
 | Cabalist Helm | Armour/Evasion | Lv 54, 42 Str, 42 Dex | 151 | 137 |  | 1 |  |
+| Decorated Helm | Armour/Evasion | Lv 54, 42 Str, 42 Dex | 151 | 137 |  | 1 |  |
 | Elegant Greathelm | Armour | Lv 54, 77 Str | 274 |  |  | 1 |  |
 | Hallowed Crown | Armour/Energy Shield | Lv 54, 42 Str, 42 Int | 151 |  | 43 | 1 |  |
+| Lavish Crown | Armour/Energy Shield | Lv 54, 42 Str, 42 Int | 151 |  | 43 | 1 |  |
+| Noble Circlet | Energy Shield | Lv 54, 77 Int |  |  | 78 | 1 |  |
 | Pariah Mask | Evasion/Energy Shield | Lv 54, 42 Dex, 42 Int |  | 137 | 43 | 1 |  |
 | Runeforged Cabalist Helm | Armour/Evasion | Lv 54, 42 Str, 42 Dex | 121 | 109 |  | 1 |  |
+| Runeforged Decorated Helm | Armour/Evasion | Lv 54, 42 Str, 42 Dex | 151 | 137 |  | 1 |  |
 | Runeforged Elegant Greathelm | Armour | Lv 54, 77 Str | 252 |  |  | 1 |  |
 | Runeforged Hallowed Crown | Armour/Energy Shield | Lv 54, 42 Str, 42 Int | 127 |  | 36 | 1 |  |
+| Runeforged Lavish Crown | Armour/Energy Shield | Lv 54, 42 Str, 42 Int | 151 |  | 43 | 1 |  |
+| Runeforged Noble Circlet | Energy Shield | Lv 54, 77 Int |  |  | 78 | 1 |  |
 | Runeforged Pariah Mask | Evasion/Energy Shield | Lv 54, 42 Dex, 42 Int |  | 126 | 39 | 1 |  |
 | Runeforged Sandsworn Tiara | Energy Shield | Lv 54, 77 Int |  |  | 75 | 1 |  |
+| Runeforged Sentinel Greathelm | Armour | Lv 54, 77 Str | 274 |  |  | 1 |  |
+| Runeforged Shaded Mask | Evasion/Energy Shield | Lv 54, 42 Dex, 42 Int |  | 137 | 43 | 1 |  |
+| Runeforged Velvet Cap | Evasion | Lv 54, 77 Dex |  | 248 |  | 1 |  |
 | Runeforged Wrapped Cap | Evasion | Lv 54, 77 Dex |  | 219 |  | 1 |  |
 | Sandsworn Tiara | Energy Shield | Lv 54, 77 Int |  |  | 78 | 1 |  |
+| Sentinel Greathelm | Armour | Lv 54, 77 Str | 274 |  |  | 1 |  |
+| Shaded Mask | Evasion/Energy Shield | Lv 54, 42 Dex, 42 Int |  | 137 | 43 | 1 |  |
+| Velvet Cap | Evasion | Lv 54, 77 Dex |  | 248 |  | 1 |  |
 | Wrapped Cap | Evasion | Lv 54, 77 Dex |  | 248 |  | 1 |  |
-| Covert Hood | Evasion | Lv 56, 79 Dex |  | 257 |  | 1 |  |
-| Runeforged Covert Hood | Evasion | Lv 56, 79 Dex |  |  |  | 1 |  |
-| Goliath Greathelm | Armour | Lv 57, 81 Str | 288 |  |  | 1 |  |
-| Runeforged Goliath Greathelm | Armour | Lv 57, 81 Str |  |  |  | 1 |  |
-| Runeforged Twilight Tiara | Energy Shield | Lv 58, 82 Int |  |  |  | 1 |  |
-| Twilight Tiara | Energy Shield | Lv 58, 82 Int |  |  | 82 | 1 |  |
+| Covert Hood | Evasion | Lv 57, 81 Dex |  | 261 |  | 1 |  |
+| Runeforged Covert Hood | Evasion | Lv 57, 81 Dex |  | 235 |  | 1 |  |
+| Goliath Greathelm | Armour | Lv 58, 82 Str | 293 |  |  | 1 |  |
+| Runeforged Goliath Greathelm | Armour | Lv 58, 82 Str | 263 |  |  | 1 |  |
 | Avian Mask | Evasion/Energy Shield | Lv 59, 46 Dex, 46 Int |  | 149 | 46 | 1 |  |
 | Cassis Helm | Armour/Evasion | Lv 59, 46 Str, 46 Dex | 163 | 149 |  | 1 |  |
 | Deerstalker Hood | Evasion | Lv 59, 83 Dex |  | 270 |  | 1 |  |
@@ -151,24 +149,26 @@
 | Runeforged Inquisitor Crown | Armour/Energy Shield | Lv 59, 46 Str, 46 Int | 157 |  | 44 | 1 |  |
 | Runeforged Jungle Tiara | Energy Shield | Lv 59, 83 Int |  |  | 67 | 1 |  |
 | Runeforged Noble Greathelm | Armour | Lv 59, 83 Str | 238 |  |  | 1 |  |
-| Archon Crown | Armour/Energy Shield | Lv 65, 50 Str, 50 Int | 179 |  | 50 | 1 |  |
-| Armoured Cap | Evasion | Lv 65, 91 Dex |  | 296 |  | 1 |  |
+| Runeforged Twilight Tiara | Energy Shield | Lv 59, 83 Int |  |  | 75 | 1 |  |
+| Twilight Tiara | Energy Shield | Lv 59, 83 Int |  |  | 84 | 1 |  |
+| Archon Crown | Armour/Energy Shield | Lv 61, 48 Str, 48 Int | 169 |  | 47 | 1 |  |
+| Death Mask | Evasion/Energy Shield | Lv 61, 48 Dex, 48 Int |  | 153 | 47 | 1 |  |
+| Gallant Helm | Armour/Evasion | Lv 61, 48 Str, 48 Dex | 169 | 153 |  | 1 |  |
+| Guardian Greathelm | Armour | Lv 61, 86 Str | 306 |  |  | 1 |  |
+| Magus Tiara | Energy Shield | Lv 61, 86 Int |  |  | 86 | 1 |  |
+| Plumed Cap | Evasion | Lv 61, 86 Dex |  | 279 |  | 1 |  |
+| Runeforged Archon Crown | Armour/Energy Shield | Lv 61, 48 Str, 48 Int | 152 |  | 42 | 1 |  |
+| Runeforged Death Mask | Evasion/Energy Shield | Lv 61, 48 Dex, 48 Int |  | 138 | 42 | 1 |  |
+| Runeforged Gallant Helm | Armour/Evasion | Lv 61, 48 Str, 48 Dex | 152 | 138 |  | 1 |  |
+| Runeforged Guardian Greathelm | Armour | Lv 61, 86 Str | 245 |  |  | 1 |  |
+| Runeforged Magus Tiara | Energy Shield | Lv 61, 86 Int |  |  | 69 | 1 |  |
+| Runeforged Plumed Cap | Evasion | Lv 61, 86 Dex |  | 223 |  | 1 |  |
 | Brigand Mask | Evasion/Energy Shield | Lv 65, 50 Dex, 50 Int |  | 163 | 50 | 1 |  |
-| Death Mask | Evasion/Energy Shield | Lv 65, 50 Dex, 50 Int |  | 163 | 50 | 1 |  |
 | Druidic Crown | Armour/Energy Shield | Lv 65, 50 Str, 50 Int | 179 |  | 50 | 1 |  |
-| Gallant Helm | Armour/Evasion | Lv 65, 50 Str, 50 Dex | 179 | 163 |  | 1 |  |
 | Grand Visage | Armour/Evasion/Energy Shield | Lv 65, 36 Str, 36 Dex, 36 Int | 119 | 109 | 33 | 1 |  |
-| Guardian Greathelm | Armour | Lv 65, 91 Str | 325 |  |  | 1 |  |
-| Magus Tiara | Energy Shield | Lv 65, 91 Int |  |  | 90 | 1 |  |
-| Runeforged Archon Crown | Armour/Energy Shield | Lv 65, 50 Str, 50 Int |  |  |  | 1 |  |
-| Runeforged Armoured Cap | Evasion | Lv 65, 91 Dex |  |  |  | 1 |  |
 | Runeforged Brigand Mask | Evasion/Energy Shield | Lv 65, 50 Dex, 50 Int |  | 160 | 49 | 1 |  |
-| Runeforged Death Mask | Evasion/Energy Shield | Lv 65, 50 Dex, 50 Int |  |  |  | 1 |  |
 | Runeforged Druidic Crown | Armour/Energy Shield | Lv 65, 50 Str, 50 Int | 168 |  | 47 | 1 |  |
-| Runeforged Gallant Helm | Armour/Evasion | Lv 65, 50 Str, 50 Dex |  |  |  | 1 |  |
 | Runeforged Grand Visage | Armour/Evasion/Energy Shield | Lv 65, 36 Str, 36 Dex, 36 Int | 113 | 103 | 31 | 1 |  |
-| Runeforged Guardian Greathelm | Armour | Lv 65, 91 Str |  |  |  | 1 |  |
-| Runeforged Magus Tiara | Energy Shield | Lv 65, 91 Int |  |  |  | 1 |  |
 | Runeforged Skycrown Tiara | Energy Shield | Lv 65, 91 Int |  |  | 85 | 1 |  |
 | Runeforged Warded Helm | Armour/Evasion | Lv 65, 50 Str, 50 Dex | 172 | 156 |  | 1 |  |
 | Runeforged Warmonger Greathelm | Armour | Lv 65, 91 Str | 305 |  |  | 1 |  |

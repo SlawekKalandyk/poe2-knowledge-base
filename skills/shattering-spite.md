@@ -9,7 +9,6 @@ Stamp your spear, destroying all Bloodstone Lances on each enemy in your Presenc
 
 - Converts 40% of Physical damage to Fire damage
 - Converts 40% of Physical damage to Lightning damage
-- +0.35 seconds to Total Attack Time
 - 50% less Magnitude of Damaging Ailments inflicted
 - Cannot inflict Bloodstone Lances
 - Life Leech recovers based on this Skill's Elemental damage as well as Physical damage
@@ -41,7 +40,5 @@ Stamp your spear, destroying all Bloodstone Lances on each enemy in your Presenc
 | 18 | 78 | 398% of base |
 | 19 | 84 | 424% of base |
 | 20 | 90 | 453% of base |
-
-Cost: 0 Mana
 
 At 20% quality: Explosion radius is 0.2 metres

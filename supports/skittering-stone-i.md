@@ -5,9 +5,9 @@ Tags: Support, Minion, Trigger, Physical, Duration
 Support family: Skittering Stone
 Supports skills of type: CanCreateStoneElementals
 
-Supports Skills which create shatterable earthen objects. After killing enough Enemies in range of these objects, they will shatter, releasing skittering stone Minions.
+Supports Skills which create Earthen Formations, causing formations created by Supported Skills to Trigger Skittering Stone Minions when shattered.
 
-- After 5 Enemies are killed within 4 metres of objects created by Supported Skills, they will shatter and Trigger Skittering Stones
+- Earthen Formations created by Supported Skills Trigger Skittering Stones when shattered
 
 ## Also grants: Skittering Stone
 
@@ -18,8 +18,5 @@ Cast time 1 s
 - Minions from this skill have 1% increased Damage
 - per 1 of your Strength
 - Creates 1 Skittering Stone
-- Level of Minions is based on Level of Triggering Skill
-- Minion duration is 10 seconds
+- Minion duration is 20 seconds
 - Limit 8 Skittering Stones
-
-Cost: 0 Mana

@@ -2,15 +2,15 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, Remnant
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Target: Cadigan's Forge (Infiltrator ascendancy)
 
-While active, enemies you Stun or kill have a chance to generate a Runic Ward Remnant. These Remnants can Overflow your Runic Ward.
+While active, enemies you Immobilise or kill have a chance to generate a Runic Ward Remnant. These Remnants can Overflow your Runic Ward.
 
 Cast time 1 s · Reserves 30 Spirit
 
 - Remnants last for 8 seconds
-- 50% chance to spawn a Remnant on Stunning an Enemy, no more than once every 3 seconds
 - 25% chance to spawn a Remnant on killing an enemy
+- 50% chance to spawn a Remnant on Immobilising an Enemy, no more than once every 3 seconds
 
 | Level | Req. level | Each Remnant grants # Runic Ward |
 |---|---|---|
@@ -35,4 +35,4 @@ Cast time 1 s · Reserves 30 Spirit
 | 19 | 84 | 187 |
 | 20 | 90 | 205 |
 
-At 20% quality: +5% chance to spawn a Remnant on Stunning an Enemy; +5% chance to spawn a Remnant on killing an enemy
+At 20% quality: +5% chance to spawn a Remnant on killing an enemy; +5% chance to spawn a Remnant on Immobilising an Enemy

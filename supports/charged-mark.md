@@ -1,7 +1,7 @@
 # Charged Mark
 
 Support gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Support, Spell, AoE, Trigger, Mark, Duration
+Tags: Support, Spell, Trigger, AoE, Mark, Duration
 Support family: Charged Mark
 Supports skills of type: Mark
 
@@ -35,5 +35,3 @@ Supports Mark Skills, causing them to Trigger Charged Mark when they are Activat
 | 18 |  | 2.2 |
 | 19 |  | 2.3 |
 | 20 |  | 2.3 |
-
-Cost: 0 Mana

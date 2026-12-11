@@ -3,9 +3,9 @@
 Support gem · Tier 3 · Attributes: Strength 100%
 Tags: Support, Attack, Melee, Strike
 Support family: Barbs
-Supports skills of type: MeleeSingleTarget
+Supports skills of type: Strike
 
-Supports Melee Strike Skills. After you Retaliate with Thorns Damage, you also deal your Thorns damage to enemies you Hit with Supported Skills.
+Supports Strikes. After you Retaliate with Thorns damage, you also deal your Thorns damage to targets you Hit with Supported Skills.
 
 Cost multiplier 120%
 

@@ -4,10 +4,10 @@ Support gem · Attributes: Strength 100%
 Tags: Support, Lineage, Attack, Melee, Strike
 Lineage support
 Support family: Behead
-Supports skills of type: MeleeSingleTarget
+Supports skills of type: Strike
 No tier: not cut from an uncut gem
 
-Supports Melee Strike skills, causing them to steal a Modifier from Rare monsters they kill for a lengthy duration, while being unable to damage enemies not on low Life. Does not modify skills used by Minions.
+Supports Melee Strike Skills, causing them to steal a Modifier from Rare monsters they kill for a lengthy duration, but preventing them from damaging targets that are not on Low Life. Cannot Support Skills used by Minions.
 
 > "You must cut the beast, like this," he told the wide-eyed
 > and forgetful woman. "The juiciest parts are in the middle!"

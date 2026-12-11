@@ -1,16 +1,17 @@
 # Forge Hammer
 
 Skill gem · Tier 9 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Fire, Duration
+Tags: Attack, Melee, Slam, AoE, Fire, Duration
 Weapon: Any Mace
 
 Hurl a fiery hammer that Slams into the ground and lodges there. While the hammer is lodged in the ground, reusing this Skill recalls the hammer and resets the Skill's cooldown. Alternatively, using a Warcry near the lodged hammer causes it to shatter, releasing a number of Molten Fissures in a spiral.
 
-Attack speed 70% of base · Cooldown 8 s
+Cooldown 8 s
 
-- Converts 30% of Physical damage to Fire damage
 - Creates 5 fissures
-- While Dual Wielding, both weapons hit with 30% less damage
+- Converts 30% of Physical damage to Fire damage
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
 - Impact radius is 1.8 metres
 - Hammer duration is 12 seconds
 - Cooldown does not recover while the hammer is lodged
@@ -41,6 +42,7 @@ Attack speed 70% of base · Cooldown 8 s
 ## Fissures
 
 - Converts 70% of Physical damage to Fire damage
+- Aftershocks deal 70% less damage
 - Fissure duration is 8 seconds
 
 | Level | Req. level | Attack damage |

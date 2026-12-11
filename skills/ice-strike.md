@@ -1,7 +1,7 @@
 # Ice Strike
 
 Skill gem · Tier 5 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Strike, Cold
+Tags: Attack, Melee, Strike, AoE, Cold
 Weapon: Quarterstaff
 
 Perform a fast icy Strike. Using this Attack three times in quick succession causes a final strike that is slower and more powerful.

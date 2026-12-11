@@ -38,5 +38,3 @@ At 20% quality: Remnants store 5% of Minion maximum Life
 Consume stored Minion Life to Revive your Minions. Revives as many Minions as possible with total maximum Life equal to or less than the Life stored by Grim Feast, prioritising those with higher maximum Life.
 
 Cast time 0.4 s · Cooldown 1 s
-
-Cost: 0 Mana

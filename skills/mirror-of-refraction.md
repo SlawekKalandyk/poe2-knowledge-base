@@ -13,6 +13,7 @@ Cast time 1 s
 - Mirrors persist for 8 second duration
 - Modifiers to Cooldown Recovery Rate also apply to
 - Mirror appearance frequency
+- Returning projectiles are not copied by Mirrors
 
 | Level | Req. level | A Mirror appears in your Presence every # seconds |
 |---|---|---|

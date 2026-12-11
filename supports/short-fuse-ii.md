@@ -5,7 +5,7 @@ Tags: Support
 Support family: Short Fuse
 Supports skills of type: DetonatesAfterTime
 
-Supports Skills which Detonate after some amount of time has elapsed, massively shortening the time before Detonation at the cost of Damage.
+Supports Skills which Detonate after a delay, massively shortening the time before Detonation at the cost of damage.
 
 Cost multiplier 115%
 

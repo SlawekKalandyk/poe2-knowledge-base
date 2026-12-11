@@ -3,11 +3,10 @@
 Support gem · Tier 4 · Attributes: Dexterity 100%
 Tags: Support, Attack, Physical
 Support family: Impale
-Supports skills of type: Attack or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
 
-Supports Attacks, causing them to Impale on Hit but making them unable to Extract Impale themselves.
+Supports Attacks that Hit, causing them to Impale on Hit, but be unable to extract Impales.
 
 Cost multiplier 120%
 
-- Supported Skills cannot Extract Impale
-- Supported Skills Impale Enemies on Hit
+- Supported Skills Impale on Hit

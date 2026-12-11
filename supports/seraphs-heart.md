@@ -7,7 +7,7 @@ Support family: Seraph's Heart
 Supports skills of type: Persistent + Buff
 No tier: not cut from an uncut gem
 
-Supports Persistent Buff Skills, providing a chance for enemies to calculate their Hits as though your Resistances were 90% while the skill is active.
+Supports Persistent Buff Skills, providing a chance for targets to calculate their Hits as though your Resistances were 90% while the Skill is active.
 
 > Intricate machinery imperceptibly woven into a
 > biological foundation. It felt delicate in her hands.

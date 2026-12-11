@@ -127,16 +127,23 @@ Modifiers that can roll on daggers. One table per mod group (only one mod of a g
 | T7 | suffix | of Ease | 11 | (8-10)% increased Attack Speed |
 | T8 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Stun Duration (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Concussion | 71 | (27-30)% increased Stun Duration |
-| T2 | suffix | of Staggering | 58 | (23-26)% increased Stun Duration |
-| T3 | suffix | of Slamming | 44 | (20-22)% increased Stun Duration |
-| T4 | suffix | of Stunning | 30 | (17-19)% increased Stun Duration |
-| T5 | suffix | of Dazing | 18 | (14-16)% increased Stun Duration |
-| T6 | suffix | of Impact | 5 | (11-13)% increased Stun Duration |
+| T1 | suffix | of Unmaking | 73 | (57-66)% increased Critical Hit Chance |
+| T2 | suffix | of Ruin | 59 | (47-56)% increased Critical Hit Chance |
+| T3 | suffix | of Calamity | 44 | (37-46)% increased Critical Hit Chance |
+| T4 | suffix | of Disaster | 30 | (27-36)% increased Critical Hit Chance |
+| T5 | suffix | of Havoc | 20 | (17-26)% increased Critical Hit Chance |
+| T6 | suffix | of Menace | 1 | (10-16)% increased Critical Hit Chance |
+
+### #% increased Magnitude of Damaging Ailments you inflict (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict |
+| T2 | suffix | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -191,6 +198,19 @@ Modifiers that can roll on daggers. One table per mod group (only one mod of a g
 | T3 | suffix | of Conflict | 36 | +2 to Level of all Melee Skills |
 | T4 | suffix | of Dueling | 18 | +1 to Level of all Melee Skills |
 
+### +# to Maximum Darkness (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Eclipse | 75 | +(7-10) to Maximum Darkness |
+| T2 | suffix | of Dusk | 50 | +(3-6) to Maximum Darkness |
+
+### +# to Shade Limit (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Nightfall | 55 | +1 to Shade Limit |
+
 ### +#% to Critical Damage Bonus (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -201,17 +221,6 @@ Modifiers that can roll on daggers. One table per mod group (only one mod of a g
 | T4 | suffix | of Rage | 30 | +(14-16)% to Critical Damage Bonus |
 | T5 | suffix | of Anger | 21 | +(12-13)% to Critical Damage Bonus |
 | T6 | suffix | of Ire | 8 | +(10-11)% to Critical Damage Bonus |
-
-### +#% to Critical Hit Chance (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance |
-| T2 | suffix | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance |
-| T3 | suffix | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance |
-| T4 | suffix | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance |
-| T5 | suffix | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance |
-| T6 | suffix | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance |
 
 ### Causes #% increased Stun Buildup (suffix)
 
@@ -281,29 +290,77 @@ Modifiers that can roll on daggers. One table per mod group (only one mod of a g
 
 The game's desecrated (veiled) modifiers.
 
-### Attacks with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+### #% increased Damage with Ambushing Skills (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Attacks with this Weapon Penetrate (15-25)% Cold Resistance |
+| T1 | desecrated prefix | Ulaman's | 65 | (60-79)% increased Damage with Ambushing Skills |
 
-### Attacks with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | Attacks with this Weapon Penetrate (15-25)% Fire Resistance |
-
-### Attacks with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+### #% increased damage with Shades (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Attacks with this Weapon Penetrate (15-25)% Lightning Resistance |
+| T1 | desecrated prefix | Kurgal's | 65 | (60-79)% increased damage with Shades |
+
+### #% increased Impale Magnitude (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Amanamu's | 65 | (15-25)% increased Impale Magnitude |
+
+### Dagger Skills have #% chance to double number of Projectiles fired (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Dagger Skills have (15-25)% chance to double number of Projectiles fired |
+
+### Hits with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | Hits with this Weapon Penetrate (15-25)% Cold Resistance |
+
+### Hits with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Amanamu's | 65 | Hits with this Weapon Penetrate (15-25)% Fire Resistance |
+
+### Hits with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
+
+### Remnants you create have #% increased effect (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Amanamu's | 65 | Remnants you create have (10-15)% increased effect |
+
+### Shades have #% increased maximum Life (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | Shades have (20-30)% increased maximum Life |
+
+### #% chance to create an additional Remnant (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% chance to create an additional Remnant |
 
 ### #% increased Cost Efficiency of Attacks (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cost Efficiency of Attacks |
+
+### #% increased Shade duration (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Kurgal | 65 | (20-30)% increased Shade duration |
 
 ### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
@@ -317,15 +374,33 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Ulaman | 65 | (15-20)% of Skill Mana Costs Converted to Life Costs |
 
+### +# metres to Melee Strike Range with Daggers (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Ulaman | 65 | +(0.1-0.3) metres to Melee Strike Range with Daggers |
+
+### +# to Maximum Darkness (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Ulaman | 65 | +(4-8) to Maximum Darkness |
+
+### +# to Shade Limit (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Kurgal | 65 | +1 to Shade Limit |
+
+### You can apply +# Maximum Impales on targets (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | You can apply +(20-30) Maximum Impales on targets |
+
 ## Corrupted implicits
 
 Implicits a corruption can add.
-
-### #% chance to Poison on Hit with this weapon (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to Poison on Hit with this weapon |
 
 ### #% increased Attack Speed (corrupted implicit)
 

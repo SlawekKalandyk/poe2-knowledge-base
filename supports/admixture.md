@@ -1,12 +1,13 @@
 # Admixture
 
-Support gem · Tier 2 · Attributes: Dexterity 100%
+Support gem · Attributes: Dexterity 100%
 Tags: Support, Physical, Chaos
 Support family: Admixture
-Supports skills of type: Attack or Damage or CrossbowSkill
+Supports skills of type: Hit
 Can't support: DegenOnlySpellDamage
+No tier: not cut from an uncut gem
 
-Supports Skills which can cause Damaging Hits. Bleeding inflicted by those Hits is more effective against Poisoned Enemies, and Poison inflicted by Supported Skills is more effective against Bleeding Enemies.
+Supports any Skill that Hits. Bleeding inflicted by those Hits is more effective against Poisoned targets, and Poison is more effective against Bleeding targets.
 
 Cost multiplier 120%
 

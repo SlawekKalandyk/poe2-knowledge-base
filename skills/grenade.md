@@ -1,7 +1,7 @@
 # Grenade
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Projectile, Grenade, Physical, Duration
+Tags: Attack, Projectile, AoE, Grenade, Physical, Duration
 Weapon: Crossbow
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
@@ -10,6 +10,7 @@ Fire a bouncing Grenade that unleashes a shrapnel blast when its fuse expires.
 Cooldown 1 s (3 uses)
 
 - Detonation Time is 1.5 seconds
+- Spends a Cooldown use per Projectile fired
 - Projectiles cannot Fork
 - Explosion radius is 1.5 metres
 

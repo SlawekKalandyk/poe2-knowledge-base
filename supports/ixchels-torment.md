@@ -4,10 +4,10 @@ Support gem · Attributes: Intelligence 100%
 Tags: Support, Lineage, Trigger
 Lineage support
 Support family: Fluke
-Supports skills of type: Triggers
+Supports skills of type: TriggersOtherSkill
 No tier: not cut from an uncut gem
 
-Supports Skills which Trigger other Skills. Skills Triggered by Supported Skills have their Damage, Area of Effect, and Projectile Speed randomly raised or lowered when Triggered, as well as recovering a random amount of their cost when Triggered.
+Supports Skills which Trigger other Skills. Skills Triggered by Supported Skills have their damage, area of effect, and Projectile Speed randomly raised or lowered when Triggered, as well as recovering a random amount of their cost when Triggered.
 
 > Few mortals can comprehend the horror of experiencing
 > every possibility. Chaos alone takes joy in the

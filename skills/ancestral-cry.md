@@ -1,16 +1,15 @@
 # Ancestral Cry
 
 Skill gem · Tier 13 · Attributes: Strength 100%
-Tags: Warcry, Attack, Buff, AoE, Melee, Slam, Projectile, Trigger, Fire, Duration, Nova, Conditional
+Tags: Warcry, Attack, Buff, Trigger, Melee, Slam, Projectile, AoE, Fire, Duration, Nova, Conditional
 Weapon: Any Melee Weapon and Unarmed
 
-Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams are Ancestrally Boosted, and your Melee Strikes Trigger Volcanic Eruption.
+Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams you use are Ancestrally Boosted, and your Melee Strikes Trigger Volcanic Eruption.
 
 Cast time 0.8 s
 
-- Generates 100% of Monster Power as Glory for
-- this Skill on Igniting an enemy
 - Requires 100 Glory to use
+- This skill generates 100% of Monster Power as Glory when you Ignite a target
 - Warcry radius is 4 metres
 - Knocks back and interrupts enemies in a smaller area
 - Warcry duration is 8 seconds
@@ -73,8 +72,6 @@ Slam the ground around you, dealing damage to nearby enemies.
 | 19 | 84 | 227% of base |
 | 20 | 90 | 245% of base |
 
-Cost: 0 Mana
-
 ## Also grants: Volcanic Eruption
 
 Fire molten Projectiles from the struck enemy, which will land nearby dealing Attack damage in an area.
@@ -107,5 +104,3 @@ Cooldown 0.4 s
 | 18 | 78 | 197% of base |
 | 19 | 84 | 204% of base |
 | 20 | 90 | 211% of base |
-
-Cost: 0 Mana

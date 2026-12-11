@@ -1,8 +1,8 @@
 # Monster Modifiers
 
-Magic and Rare Monsters have Modifiers which will augment them in many ways, making them more rewarding, but also more powerful and deadly. Magic Monsters will normally have a single Monster Modifier, whereas Rare Monsters have up to 4 by default. 
+Magic and Rare Monsters have Modifiers which will augment them in many ways, making them more rewarding, but also more powerful and deadly. Magic Monsters will normally have a single Monster Modifier, whereas Rare Monsters have up to 4 by default.
 
-Each Monster Modifier grants at least 100% increased Rarity of Items Dropped, and can grant the Monster additional abilities or permanant buffs.
+Each Monster Modifier grants at least 100% increased Rarity of Items Dropped, and can grant the Monster additional abilities or permanent buffs.
 
 Monster Modifier Chance increases the potential number of Rare Monster Modifiers with each modifier above 4 requiring twice as much Modifier Chance. Monster Modifier Chance above the maximum number of modifiers increases the chance Rare monsters will have maximum modifiers.
 

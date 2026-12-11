@@ -8,4 +8,4 @@ Implicit:
 
 Mods:
 - Only Runes can be Socketed in this item
-- 200% increased effect of Socketed Runes
+- 100% increased effect of Socketed Runes

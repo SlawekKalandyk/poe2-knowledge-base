@@ -12,6 +12,7 @@ Cast time 0.6 s · Cooldown 10 s
 - Sigil radius is 4.5 metres
 - Gains a Stage when you Spend a total of 35% of your Maximum Mana while in Area
 - Maximum 4 Stages
+- Limit 1 Rite of Restoration
 
 | Level | Req. level | Sigil duration is # seconds | Buff grants #% more Armour, Evasion and Energy Shield per Stage | Buff grants # Life Regenerated per second per Stage |
 |---|---|---|---|---|

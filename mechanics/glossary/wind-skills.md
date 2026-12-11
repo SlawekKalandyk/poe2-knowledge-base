@@ -1,3 +1,3 @@
 # Wind Skills
 
-Wind Skills gain additional interactions with other specified Skills, typically Fire Skills.
+Wind Skills are any Skills that create powerful gusts of air.

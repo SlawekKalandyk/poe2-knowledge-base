@@ -40,7 +40,7 @@ Path: Area of Effect (8% increased Area of Effect)
 ## Now and Again
 
 - Cascadable Spells have 20% chance to Echo
-- Repeatable Spells have 20% chance to Repeat
+- Repeatable Spells have 20% chance to Repeat an additional time
 
 Path: Cast Speed (6% increased Cast Speed)
 

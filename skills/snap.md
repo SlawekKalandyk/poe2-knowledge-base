@@ -1,17 +1,15 @@
 # Snap
 
-Skill gem · Tier 5 · Attributes: Intelligence 100%
+Skill gem · Tier 3 · Attributes: Intelligence 100%
 Tags: Spell, AoE, Lightning, Cold, Fire, Payoff, Remnant, Repeatable
 
 Consume the elemental energy from a Frozen, Shocked or Ignited enemy, creating an elemental blast that leaves behind an Infusion Remnant. The blast will spread to other enemies affected by the same Ailment, but those blasts cannot spread further. Can also be cast on a Frostbolt to create a larger cold blast.
 
-Cast time 0.5 s · Cooldown 4 s
+Cast time 0.75 s
 
 - Critical hit chance: 13%
 - Enemy explosion radius is 1.6 metres
 - Frostbolt explosion radius is 3.2 metres
-- 50% more damage with Hits for blasts originating
-- from a Unique enemy
 
 | Level | Req. level | Cost | Deals # to # Cold Damage |
 |---|---|---|---|

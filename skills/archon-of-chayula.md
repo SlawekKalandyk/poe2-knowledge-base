@@ -1,7 +1,7 @@
 # Archon of Chayula
 
 Granted skill · Attributes: none
-Tags: Buff, Attack, AoE, Trigger, Physical, Chaos, Duration, Conditional, Storm
+Tags: Buff, Attack, Trigger, AoE, Sustained, Physical, Chaos, Duration, Conditional, Storm
 Weapon: Any Martial Weapon
 Granted by: Archon of Chayula (Acolyte of Chayula ascendancy)
 
@@ -10,7 +10,7 @@ Build Glory by dealing Chaos damage to enemies. When you have maximum Glory, you
 Cast time 1 s
 
 - Requires 100 Glory to use
-- Generates 100% of Monster Power as Glory for this Skill on dealing Chaos Hit damage to an enemy or inflicting a Chaos damage over time Debuff on an enemy
+- This skill generates 100% of Monster Power as Glory when you deal Chaos Hit or inflict a Chaos damage over time Debuff
 - Grants 20% more Physical and Chaos damage
 - Grants 25% chance to Wither enemies for 4 seconds on Hit
 - Trigger Chayula's Will every 3 seconds

@@ -92,24 +92,13 @@ Modifiers that can roll on flasks. One table per mod group (only one mod of a gr
 | T4 | prefix | Acolyte's | 28 | Grants (57-62)% of Life Recovery to Minions | Colossal Life Flask, Gargantuan Life Flask, Giant Life Flask, Grand Life Flask, Greater Life Flask, Lesser Life Flask, Medium Life Flask, Transcendent Life Flask, Ultimate Life Flask |
 | T5 | prefix | Novice's | 10 | Grants (51-56)% of Life Recovery to Minions | Colossal Life Flask, Gargantuan Life Flask, Giant Life Flask, Grand Life Flask, Greater Life Flask, Lesser Life Flask, Medium Life Flask, Transcendent Life Flask, Ultimate Life Flask |
 
-### #% Chance to gain a Charge when you kill an enemy (suffix)
+### #% Chance to gain a charge when you kill an enemy (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Surgeon | 45 | (31-35)% Chance to gain a Charge when you kill an enemy |
-| T2 | suffix | of the Doctor | 26 | (26-30)% Chance to gain a Charge when you kill an enemy |
-| T3 | suffix | of the Medic | 8 | (21-25)% Chance to gain a Charge when you kill an enemy |
-
-### #% increased Charges (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of the Ample | 81 | (63-70)% increased Charges |
-| T2 | suffix | of the Abundant | 62 | (55-62)% increased Charges |
-| T3 | suffix | of the Bountiful | 47 | (47-54)% increased Charges |
-| T4 | suffix | of the Plentiful | 32 | (39-46)% increased Charges |
-| T5 | suffix | of the Copious | 12 | (31-38)% increased Charges |
-| T6 | suffix | of the Wide | 1 | (23-30)% increased Charges |
+| T1 | suffix | of the Surgeon | 45 | (31-35)% Chance to gain a charge when you kill an enemy |
+| T2 | suffix | of the Doctor | 26 | (26-30)% Chance to gain a charge when you kill an enemy |
+| T3 | suffix | of the Medic | 8 | (21-25)% Chance to gain a charge when you kill an enemy |
 
 ### #% increased Charges gained (suffix)
 
@@ -121,6 +110,17 @@ Modifiers that can roll on flasks. One table per mod group (only one mod of a gr
 | T4 | suffix | of the Endless | 33 | (39-46)% increased Charges gained |
 | T5 | suffix | of the Continuous | 13 | (31-38)% increased Charges gained |
 | T6 | suffix | of the Constant | 1 | (23-30)% increased Charges gained |
+
+### #% increased maximum Charges (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of the Ample | 81 | (63-70)% increased maximum Charges |
+| T2 | suffix | of the Abundant | 62 | (55-62)% increased maximum Charges |
+| T3 | suffix | of the Bountiful | 47 | (47-54)% increased maximum Charges |
+| T4 | suffix | of the Plentiful | 32 | (39-46)% increased maximum Charges |
+| T5 | suffix | of the Copious | 12 | (31-38)% increased maximum Charges |
+| T6 | suffix | of the Wide | 1 | (23-30)% increased maximum Charges |
 
 ### #% reduced Charges per use (suffix)
 

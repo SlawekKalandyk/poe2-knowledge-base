@@ -1,20 +1,20 @@
 # Hammer of the Gods
 
 Skill gem · Tier 13 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Duration, Conditional
+Tags: Attack, Melee, Slam, AoE, Duration, Conditional
 Weapon: Any Mace
 
-Build Glory by Heavy Stunning enemies. When you have maximum Glory you may entreat the Ancestors to crush your enemies, manifesting a massive hammer that falls from the sky onto your target, Slamming into the ground after a short duration and dealing immense damage based on your weapon.
+Build Glory by Heavy Stunning enemies. When you have maximum Glory you may entreat the Ancestors to crush your enemies, manifesting a massive hammer that falls from the sky onto your target, Slamming into the ground after a short delay and dealing immense damage based on your weapon.
 
 Attack speed 50% of base
 
-- Generates 100% of Monster Power as Glory for
-- this Skill on Heavy Stunning an enemy
 - Requires 20 Glory to use
+- This skill generates 100% of Monster Power as Glory when you Heavy Stun a target
 - Can't be Evaded
-- While Dual Wielding, both weapons hit with 30% less damage
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
 - Impact radius is 2.4 metres
-- Hammerfall duration is 2.5 seconds
+- Hammerfall delay is 2.5 seconds
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|

@@ -7,6 +7,6 @@ Supports skills of type: CreatesMinion + Persistent
 Can't support: MinionsAreUndamagable
 Adds skill types: Duration
 
-Supports Skills that create Persistent Minions, causing those Minions to fight on when they are fatally wounded, dying after a short duration.
+Supports Skills that create Reviving Minions, causing those Minions to fight on when they are fatally wounded, dying after a short delay.
 
 - Minions from Supported Skills die 4 seconds after their Life is reduced to 0

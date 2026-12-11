@@ -5,8 +5,8 @@ Tags: Support, AoE
 Support family: Encroaching Ground
 Supports skills of type: CreatesGroundEffect
 
-Supports Skills that create Ground Surfaces, causing those Surfaces to grow over time, up to a limit.
+Supports Skills that create Ground Surfaces, causing those Surfaces to grow over time.
 
 Cost multiplier 110%
 
-- Ground Surfaces created by Supported Skills gain 20% increased Area of Effect per second, up to a maximum of 100%
+- Ground Surfaces created by Supported Skills gain 10% more Radius per second, up to a maximum of 50%

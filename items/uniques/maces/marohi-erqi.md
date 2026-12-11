@@ -13,4 +13,4 @@ Mods:
 - -(300-200) to Accuracy Rating
 - 35% reduced Attack Speed
 - Causes (40-60)% increased Stun Buildup
-- Heavy Stuns Enemies that are on Full Life
+- Heavy Stuns targets with Opening Blows

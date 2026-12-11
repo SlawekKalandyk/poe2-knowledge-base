@@ -1,7 +1,7 @@
 # Explosive Grenade
 
 Skill gem · Tier 1 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Projectile, Grenade, Fire, Detonator
+Tags: Attack, Projectile, AoE, Grenade, Fire, Detonator
 Weapon: Crossbow
 
 Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires.
@@ -10,8 +10,9 @@ Attack speed 75% of base · Cooldown 5 s (3 uses)
 
 - Detonation Time is 3 seconds
 - Converts 80% of Physical damage to Fire damage
-- Consumes 15 Heat if possible to
+- Consumes 5 Heat if possible to
 - Gain 50% of damage as Fire damage
+- Spends a Cooldown use per Projectile fired
 - Projectiles cannot Fork
 
 | Level | Req. level | Cost | Attack damage | Explosion radius is # metres |

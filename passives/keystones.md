@@ -1,6 +1,6 @@
 # Keystones
 
-33 keystones on the passive tree. Near = closest class start and number of passives from it.
+38 keystones on the passive tree. Near = closest class start and number of passives from it.
 
 ## Ancestral Bond
 
@@ -12,6 +12,15 @@
 > But fear the wrath of shackled mind.
 
 Near: Druid, Witch/Sorceress start +17
+
+## Arcane Archery
+
+- You can equip a Wand while wielding a Bow
+- 50% less bonuses gained from Equipped Wand
+
+> Sorcerous ingenuity to empower arrows no quiver could hold.
+
+Near: Ranger/Huntress, Shadow/Monk start +11
 
 ## Avatar of Fire
 
@@ -50,7 +59,7 @@ Near: Druid, Warrior start +14
 
 > In battle, certainty is worth a little pain.
 
-Near: Mercenary, Warrior start +12
+Near: Duelist/Mercenary, Warrior start +12
 
 ## Chaos Inoculation
 
@@ -59,7 +68,7 @@ Near: Mercenary, Warrior start +12
 
 > Give up everything in pursuit of greatness - even life itself.
 
-Near: Monk, Witch/Sorceress start +16
+Near: Shadow/Monk, Witch/Sorceress start +16
 
 ## Conduit
 
@@ -67,7 +76,7 @@ Near: Monk, Witch/Sorceress start +16
 
 > To me, brave companions! Feel my radiance flow through you!
 
-Near: Monk, Witch/Sorceress start +14
+Near: Druid, Witch/Sorceress start +11
 
 ## Crimson Assault
 
@@ -77,16 +86,7 @@ Near: Monk, Witch/Sorceress start +14
 
 > Each nick and cut brings death one step closer.
 
-Near: Mercenary, Ranger/Huntress start +12
-
-## Dance with Death
-
-- 25% more Skill Speed while Off Hand is empty and you have
-- a One-Handed Martial Weapon equipped in your Main Hand
-
-> You circle the black scorpion with enmity, daring it time and again.
-
-Near: Ranger/Huntress start +15
+Near: Duelist/Mercenary, Ranger/Huntress start +12
 
 ## Eldritch Battery
 
@@ -96,7 +96,7 @@ Near: Ranger/Huntress start +15
 > What need have I for defence when my enemies
 > are reduced to ash and splinters?
 
-Near: Monk, Witch/Sorceress start +14
+Near: Shadow/Monk, Witch/Sorceress start +14
 
 ## Elemental Equilibrium
 
@@ -108,6 +108,26 @@ Near: Monk, Witch/Sorceress start +14
 
 Near: Druid, Witch/Sorceress start +16
 
+## Embrace the Night
+
+- You have no Spirit
+- Base Maximum Nightguard is 100
+- +10 to Maximum Nightguard per Level
+- If you would lose Energy Shield or Life from taking Damage, Reserve that much Nightguard instead if able
+- Nightguard Reservation lasts for 5 seconds
+
+> Darkness comes for us all. Why fight the inevitable?
+
+Near: Shadow/Monk start +14
+
+## Emergency Aid
+
+- Your Companions use your Life Flasks when reaching Low Life
+
+> When need arises, you're the first to answer the call.
+
+Near: Duelist/Mercenary, Ranger/Huntress start +17
+
 ## Eternal Youth
 
 - Life Recharges instead of Energy Shield
@@ -115,7 +135,7 @@ Near: Druid, Witch/Sorceress start +16
 
 > Burn the spirit to vitalise the flesh.
 
-Near: Monk start +13
+Near: Shadow/Monk start +13
 
 ## Giant's Blood
 
@@ -134,7 +154,7 @@ Near: Warrior start +16
 
 > Utter trust in your defence unleashes ultimate potential.
 
-Near: Mercenary, Ranger/Huntress start +14
+Near: Duelist/Mercenary, Ranger/Huntress start +14
 
 ## Heartstopper
 
@@ -143,7 +163,7 @@ Near: Mercenary, Ranger/Huntress start +14
 
 > Skip a beat, hold your breath. Too slow a poison, only death.
 
-Near: Monk, Ranger/Huntress start +12
+Near: Ranger/Huntress, Shadow/Monk start +16
 
 ## Hollow Palm Technique
 
@@ -155,7 +175,15 @@ Near: Monk, Ranger/Huntress start +12
 
 > The body is a weapon waiting to be mastered.
 
-Near: Monk start +13
+Near: Shadow/Monk start +13
+
+## Indomitable Will
+
+- Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead
+
+> The power of will is unflinching, unyielding.
+
+Near: Druid, Witch/Sorceress start +13
 
 ## Iron Reflexes
 
@@ -163,7 +191,7 @@ Near: Monk start +13
 
 > Why should I dodge blows that I do not fear?
 
-Near: Mercenary start +15
+Near: Duelist/Mercenary start +15
 
 ## Lord of the Wilds
 
@@ -199,12 +227,12 @@ Near: Witch/Sorceress start +16
 
 > The fewer there are, the less you have to share.
 
-Near: Mercenary, Ranger/Huntress start +11
+Near: Duelist/Mercenary, Ranger/Huntress start +14
 
 ## Pain Attunement
 
-- 30% less Critical Damage Bonus when on Full Life
-- 30% more Critical Damage Bonus when on Low Life
+- Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life
+- Hits against you have 50% more Critical Damage Bonus
 
 > Embrace the pain, drink it in.
 > Your enemies will know your agony tenfold.
@@ -238,7 +266,7 @@ Near: Warrior start +13
 
 > The notes may change, but the song remains the same.
 
-Near: Monk start +13
+Near: Shadow/Monk start +13
 
 ## Ritual Cadence
 
@@ -252,7 +280,7 @@ Near: Witch/Sorceress start +14
 
 ## Scarred Faith
 
-- 5% of Physical Damage prevented Recouped as Energy Shield per enemy Power
+- 5% of Physical Damage prevented Recouped as Energy Shield per monster Power
 - Energy Shield does not Recharge
 - You cannot Recover Energy Shield from Regeneration
 - You cannot Recover Energy Shield to above Armour
@@ -260,6 +288,16 @@ Near: Witch/Sorceress start +14
 > Hope is a mistake. Pain is the only truth.
 
 Near: Druid start +9
+
+## Trarthan Ingenuity
+
+- You can use Grenade Skills with any Main Hand Martial Weapon
+- Grenade Skills require consuming 10 Mana Flask charges
+
+> The Merchant Wars of Trarthus begat many
+> an innovation in the field of death-dealing.
+
+Near: Duelist/Mercenary start +12
 
 ## Trusted Kinship
 
@@ -274,12 +312,13 @@ Near: Ranger/Huntress start +16
 ## Unwavering Stance
 
 - Cannot be Light Stunned
-- Cannot Dodge Roll or Sprint
+- Hits taken while Sprinting only cause 35% Heavy Stun buildup
+- Movement Speed bonus from Sprinting is halved
 
 > Stand your ground, child, keep your senses.
 > The pain is fleeting, but victory is forever.
 
-Near: Mercenary, Warrior start +12
+Near: Warrior start +11
 
 ## Vaal Pact
 
@@ -291,7 +330,7 @@ Near: Mercenary, Warrior start +12
 > My ancestral pact was sealed. Forevermore, I would gain sustenance
 > only from the ravaged flesh of my enemies.
 
-Near: Mercenary start +14
+Near: Duelist/Mercenary start +13
 
 ## Whispers of Doom
 
@@ -312,7 +351,16 @@ Near: Witch/Sorceress start +15
 > The world is a pattern, moving in natural waves.
 > With enough force, those waves can be made to converge...
 
-Near: Druid, Witch/Sorceress start +11
+Near: Druid, Witch/Sorceress start +14
+
+## Withering Disintegration
+
+- Withered you inflict also increases Chaos Hit Damage Taken
+- You deal no Damage over Time
+
+> Chaos will unmake the world, piece by piece.
+
+Near: Witch/Sorceress start +16
 
 ## Zealot's Oath
 

@@ -4,95 +4,83 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 
 ## Prefixes and suffixes
 
-### #% increased Chaos Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Malevolent | 81 | (105-119)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T2 | prefix | Twisted | 70 | (90-104)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T3 | prefix | Vile | 60 | (75-89)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T4 | prefix | Malignant | 46 | (65-74)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T5 | prefix | Darkened | 33 | (55-64)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T6 | prefix | Clouded | 16 | (45-54)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T7 | prefix | Tainted | 8 | (35-44)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T8 | prefix | Impure | 2 | (25-34)% increased Chaos Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-
-### #% increased Cold Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Cryomancer's | 81 | (105-119)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T2 | prefix | Crystalline | 70 | (90-104)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T3 | prefix | Arctic | 60 | (75-89)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T4 | prefix | Hailing | 46 | (65-74)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T5 | prefix | Snowy | 33 | (55-64)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T6 | prefix | Alpine | 16 | (45-54)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T7 | prefix | Biting | 8 | (35-44)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T8 | prefix | Bitter | 2 | (25-34)% increased Cold Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-
-### #% increased Fire Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Pyromancer's | 81 | (105-119)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T2 | prefix | Volcanic | 70 | (90-104)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T3 | prefix | Magmatic | 60 | (75-89)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T4 | prefix | Smoldering | 46 | (65-74)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T5 | prefix | Cauterising | 33 | (55-64)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T6 | prefix | Blistering | 16 | (45-54)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T7 | prefix | Sizzling | 8 | (35-44)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T8 | prefix | Searing | 2 | (25-34)% increased Fire Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-
-### #% increased Lightning Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | prefix | Electromancer's | 81 | (105-119)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T2 | prefix | Ionising | 70 | (90-104)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T3 | prefix | Smiting | 60 | (75-89)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T4 | prefix | Striking | 46 | (65-74)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T5 | prefix | Coursing | 33 | (55-64)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T6 | prefix | Bolting | 16 | (45-54)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T7 | prefix | Hissing | 8 | (35-44)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T8 | prefix | Charged | 2 | (25-34)% increased Lightning Damage | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-
-### #% increased Spell Damage (prefix)
+### #% more Spell Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Runic | 80 | (105-119)% increased Spell Damage |
-| T2 | prefix | Glyphic | 70 | (90-104)% increased Spell Damage |
-| T3 | prefix | Incanter's | 60 | (75-89)% increased Spell Damage |
-| T4 | prefix | Occultist's | 46 | (65-74)% increased Spell Damage |
-| T5 | prefix | Professor's | 33 | (55-64)% increased Spell Damage |
-| T6 | prefix | Scholar's | 16 | (45-54)% increased Spell Damage |
-| T7 | prefix | Adept's | 8 | (35-44)% increased Spell Damage |
-| T8 | prefix | Apprentice's | 1 | (25-34)% increased Spell Damage |
+| T1 | prefix | Runic | 80 | (52-57)% more Spell Damage |
+| T2 | prefix | Glyphic | 70 | (47-51)% more Spell Damage |
+| T3 | prefix | Incanter's | 60 | (42-46)% more Spell Damage |
+| T4 | prefix | Occultist's | 46 | (37-41)% more Spell Damage |
+| T5 | prefix | Professor's | 33 | (32-36)% more Spell Damage |
+| T6 | prefix | Scholar's | 16 | (27-31)% more Spell Damage |
+| T7 | prefix | Adept's | 8 | (24-26)% more Spell Damage |
+| T8 | prefix | Apprentice's | 1 | (20-23)% more Spell Damage |
 
-### #% increased Spell Damage; +# to maximum Mana (prefix)
+### #% more Spell Damage; +# to maximum Mana (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Lich's | 80 | (45-49)% increased Spell Damage; +(42-45) to maximum Mana |
-| T2 | prefix | Archmage's | 60 | (40-44)% increased Spell Damage; +(38-41) to maximum Mana |
-| T3 | prefix | Mage's | 46 | (35-39)% increased Spell Damage; +(34-37) to maximum Mana |
-| T4 | prefix | Warlock's | 38 | (30-34)% increased Spell Damage; +(29-33) to maximum Mana |
-| T5 | prefix | Wizard's | 23 | (25-29)% increased Spell Damage; +(25-28) to maximum Mana |
-| T6 | prefix | Conjuror's | 11 | (20-24)% increased Spell Damage; +(21-24) to maximum Mana |
-| T7 | prefix | Caster's | 2 | (15-19)% increased Spell Damage; +(17-20) to maximum Mana |
+| T1 | prefix | Lich's | 80 | (25-28)% more Spell Damage; +(42-45) to maximum Mana |
+| T2 | prefix | Archmage's | 60 | (22-24)% more Spell Damage; +(38-41) to maximum Mana |
+| T3 | prefix | Mage's | 46 | (19-21)% more Spell Damage; +(34-37) to maximum Mana |
+| T4 | prefix | Warlock's | 38 | (16-18)% more Spell Damage; +(29-33) to maximum Mana |
+| T5 | prefix | Wizard's | 23 | (13-15)% more Spell Damage; +(25-28) to maximum Mana |
+| T6 | prefix | Conjuror's | 11 | (11-12)% more Spell Damage; +(21-24) to maximum Mana |
+| T7 | prefix | Caster's | 2 | (9-10)% more Spell Damage; +(17-20) to maximum Mana |
 
-### #% increased Spell Physical Damage (prefix)
+### +# to Level of all Chaos Spell Skills (prefix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | prefix | Torturer's | 81 | (105-119)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T2 | prefix | Oppressor's | 70 | (90-104)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T3 | prefix | Agonising | 60 | (75-89)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T4 | prefix | Pitiless | 46 | (65-74)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T5 | prefix | Sadistic | 33 | (55-64)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T6 | prefix | Vengeful | 16 | (45-54)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T7 | prefix | Unforgiving | 8 | (35-44)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T8 | prefix | Punishing | 2 | (25-34)% increased Spell Physical Damage | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
+| T1 | prefix | Annihilating | 75 | +4 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+| T2 | prefix | Cataclysmic | 48 | +3 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+| T3 | prefix | Ruinous | 24 | +2 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+| T4 | prefix | Chaotic | 2 | +1 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+
+### +# to Level of all Cold Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Glacial | 75 | +4 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
+| T2 | prefix | Frostbitten | 48 | +3 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
+| T3 | prefix | Snowing | 24 | +2 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
+| T4 | prefix | Icy | 2 | +1 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
+
+### +# to Level of all Fire Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Immolating | 75 | +4 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T2 | prefix | Blazing | 48 | +3 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T3 | prefix | Searing | 24 | +2 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T4 | prefix | Scorching | 2 | +1 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+
+### +# to Level of all Lightning Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Storming | 75 | +4 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
+| T2 | prefix | Electric | 48 | +3 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
+| T3 | prefix | Static | 24 | +2 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
+| T4 | prefix | Sparking | 2 | +1 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
+
+### +# to Level of all Physical Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | prefix | Desolating | 75 | +4 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
+| T2 | prefix | Tormenting | 48 | +3 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
+| T3 | prefix | Torturous | 24 | +2 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
+| T4 | prefix | Agonising | 2 | +1 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
+
+### +# to Level of all Spell Skills (prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | prefix | Sorceror's | 60 | +3 to Level of all Spell Skills |
+| T2 | prefix | Enchanter's | 35 | +2 to Level of all Spell Skills |
+| T3 | prefix | Mage's | 5 | +1 to Level of all Spell Skills |
 
 ### +# to maximum Mana (prefix)
 
@@ -143,16 +131,29 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 | T5 | prefix | Lethal | 16 | Gain (16-18)% of Damage as Extra Lightning Damage |
 | T6 | prefix | Deadly | 5 | Gain (13-15)% of Damage as Extra Lightning Damage |
 
+### #% chance for Spell Skills to fire # additional Projectiles (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Abundance | 78 | (16-20)% chance for Spell Skills to fire 2 additional Projectiles |
+| T2 | suffix | of Splintering | 45 | (10-15)% chance for Spell Skills to fire 2 additional Projectiles |
+
+### #% chance when you gain a Power Charge to gain an additional Power Charge (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of Power | 50 | (30-50)% chance when you gain a Power Charge to gain an additional Power Charge | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
+
 ### #% increased Cast Speed (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Finesse | 80 | (33-35)% increased Cast Speed |
-| T2 | suffix | of Prestidigitation | 70 | (29-32)% increased Cast Speed |
-| T3 | suffix | of Legerdemain | 60 | (25-28)% increased Cast Speed |
-| T4 | suffix | of Sortilege | 45 | (21-24)% increased Cast Speed |
-| T5 | suffix | of Expertise | 30 | (17-20)% increased Cast Speed |
-| T6 | suffix | of Nimbleness | 15 | (13-16)% increased Cast Speed |
+| T1 | suffix | of Finesse | 80 | (28-30)% increased Cast Speed |
+| T2 | suffix | of Prestidigitation | 70 | (25-27)% increased Cast Speed |
+| T3 | suffix | of Legerdemain | 60 | (22-24)% increased Cast Speed |
+| T4 | suffix | of Sortilege | 45 | (19-21)% increased Cast Speed |
+| T5 | suffix | of Expertise | 30 | (16-18)% increased Cast Speed |
+| T6 | suffix | of Nimbleness | 15 | (13-15)% increased Cast Speed |
 | T7 | suffix | of Talent | 1 | (9-12)% increased Cast Speed |
 
 ### #% increased chance to Shock (suffix)
@@ -187,15 +188,36 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 | T5 | suffix | of Anger | 21 | (15-19)% increased Critical Spell Damage Bonus |
 | T6 | suffix | of Ire | 8 | (10-14)% increased Critical Spell Damage Bonus |
 
+### #% increased Curse Magnitudes (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Torment | 75 | (19-25)% increased Curse Magnitudes |
+| T2 | suffix | of Affliction | 45 | (13-18)% increased Curse Magnitudes |
+
+### #% increased Decay inflicted (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of Putrefaction | 75 | (41-57)% increased Decay inflicted | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+| T2 | suffix | of Rot | 45 | (31-37)% increased Decay inflicted | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+
+### #% increased Exposure Effect (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of the Storms | 70 | (41-55)% increased Exposure Effect | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Galvanic Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T2 | suffix | of Decline | 40 | (25-40)% increased Exposure Effect | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Galvanic Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+
 ### #% increased Flammability Magnitude (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Conflagration | 75 | (91-100)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T2 | suffix | of Combustion | 60 | (81-90)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T3 | suffix | of Incineration | 45 | (71-80)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T4 | suffix | of Scorching | 30 | (61-70)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T5 | suffix | of Ignition | 15 | (51-60)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T1 | suffix | of Conflagration | 75 | (91-100)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T2 | suffix | of Combustion | 60 | (81-90)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T3 | suffix | of Incineration | 45 | (71-80)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T4 | suffix | of Scorching | 30 | (61-70)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T5 | suffix | of Ignition | 15 | (51-60)% increased Flammability Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
 
 ### #% increased Freeze Buildup (suffix)
 
@@ -226,6 +248,13 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 | T2 | suffix | of Kindling | 15 | (13-17)% increased Mana Regeneration Rate; 10% increased Light Radius |
 | T3 | suffix | of Warmth | 8 | (8-12)% increased Mana Regeneration Rate; 5% increased Light Radius |
 
+### #% increased Withered Magnitude (suffix)
+
+| Tier | Type | Affix | Item level | Effect | Only on |
+|---|---|---|---|---|---|
+| T1 | suffix | of Entropy | 78 | (31-37)% increased Withered Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+| T2 | suffix | of Turmoil | 50 | (19-29)% increased Withered Magnitude | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
+
 ### #% reduced Attribute Requirements (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -249,64 +278,12 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 | T7 | suffix | of the Student | 11 | +(9-12) to Intelligence |
 | T8 | suffix | of the Pupil | 1 | +(5-8) to Intelligence |
 
-### +# to Level of all Chaos Spell Skills (suffix)
+### +# to maximum number of Elemental Infusions (suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | suffix | of Armageddon | 81 | +5 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T2 | suffix | of Havoc | 55 | +4 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T3 | suffix | of Ruin | 36 | +3 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T4 | suffix | of Turmoil | 18 | +2 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-| T5 | suffix | of Anarchy | 2 | +1 to Level of all Chaos Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Primordial Wand, Siphoning Wand, Torture Wand, Withered Wand |
-
-### +# to Level of all Cold Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Frostbite | 81 | +5 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T2 | suffix | of Rime | 55 | +4 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T3 | suffix | of Ice | 36 | +3 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T4 | suffix | of Sleet | 18 | +2 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-| T5 | suffix | of Snow | 2 | +1 to Level of all Cold Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Siphoning Wand, Torture Wand |
-
-### +# to Level of all Fire Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Inferno | 81 | +5 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T2 | suffix | of Immolation | 55 | +4 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T3 | suffix | of Flames | 36 | +3 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T4 | suffix | of Cinders | 18 | +2 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-| T5 | suffix | of Coals | 2 | +1 to Level of all Fire Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Siphoning Wand, Torture Wand, Volatile Wand |
-
-### +# to Level of all Lightning Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Thunder | 81 | +5 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T2 | suffix | of Voltage | 55 | +4 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T3 | suffix | of Electricity | 36 | +3 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T4 | suffix | of Static | 18 | +2 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-| T5 | suffix | of Sparks | 2 | +1 to Level of all Lightning Spell Skills | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Galvanic Wand, Siphoning Wand, Torture Wand |
-
-### +# to Level of all Physical Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | suffix | of Grief | 81 | +5 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T2 | suffix | of Desolation | 55 | +4 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T3 | suffix | of Torment | 36 | +3 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T4 | suffix | of Suffering | 18 | +2 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-| T5 | suffix | of Agony | 2 | +1 to Level of all Physical Spell Skills | Acrid Wand, Attuned Wand, Bone Wand, Critical Wand, Dueling Wand, Offering Wand, Siphoning Wand, Torture Wand |
-
-### +# to Level of all Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of the Wizard | 78 | +4 to Level of all Spell Skills |
-| T2 | suffix | of the Sorcerer | 55 | +3 to Level of all Spell Skills |
-| T3 | suffix | of the Enchanter | 25 | +2 to Level of all Spell Skills |
-| T4 | suffix | of the Mage | 5 | +1 to Level of all Spell Skills |
+| T1 | suffix | of Hording | 79 | +2 to maximum number of Elemental Infusions | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Galvanic Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
+| T2 | suffix | of Collection | 65 | +1 to maximum number of Elemental Infusions | Acrid Wand, Attuned Wand, Critical Wand, Dueling Wand, Frigid Wand, Galvanic Wand, Searing Wand, Siphoning Wand, Torture Wand, Volatile Wand |
 
 ### Gain # Life per enemy killed (suffix)
 
@@ -338,29 +315,29 @@ Modifiers that can roll on wands. One table per mod group (only one mod of a gro
 
 The game's desecrated (veiled) modifiers.
 
+### #% increased Damage over Time (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | (74-89)% increased Damage over Time |
+
 ### #% increased Elemental Damage (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated prefix | Amanamu's | 65 | (74-89)% increased Elemental Damage |
 
-### #% increased Magnitude of Bleeding you inflict (desecrated prefix)
+### #% more Spell Damage with Spells that cost Life (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | (27-38)% increased Magnitude of Bleeding you inflict |
+| T1 | desecrated prefix | Amanamu's | 65 | (43-49)% more Spell Damage with Spells that cost Life |
 
-### #% increased Spell Damage with Spells that cost Life (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | (74-89)% increased Spell Damage with Spells that cost Life |
-
-### #% increased Spell Damage; Minions deal #% increased Damage (desecrated prefix)
+### #% more Spell Damage; Minions deal #% increased Damage (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | (55-64)% increased Spell Damage; Minions deal (55-64)% increased Damage |
+| T1 | desecrated prefix | Amanamu's | 65 | (33-37)% more Spell Damage; Minions deal (55-64)% increased Damage |
 
 ### Gain #% of Damage as Extra Physical Damage (desecrated prefix)
 
@@ -368,11 +345,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Ulaman's | 65 | Gain (21-25)% of Damage as Extra Physical Damage |
 
-### Invocated Spells deal #% increased Damage (desecrated prefix)
+### Invocated Spells deal #% more Damage (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Invocated Spells deal (75-89)% increased Damage |
+| T1 | desecrated prefix | Kurgal's | 65 | Invocated Spells deal (45-55)% more Damage |
 
 ### #% increased Cast Speed for each different Non-Instant Spell you've Cast Recently (desecrated suffix)
 

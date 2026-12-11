@@ -6,6 +6,6 @@ Support family: Minion Instability
 Supports skills of type: CreatesMinion
 Can't support: MinionsAreUndamagable
 
-Supports skills which create Minions, causing them to violently explode when reduced to Low Life.
+Supports Skills which create damageable Minions, causing them to violently explode when reduced to Low Life.
 
 - Minions from Supported Skills explode when reduced to Low Life, dealing 15% of their maximum Life as Fire Damage to surrounding Enemies

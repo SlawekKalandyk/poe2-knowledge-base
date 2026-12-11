@@ -1,10 +1,10 @@
 # Wolf Pack
 
 Skill gem · Tier 8 · Attributes: Strength 50%, Intelligence 50%
-Tags: Minion, Companion, Persistent, Physical
+Tags: Minion, Companion, Persistent, Physical, Pack
 Granted by: Amulets bases (implicit)
 
-Activate to summon a pack of Wolf Companions. The pack treated as a single Companion for effects that count or limit Companions, regardless of the number of Wolves in the pack.
+Activate to summon a Pack of Wolf Companions.
 
 Cast time 1 s · Reserves 60 Spirit
 

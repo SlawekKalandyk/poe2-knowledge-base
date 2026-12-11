@@ -3,10 +3,10 @@
 Support gem · Tier 2 · Attributes: Dexterity 100%
 Tags: Support
 Support family: Momentum
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: UsedByProxy or Triggered or Persistent
 
-Supports any damaging skill that you use yourself, causing it to deal more damage if you move a sufficient distance while using the skill. Teleportation does not count towards the distance travelled.
+Supports any damaging Skill that you use yourself, causing it to deal more damage if you move a sufficient distance while using the Skill. Teleportation does not count towards the distance travelled.
 
 Cost multiplier 120%
 

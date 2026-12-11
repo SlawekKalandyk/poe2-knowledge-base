@@ -4,7 +4,7 @@ Unique body armours · Base: Enlightened Robe
 League: Dawn of the Hunt
 
 Implicit:
-- (40-50)% increased Mana Regeneration Rate
+- (25-35)% increased effect of Arcane Surge on you
 
 Mods:
 - (150-200)% increased Energy Shield

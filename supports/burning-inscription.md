@@ -1,7 +1,7 @@
 # Burning Inscription
 
 Support gem · Tier 4 · Attributes: Intelligence 100%
-Tags: Support, AoE, Trigger, Fire
+Tags: Support, Trigger, AoE, Fire, Duration
 Support family: Burning Inscription
 Supports skills of type: AppliesCurse or CreatesGroundRune
 
@@ -15,8 +15,5 @@ Create Ignited Ground Igniting Enemies based on a percentage of your Maximum Man
 
 Cast time 1 s
 
-- Create Ignited Ground, Igniting enemies as though dealing Fire Damage equal to 20% of your Maximum Mana
 - Ignited Ground radius is 2 metres
 - Ignited Ground duration is 4 seconds
-
-Cost: 0 Mana

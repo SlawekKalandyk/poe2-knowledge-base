@@ -1,14 +1,13 @@
 # Molten Crash
 
 Granted skill · Attributes: none
-Tags: Attack, Shapeshift, Bear, AoE, Melee, Slam, Travel
+Tags: Attack, Shapeshift, Bear, Melee, Slam, AoE, Fire, Duration, Travel
 Weapon: Talisman
 Granted by: Fury of the King (unique Ashbark Talisman)
 
 Shapeshift into a burning monstrosity and leap through the air to crash down upon the earth, Slamming twice and creating Molten Fissures. Consumes Rage to create additional Molten Fissures.
 
-- +0.55 seconds to Total Attack Time, plus up to
-- +0.3 seconds based on distance travelled
+- Up to +0.3 seconds to Attack Time based on distance travelled
 - Impact radius is 2 metres
 - Consumes 10 Rage on Landing to create 1 additional Fissure
 
@@ -38,6 +37,7 @@ Shapeshift into a burning monstrosity and leap through the air to crash down upo
 ## Fissures
 
 - Converts 100% of Physical damage to Fire damage
+- Aftershocks deal 70% less damage
 
 | Level | Req. level | Attack damage |
 |---|---|---|

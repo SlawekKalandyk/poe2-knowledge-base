@@ -1,11 +1,12 @@
 # Poison I
 
-Support gem · Tier 1 · Attributes: Dexterity 100%
+Support gem · Attributes: Dexterity 100%
 Tags: Support, Chaos
 Support family: Poison
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
+No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, giving it a chance to Poison enemies.
+Supports any Skill that Hits, giving it a chance to Poison targets.
 
 Cost multiplier 120%
 

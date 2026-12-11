@@ -7,6 +7,7 @@ League: Fate of the Vaal
 Implicit:
 - Grants Skill: [Spear Throw](../../../skills/spear-throw.md)
 - Grants Skill: Level (1-20) [Shattering Spite](../../../skills/shattering-spite.md)
+- Final Strikes can be performed twice in succession
 
 Mods:
 - (100-120)% increased Physical Damage

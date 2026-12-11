@@ -1,12 +1,12 @@
 # Elemental Sundering
 
 Skill gem · Tier 11 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Lightning, Cold, Fire, Nova, Payoff
+Tags: Attack, Melee, AoE, Lightning, Cold, Fire, Nova, Payoff
 Weapon: Spear
 
 Plunge your Spear into the ground to emit a pulse that Consumes Freeze, Shock and Ignite on a number of nearby enemies, Allies and Corpses. The pulse itself deals no damage, but each Ailment Consumed causes an explosion of the corresponding elemental damage type.
 
-Attack speed 55% of base
+Attack speed 80% of base
 
 - Pulse radius is 5 metres
 - Consumes up to 20 Ailments
@@ -39,8 +39,6 @@ Attack speed 55% of base
 - Converts 100% of Physical damage to Cold damage
 - Cannot inflict Freeze, Shock or Ignite
 - +1.6 metres to Explosion radius
-- 50% more damage with Hits for pulses originating
-- from a Unique enemy
 
 | Level | Req. level | Attack damage |
 |---|---|---|

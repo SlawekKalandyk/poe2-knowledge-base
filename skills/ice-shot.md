@@ -1,6 +1,6 @@
 # Ice Shot
 
-Skill gem · Tier 9 · Attributes: Dexterity 100%
+Skill gem · Tier 5 · Attributes: Dexterity 100%
 Tags: Attack, Projectile, Cold, Repeatable
 Weapon: Bow
 
@@ -37,29 +37,8 @@ Attack speed 90% of base
 
 ## Shards
 
+- Number of Projectiles cannot be modified
 - Converts 20% of Physical damage to Cold damage
-
-| Level | Req. level | Fires # Projectiles |
-|---|---|---|
-| 1 |  | 8 |
-| 2 | 3 | 8 |
-| 3 | 6 | 8 |
-| 4 | 10 | 8 |
-| 5 | 14 | 8 |
-| 6 | 18 | 9 |
-| 7 | 22 | 9 |
-| 8 | 26 | 9 |
-| 9 | 31 | 9 |
-| 10 | 36 | 9 |
-| 11 | 41 | 10 |
-| 12 | 46 | 10 |
-| 13 | 52 | 10 |
-| 14 | 58 | 10 |
-| 15 | 64 | 10 |
-| 16 | 66 | 11 |
-| 17 | 72 | 11 |
-| 18 | 78 | 11 |
-| 19 | 84 | 11 |
-| 20 | 90 | 11 |
+- Fires 7 Projectiles
 
 At 20% quality: 30% more Magnitude of Chill inflicted

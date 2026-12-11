@@ -3,9 +3,9 @@
 Support gem · Tier 3 · Attributes: Dexterity 100%
 Tags: Support, Attack
 Support family: Heightened Accuracy
-Supports skills of type: Attack or CrossbowAmmoSkill
+Supports skills of type: Attack + Hit
 
-Supports Attacks, causing them to gain Accuracy, and never miss against Enemies on full Life.
+Supports Attacks that Hit, causing them to gain Accuracy, and never miss against targets on full Life.
 
 Cost multiplier 110%
 

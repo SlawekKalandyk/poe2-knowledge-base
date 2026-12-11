@@ -1,7 +1,7 @@
 # Skeletal Reaver
 
 Skill gem · Tier 9 · Attributes: Intelligence 100%
-Tags: Minion, Persistent, Physical
+Tags: Minion, Persistent, Physical, Undead
 
 Activate to summon aggressive, Reviving Skeletal Reavers that can enrage on Command. Skeletal Reavers do more Attack Damage and gain increased Attack speed based on their Rage
 

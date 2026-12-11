@@ -68,12 +68,12 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Incanter's | 75 | (27-30)% increased Spell Damage |
-| T2 | prefix | Occultist's | 60 | (23-26)% increased Spell Damage |
-| T3 | prefix | Professor's | 46 | (18-22)% increased Spell Damage |
-| T4 | prefix | Scholar's | 33 | (13-17)% increased Spell Damage |
-| T5 | prefix | Adept's | 16 | (8-12)% increased Spell Damage |
-| T6 | prefix | Apprentice's | 1 | (3-7)% increased Spell Damage |
+| T1 | prefix | Incanter's | 75 | (39-45)% increased Spell Damage |
+| T2 | prefix | Occultist's | 60 | (33-38)% increased Spell Damage |
+| T3 | prefix | Professor's | 46 | (27-32)% increased Spell Damage |
+| T4 | prefix | Scholar's | 33 | (21-26)% increased Spell Damage |
+| T5 | prefix | Adept's | 16 | (15-20)% increased Spell Damage |
+| T6 | prefix | Apprentice's | 1 | (9-14)% increased Spell Damage |
 
 ### +# to Accuracy Rating (prefix)
 
@@ -107,11 +107,11 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Athlete's | 60 | +(120-149) to maximum Life |
-| T2 | prefix | Virile | 54 | +(100-119) to maximum Life |
-| T3 | prefix | Rotund | 46 | +(85-99) to maximum Life |
-| T4 | prefix | Robust | 38 | +(70-84) to maximum Life |
-| T5 | prefix | Stout | 33 | +(60-69) to maximum Life |
+| T1 | prefix | Athlete's | 60 | +(140-159) to maximum Life |
+| T2 | prefix | Virile | 54 | +(120-139) to maximum Life |
+| T3 | prefix | Rotund | 46 | +(100-119) to maximum Life |
+| T4 | prefix | Robust | 38 | +(80-99) to maximum Life |
+| T5 | prefix | Stout | 33 | +(60-79) to maximum Life |
 | T6 | prefix | Stalwart | 24 | +(40-59) to maximum Life |
 | T7 | prefix | Sanguine | 16 | +(30-39) to maximum Life |
 | T8 | prefix | Healthy | 6 | +(20-29) to maximum Life |
@@ -164,11 +164,11 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Prestidigitation | 66 | (25-28)% increased Cast Speed |
-| T2 | suffix | of Legerdemain | 60 | (22-24)% increased Cast Speed |
-| T3 | suffix | of Sortilege | 51 | (19-21)% increased Cast Speed |
-| T4 | suffix | of Expertise | 35 | (16-18)% increased Cast Speed |
-| T5 | suffix | of Nimbleness | 18 | (13-15)% increased Cast Speed |
+| T1 | suffix | of Prestidigitation | 66 | (21-24)% increased Cast Speed |
+| T2 | suffix | of Legerdemain | 60 | (19-20)% increased Cast Speed |
+| T3 | suffix | of Sortilege | 51 | (17-18)% increased Cast Speed |
+| T4 | suffix | of Expertise | 35 | (15-16)% increased Cast Speed |
+| T5 | suffix | of Nimbleness | 18 | (13-14)% increased Cast Speed |
 | T6 | suffix | of Talent | 1 | (9-12)% increased Cast Speed |
 
 ### #% increased Critical Damage Bonus (suffix)
@@ -186,7 +186,7 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Unmaking | 72 | (35-38)% increased Critical Hit Chance |
+| T1 | suffix | of Unmaking | 72 | (35-40)% increased Critical Hit Chance |
 | T2 | suffix | of Ruin | 58 | (30-34)% increased Critical Hit Chance |
 | T3 | suffix | of Calamity | 44 | (25-29)% increased Critical Hit Chance |
 | T4 | suffix | of Disaster | 30 | (20-24)% increased Critical Hit Chance |
@@ -303,6 +303,14 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 | T1 | suffix | of the Sorcerer | 75 | +3 to Level of all Spell Skills |
 | T2 | suffix | of the Enchanter | 41 | +2 to Level of all Spell Skills |
 | T3 | suffix | of the Mage | 10 | +1 to Level of all Spell Skills |
+
+### +# to Level of all Trap Skills (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Sabotage | 75 | +3 to Level of all Trap Skills |
+| T2 | suffix | of Shrapnel | 41 | +2 to Level of all Trap Skills |
+| T3 | suffix | of Explosives | 5 | +1 to Level of all Trap Skills |
 
 ### +# to Strength (suffix)
 

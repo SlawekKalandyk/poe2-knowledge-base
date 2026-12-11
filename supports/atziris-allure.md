@@ -16,4 +16,3 @@ Supports Curse Spells you cast yourself, causing those Curses to ignore the usua
 
 - Curses inflicted by Supported Skills ignore Curse limit
 - Curses inflicted by Supported Skills are reflected back to you
-- Supported Skills have 20% less Curse Effect

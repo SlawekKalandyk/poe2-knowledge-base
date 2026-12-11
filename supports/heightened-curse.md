@@ -1,6 +1,6 @@
 # Heightened Curse
 
-Support gem · Tier 1 · Attributes: Intelligence 100%
+Support gem · Tier 5 · Attributes: Intelligence 100%
 Tags: Support, Curse
 Support family: Heightened Curse
 Supports skills of type: AppliesCurse or IsBlasphemy

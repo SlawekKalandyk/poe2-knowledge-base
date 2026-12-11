@@ -4,8 +4,8 @@ Unique belts · Base: Heavy Belt
 League: Dawn of the Hunt
 
 Implicit:
-- (20-30)% increased Stun Threshold
 - Has (1-3) Charm Slot
+- (20-30)% increased Stun Threshold
 
 Mods:
 - +(50-80) to maximum Life

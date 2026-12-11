@@ -1,7 +1,7 @@
 # Crushing Fear
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Melee, Strike, Physical, Chaos
+Tags: Attack, Melee, Strike, AoE, Physical, Chaos
 Weapon: Quarterstaff
 Granted by: Horror's Flight (unique Engraved Bracers)
 

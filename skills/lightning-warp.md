@@ -10,7 +10,7 @@ Cast time 0.5 s
 - Critical hit chance: 11%
 - Explosion and Shocked Ground radius are 3 metres
 - Shocked Ground duration is 8 seconds
-- Debuff duration is 4 seconds
+- Debuff duration is 6 seconds
 
 | Level | Req. level | Cost | Deals # to # Lightning Damage |
 |---|---|---|---|

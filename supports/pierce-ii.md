@@ -6,6 +6,6 @@ Support family: Pierce
 Supports skills of type: Projectile
 Can't support: ProjectileNoCollision
 
-Supports Projectile skills, making their Projectiles Pierce an enemy.
+Supports Projectile Skills, making their Projectiles Pierce a target.
 
-- Projectiles from Supported Skills Pierce an Enemy
+- Projectiles from Supported Skills have +100% Surpassing chance to Pierce a target

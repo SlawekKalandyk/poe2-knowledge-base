@@ -6,7 +6,7 @@ Support family: Second Wind
 Supports skills of type: Cooldown or AffectedByCooldownRate
 Can't support: Triggered or Instant or Meta
 
-Supports Skills which have a cooldown, giving them extra uses of that cooldown. Cannot support Meta, instant, or Triggered Skills, and cannot modify the Skills of Minions.
+Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
 
 Cost multiplier 150%
 

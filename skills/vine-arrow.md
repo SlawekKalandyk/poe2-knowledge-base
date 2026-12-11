@@ -1,7 +1,7 @@
 # Vine Arrow
 
 Skill gem · Tier 3 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Chaos, Duration, Repeatable, Plant
+Tags: Attack, Projectile, AoE, Chaos, Duration, Repeatable, Plant
 Weapon: Bow
 
 Fire an arrow into the air that lands after a short delay, damaging enemies and causing a plant to spring up at the impact location. The plant sprouts vines that latch onto nearby enemies, Slowing their movement speed and dealing Chaos damage over time. The plant can be Poisoned, causing it to deal more damage.
@@ -35,27 +35,26 @@ Fire an arrow into the air that lands after a short delay, damaging enemies and 
 
 - Vines attach to enemies within a 2.4 metre radius
 - Vines Slow enemy movement speed by 40%
-- Poisoning the plant causes it to deal additional Chaos Damage per second equal to 50% of Poison Damage per second
 
-| Level | Req. level | Deals # Chaos damage per second |
-|---|---|---|
-| 1 |  | 5.6 |
-| 2 | 3 | 8.1 |
-| 3 | 6 | 11.8 |
-| 4 | 10 | 15.9 |
-| 5 | 14 | 20.7 |
-| 6 | 18 | 26.2 |
-| 7 | 22 | 32.4 |
-| 8 | 26 | 39.5 |
-| 9 | 31 | 47.7 |
-| 10 | 36 | 57 |
-| 11 | 41 | 67.6 |
-| 12 | 46 | 79.8 |
-| 13 | 52 | 93.8 |
-| 14 | 58 | 109.8 |
-| 15 | 64 | 128.2 |
-| 16 | 66 | 149.4 |
-| 17 | 72 | 173.7 |
-| 18 | 78 | 201.7 |
-| 19 | 84 | 234 |
-| 20 | 90 | 271.3 |
+| Level | Req. level | Deals # Chaos damage per second | Poisoning the plant causes it to deal additional Chaos Damage per second equal to #% of Poison Damage per second |
+|---|---|---|---|
+| 1 |  | 5.6 | 50 |
+| 2 | 3 | 8.1 | 50 |
+| 3 | 6 | 11.8 | 50 |
+| 4 | 10 | 15.9 | 51 |
+| 5 | 14 | 20.7 | 52 |
+| 6 | 18 | 26.2 | 53 |
+| 7 | 22 | 32.4 | 54 |
+| 8 | 26 | 39.5 | 55 |
+| 9 | 31 | 47.7 | 56 |
+| 10 | 36 | 57 | 57 |
+| 11 | 41 | 67.6 | 58 |
+| 12 | 46 | 79.8 | 59 |
+| 13 | 52 | 93.8 | 60 |
+| 14 | 58 | 109.8 | 61 |
+| 15 | 64 | 128.2 | 62 |
+| 16 | 66 | 149.4 | 63 |
+| 17 | 72 | 173.7 | 64 |
+| 18 | 78 | 201.7 | 65 |
+| 19 | 84 | 234 | 66 |
+| 20 | 90 | 271.3 | 67 |

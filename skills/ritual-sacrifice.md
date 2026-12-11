@@ -6,7 +6,7 @@ Granted by: As the Whispers Demand (Ritualist ascendancy)
 
 Sacrifice the Corpse of a Rare Monster to grant you its Modifiers for a duration, or gain a single random Modifier at the cost of your own life force.
 
-Cast time 5 s
+Cast time 1 s
 
 - When used on yourself, removes 20% of maximum Life to grant a random Monster Modifier, replacing any previous
 - Modifier gained this way

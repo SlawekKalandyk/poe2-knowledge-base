@@ -6,7 +6,7 @@ Support family: Loyalty
 Supports skills of type: Companion
 Can't support: MinionsAreUndamagable
 
-Supports Skills that create Companions which can be damaged. Minions created by Supported Skills take a portion of Hit Damage you would otherwise have taken, but have lowered maximum Life.
+Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage you would otherwise have taken, but have lowered maximum Life.
 
-- 10% of Damage from Hits is taken from Supported Companion's Life before you
+- 10% of Damage you take from Hits is taken from Supported Companions' Life before you
 - Minions from Supported Skills have 30% less maximum Life

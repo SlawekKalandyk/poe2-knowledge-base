@@ -1,12 +1,13 @@
 # Blindside
 
-Support gem · Tier 1 · Attributes: Dexterity 100%
+Support gem · Attributes: Dexterity 100%
 Tags: Support
 Support family: Blindside
-Supports skills of type: Attack or Damage or CrossbowSkill or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: DegenOnlySpellDamage
+No tier: not cut from an uncut gem
 
-Supports Skills which can cause Damaging Hits. Supported Skills are more likely to Critically Hit Blinded Enemies, and deal more Damage with Critical Hits against Blinded Enemies, but cannot themselves inflict Blind.
+Supports any Skill that Hits. Supported Skills are more likely to Critically Hit Blinded targets, and deal more damage with Critical Hits against Blinded targets, but cannot themselves inflict Blind.
 
 Cost multiplier 120%
 

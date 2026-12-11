@@ -1,7 +1,7 @@
 # Flash Grenade
 
 Skill gem · Tier 3 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Projectile, Grenade
+Tags: Attack, Projectile, AoE, Grenade
 Weapon: Crossbow
 
 Fire a bouncing Grenade that unleashes a Blinding, Stunning explosion when its fuse expires.
@@ -9,8 +9,9 @@ Fire a bouncing Grenade that unleashes a Blinding, Stunning explosion when its f
 Attack speed 75% of base · Cooldown 5 s
 
 - Detonation Time is 0.85 seconds
-- Blinds Enemies
+- Blinds targets Hit
 - 500% more Stun buildup
+- Spends a Cooldown use per Projectile fired
 - Projectiles cannot Fork
 
 | Level | Req. level | Cost | Attack damage | Explosion radius is # metres |

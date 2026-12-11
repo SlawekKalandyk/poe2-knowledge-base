@@ -1,13 +1,13 @@
 # Freezing Salvo
 
 Skill gem · Tier 3 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Cold, Repeatable
+Tags: Attack, Projectile, AoE, Cold, Repeatable
 Weapon: Bow
 
 Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals, Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately.
 
-- Converts 80% of Physical damage to Cold damage
 - Modifiers to number of Projectiles instead apply to the number of times this skill Repeats
+- Converts 80% of Physical damage to Cold damage
 - Maximum 10 Seals
 - Gains a Seal every 0.75 seconds
 - Impact radius is 1.2 metres

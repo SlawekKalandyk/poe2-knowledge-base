@@ -1,7 +1,7 @@
 # Spectre
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Minion, Persistent
+Tags: Minion, Persistent, Undead
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Summon the spirit of the bound monster as a Reviving Minion.

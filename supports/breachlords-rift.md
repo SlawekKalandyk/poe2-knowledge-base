@@ -6,7 +6,7 @@ Lineage support
 Support family: Armour Break
 No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, causing it to Break Armour of enemies it Freezes or Electrocutes.
+Supports any Skill that Hits, causing it to Break Armour of targets it Freezes or Electrocutes, and also increases Cold and Lightning damage taken when Fully Breaking Armour.
 
 > Our Broken Sun... it is no mere allegory. It is
 > the consequence of insolent disharmony.

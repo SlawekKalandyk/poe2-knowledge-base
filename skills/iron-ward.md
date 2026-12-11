@@ -39,6 +39,4 @@ Cast time 1 s
 - Nova radius is 6 metres
 - Stored damage grants up to 200% more Area of Effect
 
-Cost: 0 Mana
-
 At 20% quality: 50% more Stun buildup

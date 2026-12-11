@@ -1,18 +1,17 @@
 # Wind Dancer
 
 Skill gem · Tier 4 · Attributes: Dexterity 100%
-Tags: Buff, Attack, Persistent, AoE, Melee, Trigger, Staged
+Tags: Buff, Attack, Persistent, Trigger, AoE, Staged
 Weapon: Any Martial Weapon
 Granted by: Amulets bases (implicit)
 
-While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to damage and Knock Back enemies around you.
+While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to Trigger Gale Force, damaging and Knocking Back enemies around you.
 
 Cast time 1 s · Reserves 30 Spirit
 
 - 3 maximum stages
 - 10% more Evasion Rating per stage
-- On being Hit by an Enemy, consume all
-- stages to trigger Gale Force
+- Lose all stages when Hit by an Enemy to Trigger Gale Force
 
 | Level | Req. level | Gain a stage every # seconds |
 |---|---|---|
@@ -43,9 +42,9 @@ Cooldown 0.25 s
 
 - Knocks Back Enemies
 - Explosion radius is 1.6 metres
-- 100% more area of effect per stage
-- 50% more damage per stage
-- 25% more Knockback distance per stage
+- 100% more area of effect per stage lost
+- 50% more damage per stage lost
+- 25% more Knockback distance per stage lost
 
 | Level | Req. level | Attack damage |
 |---|---|---|
@@ -69,7 +68,5 @@ Cooldown 0.25 s
 | 18 | 78 | 70% of base |
 | 19 | 84 | 76% of base |
 | 20 | 90 | 82% of base |
-
-Cost: 0 Mana
 
 At 20% quality: +0.4 metres to explosion radius

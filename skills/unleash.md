@@ -1,14 +1,13 @@
 # Unleash
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, Buff, Duration
+Tags: Spell, Buff
 Granted by: Staves bases (implicit)
 
 Augment yourself with temporal magic for a short duration, Empowering the next Repeatable Spell you cast to Repeat multiple times. Cannot Empower Skills with a Cooldown.
 
 Cast time 0.75 s · Cooldown 1 s
 
-- Maximum Buff duration is 4 seconds
 - Empowered Spell Repeats 2 times
 
 | Level | Req. level | #% of Empowered Skill's cast time is added to this Skill's cooldown |

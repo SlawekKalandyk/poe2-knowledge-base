@@ -1,7 +1,7 @@
 # His Scattering Calamity
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Projectile, Lightning, Duration, Repeatable
+Tags: Spell, Projectile, AoE, Lightning, Duration, Repeatable
 Granted by: The Unborn Lich (unique Ravenous Staff)
 
 Conjure a crackling Wellsprite that hovers above you. After a short duration, the Wellsprite launches at an enemy, dealing Lightning damage in an area on impact and prioritising the last enemy targeted. Recasting this spell resets the duration for all active Wellsprites.

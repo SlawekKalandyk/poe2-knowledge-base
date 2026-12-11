@@ -6,6 +6,6 @@ Support family: Elemental Army
 Supports skills of type: CreatesMinion
 Can't support: MinionsAreUndamagable
 
-Supports skills which create Minions, bolstering the Elemental Resistances of those Minions. Cannot support skills which create undamageable Minions.
+Supports Skills which create damageable Minions, bolstering the Elemental Resistances of those Minions.
 
 - Minions from Supported Skills have +30% to all Elemental Resistances

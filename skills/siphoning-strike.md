@@ -1,7 +1,7 @@
 # Siphoning Strike
 
 Skill gem · Tier 7 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Strike, Lightning, Payoff
+Tags: Attack, Melee, Strike, AoE, Lightning, Payoff
 Weapon: Quarterstaff
 
 Dash to a target and Strike them with your Quarterstaff. If the target is Shocked, Consume their Shock to release a Lightning shockwave around the target and grant you a Power Charge. This skill cannot be Ancestrally Boosted.
@@ -44,21 +44,21 @@ Dash to a target and Strike them with your Quarterstaff. If the target is Shocke
 | 2 | 3 | 220% of base |
 | 3 | 6 | 242% of base |
 | 4 | 10 | 264% of base |
-| 5 | 14 | 285% of base |
-| 6 | 18 | 306% of base |
-| 7 | 22 | 328% of base |
-| 8 | 26 | 347% of base |
-| 9 | 31 | 365% of base |
-| 10 | 36 | 383% of base |
-| 11 | 41 | 402% of base |
-| 12 | 46 | 422% of base |
-| 13 | 52 | 443% of base |
-| 14 | 58 | 465% of base |
-| 15 | 64 | 489% of base |
-| 16 | 66 | 513% of base |
-| 17 | 72 | 539% of base |
-| 18 | 78 | 566% of base |
-| 19 | 84 | 594% of base |
-| 20 | 90 | 624% of base |
+| 5 | 14 | 286% of base |
+| 6 | 18 | 309% of base |
+| 7 | 22 | 332% of base |
+| 8 | 26 | 354% of base |
+| 9 | 31 | 374% of base |
+| 10 | 36 | 395% of base |
+| 11 | 41 | 418% of base |
+| 12 | 46 | 443% of base |
+| 13 | 52 | 470% of base |
+| 14 | 58 | 498% of base |
+| 15 | 64 | 529% of base |
+| 16 | 66 | 563% of base |
+| 17 | 72 | 599% of base |
+| 18 | 78 | 637% of base |
+| 19 | 84 | 679% of base |
+| 20 | 90 | 724% of base |
 
-At 20% quality: 50% chance to Daze on Hit
+At 20% quality: 30% more Stun buildup

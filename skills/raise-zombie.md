@@ -1,7 +1,7 @@
 # Raise Zombie
 
 Skill gem · Tier 5 · Attributes: Intelligence 100%
-Tags: Minion, Physical, Duration
+Tags: Minion, Physical, Duration, Undead
 
 Consume a Corpse or Power Charge to create a short-lived Zombie. Zombies created from Power Charges are Empowered and also create two additional non-empowered Zombies.
 

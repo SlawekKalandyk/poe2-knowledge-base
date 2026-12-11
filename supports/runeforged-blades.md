@@ -1,13 +1,13 @@
 # Runeforged Blades
 
 Support gem · Attributes: none
-Tags: Support, Attack, Projectile, Trigger, Payoff
-Supports skills of type: Attack or CrossbowAmmoSkill
+Tags: Support, Attack, Trigger, Projectile, Payoff
+Supports skills of type: Attack + Hit
 Can't support: UsedByProxy or Triggered or Persistent or Channel or Sustained or ConsumesFullyBrokenArmour + not SupportedByRuneforgedBlades
 Adds skill types: ConsumesFullyBrokenArmour or SupportedByRuneforgedBlades
 No tier: not cut from an uncut gem
 
-Supports Attacks you use yourself, causing them to Consume Fully Broken Armour on enemies to fire a nova of runic Projectiles at the cost of Runic Ward. The Projectiles cannot Hit the enemy from which they originated. Cannot support skills that Consume Broken Armour.
+Supports Attacks you use yourself that Hit, causing them to Consume Fully Broken Armour on targets to fire a nova of runic Projectiles at the cost of Runic Ward. The Projectiles cannot Hit the target from which they originated. Cannot Support Skills that Consume Broken Armour.
 
 Cast time 1 s
 

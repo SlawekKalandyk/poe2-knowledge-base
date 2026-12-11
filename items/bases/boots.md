@@ -40,8 +40,8 @@
 | Runeforged Trimmed Greaves | Armour | Lv 27, 38 Str | 112 |  |  | 1 |  |
 | Silk Slippers | Energy Shield | Lv 27, 38 Int |  |  | 36 | 1 |  |
 | Trimmed Greaves | Armour | Lv 27, 38 Str | 112 |  |  | 1 |  |
-| Runeforged Steeltoe Boots | Evasion | Lv 28, 39 Dex |  | 102 |  | 1 |  |
-| Steeltoe Boots | Evasion | Lv 28, 39 Dex |  | 102 |  | 1 |  |
+| Runeforged Studded Boots | Evasion | Lv 28, 39 Dex |  | 102 |  | 1 |  |
+| Studded Boots | Evasion | Lv 28, 39 Dex |  | 102 |  | 1 |  |
 | Feathered Sandals | Energy Shield | Lv 33, 45 Int |  |  | 41 | 1 |  |
 | Hunting Shoes | Evasion/Energy Shield | Lv 33, 26 Dex, 26 Int |  | 65 | 22 | 1 |  |
 | Lizardscale Boots | Evasion | Lv 33, 45 Dex |  | 118 |  | 1 |  |
@@ -78,24 +78,24 @@
 | Lionheart Greaves | Armour | Lv 51, 68 Str | 195 |  |  | 1 |  |
 | Silverbuckled Shoes | Evasion/Energy Shield | Lv 51, 38 Dex, 38 Int |  | 97 | 31 | 1 |  |
 | Sleek Boots | Evasion | Lv 51, 68 Dex |  | 177 |  | 1 |  |
-| Flexile Sabatons | Armour/Evasion | Lv 52, 38 Str, 38 Dex | 109 | 99 |  | 1 |  |
-| Gilt Leggings | Armour/Energy Shield | Lv 52, 38 Str, 38 Int | 109 |  | 31 | 1 |  |
-| Leatherplate Boots | Evasion | Lv 52, 69 Dex |  | 180 |  | 1 |  |
-| Monument Greaves | Armour | Lv 52, 69 Str | 199 |  |  | 1 |  |
-| Runeforged Flexile Sabatons | Armour/Evasion | Lv 52, 38 Str, 38 Dex |  |  |  | 1 |  |
-| Runeforged Gilt Leggings | Armour/Energy Shield | Lv 52, 38 Str, 38 Int |  |  |  | 1 |  |
-| Runeforged Leatherplate Boots | Evasion | Lv 52, 69 Dex |  |  |  | 1 |  |
-| Runeforged Monument Greaves | Armour | Lv 52, 69 Str |  |  |  | 1 |  |
-| Runeforged Studded Sandals | Energy Shield | Lv 52, 69 Int |  |  |  | 1 |  |
-| Runeforged Velour Shoes | Evasion/Energy Shield | Lv 52, 38 Dex, 38 Int |  |  |  | 1 |  |
-| Studded Sandals | Energy Shield | Lv 52, 69 Int |  |  | 57 | 1 |  |
-| Velour Shoes | Evasion/Energy Shield | Lv 52, 38 Dex, 38 Int |  | 99 | 31 | 1 |  |
 | Elegant Greaves | Armour | Lv 54, 72 Str | 206 |  |  | 1 |  |
 | Elegant Slippers | Energy Shield | Lv 54, 72 Int |  |  | 58 | 1 |  |
+| Flexile Sabatons | Armour/Evasion | Lv 54, 40 Str, 40 Dex | 113 | 102 |  | 1 |  |
+| Gilt Leggings | Armour/Energy Shield | Lv 54, 40 Str, 40 Int | 113 |  | 32 | 1 |  |
+| Leatherplate Boots | Evasion | Lv 54, 72 Dex |  | 186 |  | 1 |  |
+| Monument Greaves | Armour | Lv 54, 72 Str | 206 |  |  | 1 |  |
 | Runeforged Elegant Greaves | Armour | Lv 54, 72 Str | 189 |  |  | 1 |  |
 | Runeforged Elegant Slippers | Energy Shield | Lv 54, 72 Int |  |  | 51 | 1 |  |
+| Runeforged Flexile Sabatons | Armour/Evasion | Lv 54, 40 Str, 40 Dex | 113 | 102 |  | 1 |  |
+| Runeforged Gilt Leggings | Armour/Energy Shield | Lv 54, 40 Str, 40 Int | 113 |  | 32 | 1 |  |
+| Runeforged Leatherplate Boots | Evasion | Lv 54, 72 Dex |  | 186 |  | 1 |  |
+| Runeforged Monument Greaves | Armour | Lv 54, 72 Str | 206 |  |  | 1 |  |
 | Runeforged Studded Boots | Evasion | Lv 54, 72 Dex |  | 179 |  | 1 |  |
+| Runeforged Studded Sandals | Energy Shield | Lv 54, 72 Int |  |  | 58 | 1 |  |
+| Runeforged Velour Shoes | Evasion/Energy Shield | Lv 54, 40 Dex, 40 Int |  | 102 | 32 | 1 |  |
 | Studded Boots | Evasion | Lv 54, 72 Dex |  | 186 |  | 1 |  |
+| Studded Sandals | Energy Shield | Lv 54, 72 Int |  |  | 58 | 1 |  |
+| Velour Shoes | Evasion/Energy Shield | Lv 54, 40 Dex, 40 Int |  | 102 | 32 | 1 |  |
 | Bastion Sabatons | Armour/Evasion | Lv 59, 44 Str, 44 Dex | 123 | 111 |  | 1 |  |
 | Carved Greaves | Armour | Lv 59, 78 Str | 223 |  |  | 1 |  |
 | Dunerunner Sandals | Energy Shield | Lv 59, 78 Int |  |  | 63 | 1 |  |
@@ -108,30 +108,30 @@
 | Serpentscale Boots | Evasion | Lv 59, 78 Dex |  | 203 |  | 1 |  |
 | Shamanistic Leggings | Armour/Energy Shield | Lv 59, 44 Str, 44 Int | 123 |  | 34 | 1 |  |
 | Treerunner Shoes | Evasion/Energy Shield | Lv 59, 44 Dex, 44 Int |  | 111 | 34 | 1 |  |
-| Bladed Shoes | Evasion/Energy Shield | Lv 65, 47 Dex, 47 Int |  | 122 | 37 | 1 |  |
-| Bold Sabatons | Armour/Evasion | Lv 65, 47 Str, 47 Dex | 134 | 122 |  | 1 |  |
+| Bladed Shoes | Evasion/Energy Shield | Lv 61, 45 Dex, 45 Int |  | 115 | 35 | 1 |  |
+| Bold Sabatons | Armour/Evasion | Lv 61, 45 Str, 45 Dex | 126 | 115 |  | 1 |  |
+| Elaborate Sandals | Energy Shield | Lv 61, 81 Int |  |  | 64 | 1 |  |
+| Embroidered Boots | Evasion | Lv 61, 81 Dex |  | 209 |  | 1 |  |
+| Pious Leggings | Armour/Energy Shield | Lv 61, 45 Str, 45 Int | 126 |  | 35 | 1 |  |
+| Runeforged Bladed Shoes | Evasion/Energy Shield | Lv 61, 45 Dex, 45 Int |  | 103 | 32 | 1 |  |
+| Runeforged Bold Sabatons | Armour/Evasion | Lv 61, 45 Str, 45 Dex | 114 | 103 |  | 1 |  |
+| Runeforged Elaborate Sandals | Energy Shield | Lv 61, 81 Int |  |  | 58 | 1 |  |
+| Runeforged Embroidered Boots | Evasion | Lv 61, 81 Dex |  | 188 |  | 1 |  |
+| Runeforged Pious Leggings | Armour/Energy Shield | Lv 61, 45 Str, 45 Int | 114 |  | 32 | 1 |  |
+| Runeforged Totemic Greaves | Armour | Lv 61, 81 Str | 207 |  |  | 1 |  |
+| Totemic Greaves | Armour | Lv 61, 81 Str | 230 |  |  | 1 |  |
 | Bound Sandals | Energy Shield | Lv 65, 86 Int |  |  | 68 | 1 |  |
 | Bulwark Greaves | Armour | Lv 65, 86 Str | 244 |  |  | 1 |  |
 | Cinched Boots | Evasion | Lv 65, 86 Dex |  | 222 |  | 1 |  |
-| Elaborate Sandals | Energy Shield | Lv 65, 86 Int |  |  | 68 | 1 |  |
-| Embroidered Boots | Evasion | Lv 65, 86 Dex |  | 222 |  | 1 |  |
 | Faithful Leggings | Armour/Energy Shield | Lv 65, 47 Str, 47 Int | 134 |  | 37 | 1 |  |
 | Grand Cuisses | Armour/Evasion/Energy Shield | Lv 65, 34 Str, 34 Dex, 34 Int | 89 | 81 | 25 | 1 |  |
-| Pious Leggings | Armour/Energy Shield | Lv 65, 47 Str, 47 Int | 134 |  | 37 | 1 |  |
-| Runeforged Bladed Shoes | Evasion/Energy Shield | Lv 65, 47 Dex, 47 Int |  |  |  | 1 |  |
-| Runeforged Bold Sabatons | Armour/Evasion | Lv 65, 47 Str, 47 Dex |  |  |  | 1 |  |
 | Runeforged Bound Sandals | Energy Shield | Lv 65, 86 Int |  |  | 64 | 1 |  |
 | Runeforged Bulwark Greaves | Armour | Lv 65, 86 Str | 229 |  |  | 1 |  |
 | Runeforged Cinched Boots | Evasion | Lv 65, 86 Dex |  | 209 |  | 1 |  |
-| Runeforged Elaborate Sandals | Energy Shield | Lv 65, 86 Int |  |  |  | 1 |  |
-| Runeforged Embroidered Boots | Evasion | Lv 65, 86 Dex |  |  |  | 1 |  |
 | Runeforged Faithful Leggings | Armour/Energy Shield | Lv 65, 47 Str, 47 Int | 126 |  | 35 | 1 |  |
 | Runeforged Grand Cuisses | Armour/Evasion/Energy Shield | Lv 65, 34 Str, 34 Dex, 34 Int | 67 | 61 | 19 | 1 |  |
-| Runeforged Pious Leggings | Armour/Energy Shield | Lv 65, 47 Str, 47 Int |  |  |  | 1 |  |
-| Runeforged Totemic Greaves | Armour | Lv 65, 86 Str |  |  |  | 1 |  |
 | Runeforged Veteran Sabatons | Armour/Evasion | Lv 65, 47 Str, 47 Dex | 133 | 121 |  | 1 |  |
 | Runeforged Wanderer Shoes | Evasion/Energy Shield | Lv 65, 47 Dex, 47 Int |  | 115 | 35 | 1 |  |
-| Totemic Greaves | Armour | Lv 65, 86 Str | 244 |  |  | 1 |  |
 | Veteran Sabatons | Armour/Evasion | Lv 65, 47 Str, 47 Dex | 134 | 122 |  | 1 |  |
 | Wanderer Shoes | Evasion/Energy Shield | Lv 65, 47 Dex, 47 Int |  | 122 | 37 | 1 |  |
 | Apostle Leggings | Armour/Energy Shield | Lv 70, 51 Str, 51 Int | 134 |  | 37 | 1 |  |

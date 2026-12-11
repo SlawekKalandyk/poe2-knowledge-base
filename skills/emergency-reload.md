@@ -1,14 +1,13 @@
 # Emergency Reload
 
 Skill gem · Tier 11 · Attributes: Strength 50%, Dexterity 50%
-Tags: Buff, Duration
+Tags: Buff
 Weapon: Crossbow
 
-Instantly reload all your Crossbow Ammunition clips and Empower each clip's Ammunition to deal more damage for a duration.
+Instantly Reload all your Crossbow Ammunition clips and Empower each clip's Ammunition to deal more damage for a duration.
 
 Cooldown 45 s
 
-- Buff duration is 6 seconds or until your Empowered bolts are expended
 - Number of each clip's Empowered bolts is equal to the maximum Ammunition of the clip
 
 | Level | Req. level | Cost | Buff Empowers bolts with #% more damage |

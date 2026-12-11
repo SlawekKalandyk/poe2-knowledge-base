@@ -2,18 +2,66 @@
 
 Notables listed are within 4 passives of the socket.
 
-- **Jewel Socket** (node 2491): near Mercenary, Warrior start +14; notables nearby: Ancestral Artifice, Ancestral Mending, Ancestral Unity, Fast Metabolism, Frantic Fighter, Goring, Inspiring Leader, Smoke Inhalation, Symbol of Defiance, Tactical Retreat
-- **Jewel Socket** (node 7960): near Druid, Witch/Sorceress start +14; notables nearby: Casting Cascade, Enduring Archon, Expendable Army, Final Barrage, Overzealous, Puppet Master chance, Warding Fetish
-- **Jewel Socket** (node 21984): near Monk, Witch/Sorceress start +14; notables nearby: Abasement, Bone Chains, Controlled Chaos, Haemorrhaging Cuts, Heavy Frost, Ingenuity, Mental Alacrity, Shimmering Mirage, Thin Ice, Turn the Clock Back, Turn the Clock Forward
-- **Jewel Socket** (node 26196): near Druid start +10; notables nearby: Against the Elements, Heart Tissue, Left Ventricle, Thirst for Endurance, Thirst for Power, Total Incineration
-- **Jewel Socket** (node 26725): near Warrior start +10; notables nearby: Admonisher, Aftershocks, Beef, Bolstering Yell, Nimble Strength, Protraction, Unbending, Unbreaking, Unimpeded, Vigilance
-- **Jewel Socket** (node 32763): near Monk, Ranger/Huntress start +14; notables nearby: Chakra of Life, Dizzying Hits, Heartbreaking, Heartstopping, Stupefy, The Howling Primate
-- **Jewel Socket** (node 46882): near Mercenary, Ranger/Huntress start +14; notables nearby: Avoiding Deflection, Bond of the Wolf, Crystal Elixir, Delayed Danger, Forces of Nature, Hindering Obstacles, Hunter's Talisman, Lucky Rabbit Foot, Refills, Shield Expertise, Spiked Shield, Succour, Woodland Aspect
-- **Jewel Socket** (node 54127): near Mercenary start +10; notables nearby: Adrenaline Rush, Clear Space, Cluster Bombs, Defiance, Distracting Presence, In the Thick of It, Natural Immunity, Paranoia, Steady Footing
-- **Jewel Socket** (node 55190): near Druid, Warrior start +14; notables nearby: In Your Face, Primal Growth, Prism Guard
-- **Jewel Socket** (node 60735): near Ranger/Huntress start +10; notables nearby: Bond of the Cat, Catalysis, Death from Afar, Escape Velocity, Freedom of Movement, Lasting Toxins, Stand and Deliver
-- **Jewel Socket** (node 61419): near Witch/Sorceress start +10; notables nearby: Empowering Remnants, Frozen Limit, Ice Storm, Infernal Limit, Lightning Storm, Puppet Master chance, Shocking Limit, Stigmata, Sudden Escalation
-- **Jewel Socket** (node 61834): near Monk start +10; notables nearby: For the Jugular, Immortal Infamy, Immortal Thirst, Killer Instinct, Seeing Stars, Spell Haste, Spellblade, Stylebender, Tenfold Attacks, True Strike
+- **Jewel Socket** (node 344): near Druid, Witch/Sorceress start +18; notables nearby: Conall the Hunted, Morgana, the Storm Seer
+- **Jewel Socket** (node 2491): near Duelist/Mercenary start +20; notables nearby: Heavy Blade, Ripping Blade, Spirit of Daresso
+- **Jewel Socket** (node 6230): near Ranger/Huntress start +18; notables nearby: Conductive Embrace, The Noble Wolf
+- **Jewel Socket** (node 7960): near Druid start +19; notables nearby: Ancient Aegis, Core of the Guardian, Defensive Stance, Fortified Aegis, Wide Barrier
+- **Jewel Socket** (node 11753): near Duelist/Mercenary start +12; notables nearby: Blistering Sandstorm, Cruel Methods
+- **Jewel Socket** (node 13511): near Witch/Sorceress start +16; notables nearby: Empowering Infusions, Everlasting Infusions
+- **Jewel Socket** (node 15438): near Shadow/Monk start +17; notables nearby: Kite Runner
+- **Jewel Socket** (node 15484): near Warrior start +12; notables nearby: Price of Freedom, Stand Ground
+- **Jewel Socket** (node 16878): near Druid, Warrior start +21; notables nearby: Molten Being, Molten Carapace, Self Immolation
+- **Jewel Socket** (node 17820): near Druid start +19; notables nearby: Electrified Claw, Endlessly Soaring, Mystical Rage, Scales of the Wyvern, Spirit of the Wyvern
+- **Jewel Socket** (node 19598): near Duelist/Mercenary, Warrior start +14; notables nearby: Blazing Arms, Ichlotl's Inferno, Sudden Infuriation
+- **Jewel Socket** (node 20785): near Duelist/Mercenary, Warrior start +19; notables nearby: Champion of Sarn, Champion of Theopolis, Inspiring Leader, Master of the Arena, Symbol of Defiance
+- **Jewel Socket** (node 21984): near Shadow/Monk, Witch/Sorceress start +21; notables nearby: Bone Armour, Bone Spike, Crypt Keeper, Touch of the Grave
+- **Jewel Socket** (node 22613): near Shadow/Monk, Witch/Sorceress start +18; notables nearby: Deep Trance, Lucidity, The Soul Meridian
+- **Jewel Socket** (node 23788): near Duelist/Mercenary, Ranger/Huntress start +20; notables nearby: Blurred Motion, Refills, Succour
+- **Jewel Socket** (node 24912): near Duelist/Mercenary, Warrior start +16; notables nearby: Greatsword, Lay Siege
+- **Jewel Socket** (node 25809): near Shadow/Monk start +18; notables nearby: Oath of the Brotherhood, Silent Steps
+- **Jewel Socket** (node 25970): near Druid, Witch/Sorceress start +15; notables nearby: Explosive Impact, Firestarter, Intense Flames, Slow Burn
+- **Jewel Socket** (node 26196): near Druid start +20; notables nearby: Ball and Chain, Morning Star, Rattling Ball, Spiked Whip
+- **Jewel Socket** (node 26725): near Warrior start +19; notables nearby: Skullcrusher, Split the Earth
+- **Jewel Socket** (node 27860): near Druid, Warrior start +16; notables nearby: Invigorating Hate, Primal Rage
+- **Jewel Socket** (node 28475): near Ranger/Huntress, Shadow/Monk start +22; notables nearby: Easy Going, Inspiring Ally, Lifelong Friend
+- **Jewel Socket** (node 28544): near Witch/Sorceress start +14; notables nearby: Armed Force, Necrotised Flesh, Relentless Fallen, Roil, Ruin
+- **Jewel Socket** (node 29123): near Witch/Sorceress start +19; notables nearby: Cut to the Bone, Gigantic Following
+- **Jewel Socket** (node 31683): near Ranger/Huntress start +12; notables nearby: Harness the Elements
+- **Jewel Socket** (node 32671): near Shadow/Monk start +12; notables nearby: Conservative Casting
+- **Jewel Socket** (node 32763): near Witch/Sorceress start +18; notables nearby: Chilled to the Bone, Endless Blizzard, Glaciation, Inescapable Cold
+- **Jewel Socket** (node 33631): near Witch/Sorceress start +20; notables nearby: Burnout, Cremation, Volcanic Skin
+- **Jewel Socket** (node 33989): near Ranger/Huntress start +14; notables nearby: Lasting Toxins, Stacking Toxins
+- **Jewel Socket** (node 34483): near Duelist/Mercenary, Ranger/Huntress start +20; notables nearby: Hunter's Talisman, Lucky Rabbit Foot, Woodland Aspect
+- **Jewel Socket** (node 36044): near Duelist/Mercenary start +18; notables nearby: Insulated Treads, Strong Chin, Tolerant Equipment
+- **Jewel Socket** (node 36130): near Shadow/Monk, Witch/Sorceress start +16; notables nearby: Celestial Concoction, Remnant Attraction
+- **Jewel Socket** (node 36578): near Duelist/Mercenary start +18; notables nearby: Trained Turrets
+- **Jewel Socket** (node 36634): near Ranger/Huntress start +18; notables nearby: Feathered Fletching, Pierce the Heart, Sniper
+- **Jewel Socket** (node 38296): near Ranger/Huntress, Shadow/Monk start +15; notables nearby: Altered Brain Chemistry, Hale Traveller, Warding Potions, Weary Traveller
+- **Jewel Socket** (node 38615): near Druid start +17; notables nearby: Desensitisation, Heart of the Brave, Pack Encouragement, Rallying Form
+- **Jewel Socket** (node 39047): near Duelist/Mercenary, Warrior start +20; notables nearby: Despoliation, Urgent Call
+- **Jewel Socket** (node 40415): near Warrior start +18; notables nearby: Breaking Blows, Hinekora's Protection, Honourless, Rongokurai's Grace
+- **Jewel Socket** (node 41263): near Duelist/Mercenary, Ranger/Huntress start +18; notables nearby: Avoiding Deflection, Enduring Deflection, Time Manipulation
+- **Jewel Socket** (node 42747): near Shadow/Monk start +23; notables nearby: Blighted Blade, Perandus Heirloom, Sharpened Storm
+- **Jewel Socket** (node 42961): near Duelist/Mercenary, Ranger/Huntress start +14; notables nearby: Press the Advantage, Unleash Fire
+- **Jewel Socket** (node 45196): near Warrior start +20; notables nearby: Colossal Shield, Mighty Tower, Steadfast Resolve
+- **Jewel Socket** (node 46882): near Ranger/Huntress start +23; notables nearby: Focused Thrust, Javelin, Precise Point, Roll and Strike
+- **Jewel Socket** (node 47055): near Shadow/Monk, Witch/Sorceress start +21; notables nearby: Pure Chaos, Wither Away
+- **Jewel Socket** (node 48768): near Ranger/Huntress start +17; notables nearby: Emergency Cork, Reinvigoration
+- **Jewel Socket** (node 50864): near Witch/Sorceress start +18; notables nearby: Invocated Echoes, Invocated Limit, Lingering Whispers, Master of Hexes
+- **Jewel Socket** (node 51396): near Shadow/Monk start +20; notables nearby: Martial Artistry, One with the Storm
+- **Jewel Socket** (node 53779): near Ranger/Huntress, Shadow/Monk start +20; notables nearby: Chakra of Impact, Chakra of Rhythm
+- **Jewel Socket** (node 54127): near Duelist/Mercenary start +19; notables nearby: Efficient Loading, Full Salvo, Power Shots, Repeating Explosives, Reusable Ammunition
+- **Jewel Socket** (node 54258): near Warrior start +20; notables nearby: Enraged Reaver, Whirling Onslaught
+- **Jewel Socket** (node 55190): near Warrior start +19; notables nearby: Channelled Heritage, Guided Hand
+- **Jewel Socket** (node 57242): near Druid start +13; notables nearby: Bear's Roar, Call Upon the Deep, Wolf's Claw, Wyvern's Breath
+- **Jewel Socket** (node 58953): near Warrior start +15; notables nearby: Impact Force, Protraction, Tukohama's Fury, Unimpeded
+- **Jewel Socket** (node 59740): near Duelist/Mercenary start +17; notables nearby: Aggravation, Coagulation, Slicing Stance
+- **Jewel Socket** (node 60028): near Druid start +14; notables nearby: Boundless Growth, Constricting
+- **Jewel Socket** (node 60234): near Druid, Warrior start +19; notables nearby: Adaptive Skin, Bhatair's Storm, Dominus' Providence, Glaciated
+- **Jewel Socket** (node 60735): near Ranger/Huntress start +12; notables nearby: Intense Dose, Non Lethal, Staggering Wounds, Wasting
+- **Jewel Socket** (node 61419): near Witch/Sorceress start +20; notables nearby: Pure Power
+- **Jewel Socket** (node 61834): near Shadow/Monk start +22; notables nearby: Clever Construction, Devastating Devices, Prospero's Pact
+- **Jewel Socket** (node 63132): near Duelist/Mercenary start +20; notables nearby: Jack of all Trades, Polymathy
 - **Sinister Jewel Socket** (node 3367, sinister, noRadius): near not connected; notables nearby: none
 - **Sinister Jewel Socket** (node 23960, sinister, noRadius): near not connected; notables nearby: none
 - **Sinister Jewel Socket** (node 26178, sinister, noRadius): near not connected; notables nearby: none

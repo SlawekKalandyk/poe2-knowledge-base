@@ -1,72 +1,50 @@
 # Ice Shards
 
 Skill gem · Tier 5 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Ammunition, Projectile, Sustained, Cold, Hazard
+Tags: Attack, Ammunition, Projectile, AoE, Sustained, Cold, Duration, Hazard
 Weapon: Crossbow
 
-Load your Crossbow with a clip of icy bolts that rapidly fire at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Using this Skill again reloads the clip.
+Load your Crossbow with a clip of icy bolts that rapidly fire at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Using this Skill again Reloads the clip.
 
 - +16 Bolts loaded per clip
 
-| Level | Req. level | Cost |
-|---|---|---|
-| 1 |  | 12 Mana |
-| 2 | 3 | 14 Mana |
-| 3 | 6 | 16 Mana |
-| 4 | 10 | 19 Mana |
-| 5 | 14 | 21 Mana |
-| 6 | 18 | 24 Mana |
-| 7 | 22 | 26 Mana |
-| 8 | 26 | 29 Mana |
-| 9 | 31 | 33 Mana |
-| 10 | 36 | 36 Mana |
-| 11 | 41 | 40 Mana |
-| 12 | 46 | 43 Mana |
-| 13 | 52 | 48 Mana |
-| 14 | 58 | 52 Mana |
-| 15 | 64 | 57 Mana |
-| 16 | 66 | 62 Mana |
-| 17 | 72 | 67 Mana |
-| 18 | 78 | 73 Mana |
-| 19 | 84 | 79 Mana |
-| 20 | 90 | 85 Mana |
-
 ## Also grants: Ice Shards
 
-Rapidly fire icy bolts at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Can fire a limited number of bolts before needing to reload.
+Rapidly fire icy bolts at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Can fire a limited number of bolts before needing to Reload.
 
 Attack speed 550% of base
 
 - Converts 60% of Physical damage to Cold damage
 - Cannot Chain
 
-| Level | Req. level | Attack damage |
-|---|---|---|
-| 1 |  | 8% of base |
-| 2 | 3 | 9% of base |
-| 3 | 6 | 10% of base |
-| 4 | 10 | 11% of base |
-| 5 | 14 | 11% of base |
-| 6 | 18 | 12% of base |
-| 7 | 22 | 13% of base |
-| 8 | 26 | 14% of base |
-| 9 | 31 | 15% of base |
-| 10 | 36 | 16% of base |
-| 11 | 41 | 17% of base |
-| 12 | 46 | 18% of base |
-| 13 | 52 | 19% of base |
-| 14 | 58 | 20% of base |
-| 15 | 64 | 21% of base |
-| 16 | 66 | 23% of base |
-| 17 | 72 | 24% of base |
-| 18 | 78 | 25% of base |
-| 19 | 84 | 27% of base |
-| 20 | 90 | 29% of base |
+| Level | Req. level | Cost | Attack damage |
+|---|---|---|---|
+| 1 |  | 1 Mana | 8% of base |
+| 2 | 3 | 1 Mana | 9% of base |
+| 3 | 6 | 1 Mana | 10% of base |
+| 4 | 10 | 2 Mana | 11% of base |
+| 5 | 14 | 2 Mana | 11% of base |
+| 6 | 18 | 2 Mana | 12% of base |
+| 7 | 22 | 3 Mana | 13% of base |
+| 8 | 26 | 3 Mana | 14% of base |
+| 9 | 31 | 3 Mana | 15% of base |
+| 10 | 36 | 4 Mana | 16% of base |
+| 11 | 41 | 4 Mana | 17% of base |
+| 12 | 46 | 5 Mana | 18% of base |
+| 13 | 52 | 5 Mana | 19% of base |
+| 14 | 58 | 6 Mana | 20% of base |
+| 15 | 64 | 6 Mana | 21% of base |
+| 16 | 66 | 7 Mana | 23% of base |
+| 17 | 72 | 7 Mana | 24% of base |
+| 18 | 78 | 8 Mana | 25% of base |
+| 19 | 84 | 9 Mana | 27% of base |
+| 20 | 90 | 9 Mana | 29% of base |
 
 ### Shard
 
 - Converts 40% of Physical damage to Cold damage
 - Explosion radius is 2.5 metres
+- Shard duration is 10 seconds
 - Shards arm after 1.5 seconds
 - Shards deal up to 400% more damage 2 seconds after arming
 - Maximum 16 active shards
@@ -93,7 +71,5 @@ Attack speed 550% of base
 | 18 | 78 | 70% of base | 370 |
 | 19 | 84 | 76% of base | 380 |
 | 20 | 90 | 82% of base | 390 |
-
-Cost: 0 Mana
 
 At 20% quality: Chills Enemies as though dealing 100% more damage

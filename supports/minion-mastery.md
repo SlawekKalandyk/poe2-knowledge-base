@@ -6,6 +6,6 @@ Support family: Mastery
 Supports skills of type: Minion
 Can't support: SingleLevelSkill
 
-Supports Minion skills, granting them an additional level. Does not support skills which do not have levels.
+Supports Minion Skills, granting them an additional level. Cannot Support Skills which do not have levels.
 
 - +1 to Level of Supported Minion Skills

@@ -3,10 +3,10 @@
 Support gem · Tier 3 · Attributes: Strength 100%
 Tags: Support, Attack, Melee
 Support family: Clash
-Supports skills of type: Attack + Melee
+Supports skills of type: Melee + Hit
 Can't support: Minion or UsedByTotem or SummonsTotem
 
-Supports Melee Attack Skills. Supported Skills deal more Damage while you have a lower percentage of your Life remaining than the target struck, but less Damage when the reverse is true.
+Supports Melee Attacks that Hit. Supported Skills deal more damage while you have a lower percentage of your Life remaining than the target struck, but less damage when the reverse is true.
 
 Cost multiplier 120%
 

@@ -1,7 +1,7 @@
 # Spearfield
 
 Skill gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Sustained, Duration, Hazard
+Tags: Attack, Melee, AoE, Sustained, Duration, Hazard
 Weapon: Spear
 
 Stab the ground causing multiple spears to burst out of the ground in front of you in a large area. The spears remain for a duration, or explode when enemies touch them, damaging and Maiming them.
@@ -61,4 +61,4 @@ Attack speed 70% of base
 | 19 | 84 | 189% of base |
 | 20 | 90 | 204% of base |
 
-At 20% quality: Hazards created by this Skill have 10% chance to rearm after they are triggered
+At 20% quality: Hazards created by this Skill have 10% Surpassing Chance to Rearm

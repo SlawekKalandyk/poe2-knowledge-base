@@ -1,7 +1,7 @@
 # Hollow Resonance
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Trigger
+Tags: Attack, Trigger, AoE
 Weapon: Non-Talisman Melee Weapon
 Granted by: Hollow Resonance Technique (Martial Artist ascendancy)
 

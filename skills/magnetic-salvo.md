@@ -1,7 +1,7 @@
 # Magnetic Salvo
 
 Skill gem · Tier 13 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Lightning
+Tags: Attack, Projectile, AoE, Lightning
 Weapon: Bow
 
 Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.

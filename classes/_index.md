@@ -1,11 +1,13 @@
 # Classes
 
-Playable classes (from the live passive tree). Leftover PoE1 classes in the game data (Marauder, Duelist, Shadow, Templar) are not playable and not listed.
+Playable classes (from the live passive tree). Leftover PoE1 classes in the game data (Marauder, Templar) are not playable and not listed.
 
 | Class | Str | Dex | Int | Ascendancies |
 |---|---|---|---|---|
 | [Witch](witch.md) | 7 | 7 | 15 | [Infernalist](../ascendancies/infernalist.md), [Blood Mage](../ascendancies/blood-mage.md), [Lich](../ascendancies/lich.md), [Abyssal Lich](../ascendancies/abyssal-lich.md) |
 | [Ranger](ranger.md) | 7 | 15 | 7 | [Deadeye](../ascendancies/deadeye.md), [Pathfinder](../ascendancies/pathfinder.md) |
+| [Duelist](duelist.md) | 11 | 11 | 7 | [Master at Arms](../ascendancies/master-at-arms.md), [Knight](../ascendancies/knight.md) |
+| [Shadow](shadow.md) | 7 | 11 | 11 | [Assassin](../ascendancies/assassin.md), [Infiltrator](../ascendancies/infiltrator.md) |
 | [Warrior](warrior.md) | 15 | 7 | 7 | [Titan](../ascendancies/titan.md), [Warbringer](../ascendancies/warbringer.md), [Smith of Kitava](../ascendancies/smith-of-kitava.md) |
 | [Sorceress](sorceress.md) | 7 | 7 | 15 | [Stormweaver](../ascendancies/stormweaver.md), [Chronomancer](../ascendancies/chronomancer.md), [Disciple of Varashta](../ascendancies/disciple-of-varashta.md) |
 | [Huntress](huntress.md) | 7 | 15 | 7 | [Amazon](../ascendancies/amazon.md), [Spirit Walker](../ascendancies/spirit-walker.md), [Ritualist](../ascendancies/ritualist.md) |

@@ -8,7 +8,7 @@
 | Adonia's Ego | Siphoning Wand | `wands/adonias-ego.md` |
 | Aerisvane's Wings | Burnished Gauntlets | `gloves/aerisvanes-wings.md` |
 | Alkem Eira | Blazon Crest Shield | `shields/alkem-eira.md` |
-| Alpha's Howl | Armoured Cap | `helmets/alphas-howl.md` |
+| Alpha's Howl | Plumed Cap | `helmets/alphas-howl.md` |
 | Amor Mandragora | Changeling Talisman | `talismans/amor-mandragora.md` |
 | Andvarius | Gold Ring | `rings/andvarius.md` |
 | Apep's Supremacy | Voodoo Focus | `foci/apeps-supremacy.md` |
@@ -77,7 +77,7 @@
 | Cloak of Defiance | Havoc Raiment | `body-armours/cloak-of-defiance.md` |
 | Cloak of Flame | Silk Robe | `body-armours/cloak-of-flame.md` |
 | Coat of Red | Chain Mail | `body-armours/coat-of-red.md` |
-| Collapsing Horizon | Wyrm Quarterstaff | `staves/collapsing-horizon.md` |
+| Collapsing Horizon | Aeonic Quarterstaff | `staves/collapsing-horizon.md` |
 | Constricting Command | Viper Cap | `helmets/constricting-command.md` |
 | Controlled Metamorphosis | Diamond | `jewels/controlled-metamorphosis.md` |
 | Cornathaum | Heavy Crown | `helmets/cornathaum.md` |
@@ -183,7 +183,7 @@
 | Horns of Bynden | Rusted Greathelm | `helmets/horns-of-bynden.md` |
 | Horror's Flight | Engraved Bracers | `gloves/horrors-flight.md` |
 | Hrimnor's Hymn | Oak Greathammer | `maces/hrimnors-hymn.md` |
-| Hyrri's Ire | Armoured Vest | `body-armours/hyrris-ire.md` |
+| Hyrri's Ire | Adorned Coat | `body-armours/hyrris-ire.md` |
 | Hysseg's Claw | Familial Talisman | `talismans/hyssegs-claw.md` |
 | Icefang Orbit | Iron Ring | `rings/icefang-orbit.md` |
 | Icetomb | Mail Vestments | `body-armours/icetomb.md` |
@@ -394,7 +394,7 @@
 | Threaded Light | Woven Focus | `foci/threaded-light.md` |
 | Thrillsteel | Spired Greathelm | `helmets/thrillsteel.md` |
 | Thunderfist | Utility Wraps | `gloves/thunderfist.md` |
-| Thunderstep | Steeltoe Boots | `boots/thunderstep.md` |
+| Thunderstep | Studded Boots | `boots/thunderstep.md` |
 | Tidebreaker | Pointed Maul | `maces/tidebreaker.md` |
 | Titanrot Cataphract | Maraketh Cuirass | `body-armours/titanrot-cataphract.md` |
 | Trampletoe | Trimmed Greaves | `boots/trampletoe.md` |
@@ -415,7 +415,7 @@
 | Ventor's Gamble | Gold Ring | `rings/ventors-gamble.md` |
 | Vestige of Darkness | Tenebrous Crown | `helmets/vestige-of-darkness.md` |
 | Vigilant View | Emerald Ring | `rings/vigilant-view.md` |
-| Vis Mortis | Plated Raiment | `body-armours/vis-mortis.md` |
+| Vis Mortis | Scholar's Raiment | `body-armours/vis-mortis.md` |
 | Visage of Ayah | Beaded Circlet | `helmets/visage-of-ayah.md` |
 | Voices | Sapphire | `jewels/voices.md` |
 | Voll's Protector | {variant:1}Ironclad Vestments | `body-armours/volls-protector.md` |
@@ -443,4 +443,4 @@
 
 ## In the game's unique collection but not described here
 
-Path of Building generates these in code or doesn't have them yet; their mods aren't in this knowledge base: Against the Darkness, Flesh Crucible, From Nothing, Grip of Kulemak, Husk of Dreams, Loreweave, Megalomaniac, Prism of Belief, Sekhema's Resolve Cold, Sekhema's Resolve Fire, Sekhema's Resolve Lightning, The Immortan.
+Path of Building generates these in code or doesn't have them yet; their mods aren't in this knowledge base: Abyssus, Aegis Aurora, Against the Darkness, Agnar, Ako's Answer, Ancestral Arbalest, Ashcaller, Belmund's Bandolier, Belmund's Bane, Benevolence, Bluetongue, Bonemeld, Cradle of Blood, Daresso's Defiance, Death's Hand, Dreadroar, Dreamer's Benediction, Duskblight, Echo of Kalandra, Edge of Confluence, Elysium, Ervig's Cane, Fellflight, Fidelio, Flesh Crucible, From Nothing, Gatecrasher, Grasp of Undeath, Graveturn Bell, Greentusk, Grip of Kulemak, Hand of Weeping Black, Hiltless, Hinekora's Will, Husk of Dreams, Kaom's Roots, Loreweave, Makoto, Megalomaniac, Nighthowl, Nightwalker, Oro's Sacrifice, Pale Sovereign's Demand, Penance, Prism of Belief, Redbeak, Reins of the Lord, Requiem, Riptide, Sable Edge, Screamcatcher, Sekhema's Resolve Cold, Sekhema's Resolve Fire, Sekhema's Resolve Lightning, Seske's Spoon, Seven-League Step, Shattered Moon, Shiversting, Siegebreaker, Silver Wolves Heirloom, Solerai's Radiance, Sorrowshroud, Spinehail, Stalwart Ode, The Celestial Brace, The Flame of Hope, The Hallowed Monarch, The Honoured Dead, The Immortan, The Leviathan, The Sands of Time, The Thaumic Draw, The Wanderer, The Watcher in the Dark, Torchoak Step, Vile Communion, Viper's Pledge, Windripper, Winter's Bite, Zalatl's Ire.

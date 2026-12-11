@@ -1,14 +1,14 @@
 # Coiling Bolts
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, Projectile, Chaos, Repeatable
+Tags: Spell, Projectile, Physical, Chaos, Repeatable
 Granted by: Liminal Coil (unique Twisted Wand)
 
 Simultaneously fires a Physical Projectile and a Chaos Projectile at the target. These projectiles Chain through any number of Cursed targets.
 
 Cast time 1 s
 
-- Critical hit chance: 7%
+- Critical hit chance: 9%
 - Modifiers to number of Projectiles instead apply to
 - the number of targets Projectile Splits towards
 - Projectiles Split towards 2 targets

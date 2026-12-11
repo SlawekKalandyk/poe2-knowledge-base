@@ -6,7 +6,7 @@ Support family: Additional Projectiles
 Supports skills of type: Projectile or ProjectileNumber
 Can't support: ProjectilesNumberModifiersNotApplied
 
-Supports Projectile skills, making them fire extra Projectiles. Also lowers Attack and Cast speed of supported skills, as well as lessening their damage.
+Supports Projectile Skills, making them fire extra Projectiles. Also lowers Attack and Cast speed of Supported Skills, as well as lessening their damage.
 
 - Supported Skills deal 35% less Damage
 - Supported Skills fire 2 additional Projectiles

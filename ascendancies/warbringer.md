@@ -9,7 +9,7 @@ Notables in order of distance from the start. "Path" = the passives you must tak
 ## Warcaller's Bellow
 
 - Warcries Explode Corpses dealing 25% of their Life as Physical Damage
-- Ignore Warcry Cooldowns
+- Warcries do not expend their Cooldown when used
 
 Path: Warcry Speed (20% increased Warcry Speed)
 
@@ -24,7 +24,7 @@ Path: Armour (20% increased Armour)
 
 - Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value
 
-Path: Block Chance (6% increased Block chance)
+Path: Block Chance (8% increased Block chance)
 
 ## Anvil's Weight
 
@@ -42,10 +42,10 @@ Path: Totem Life (20% increased Totem Life)
 
 ## Turtle Charm
 
-- You take 20% of damage from Blocked Hits
+- You take 15% of damage from Blocked Hits
 - Maximum Block chance is 75%
 
-Path: Block Chance (6% increased Block chance) → Renly's Training (Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value) → Block Chance (6% increased Block chance)
+Path: Block Chance (8% increased Block chance) → Renly's Training (Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value) → Block Chance (8% increased Block chance)
 
 ## Imploding Impacts
 
@@ -56,6 +56,6 @@ Path: Armour Break (Break 25% increased Armour) → Anvil's Weight (Break Armour
 
 ## Wooden Wall
 
-- 20% of Damage from Hits is taken from your nearest Totem's Life before you
+- 30% of Damage from Hits is taken from your nearest Totem's Life before you
 
 Path: Totem Life (20% increased Totem Life) → Answered Call (+1 to maximum number of Summoned Totems; Trigger Ancestral Spirits when you Summon a Totem; Grants Skill: Ancestral Spirits) → Totem Life (20% increased Totem Life)

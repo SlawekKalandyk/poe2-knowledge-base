@@ -27,7 +27,7 @@ Path: Armour (20% increased Armour)
 
 ## Earthbreaker
 
-- 25% chance for Slam Skills you use yourself to cause an additional Aftershock
+- 35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock
 
 Path: Slam Area of Effect (Slam Skills have 8% increased Area of Effect)
 
@@ -53,4 +53,4 @@ Path: Strength (4% increased Strength) → Colossal Capacity (Carry a Chest whic
 
 - Every second Slam Skill you use yourself is Ancestrally Boosted
 
-Path: Slam Area of Effect (Slam Skills have 8% increased Area of Effect) → Earthbreaker (25% chance for Slam Skills you use yourself to cause an additional Aftershock) → Slam Area of Effect (Slam Skills have 8% increased Area of Effect)
+Path: Slam Area of Effect (Slam Skills have 8% increased Area of Effect) → Earthbreaker (35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock) → Slam Area of Effect (Slam Skills have 8% increased Area of Effect)

@@ -4,4 +4,4 @@
 
 | Base | Damage | Attacks/s | Crit | Sockets | Implicit |
 |---|---|---|---|---|---|
-| Fishing Rod | Physical 10–18 | 1.2 | 5% | 2 |  |
+| Fishing Rod | Physical 9–17 | 1.2 | 5% | 2 |  |

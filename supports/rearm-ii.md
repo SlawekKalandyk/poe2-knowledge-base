@@ -9,4 +9,4 @@ Supports Skills which create Hazards. Hazards created by Supported Skills have a
 
 Cost multiplier 110%
 
-- Hazards created by Supported Skills have 30% chance to rearm after they are triggered
+- Hazards created by Supported Skills have 35% Surpassing Chance to Rearm

@@ -8,7 +8,7 @@ Summons a Shapeshifting Spirit Vessel Companion that uses copies of socketed Bea
 
 Cast time 1 s
 
-- Spirit Vessel deals 20% more Damage per different socketed Skill
+- Minion deals 20% more Damage per different socketed Skill
 
 At 20% quality: Minions have 20% more Maximum Life
 

@@ -1,6 +1,6 @@
 # Poison
 
-Poison is an Ailment that deals Chaos damage over time, and lasts 2 seconds by default. Damage from Poison bypasses Energy Shield.
+Poison is an Ailment that deals Chaos damage over time, and lasts 4 seconds by default. Damage from Poison bypasses Energy Shield.
 
 Physical and Chaos damage from Hits Contribute to Poison Magnitude.
 

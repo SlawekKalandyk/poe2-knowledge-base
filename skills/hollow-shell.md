@@ -1,7 +1,7 @@
 # Hollow Shell
 
 Granted skill · Attributes: none
-Tags: Spell, Buff, AoE, Nova
+Tags: Spell, Buff, AoE, Duration, Nova
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Sacrifice your Runic Ward to send out an energy pulse that grants nearby Allies Guard.

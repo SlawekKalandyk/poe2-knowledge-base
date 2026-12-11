@@ -15,7 +15,7 @@ Path: Triggered Spell Damage (Triggered Spells deal 16% increased Spell Damage)
 
 ## I am the Thunder...
 
-- Gain 10% of Damage as Extra Lightning Damage
+- Gain 15% of Damage as Extra Lightning Damage
 - 25% chance on Shocking Enemies to created Shocked Ground
 
 Path: Shock Effect (15% increased Magnitude of Shock you inflict)
@@ -30,7 +30,7 @@ Path: Evasion and Energy Shield (15% increased Evasion Rating; 15% increased max
 
 ## I am the Blizzard...
 
-- Gain 10% of Damage as Extra Cold Damage
+- Gain 15% of Damage as Extra Cold Damage
 - On Freezing Enemies create Chilled Ground
 
 Path: Chill Effect (15% increased Magnitude of Chill you inflict)
@@ -45,18 +45,18 @@ Path: Energy Shield Recharge Rate (20% increased Energy Shield Recharge Rate)
 
 - Critical Hits ignore non-negative Enemy Monster Elemental Resistances
 
-Path: Critical Chance (12% increased Critical Hit Chance)
+Path: Critical Damage (20% increased Critical Damage Bonus)
 
 ## ...and I Shall Rage
 
 - Grants Skill: [Unbound Avatar](../skills/unbound-avatar.md)
 
-Path: Shock Effect (15% increased Magnitude of Shock you inflict) → I am the Thunder... (Gain 10% of Damage as Extra Lightning Damage; 25% chance on Shocking Enemies to created Shocked Ground) → Elemental Damage (12% increased Elemental Damage)
+Path: Shock Effect (15% increased Magnitude of Shock you inflict) → I am the Thunder... (Gain 15% of Damage as Extra Lightning Damage; 25% chance on Shocking Enemies to created Shocked Ground) → Elemental Damage (12% increased Elemental Damage)
 
 ## ...and Protect me from Harm
 
 - Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating
-- 35% less Evasion Rating
+- 25% less Evasion Rating
 
 Path: Evasion and Energy Shield (15% increased Evasion Rating; 15% increased maximum Energy Shield) → Lead me through Grace... (+1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour; +1 to Spirit for every 20 Evasion Rating on Equipped Body Armour; Cannot gain Spirit from Equipment) → Evasion (20% increased Evasion Rating)
 
@@ -65,4 +65,4 @@ Path: Evasion and Energy Shield (15% increased Evasion Rating; 15% increased max
 - Trigger Elemental Expression on Melee Critical Hit
 - Grants Skill: [Elemental Expression](../skills/elemental-expression.md)
 
-Path: Critical Chance (12% increased Critical Hit Chance) → Sunder my Enemies... (Critical Hits ignore non-negative Enemy Monster Elemental Resistances) → Critical Chance (12% increased Critical Hit Chance)
+Path: Critical Damage (20% increased Critical Damage Bonus) → Sunder my Enemies... (Critical Hits ignore non-negative Enemy Monster Elemental Resistances) → Critical Damage (20% increased Critical Damage Bonus)

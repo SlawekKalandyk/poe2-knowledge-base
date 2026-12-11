@@ -1,10 +1,10 @@
 # Bursting Fen Toad
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Trigger, Physical, Chaos
+Tags: Attack, Trigger, AoE, Physical, Chaos
 Granted by: Murkshaft (unique Toxic Quiver)
 
-This skill creates a toad that jumps around briefly, the toad then explodes, dealing Attack damage in an area and inflicting Poison.  Damage you deal with this skill is not based on your Weapon.
+This skill creates a toad that jumps around briefly, the toad then explodes, dealing Attack damage in an area and inflicting Poison. Damage you deal with this skill is not based on your Weapon.
 
 - Critical hit chance: 5%
 - 25% chance to Trigger this Skill on Kill
@@ -33,7 +33,5 @@ This skill creates a toad that jumps around briefly, the toad then explodes, dea
 | 18 | 78 | 637% of base | 147 / 220 |
 | 19 | 84 | 668% of base | 158 / 238 |
 | 20 | 90 | 702% of base | 171 / 256 |
-
-Cost: 0 Mana
 
 At 20% quality: 10% chance to Trigger this Skill on Kill

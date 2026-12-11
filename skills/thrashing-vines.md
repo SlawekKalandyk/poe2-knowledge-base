@@ -8,15 +8,16 @@ Spur the growth of huge vines, which emerge randomly within the target area. The
 Cast time 1 s
 
 - Critical hit chance: 10%
+- Overgrown vines deal 50% more damage
 - Vine length is 2.5 metres
 - Vine growth area radius is 4 metres
 - Overgrown vines are 50% larger
-- Time between vine growths is 50% of this Skill's Cast Time
-- Limit 1 vine growth area
 - Vines grow for 8 second duration
-- Overgrown vines deal 50% more damage
+- Time between vine growths is 50% of this Skill's Cast Time
 - Vines grow facing nearby targets, no more than once per
 - 0.5 seconds for each target
+- Modifiers to Cast Speed also apply to per-target vine facing interval
+- Limit 1 vine growth area
 
 | Level | Req. level | Cost | Deals # to # Physical Damage |
 |---|---|---|---|

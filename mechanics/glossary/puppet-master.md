@@ -1,6 +1,6 @@
 # Puppet Master
 
-Puppet Master is a stacking Buff which grants: 
+Puppet Master is a stacking Buff which grants:
 10% increased Skill Speed with Command Skills
 10% reduced Movement Speed Penalty with Command Skills
 Minions deal 10% increased damage with Command Skills

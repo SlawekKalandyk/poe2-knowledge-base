@@ -10,5 +10,5 @@ Supports Slams you use yourself, providing a very powerful Ancestral Boost infre
 
 Cost multiplier 200%
 
-- Attacks with Supported Skill are Ancestrally Boosted, no more than once every 14 seconds
+- Attacks with Supported Skill are Ancestrally Boosted, no more than once every 10 seconds
 - Ancestral Boost has double effect on Supported Skills

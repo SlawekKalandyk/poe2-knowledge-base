@@ -1,8 +1,8 @@
 # Fortifying Cry
 
 Skill gem · Tier 9 · Attributes: Strength 100%
-Tags: Warcry, Attack, AoE, Melee, Trigger, Physical, Duration, Nova
-Weapon: Shield
+Tags: Warcry, Attack, Trigger, Melee, AoE, Physical, Duration, Nova
+Weapon: Any ArmouredShield
 
 Perform a Warcry that grants Guard and Triggers Shield Wave when subsequent Shield Attacks deal damage. This Skill's cooldown can be bypassed by expending an Endurance Charge.
 
@@ -67,7 +67,5 @@ Cast time 0.8 s · Cooldown 8 s
 | 18 | 78 | 176% of base | 73 / 110 |
 | 19 | 84 | 189% of base | 79 / 119 |
 | 20 | 90 | 204% of base | 85 / 128 |
-
-Cost: 0 Mana
 
 At 20% quality: Shockwave radius is 0.4 metres

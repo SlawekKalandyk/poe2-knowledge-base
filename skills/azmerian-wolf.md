@@ -4,7 +4,7 @@ Granted skill · Attributes: none
 Tags: Minion, Companion, Persistent, Physical
 Granted by: Sylvan's Effigy (unique Stoic Sceptre)
 
-Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command. It Maims when attacking foes, and can lunge to bite and inflict Bleeding, or howl to inspire nearby allies.
+Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command. It Maims when attacking foes, and can lunge to bite and inflict Bleeding, or howl to inspire nearby allies. Azmerian Wolf can be Buffed by Lunar Blessing.
 
 Cast time 1 s
 

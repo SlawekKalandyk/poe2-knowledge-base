@@ -5,7 +5,7 @@ Tags: Support, Trigger
 Support family: Energy Retention
 Supports skills of type: GeneratesEnergy
 
-Supports Meta Skills. Supported Skills gain a chance to partially Refund a portion of Energy cost when Triggering or Invoking other Skills.
+Supports Meta Skills. Supported Skills gain a chance to refund a portion of Energy used when Triggering other Skills.
 
 Cost multiplier 110%
 

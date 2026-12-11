@@ -1,7 +1,7 @@
 # Shattering Palm
 
 Skill gem · Tier 11 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Strike, Trigger, Cold
+Tags: Attack, Trigger, Melee, Strike, AoE, Cold
 Weapon: Quarterstaff
 
 Dash to an enemy and Strike them with an Attack that manifests a wave of cold, coating nearby enemies in shards of ice. Dealing enough damage to these enemies will shatter the shards, causing an icy explosion that deals Attack damage.

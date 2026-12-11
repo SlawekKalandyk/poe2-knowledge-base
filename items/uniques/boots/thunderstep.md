@@ -1,9 +1,9 @@
 # Thunderstep
 
-Unique boots · Base: Steeltoe Boots
+Unique boots · Base: Studded Boots
 Source: No longer obtainable
 
-- (10-20)% increased Movement Speed
-- (40-60)% increased Evasion Rating
+- (15-25)% increased Movement Speed
+- (80-100)% increased Evasion Rating
 - +(3-5)% to Maximum Lightning Resistance
 - +(30-50)% to Lightning Resistance

@@ -1,7 +1,7 @@
 # Requiem
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Ammunition, Projectile, Cold, Conditional
+Tags: Attack, Ammunition, Projectile, AoE, Cold, Conditional
 Weapon: Crossbow
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
@@ -10,29 +10,6 @@ Your weapon passively accumulates anguish from the tormented souls within. When 
 - Requiem lasts for 12 seconds
 - Requires 100 anguish to use
 - Accumulates 3.33 anguish per second
-
-| Level | Req. level | Cost |
-|---|---|---|
-| 1 |  | 22 Mana |
-| 2 | 3 | 25 Mana |
-| 3 | 6 | 29 Mana |
-| 4 | 10 | 33 Mana |
-| 5 | 14 | 37 Mana |
-| 6 | 18 | 42 Mana |
-| 7 | 22 | 47 Mana |
-| 8 | 26 | 52 Mana |
-| 9 | 31 | 58 Mana |
-| 10 | 36 | 64 Mana |
-| 11 | 41 | 70 Mana |
-| 12 | 46 | 77 Mana |
-| 13 | 52 | 84 Mana |
-| 14 | 58 | 92 Mana |
-| 15 | 64 | 100 Mana |
-| 16 | 66 | 109 Mana |
-| 17 | 72 | 118 Mana |
-| 18 | 78 | 128 Mana |
-| 19 | 84 | 139 Mana |
-| 20 | 90 | 150 Mana |
 
 ## Also grants: Requiem
 
@@ -66,7 +43,5 @@ Attack speed 400% of base
 | 18 | 78 | 849% of base |
 | 19 | 84 | 891% of base |
 | 20 | 90 | 936% of base |
-
-Cost: 0 Mana
 
 At 20% quality: +0.2 metres to impact radius

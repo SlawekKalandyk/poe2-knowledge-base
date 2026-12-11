@@ -5,8 +5,8 @@ Tags: Buff, Persistent, AoE, Aura, Meta
 
 Turn socketed Curse skills into vile Auras, applying their effects to all nearby enemies.
 
-- Socketed Curse Skills apply in an Aura around you
 - Reserves 60 Spirit per socketed Curse
+- Socketed Curse Skills apply in an Aura around you
 
 At 20% quality: 10% increased Reservation Efficiency
 

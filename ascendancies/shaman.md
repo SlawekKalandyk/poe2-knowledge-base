@@ -11,12 +11,12 @@ Notables in order of distance from the start. "Path" = the passives you must tak
 
 - +40 to Spirit for each of your empty Charm slots
 
-Path: Flask Recovery (12% increased Life and Mana Recovery from Flasks)
+Path: Flask Recovery (20% increased Life and Mana Recovery from Flasks)
 
 ## Turning of the Seasons
 
-- Enemies in your Presence have Exposure
 - Gain 10% of Damage as Extra Damage of a random Element
+- Enemies in your Presence have Exposure
 
 Path: Elemental Damage (12% increased Elemental Damage)
 
@@ -34,8 +34,8 @@ Path: Maximum Rage (+3 to Maximum Rage)
 
 ## Reactive Growth
 
-- 10% less Elemental Damage taken
 - Adapt to the highest Elemental Damage Type of each Hit you take
+- 10% less Elemental Damage taken
 - 10% less Damage taken of each Elemental Damage Type per matching Adaptation
 
 Path: Elemental Resistances (+3% to all Elemental Resistances)
@@ -44,7 +44,7 @@ Path: Elemental Resistances (+3% to all Elemental Resistances)
 
 - Grants Skill: [Apocalypse](../skills/apocalypse.md)
 
-Path: Elemental Damage (12% increased Elemental Damage) → Turning of the Seasons (Enemies in your Presence have Exposure; Gain 10% of Damage as Extra Damage of a random Element) → Elemental Damage (12% increased Elemental Damage)
+Path: Elemental Damage (12% increased Elemental Damage) → Turning of the Seasons (Gain 10% of Damage as Extra Damage of a random Element; Enemies in your Presence have Exposure) → Elemental Damage (12% increased Elemental Damage)
 
 ## Furious Wellspring
 
@@ -64,4 +64,4 @@ Path: Maximum Rage (+3 to Maximum Rage) → Druidic Champion (Every 2 Rage also 
 - Adaptations have a duration of 5 seconds
 - Double Adaptation Effect
 
-Path: Elemental Resistances (+3% to all Elemental Resistances) → Reactive Growth (10% less Elemental Damage taken; Adapt to the highest Elemental Damage Type of each Hit you take; 10% less Damage taken of each Elemental Damage Type per matching Adaptation) → Elemental Resistances (+3% to all Elemental Resistances)
+Path: Elemental Resistances (+3% to all Elemental Resistances) → Reactive Growth (Adapt to the highest Elemental Damage Type of each Hit you take; 10% less Elemental Damage taken; 10% less Damage taken of each Elemental Damage Type per matching Adaptation) → Elemental Resistances (+3% to all Elemental Resistances)

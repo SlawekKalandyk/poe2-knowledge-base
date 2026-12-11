@@ -1,7 +1,7 @@
 # Rain of Arrows
 
 Skill gem · Tier 9 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Sustained
+Tags: Attack, Projectile, AoE, Sustained
 Weapon: Bow
 
 Fire a hail of arrows into the air, causing them to rain from above. Consumes a Frenzy Charge to fire more arrows.

@@ -5,9 +5,7 @@ Tags: Support, Ammunition, Projectile
 Support family: Double Barrel
 Supports skills of type: CrossbowAmmoSkill or CrossbowSkill
 
-Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of reload speed.
+Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of Reload speed.
 
-Cost multiplier 110%
-
-- Supported Skills have 20% less Reload Speed
+- Supported Skills have 20% less Reload speed
 - Supported Skills load an additional bolt

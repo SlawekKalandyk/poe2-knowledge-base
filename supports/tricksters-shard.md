@@ -1,7 +1,7 @@
 # Trickster's Shard
 
 Support gem · Attributes: none
-Tags: Support, Lineage, Spell, AoE, Trigger, Duration
+Tags: Support, Lineage, Spell, Trigger, AoE, Duration
 Lineage support
 Support family: Spell Echo
 Supports skills of type: Spell
@@ -27,5 +27,3 @@ Cast time 1 s
 - Fractured Mimics are created within 1.5 metres
 - Fractured Mimic duration is 5 seconds
 - Limit 4 Fractured Mimics
-
-Cost: 0 Mana

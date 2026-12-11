@@ -1,7 +1,7 @@
 # Lunar Blessing
 
 Skill gem · Tier 13 · Attributes: Strength 50%, Intelligence 50%
-Tags: Warcry, Attack, Shapeshift, Buff, Werewolf, AoE, Trigger, Cold, Duration
+Tags: Warcry, Attack, Shapeshift, Buff, Werewolf, Trigger, AoE, Cold, Duration
 Weapon: Talisman
 
 Shapeshift into a Werewolf and offer your Rage to the moon to receive a blessing, gaining bonus Cold damage for yourself and any Wolf Minions you have from Wolf Pack or Predator's Mark. Spends all Rage to extend the Buff's duration. While the Buff is active, your Werewolf Melee Attacks call down Moonbeams on Hit.

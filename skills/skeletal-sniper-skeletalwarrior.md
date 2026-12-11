@@ -1,7 +1,7 @@
 # Skeletal Sniper (SkeletalWarrior)
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Minion, Persistent, Physical, Fire, Chaos
+Tags: Minion, Persistent, Physical, Fire, Chaos, Undead
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Activate to summon long-ranged, Reviving Skeletal Snipers that can fire a gas arrow on Command.

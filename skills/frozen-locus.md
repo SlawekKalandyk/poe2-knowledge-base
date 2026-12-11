@@ -1,7 +1,7 @@
 # Frozen Locus
 
 Skill gem · Tier 1 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Cold, Duration
+Tags: Attack, Melee, AoE, Cold, Duration
 Weapon: Quarterstaff
 
 Leap backward and crack the ground with your staff to call forth an Ice Crystal which can be damaged by you and enemies. If the Crystal is destroyed it causes an icy explosion. This skill can be used while using other skills.
@@ -63,4 +63,4 @@ Attack speed 70% of base
 | 19 | 84 | 568% of base |
 | 20 | 90 | 612% of base |
 
-At 20% quality: 20% more Magnitude of Chill inflicted
+At 20% quality: 20% more Cold Damage

@@ -1,35 +1,35 @@
 # Hailstorm Rounds
 
 Skill gem · Tier 11 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Ammunition, Projectile, Sustained, Cold
+Tags: Attack, Ammunition, Projectile, AoE, Sustained, Cold
 Weapon: Crossbow
 
-Passively generate bolts of ice at a frequency equal to reload time, up to a cap. Activate to Load the accumulated bolts into your Crossbow. All loaded bolts are fired at once, causing them to rain down over the target area.
+Passively generate bolts of ice at a frequency equal to Reload time, up to a cap. Activate to Load the accumulated bolts into your Crossbow. All loaded bolts are fired at once, causing them to rain down over the target area.
 
-- 150% more reload speed
+- 150% more Reload speed
 
-| Level | Req. level | Cost | Can store up to # Bolts |
-|---|---|---|---|
-| 1 |  | 28 Mana | 32 |
-| 2 | 3 | 33 Mana | 32 |
-| 3 | 6 | 37 Mana | 34 |
-| 4 | 10 | 43 Mana | 34 |
-| 5 | 14 | 48 Mana | 36 |
-| 6 | 18 | 54 Mana | 36 |
-| 7 | 22 | 60 Mana | 36 |
-| 8 | 26 | 67 Mana | 38 |
-| 9 | 31 | 74 Mana | 38 |
-| 10 | 36 | 82 Mana | 40 |
-| 11 | 41 | 90 Mana | 40 |
-| 12 | 46 | 99 Mana | 42 |
-| 13 | 52 | 108 Mana | 42 |
-| 14 | 58 | 118 Mana | 44 |
-| 15 | 64 | 129 Mana | 44 |
-| 16 | 66 | 140 Mana | 46 |
-| 17 | 72 | 152 Mana | 46 |
-| 18 | 78 | 165 Mana | 48 |
-| 19 | 84 | 179 Mana | 48 |
-| 20 | 90 | 193 Mana | 50 |
+| Level | Req. level | Can store up to # Bolts |
+|---|---|---|
+| 1 |  | 32 |
+| 2 | 3 | 32 |
+| 3 | 6 | 34 |
+| 4 | 10 | 34 |
+| 5 | 14 | 36 |
+| 6 | 18 | 36 |
+| 7 | 22 | 36 |
+| 8 | 26 | 38 |
+| 9 | 31 | 38 |
+| 10 | 36 | 40 |
+| 11 | 41 | 40 |
+| 12 | 46 | 42 |
+| 13 | 52 | 42 |
+| 14 | 58 | 44 |
+| 15 | 64 | 44 |
+| 16 | 66 | 46 |
+| 17 | 72 | 46 |
+| 18 | 78 | 48 |
+| 19 | 84 | 48 |
+| 20 | 90 | 50 |
 
 At 20% quality: Can store +5 Bolts
 

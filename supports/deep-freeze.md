@@ -3,9 +3,9 @@
 Support gem · Tier 1 · Attributes: Intelligence 100%
 Tags: Support, Cold
 Support family: Deep Freeze
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports any skill that Hits enemies, causing Freeze it inflicts to last longer.
+Supports any Skill that Hits, causing Freeze it inflicts to last longer.
 
 Cost multiplier 120%
 

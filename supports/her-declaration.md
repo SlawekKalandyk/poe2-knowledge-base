@@ -7,7 +7,7 @@ Support family: Her Declaration
 Supports skills of type: Persistent + Buff
 No tier: not cut from an uncut gem
 
-Supports Persistent Buff Skills, causing enemies that enter your Presence to become Intimidated while the Skill is active.
+Supports Persistent Buff Skills, causing targets that enter your Presence to become Intimidated while the Skill is active.
 
 > "The laws are binding. They are absolute. If they believe
 > it is their choice to enforce them, all the better.

@@ -17,7 +17,7 @@ Path: Life Leech (12% increased amount of Life Leeched)
 - Life Flasks also recover Mana
 - Mana Flasks also recover Life
 
-Path: Flask Recovery (15% increased Life and Mana Recovery from Flasks)
+Path: Flask Recovery (20% increased Life and Mana Recovery from Flasks)
 
 ## Stalking Panther
 
@@ -29,7 +29,7 @@ Path: Evasion (20% increased Evasion Rating)
 ## Predatory Instinct
 
 - Reveal Weaknesses against Rare and Unique enemies
-- 50% more damage against enemies with an Open Weakness
+- 25% more damage against enemies with an Open Weakness
 
 Path: Skill Speed (4% increased Skill Speed)
 
@@ -42,7 +42,9 @@ Path: Accuracy (12% increased Accuracy Rating)
 
 ## Elemental Surge
 
-- When you Consume a Charge, Trigger Elemental Surge to gain 3 Lightning Surges
+- When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge
+- When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge
+- When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge
 - Grants Skill: [Elemental Surge](../skills/elemental-surge.md)
 
 Path: Elemental Damage (12% increased Elemental Damage)
@@ -52,7 +54,7 @@ Path: Elemental Damage (12% increased Elemental Damage)
 - 20% increased Movement Speed while an enemy with an Open Weakness is in your Presence
 - 40% increased Skill Speed while an enemy with an Open Weakness is in your Presence
 
-Path: Skill Speed (4% increased Skill Speed) → Predatory Instinct (Reveal Weaknesses against Rare and Unique enemies; 50% more damage against enemies with an Open Weakness) → Skill Speed (4% increased Skill Speed)
+Path: Skill Speed (4% increased Skill Speed) → Predatory Instinct (Reveal Weaknesses against Rare and Unique enemies; 25% more damage against enemies with an Open Weakness) → Skill Speed (4% increased Skill Speed)
 
 ## Penetrate
 
@@ -63,8 +65,8 @@ Path: Accuracy (12% increased Accuracy Rating) → Critical Strike (Chance to Hi
 
 ## Surging Avatar
 
-- When you Consume a Charge, Trigger Elemental Surge to gain 2 Fire Surges
-- When you Consume a Charge, Trigger Elemental Surge to gain 2 Cold Surges
-- Gain 1 fewer Lightning Surge from Triggering Elemental Surge
+- When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge
+- When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge
+- When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge
 
-Path: Elemental Damage (12% increased Elemental Damage) → Elemental Surge (When you Consume a Charge, Trigger Elemental Surge to gain 3 Lightning Surges; Grants Skill: Elemental Surge) → Elemental Damage (12% increased Elemental Damage)
+Path: Elemental Damage (12% increased Elemental Damage) → Elemental Surge (When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge; When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge; Grants Skill: Elemental Surge) → Elemental Damage (12% increased Elemental Damage)

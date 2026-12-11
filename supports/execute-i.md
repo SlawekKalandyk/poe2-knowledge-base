@@ -3,9 +3,9 @@
 Support gem · Tier 1 · Attributes: Strength 100%
 Tags: Support
 Support family: Execute
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports any skill that Hits enemies, causing it to deal more damage against enemies on Low Life.
+Supports any Skill that Hits, causing it to deal more damage against targets on Low Life.
 
 Cost multiplier 110%
 

@@ -4,28 +4,6 @@ Modifiers that can roll on foci. One table per mod group (only one mod of a grou
 
 ## Prefixes and suffixes
 
-### #% increased Chaos Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | prefix | Vile | 60 | (75-89)% increased Chaos Damage |
-| T2 | prefix | Malignant | 46 | (65-74)% increased Chaos Damage |
-| T3 | prefix | Darkened | 33 | (55-64)% increased Chaos Damage |
-| T4 | prefix | Clouded | 16 | (45-54)% increased Chaos Damage |
-| T5 | prefix | Tainted | 8 | (35-44)% increased Chaos Damage |
-| T6 | prefix | Impure | 2 | (25-34)% increased Chaos Damage |
-
-### #% increased Cold Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | prefix | Arctic | 60 | (75-89)% increased Cold Damage |
-| T2 | prefix | Hailing | 46 | (65-74)% increased Cold Damage |
-| T3 | prefix | Snowy | 33 | (55-64)% increased Cold Damage |
-| T4 | prefix | Alpine | 16 | (45-54)% increased Cold Damage |
-| T5 | prefix | Biting | 8 | (35-44)% increased Cold Damage |
-| T6 | prefix | Bitter | 2 | (25-34)% increased Cold Damage |
-
 ### #% increased Energy Shield (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -49,49 +27,21 @@ Modifiers that can roll on foci. One table per mod group (only one mod of a grou
 | T5 | prefix | Serene | 16 | (14-20)% increased Energy Shield; +(9-16) to maximum Mana |
 | T6 | prefix | Imbued | 8 | (6-13)% increased Energy Shield; +(6-8) to maximum Mana |
 
-### #% increased Fire Damage (prefix)
+### #% more Spell Damage (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Magmatic | 60 | (75-89)% increased Fire Damage |
-| T2 | prefix | Smoldering | 46 | (65-74)% increased Fire Damage |
-| T3 | prefix | Cauterising | 33 | (55-64)% increased Fire Damage |
-| T4 | prefix | Blistering | 16 | (45-54)% increased Fire Damage |
-| T5 | prefix | Sizzling | 8 | (35-44)% increased Fire Damage |
-| T6 | prefix | Searing | 2 | (25-34)% increased Fire Damage |
+| T1 | prefix | Occultist's | 55 | (20-21)% more Spell Damage |
+| T2 | prefix | Professor's | 40 | (18-19)% more Spell Damage |
+| T3 | prefix | Scholar's | 25 | (16-17)% more Spell Damage |
+| T4 | prefix | Adept's | 12 | (13-15)% more Spell Damage |
+| T5 | prefix | Apprentice's | 1 | (10-12)% more Spell Damage |
 
-### #% increased Lightning Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | prefix | Smiting | 60 | (75-89)% increased Lightning Damage |
-| T2 | prefix | Striking | 46 | (65-74)% increased Lightning Damage |
-| T3 | prefix | Coursing | 33 | (55-64)% increased Lightning Damage |
-| T4 | prefix | Bolting | 16 | (45-54)% increased Lightning Damage |
-| T5 | prefix | Hissing | 8 | (35-44)% increased Lightning Damage |
-| T6 | prefix | Charged | 2 | (25-34)% increased Lightning Damage |
-
-### #% increased Spell Damage (prefix)
+### +# to Level of all Spell Skills (prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Incanter's | 60 | (75-89)% increased Spell Damage |
-| T2 | prefix | Occultist's | 46 | (65-74)% increased Spell Damage |
-| T3 | prefix | Professor's | 33 | (55-64)% increased Spell Damage |
-| T4 | prefix | Scholar's | 16 | (45-54)% increased Spell Damage |
-| T5 | prefix | Adept's | 8 | (35-44)% increased Spell Damage |
-| T6 | prefix | Apprentice's | 1 | (25-34)% increased Spell Damage |
-
-### #% increased Spell Physical Damage (prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | prefix | Agonising | 60 | (75-89)% increased Spell Physical Damage |
-| T2 | prefix | Pitiless | 46 | (65-74)% increased Spell Physical Damage |
-| T3 | prefix | Sadistic | 33 | (55-64)% increased Spell Physical Damage |
-| T4 | prefix | Vengeful | 16 | (45-54)% increased Spell Physical Damage |
-| T5 | prefix | Unforgiving | 8 | (35-44)% increased Spell Physical Damage |
-| T6 | prefix | Punishing | 2 | (25-34)% increased Spell Physical Damage |
+| T1 | prefix | Mage's | 33 | +1 to Level of all Spell Skills |
 
 ### +# to maximum Energy Shield (prefix)
 
@@ -128,11 +78,11 @@ Modifiers that can roll on foci. One table per mod group (only one mod of a grou
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Prestidigitation | 70 | (29-32)% increased Cast Speed |
-| T2 | suffix | of Legerdemain | 60 | (25-28)% increased Cast Speed |
-| T3 | suffix | of Sortilege | 45 | (21-24)% increased Cast Speed |
-| T4 | suffix | of Expertise | 30 | (17-20)% increased Cast Speed |
-| T5 | suffix | of Nimbleness | 15 | (13-16)% increased Cast Speed |
+| T1 | suffix | of Prestidigitation | 70 | (25-27)% increased Cast Speed |
+| T2 | suffix | of Legerdemain | 60 | (22-24)% increased Cast Speed |
+| T3 | suffix | of Sortilege | 45 | (19-21)% increased Cast Speed |
+| T4 | suffix | of Expertise | 30 | (16-18)% increased Cast Speed |
+| T5 | suffix | of Nimbleness | 15 | (13-15)% increased Cast Speed |
 | T6 | suffix | of Talent | 1 | (9-12)% increased Cast Speed |
 
 ### #% increased Critical Hit Chance for Spells (suffix)
@@ -197,13 +147,6 @@ Modifiers that can roll on foci. One table per mod group (only one mod of a grou
 | T7 | suffix | of the Student | 11 | +(9-12) to Intelligence |
 | T8 | suffix | of the Pupil | 1 | +(5-8) to Intelligence |
 
-### +# to Level of all Spell Skills (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of the Enchanter | 41 | +2 to Level of all Spell Skills |
-| T2 | suffix | of the Mage | 10 | +1 to Level of all Spell Skills |
-
 ### +#% to Chaos Resistance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -264,17 +207,29 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Amanamu's | 65 | (8-16)% increased Curse Magnitudes |
 
-### #% increased Spell Damage while wielding a Melee Weapon (desecrated prefix)
+### #% more Spell Damage while wielding a Melee Weapon (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | (61-79)% increased Spell Damage while wielding a Melee Weapon |
+| T1 | desecrated prefix | Ulaman's | 65 | (20-25)% more Spell Damage while wielding a Melee Weapon |
 
-### Invocated Spells deal #% increased Damage (desecrated prefix)
+### +# to Level of all Minion Skills (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Invocated Spells deal (61-79)% increased Damage |
+| T1 | desecrated prefix | Amanamu's | 65 | +1 to Level of all Minion Skills |
+
+### +# to maximum number of Summoned Totems which cast Spells (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | +1 to maximum number of Summoned Totems which cast Spells |
+
+### Invocated Spells deal #% more Damage (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | Invocated Spells deal (17-25)% more Damage |
 
 ### Offering Skills have #% increased Buff effect (desecrated prefix)
 
@@ -287,12 +242,6 @@ The game's desecrated (veiled) modifiers.
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | Spell Skills have (10-20)% increased Area of Effect |
-
-### Spell Skills have +# to maximum number of Summoned Totems (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Spell Skills have +1 to maximum number of Summoned Totems |
 
 ### #% chance for Spell Skills to fire # additional Projectiles (desecrated suffix)
 
@@ -329,12 +278,6 @@ The game's desecrated (veiled) modifiers.
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | +(9-15) to Dexterity and Intelligence |
-
-### +# to Level of all Minion Skills (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | +(1-2) to Level of all Minion Skills |
 
 ### +# to Strength and Dexterity (desecrated suffix)
 

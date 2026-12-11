@@ -3,11 +3,11 @@
 Support gem · Tier 5 · Attributes: Strength 100%
 Tags: Support, Fire
 Support family: Ignite
-Supports skills of type: Damage or Attack or CrossbowAmmoSkill
+Supports skills of type: Hit
 
-Supports any skill that Hits enemies, making it more likely to Ignite and causing inflicted Ignites to deal their damage more quickly.
+Supports any Skill that Hits, making it more likely to Ignite and causing inflicted Ignites to deal their damage more quickly.
 
 Cost multiplier 120%
 
-- Ignites from Supported Skills deal Damage 15% faster
-- Supported Skills have 200% more Flammability Magnitude
+- Ignites from Supported Skills deal Damage 30% faster
+- Supported Skills have 50% more Flammability Magnitude

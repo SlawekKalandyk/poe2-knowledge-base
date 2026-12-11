@@ -6,6 +6,6 @@ Support family: Auto Reload
 Supports skills of type: CrossbowAmmoSkill or CrossbowSkill
 No tier: not cut from an uncut gem
 
-Supports Crossbow Ammunition Skills, causing them to automatically reload when they Heavy Stun an enemy.
+Supports Crossbow Ammunition Skills, causing them to automatically Reload when they Heavy Stun a target.
 
-- Supported Skills reload automatically when Heavy Stunning an enemy with them
+- Supported Skills Reload automatically when Heavy Stunning an enemy with them

@@ -1,16 +1,15 @@
 # Shred
 
 Granted skill · Attributes: none
-Tags: Attack, Shapeshift, Werewolf, AoE, Melee, Strike, Projectile, Trigger, Cold, Payoff
+Tags: Attack, Shapeshift, Werewolf, Trigger, Melee, Strike, Projectile, AoE, Cold, Payoff, Fragment
 Weapon: Talisman
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
-Shapeshift into a Werewolf and lash out with a flurry of claw swipes. The first Attack can dash to faraway enemies and the final Attack Strikes twice. Attacking a Frozen enemy will create Ice Fragments, which are Projectiles that land and explode after a short delay.
+Shapeshift into a Werewolf and lash out with a flurry of claw swipes. The first Attack can dash to faraway enemies and the final Attack Strikes twice. Attacking a Frozen enemy will Trigger Ice Fragments.
 
 Attack speed 200% of base
 
-- Triggers Ice Fragments on Hit against
-- Frozen enemies, no more than once per use
+- Triggers Ice Fragments on the first Frozen target Hit
 
 | Level | Req. level | Attack damage |
 |---|---|---|
@@ -96,10 +95,12 @@ At 20% quality: 20% increased Attack Speed
 
 ## Also grants: Ice Fragments
 
+Projectiles which explode to deal Attack Cold Damage in an area after a short delay.
+
 - Detonation Time is 2.5 seconds
-- 60% more Projectile Speed
 - Converts 100% of Physical damage to Cold damage
 - Fires 3 Projectiles
+- 60% more Projectile Speed
 - Explosion radius is 1.8 metres
 
 | Level | Req. level | Attack damage |

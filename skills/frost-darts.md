@@ -1,7 +1,7 @@
 # Frost Darts
 
 Skill gem · Tier 3 · Attributes: Intelligence 100%
-Tags: Spell, AoE, Projectile, Cold, Payoff, Repeatable
+Tags: Spell, Projectile, AoE, Cold, Payoff, Repeatable
 
 Conjures a number of icy Projectiles that launch towards the target. Projectiles that Hit a Chilled or Frozen target create chunks of ice that deal additional damage on impacting the ground. Consumes a Cold Infusion if possible to cause each Projectile to lodge into the enemy then explode.
 

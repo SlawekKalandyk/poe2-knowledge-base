@@ -1,16 +1,15 @@
 # Skyfall
 
 Granted skill · Attributes: none
-Tags: Spell, Minion, AoE, Physical, Cold, Conditional, Repeatable
+Tags: Spell, Minion, AoE, Physical, Cold, Duration, Conditional, Repeatable
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Build Glory by spending Runic Ward. When you have maximum Glory, you may call down a mass of Verisium from the sky, dealing high damage at the targeted location and summoning a Temporary Minion. Targeting close to you will cause you to jump back as you cast. Consumes a Verisium Infusion, if possible, to increase the number of Minions summoned.
 
-Cast time 1 s
+Cast time 2.4 s
 
 - Critical hit chance: 14%
-- +1 second to Total Cast Time
-- Generates 100% of Runic Ward spent as Glory for this Skill
+- This skill generates 100% of Runic Ward you spend as Glory
 - Creates 3 Temporary Minions
 - Limit 12 Temporary Minions
 - Impact radius is 3 metres

@@ -1,17 +1,17 @@
 # Molten Blast
 
 Skill gem · Tier 5 · Attributes: Strength 100%
-Tags: Attack, AoE, Projectile, Fire
+Tags: Attack, Projectile, AoE, Fire
 Weapon: Any Mace
 
 Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.
 
-Attack speed 75% of base
-
 - Converts 60% of Physical damage to Fire damage
 - Inflicts 200% more Flammability Magnitude
 - 100% more Ignite duration
-- While Dual Wielding, fires twice as many Projectiles with 15% less attack speed
+- Ignite inflicted also Breaks Armour equal
+- to 50% of Ignite damage
+- While Dual Wielding, fires twice as many Projectiles distributed between your weapons, with 15% less attack speed
 - Explosion radius is 1.6 metres
 
 | Level | Req. level | Cost | Attack damage |
@@ -39,8 +39,8 @@ Attack speed 75% of base
 
 ## Shrapnel
 
-- Converts 40% of Physical damage to Fire damage
 - Number of Projectiles cannot be modified
+- Converts 40% of Physical damage to Fire damage
 - Fires 8 Projectiles
 
 | Level | Req. level | Attack damage |

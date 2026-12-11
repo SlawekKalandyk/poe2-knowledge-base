@@ -9,8 +9,8 @@ Implicit:
 - 25% increased Melee Strike Range with this weapon
 
 Mods:
-- (150-250)% increased Physical Damage
+- (100-150)% increased Physical Damage
 - Adds 1 to (200-300) Lightning Damage
-- +(5-8)% to Critical Hit Chance
+- +(3-7)% to Critical Hit Chance
 - Life Leech recovers based on your Lightning damage as well as Physical damage
 - Create a Fragment of Divinity in your Presence every 4 seconds

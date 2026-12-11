@@ -1,6 +1,6 @@
 # Selfless Remnants
 
-Support gem · Tier 2 · Attributes: Strength 100%
+Support gem · Tier 5 · Attributes: Strength 100%
 Tags: Support, Remnant
 Support family: Selfless Remnants
 Supports skills of type: GeneratesRemnants

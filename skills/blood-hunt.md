@@ -1,12 +1,10 @@
 # Blood Hunt
 
 Skill gem · Tier 7 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Melee, Strike, Physical, Payoff
+Tags: Attack, Melee, Strike, AoE, Physical, Payoff
 Weapon: Spear
 
-Lunge at a target and skewers them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding. This skill cannot be Ancestrally Boosted.
-
-- +0.15 seconds to Total Attack Time
+Lunge at a target and skewer them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding. This skill cannot be Ancestrally Boosted.
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|

@@ -4,12 +4,12 @@ Support gem · Attributes: none
 Tags: Support, Lineage, Trigger, Cold, Duration, Payoff
 Lineage support
 Support family: Biting Frost
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
 Can't support: SkillConsumesFreeze + not SupportedByBitingFrost
 Adds skill types: SkillConsumesFreeze or SupportedByBitingFrost
 No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, causing them to deal more damage and trigger Nature's Exchange when consuming Freeze on enemies. Cannot support skills that Consume Freeze.
+Supports any Skill that Hits, causing it to deal more damage and trigger Nature's Exchange when consuming Freeze on targets. Cannot Support Skills that already Consume Freeze.
 
 > "Wild energy is as misunderstood as the Mórrigan
 > itself. Many revere life, yet revile death. What is dead

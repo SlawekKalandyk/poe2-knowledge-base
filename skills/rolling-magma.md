@@ -1,12 +1,10 @@
 # Rolling Magma
 
 Skill gem · Tier 3 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Shapeshift, Wyvern, AoE, Projectile, Fire, Detonator
+Tags: Attack, Shapeshift, Wyvern, Projectile, AoE, Fire, Detonator
 Weapon: Talisman
 
-Shapeshift into a Wyvern and lob a ball of magma that deals area damage as it hits the ground. The skillChains, bouncing forward to deal damage multiple times. Impacts on Molten Fissures or Volcanos will activate them as though they were Slammed.
-
-Attack speed 85% of base
+Shapeshift into a Wyvern and lob a ball of magma that deals area damage as it hits the ground. The skill Chains, bouncing forward to deal damage multiple times. Impacts on Molten Fissures or Volcanos will activate them as though they were Slammed.
 
 - Converts 100% of Physical damage to Fire damage
 - Inflicts 100% more Flammability Magnitude
@@ -35,4 +33,4 @@ Attack speed 85% of base
 | 19 | 84 | 75 Mana | 208% of base | 4 | 1.7 |
 | 20 | 90 | 83 Mana | 218% of base | 5 | 1.8 |
 
-At 20% quality: 10% more Damage with Hits for each time this Skill has Chained
+At 20% quality: 10% more Damage per Chain

@@ -1,7 +1,7 @@
 # His Winnowing Flame
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Trigger, Fire, Payoff
+Tags: Spell, Trigger, AoE, Fire, Payoff
 Granted by: The Unborn Lich (unique Ravenous Staff)
 
 Conjure an abyssal scythe that sweeps across the targeted area, dealing Fire damage to enemies and Consuming Ignite to create pillars of flame. Cannot be Triggered.
@@ -45,6 +45,4 @@ Deal Fire Damage in an Area based on a percentage of the expected Damage of the 
 Cast time 1 s
 
 - Pillar radius is 2 metres
-- Grisly Pyres deal Damage equal to 30% of the highest expected remaining Damage of the Consumed Ignites
-
-Cost: 0 Mana
+- Grisly Pyres deal unscalable Fire damage equal to 30% of the highest expected remaining damage of the Consumed Ignites

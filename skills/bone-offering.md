@@ -1,15 +1,16 @@
 # Bone Offering
 
 Skill gem · Tier 11 · Attributes: Intelligence 100%
-Tags: Minion, Buff, AoE, Physical, Duration
+Tags: Minion, Buff, AoE, Physical, Duration, Bone
 
-Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits. Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit, then explode.  The bone spike is itself a Minion, and shields itself. If it dies, shields on your other Minions disappear.
+Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits. Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit, then explode. The bone spike is itself a Minion, and shields itself. If it dies, shields on your other Minions disappear.
 
 Cast time 0.6 s
 
 - Limit 1 Bone Offering Spike
 - Spike duration is 8 seconds
-- Absorbs first Hit dealing over 25% of Minion's maximum life
+- Absorbs first Hit dealing over 5% of Minion's maximum life
+- Damage reduction lingers for 3 seconds after Shield is lost
 
 | Level | Req. level | Cost | Minions take #% reduced damage from Hits while shielded |
 |---|---|---|---|
@@ -34,4 +35,4 @@ Cast time 0.6 s
 | 19 | 84 | 104 Mana | 24 |
 | 20 | 90 | 110 Mana | 25 |
 
-At 20% quality: Shielded Minions take 30% less Damage for 1 second after Shield is lost
+At 20% quality: Damage reduction lingers for +2 seconds after Shield is lost

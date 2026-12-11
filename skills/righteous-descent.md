@@ -1,7 +1,7 @@
 # Righteous Descent
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Melee, Slam, Physical, Lightning, Travel
+Tags: Attack, Melee, Slam, AoE, Physical, Lightning, Travel
 Granted by: The Ordained (unique Grand Spear)
 
 Leap into the air carried by divine wings, damaging enemies with your spear where you land. If there is a Fragment of Divinity near you or the targeted location, this attack will Consume it when you leap to become Empowered, dealing more damage and granting life and mana recovery. This skill does not use up its Cooldown when empowered.
@@ -9,7 +9,6 @@ Leap into the air carried by divine wings, damaging enemies with your spear wher
 Cooldown 10 s
 
 - Converts 40% of Physical damage to Lightning damage
-- +2 seconds to Total Attack Time
 - Impact radius is 2.5 metres
 - Will Consume a Fragment of Divinity within 3 metres of you or targeted location when you leap to become Empowered
 
@@ -66,7 +65,5 @@ Cooldown 10 s
 | 18 | 78 | 1275% of base |
 | 19 | 84 | 1358% of base |
 | 20 | 90 | 1449% of base |
-
-Cost: 0 Mana
 
 At 20% quality: Impact radius is 0.2 metres

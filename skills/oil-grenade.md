@@ -1,7 +1,7 @@
 # Oil Grenade
 
 Skill gem · Tier 9 · Attributes: Strength 50%, Dexterity 50%
-Tags: Attack, AoE, Projectile, Grenade, Fire, Duration
+Tags: Attack, Projectile, AoE, Grenade, Fire, Duration
 Weapon: Crossbow
 
 Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or when it impacts an Enemy, dealing minimal damage but covering the ground and nearby enemies in Oil. Oil created this way can be Ignited by Detonator Skills or Ignited Ground.
@@ -9,10 +9,11 @@ Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or w
 Attack speed 75% of base · Cooldown 4 s (3 uses)
 
 - Detonation Time is 1.6 seconds
+- Spends a Cooldown use per Projectile fired
 - Projectiles cannot Fork
 - Oil Slows enemy movement speed by 40%
 - Oil applies Exposure, lowering Total
-- Elemental Resistances by 20%
+- Elemental Resistances by 30%
 - Oil Duration is 6 seconds
 
 | Level | Req. level | Cost | Attack damage | Damage and Oil spray radius is # metres |

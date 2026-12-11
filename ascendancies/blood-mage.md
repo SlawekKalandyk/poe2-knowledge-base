@@ -33,14 +33,11 @@ Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants 
 
 Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Spell Critical Chance (12% increased Critical Hit Chance for Spells)
 
-## Sanguine Tides
+## Dominion of Blood
 
-- Flasks do not recover Life
-- Gain 1 Life Flask Charge per 2% Life spent
-- On Hitting an Enemy while a Life Flask is at full Charges, 40% of its Charges are consumed
-- Gain 1% of damage as Physical damage for 5 seconds per Charge consumed this way
+- Grants Skill: [Dominate](../skills/dominate.md)
 
-Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Life Flasks (15% increased Life Flask Charges gained)
+Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Minion Damage (Minions deal 15% increased Damage)
 
 ## Vitality Siphon
 
@@ -50,10 +47,9 @@ Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants 
 
 ## Blood Barbs
 
-- Elemental Damage also Contributes to Bleeding Magnitude
-- Bleeding you inflict on Cursed targets is Aggravated
+- Grants Skill: [Exsanguinate](../skills/exsanguinate.md)
 
-Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Bleed on Critical Chance (15% chance to inflict Bleeding on Critical Hit)
+Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Physical Damage (15% increased Physical Damage)
 
 ## Crimson Power
 
@@ -61,8 +57,9 @@ Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants 
 
 Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Life (3% increased maximum Life) → Grasping Wounds (25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead) → Life (3% increased maximum Life)
 
-## Gore Spike
+## Sanguine Tides
 
-- 1% increased Critical Damage Bonus per 50 current Life
+- Life Leech effects are not removed when Unreserved Life is Filled
+- Grants Skill: [Blood Reservoir](../skills/blood-reservoir.md)
 
-Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Spell Critical Chance (12% increased Critical Hit Chance for Spells) → Sunder the Flesh (Base Critical Hit Chance for Spells is 15%) → Spell Critical Chance (12% increased Critical Hit Chance for Spells)
+Path: Sanguimancy (Skills gain a Base Life Cost equal to Base Mana Cost; Grants Skill: Life Remnants) → Life Leech (12% increased amount of Life Leeched) → Vitality Siphon (20% of Spell Damage Leeched as Life) → Life Leech (12% increased amount of Life Leeched)

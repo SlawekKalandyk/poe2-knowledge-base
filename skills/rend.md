@@ -1,7 +1,7 @@
 # Rend
 
 Granted skill · Attributes: none
-Tags: Attack, Shapeshift, Wyvern, AoE, Melee, Strike, Duration
+Tags: Attack, Shapeshift, Wyvern, Melee, Strike, AoE, Duration
 Weapon: Talisman
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 

@@ -10,4 +10,5 @@ Mods:
 - (10-20)% increased Cast Speed
 - 100% increased Flammability Magnitude
 - 100% increased Ignite Magnitude
-- Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second
+- Ignites you inflict spread to other Enemies that
+- stay within 1.5 metres for 0.5 seconds

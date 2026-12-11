@@ -5,7 +5,7 @@ Tags: Support, Mark
 Support family: Mark of Siphoning
 Supports skills of type: Mark
 
-Supports Mark Skills, causing enemies they Mark to Leech Life and Mana to you when you Hit them with Attacks.
+Supports Mark Skills, causing targets they Mark to Leech Life and Mana to you when you Hit them with Attacks.
 
 Cost multiplier 140%
 

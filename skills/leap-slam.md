@@ -1,15 +1,16 @@
 # Leap Slam
 
 Skill gem · Tier 7 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Travel, Payoff
+Tags: Attack, Melee, Slam, AoE, Travel, Payoff
 Weapon: Any Mace
 
 Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are
 pushed out of the way.
 
-- +0.65 seconds to Total Attack Time, plus up to
-- +0.5 seconds based on distance travelled
-- While Dual Wielding, both weapons hit with 30% less damage
+- Up to +0.5 seconds to Attack Time based on distance travelled
+- Minimum Use Time is 0.65 seconds
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
 - Impact radius is 2.5 metres
 - Consumes Fully Broken Armour on enemies to cause 500% more Stun buildup
 
@@ -36,4 +37,4 @@ pushed out of the way.
 | 19 | 84 | 90 Mana | 417% of base | 86 |
 | 20 | 90 | 97 Mana | 449% of base | 88 |
 
-At 20% quality: 20% more Damage with Hits against Enemies with Fully Broken Armour
+At 20% quality: 20% more damage against targets with Fully Broken Armour

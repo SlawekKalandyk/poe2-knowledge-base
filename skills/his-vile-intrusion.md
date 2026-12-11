@@ -1,7 +1,7 @@
 # His Vile Intrusion
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Physical, Duration, Repeatable
+Tags: Spell, AoE, Physical, Duration, Repeatable, Bone
 Granted by: The Unborn Lich (unique Ravenous Staff)
 
 Target an enemy to either teleport inside the target's body if they are under the Cull threshold, causing it to violently explode, or to apply a Debuff to them, which will cause the same effect if that enemy falls under the Cull threshold during its duration. On teleport, the target is destroyed, and the explosion deals Physical damage to surrounding enemies and inflicts Impale.
@@ -13,7 +13,7 @@ Cast time 0.5 s
 - Explosion radius is 4 metres
 - Debuff duration is 4 seconds
 
-| Level | Req. level | Deals # to # Physical Damage | Inflicts an additional Impale | Inflicts # additional Impales |
+| Level | Req. level | Deals # to # Physical Damage | Impales on Hit | Impales # times on Hit |
 |---|---|---|---|---|
 | 1 |  | 13 / 19 |  | — |
 | 2 | 3 | 17 / 26 |  | — |

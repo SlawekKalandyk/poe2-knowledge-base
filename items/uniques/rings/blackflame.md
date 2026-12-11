@@ -10,5 +10,5 @@ Mods:
 - Ignite you inflict deals Chaos Damage instead of Fire Damage
 - (80-100)% increased Ignite Magnitude
 - (60-75)% reduced Ignite Duration on Enemies
-- Withered you inflict also increases Fire Damage taken
+- Withered you inflict also increases Fire Hit Damage Taken
 - Withered does not expire on Enemies Ignited by you

@@ -9,6 +9,8 @@ Harness Kelari's power to passively Consume Corpses in your Presence, causing Co
 Cast time 1 s
 
 - Summons 2 Beetles per Corpse consumed
+- Modifiers to Cooldown Recovery Rate also apply to
+- Corpse Consumption frequency
 
 | Level | Req. level | # second duration between Corpse consumptions | Maximum # Corpse Beetles |
 |---|---|---|---|

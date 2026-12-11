@@ -158,27 +158,27 @@ Prefixes and suffixes that can roll on waystones (from the game data). Waystone 
 | Type | Affix | Effect | Waystone tiers |
 |---|---|---|---|
 | suffix | of Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 1–5 |
-| suffix | Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 6–10 |
-| suffix | Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 11–15 |
-| suffix | Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 16 |
+| suffix | of Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 6–10 |
+| suffix | of Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 11–15 |
+| suffix | of Sleet | Area has patches of Chilled Ground; 12% more Rarity of Items found in this Area; 15% more Waystones found in Area | 16 |
 
 ### Area has patches of Ignited Ground; Monsters have #% more Effectiveness; #% more Waystones found in Area (suffix)
 
 | Type | Affix | Effect | Waystone tiers |
 |---|---|---|---|
 | suffix | of Flames | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 1–5 |
-| suffix | Flaming | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 6–10 |
-| suffix | Flaming | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 11–15 |
-| suffix | Flaming | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 16 |
+| suffix | of Flames | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 6–10 |
+| suffix | of Flames | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 11–15 |
+| suffix | of Flames | Area has patches of Ignited Ground; Monsters have 15% more Effectiveness; 15% more Waystones found in Area | 16 |
 
 ### Area has patches of Shocked Ground; #% more Pack size; #% more Waystones found in Area (suffix)
 
 | Type | Affix | Effect | Waystone tiers |
 |---|---|---|---|
 | suffix | of Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 1–5 |
-| suffix | Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 6–10 |
-| suffix | Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 11–15 |
-| suffix | Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 16 |
+| suffix | of Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 6–10 |
+| suffix | of Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 11–15 |
+| suffix | of Shocking | Area has patches of Shocked Ground; 7% more Pack size; 15% more Waystones found in Area | 16 |
 
 ### Monster have #% increased Elemental Ailment Application; #% more Rarity of Items found in this Area; #% more Waystones found in Area (suffix)
 

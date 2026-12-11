@@ -1,12 +1,10 @@
 # Lightning Arrow
 
 Skill gem · Tier 1 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Lightning, Chaining, Repeatable
+Tags: Attack, Projectile, AoE, Lightning, Chaining, Repeatable
 Weapon: Bow
 
 Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies.
-
-Attack speed 90% of base
 
 - Converts 80% of Physical damage to Lightning damage
 - Cannot Chain
@@ -32,7 +30,7 @@ Attack speed 90% of base
 | 16 | 66 | 29 Mana | 205% of base | 3 |
 | 17 | 72 | 32 Mana | 216% of base | 3 |
 | 18 | 78 | 35 Mana | 226% of base | 3 |
-| 19 | 84 | 37 Mana | 238% of base | 4 |
+| 19 | 84 | 37 Mana | 238% of base | 3 |
 | 20 | 90 | 40 Mana | 250% of base | 4 |
 
 ## Beam

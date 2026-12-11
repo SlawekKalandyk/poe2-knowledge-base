@@ -1,7 +1,7 @@
 # Perfect Strike
 
 Skill gem · Tier 5 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Strike, Fire, Channelling
+Tags: Attack, Melee, Strike, AoE, Fire, Channelling
 Weapon: Any Mace
 
 Channel to charge up your weapon with Fire. Releasing with Perfect Timing will create a damaging wave of intense Fire.
@@ -9,30 +9,31 @@ Channel to charge up your weapon with Fire. Releasing with Perfect Timing will c
 Attack speed 30% of base
 
 - Converts 40% of Physical damage to Fire damage
-- While Dual Wielding, both weapons hit with 30% less damage
+- While Dual Wielding, both weapons Hit separately with 30% less damage
+- Modifiers to Attack speed also affect this Skill's cost
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
-| 1 |  | 0.1 Mana per second | 110% of base |
-| 2 | 3 | 0.12 Mana per second | 121% of base |
-| 3 | 6 | 0.14 Mana per second | 133% of base |
-| 4 | 10 | 0.16 Mana per second | 145% of base |
-| 5 | 14 | 0.18 Mana per second | 157% of base |
-| 6 | 18 | 0.2 Mana per second | 168% of base |
-| 7 | 22 | 0.22 Mana per second | 180% of base |
-| 8 | 26 | 0.24 Mana per second | 191% of base |
-| 9 | 31 | 0.27 Mana per second | 201% of base |
-| 10 | 36 | 0.3 Mana per second | 211% of base |
-| 11 | 41 | 0.33 Mana per second | 221% of base |
-| 12 | 46 | 0.36 Mana per second | 232% of base |
-| 13 | 52 | 0.39 Mana per second | 244% of base |
-| 14 | 58 | 0.43 Mana per second | 256% of base |
-| 15 | 64 | 0.47 Mana per second | 269% of base |
-| 16 | 66 | 0.51 Mana per second | 282% of base |
-| 17 | 72 | 0.55 Mana per second | 296% of base |
-| 18 | 78 | 0.6 Mana per second | 311% of base |
-| 19 | 84 | 0.65 Mana per second | 327% of base |
-| 20 | 90 | 0.7 Mana per second | 343% of base |
+| 1 |  | 6.2 Mana per second | 110% of base |
+| 2 | 3 | 7.17 Mana per second | 121% of base |
+| 3 | 6 | 8.22 Mana per second | 133% of base |
+| 4 | 10 | 9.33 Mana per second | 145% of base |
+| 5 | 14 | 10.53 Mana per second | 157% of base |
+| 6 | 18 | 11.82 Mana per second | 168% of base |
+| 7 | 22 | 13.18 Mana per second | 180% of base |
+| 8 | 26 | 14.65 Mana per second | 191% of base |
+| 9 | 31 | 16.22 Mana per second | 201% of base |
+| 10 | 36 | 17.88 Mana per second | 211% of base |
+| 11 | 41 | 19.67 Mana per second | 221% of base |
+| 12 | 46 | 21.57 Mana per second | 232% of base |
+| 13 | 52 | 23.6 Mana per second | 244% of base |
+| 14 | 58 | 25.75 Mana per second | 256% of base |
+| 15 | 64 | 28.05 Mana per second | 269% of base |
+| 16 | 66 | 30.5 Mana per second | 282% of base |
+| 17 | 72 | 33.1 Mana per second | 296% of base |
+| 18 | 78 | 35.85 Mana per second | 311% of base |
+| 19 | 84 | 38.8 Mana per second | 327% of base |
+| 20 | 90 | 41.92 Mana per second | 343% of base |
 
 - Converts 40% of Physical damage to Fire damage
 - +3.5 metres to Melee Strike Range

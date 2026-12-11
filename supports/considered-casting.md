@@ -4,9 +4,9 @@ Support gem · Tier 2 · Attributes: Intelligence 100%
 Tags: Support, Spell
 Support family: Considered Casting
 Supports skills of type: Spell
-Can't support: UsedByProxy or Triggered or Persistent or FixedCastTime or HasReservation + not ReservationBecomesCost
+Can't support: UsedByProxy or Triggered or Persistent or FixedCastTime or HasReservation
 
-Supports Spell Skills that Hit Enemies and you cast yourself, boosting Damage at the cost of Cast Speed.
+Supports Spell Skills that Hit and you cast yourself, boosting damage at the cost of Cast Speed.
 
 Cost multiplier 115%
 

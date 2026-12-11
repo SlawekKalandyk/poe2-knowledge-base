@@ -236,11 +236,11 @@ Modifiers that can roll on gloves. One table per mod group (only one mod of a gr
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Athlete's | 60 | +(120-149) to maximum Life |
-| T2 | prefix | Virile | 54 | +(100-119) to maximum Life |
-| T3 | prefix | Rotund | 46 | +(85-99) to maximum Life |
-| T4 | prefix | Robust | 38 | +(70-84) to maximum Life |
-| T5 | prefix | Stout | 33 | +(60-69) to maximum Life |
+| T1 | prefix | Athlete's | 60 | +(140-159) to maximum Life |
+| T2 | prefix | Virile | 54 | +(120-139) to maximum Life |
+| T3 | prefix | Rotund | 46 | +(100-119) to maximum Life |
+| T4 | prefix | Robust | 38 | +(80-99) to maximum Life |
+| T5 | prefix | Stout | 33 | +(60-79) to maximum Life |
 | T6 | prefix | Stalwart | 24 | +(40-59) to maximum Life |
 | T7 | prefix | Sanguine | 16 | +(30-39) to maximum Life |
 | T8 | prefix | Healthy | 6 | +(20-29) to maximum Life |
@@ -325,15 +325,15 @@ Modifiers that can roll on gloves. One table per mod group (only one mod of a gr
 | T3 | suffix | of Ease | 22 | (8-10)% increased Attack Speed |
 | T4 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Critical Damage Bonus (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of Ferocity | 59 | (30-34)% increased Critical Damage Bonus |
-| T2 | suffix | of Fury | 45 | (25-29)% increased Critical Damage Bonus |
-| T3 | suffix | of Rage | 31 | (20-24)% increased Critical Damage Bonus |
-| T4 | suffix | of Anger | 21 | (15-19)% increased Critical Damage Bonus |
-| T5 | suffix | of Ire | 8 | (10-14)% increased Critical Damage Bonus |
+| T1 | suffix | of Ruin | 58 | (30-34)% increased Critical Hit Chance |
+| T2 | suffix | of Calamity | 44 | (25-29)% increased Critical Hit Chance |
+| T3 | suffix | of Disaster | 30 | (20-24)% increased Critical Hit Chance |
+| T4 | suffix | of Havoc | 20 | (15-19)% increased Critical Hit Chance |
+| T5 | suffix | of Menace | 5 | (10-14)% increased Critical Hit Chance |
 
 ### #% increased Energy Shield Recharge Rate (suffix)
 
@@ -533,18 +533,6 @@ Modifiers that can roll on gloves. One table per mod group (only one mod of a gr
 
 The game's desecrated (veiled) modifiers.
 
-### #% chance for Attack Hits to apply Incision (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect | Only on |
-|---|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (15-25)% chance for Attack Hits to apply Incision | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Bracers |
-
-### #% chance to Daze on Hit (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% chance to Daze on Hit |
-
 ### #% chance to Gain Arcane Surge when you deal a Critical Hit (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
@@ -563,23 +551,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cast Speed when on Full Life | Armour/Energy Shield, Armour/Evasion/Energy Shield, Energy Shield, Evasion/Energy Shield, Golden Bracers |
 
-### #% increased chance to inflict Bleeding (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (20-30)% increased chance to inflict Bleeding |
-
-### #% increased chance to Poison (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (20-30)% increased chance to Poison |
-
-### #% increased Immobilisation buildup (desecrated suffix)
+### #% increased Immobilisation Buildup (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect | Only on |
 |---|---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% increased Immobilisation buildup | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Golden Bracers |
+| T1 | desecrated suffix | of Amanamu | 65 | (10-20)% increased Immobilisation Buildup | Armour/Evasion, Armour/Evasion/Energy Shield, Evasion, Evasion/Energy Shield, Golden Bracers |
 
 ### #% increased Magnitude of Ailments you inflict (desecrated suffix)
 

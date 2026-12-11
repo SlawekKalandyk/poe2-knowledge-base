@@ -1,12 +1,12 @@
 # Vaulting Impact
 
 Skill gem · Tier 5 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, AoE, Melee, Slam, Physical, Duration, Travel, Payoff
+Tags: Attack, Melee, Slam, AoE, Physical, Duration, Travel, Payoff
 Weapon: Quarterstaff
 
 Leap forward and Slam the ground, sending out a shockwave. The shockwave applies Broken Stance to Dazed enemies, causing any Hits against those enemies to deal extra damage.
 
-- +1 second to Total Attack Time
+- Minimum Use Time is 0.6 seconds
 - Cannot inflict Daze
 - Impact radius is 2.4 metres
 
@@ -37,5 +37,4 @@ Leap forward and Slam the ground, sending out a shockwave. The shockwave applies
 
 - Attack damage: 160% of base
 - Applies Broken Stance on Hit against Dazed enemies
-- Broken Stance has 60 second duration, or until Daze is removed
 - Broken Stance is removed after the affected enemy takes 10 Hits

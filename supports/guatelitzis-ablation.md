@@ -8,7 +8,7 @@ Supports skills of type: Offering
 Adds skill types: GeneratesCharges
 No tier: not cut from an uncut gem
 
-Supports Offering Skills. Supported Skills Sacrifice a portion of your life on use. While Offering spikes from Supported Skills persist, you are periodically granted a Power Charge. When spikes from Supported Skills die, Regenerate a percentage of your maximum Life and Mana per second based on the duration the Offering persisted.
+Supports Offering Skills, causing them to Sacrifice a portion of your life. While Offering spikes from Supported Skills persist, you are periodically granted a Power Charge. When spikes from Supported Skills die, you Regenerate a percentage of your maximum Life and Mana per second based on the duration the Offering persisted.
 
 > Young Guatelitzi was found moving among the prisoners,
 > preparing their living bodies for sacrifice. The High Priests

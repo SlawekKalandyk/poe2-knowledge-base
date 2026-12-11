@@ -15,7 +15,7 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | Exalted Orb | Augments a Rare item with a new random modifier | Right click this item then left click a rare item to apply it. Rare items can have up to six random modifiers. | 20 |
 | Chaos Orb | Removes a random modifier and augments a Rare item with a new random modifier | Right click this item then left click a rare item to apply it. | 20 |
 | Vaal Orb | Modifies an item unpredictably and Corrupts it | Right click this item then left click an item to corrupt it. Corrupted items cannot be modified again. | 20 |
-| Fracturing Orb | Fracture a random modifier on a rare item with at least 4 modifiers, locking it in place. | Right click this item then left click a rare item to apply it. Cannot be used on Fractured items. | 20 |
+| Fracturing Orb | Fracture a random modifier on a rare item with at least 4 Fracturable modifiers,  locking it in place. | Right click this item then left click a rare item to apply it. Cannot be used on Fractured items. | 20 |
 | Divine Orb | Randomises the numeric values of modifiers on an item | Right click this item then left click an item to apply it. | 10 |
 | Mirror of Kalandra | Creates a Mirrored copy of an item | Right click this item then left click an equipable non-unique item to apply it. Mirrored copies cannot be modified. | 10 |
 | Arcanist's Etcher | Improves the quality of a wand, staff or sceptre | Right click this item then left click a wand, staff or sceptre to apply it. | 20 |
@@ -64,8 +64,8 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | Omen of Dextral Erasure | While this item is active in your inventory your next Chaos Orb will remove only suffix modifiers | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Omen of Whittling | While this item is active in your inventory your next Chaos Orb will remove the lowest level modifier | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Omen of Resurgence | While this item is active in your inventory fully recover your Life, Mana and Energy Shield when you reach Low Life | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
-| Omen of Amelioration | While this item is active in your inventory will prevent 75% of Experience loss when you die | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
-| Omen of Refreshment | While this item is active in your inventory will fully recover your flask and charm charges when you reach Low Life | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
+| Omen of Amelioration | While this item is active in your inventory prevent 75% of Experience loss when you die | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
+| Omen of Refreshment | While this item is active in your inventory fully recover your flask and charm charges when you reach Low Life | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
 | Omen of the Hunt | While this item is active in your inventory the next Possessed monster you kill will Release and manifest all Azmeri Spirits | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
 | Omen of Answered Prayers | While this item is active in your inventory the next Shrine you click on will grant an additional Effect | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
 | Omen of Secret Compartments | While this item is active in your inventory the next Strongbox you click on will be reopenable | Right click this item in your inventory to set it to be active. This item is consumed when triggered. Only one Omen can be triggered from combat in each instance. | 10 |
@@ -82,8 +82,8 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | Omen of Chaotic Rarity | While this item is active in your inventory your next Chaos Orb will replace all Modifiers on a Waystone with Modifiers that do not grant Item Rarity | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Omen of Chaotic Quantity | While this item is active in your inventory your next Chaos Orb will replace all Modifiers on a Waystone with Modifiers that do not grant Pack Size | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Omen of Chaotic Monsters | While this item is active in your inventory your next Chaos Orb will replace all Modifiers on a Waystone with Modifiers that do not grant Monster Rarity | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
-| Omen of Dextral Crystallisation | While this item is active in your inventory your next Perfect or Corrupted Essence will remove only Suffix modifiers | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
-| Omen of Sinistral Crystallisation | While this item is active in your inventory your next Perfect or Corrupted Essence will remove only Prefix modifiers | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
+| Omen of Dextral Crystallisation | While this item is active in your inventory your next  Alloy, Perfect or Corrupted Essence will remove only Suffix modifiers | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
+| Omen of Sinistral Crystallisation | While this item is active in your inventory your next  Alloy, Perfect or Corrupted Essence will remove only Prefix modifiers | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Omen of Catalysing Exaltation | While this item is active in your inventory your next Exalted Orb will consume all Catalyst Quality to increase the chance of the corresponding type of Modifier | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Head of the King |  | Bring this proof of your victory to Aoife in Caer Tarth. | 1 |
 | Call of the Shadows |  | Attach five of this item to the effigy in Caer Tarth to be able to perform the Rite of the Nameless. | 5 |
@@ -154,7 +154,7 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | Name | Effect | How to use | Stack |
 |---|---|---|---|
 | Simulacrum Splinter |  | Combine 300 Splinters to create a Simulacrum. | 300 |
-| Simulacrum | Adds the Simulacrum to a Map | Right click this item then left click an Endgame World Area affected by at least 100% Delirousness to apply it. | 1 |
+| Simulacrum | Adds the Simulacrum to a Map | Right click this item then left click an Endgame World Area affected by at least 100% Deliriousness to apply it. | 1 |
 | Diluted Liquid Ire | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
 | Diluted Liquid Guilt | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
 | Diluted Liquid Greed | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
@@ -177,10 +177,10 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | Ancient Concentrated Liquid Isolation | Removes a random modifer and Augments a Rare Time-Lost Jewel with a new guaranteed Crafted modifier | Right click this item then left click a Rare Time-Lost Jewel to apply it. | 10 |
 | Potent Liquid Melancholy | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
 | Potent Liquid Ferocity | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
-| Potent Liquid Contempt | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
+| Potent Liquid Contempt | Removes a random modifer and Augments a Rare Basic Jewel with a new guaranteed Crafted Fractured modifier | Can be used at The Withered Willow to Instil Amulets with a Notable Passive Skill. Right click this item then left click a Rare Jewel to apply it. | 10 |
 | Ancient Potent Liquid Melancholy | Removes a random modifer and Augments a Rare Time-Lost Jewel with a new guaranteed Crafted modifier | Right click this item then left click a Rare Time-Lost Jewel to apply it. | 10 |
 | Ancient Potent Liquid Ferocity | Removes a random modifer and Augments a Rare Time-Lost Jewel with a new guaranteed Crafted modifier | Right click this item then left click a Rare Time-Lost Jewel to apply it. | 10 |
-| Ancient Potent Liquid Contempt | Removes a random modifer and Augments a Rare Time-Lost Jewel with a new guaranteed Crafted modifier | Right click this item then left click a Rare Time-Lost Jewel to apply it. | 10 |
+| Ancient Potent Liquid Contempt | Removes a random modifer and Augments a Rare Time-Lost Jewel with a new guaranteed Crafted Fractured modifier | Right click this item then left click a Rare Time-Lost Jewel to apply it. | 10 |
 | Raven's Reflection |  | Bring this to the Mirror in the Withered Willow. | 1 |
 
 ## Expedition
@@ -212,10 +212,10 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | Vorana's Saga | While this item is active in your inventory your next Logbook guarantees a Vorana encounter in the revealed Biome | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Uhtred's Saga | While this item is active in your inventory your next Logbook guarantees an Uhtred encounter in the revealed Biome | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
 | Olroth's Saga | While this item is active in your inventory your next Logbook guarantees an Olroth encounter in the revealed Biome | Right click this item in your inventory to set it to be active. This item is consumed when triggered. | 10 |
-| Blazing Flux | Transforms all Cold and Lightning Resistance modifiers on an item to equivalent Fire Resistance modifiers | Right click this item then left click on a magic or rare item to apply it. | 10 |
-| Chilling Flux | Transforms all Fire and Lightning Resistance modifiers on an item to equivalent Cold Resistance modifiers | Right click this item then left click on a magic or rare item to apply it. | 10 |
-| Crackling Flux | Transforms all Fire and Cold Resistance modifiers on an item to equivalent Lightning Resistance modifiers | Right click this item then left click on a magic or rare item to apply it. | 10 |
-| Void Flux | Transforms all Fire, Cold and Lightning Resistance modifiers on an item to equivalent Chaos resistance modifiers | Right click this item then left click on a magic or rare item to apply it. | 10 |
+| Blazing Flux | Transforms a random Cold or Lightning Resistance modifier on an item to an equivalent Fire Resistance modifier | Right click this item then left click on a magic or rare item to apply it. | 10 |
+| Chilling Flux | Transforms a random Fire or Lightning Resistance modifier on an item to an equivalent Cold Resistance modifier | Right click this item then left click on a magic or rare item to apply it. | 10 |
+| Crackling Flux | Transforms a random Fire or Cold Resistance modifier on an item to an equivalent Lightning Resistance modifier | Right click this item then left click on a magic or rare item to apply it. | 10 |
+| Void Flux | Transforms a random Fire, Cold or Lightning Resistance modifier on an item to an equivalent Chaos resistance modifier | Right click this item then left click on a magic or rare item to apply it. | 10 |
 | The Triskelion Reforged |  | Travel to the Ruins of Kingsmarch and speak to Makoru to reach the Fallen Star where this item can be used. | 1 |
 | Shattered Triskelion |  | Can be repaired at the Verisium Anvil. | 1 |
 | Liquid Verisium | Immediately start a Runic Remnant Encounter with a random Runic Inscription | Right click this item then left click a Runic Remnant to apply it. | 20 |
@@ -240,7 +240,7 @@ Currency items by stash tab, in the game's stash tab order: what each does and h
 | The Triskelion Reforged |  | Travel to the Ruins of Kingsmarch and speak to Makoru to reach the Fallen Star where this item can be used. | 1 |
 | Kulemak's Invitation |  | Something awaits you in the Well. | 1 |
 | Breachstone |  | Required to reveal Breach Strongholds on the Atlas. | 1 |
-| Simulacrum | Adds the Simulacrum to a Map | Right click this item then left click an Endgame World Area affected by at least 100% Delirousness to apply it. | 1 |
+| Simulacrum | Adds the Simulacrum to a Map | Right click this item then left click an Endgame World Area affected by at least 100% Deliriousness to apply it. | 1 |
 | Call of the Shadows |  | Attach five of this item to the effigy in Caer Tarth to be able to perform the Rite of the Nameless. | 5 |
 | An Audience with the King |  | Required to reveal the Crux of Nothingness on the Atlas. | 1 |
 | Origin Spark |  | Can be combined with the Origin Cradle within the Tower of Origins | 1 |

@@ -1,7 +1,7 @@
 # Elemental Expression
 
 Granted skill · Attributes: none
-Tags: Spell, AoE, Projectile, Trigger, Lightning, Cold, Fire, Chaining
+Tags: Attack, Trigger, Projectile, AoE, Lightning, Cold, Fire, Chaining
 Granted by: ...and Scatter Them to the Winds (Invoker ascendancy)
 
 Create a fiery explosion, an arcing bolt of lightning, or an icy wave of projectiles. The chance for an explosion is proportional to your Strength, for a bolt proportional to your Dexterity, and for a wave proportional to your Intelligence.
@@ -35,87 +35,87 @@ Cooldown 0.25 s
 
 ## Fiery Explosion
 
-- Critical hit chance: 7%
+- Converts 100% of Physical damage to Fire damage
 - Explosion radius is 3.6 metres
 
-| Level | Req. level | Deals # to # Fire Damage |
+| Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 8 / 12 |
-| 2 | 3 | 11 / 16 |
-| 3 | 6 | 15 / 22 |
-| 4 | 10 | 19 / 29 |
-| 5 | 14 | 25 / 37 |
-| 6 | 18 | 30 / 45 |
-| 7 | 22 | 37 / 55 |
-| 8 | 26 | 44 / 66 |
-| 9 | 31 | 52 / 78 |
-| 10 | 36 | 61 / 91 |
-| 11 | 41 | 71 / 106 |
-| 12 | 46 | 82 / 124 |
-| 13 | 52 | 95 / 143 |
-| 14 | 58 | 110 / 165 |
-| 15 | 64 | 126 / 189 |
-| 16 | 66 | 144 / 216 |
-| 17 | 72 | 165 / 247 |
-| 18 | 78 | 188 / 282 |
-| 19 | 84 | 214 / 321 |
-| 20 | 90 | 244 / 366 |
+| 1 |  | 95% of base |
+| 2 | 3 | 105% of base |
+| 3 | 6 | 115% of base |
+| 4 | 10 | 125% of base |
+| 5 | 14 | 135% of base |
+| 6 | 18 | 145% of base |
+| 7 | 22 | 156% of base |
+| 8 | 26 | 165% of base |
+| 9 | 31 | 173% of base |
+| 10 | 36 | 182% of base |
+| 11 | 41 | 191% of base |
+| 12 | 46 | 201% of base |
+| 13 | 52 | 211% of base |
+| 14 | 58 | 221% of base |
+| 15 | 64 | 232% of base |
+| 16 | 66 | 244% of base |
+| 17 | 72 | 256% of base |
+| 18 | 78 | 269% of base |
+| 19 | 84 | 282% of base |
+| 20 | 90 | 296% of base |
 
 ## Icy Wave
 
-- Critical hit chance: 12%
+- Converts 100% of Physical damage to Cold damage
 - Pierces all Targets
 - Fires 3 Projectiles
 
-| Level | Req. level | Deals # to # Cold Damage |
+| Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 7 / 10 |
-| 2 | 3 | 9 / 14 |
-| 3 | 6 | 12 / 18 |
-| 4 | 10 | 16 / 24 |
-| 5 | 14 | 20 / 30 |
-| 6 | 18 | 25 / 37 |
-| 7 | 22 | 30 / 45 |
-| 8 | 26 | 36 / 54 |
-| 9 | 31 | 42 / 64 |
-| 10 | 36 | 50 / 75 |
-| 11 | 41 | 58 / 87 |
-| 12 | 46 | 68 / 101 |
-| 13 | 52 | 78 / 117 |
-| 14 | 58 | 90 / 135 |
-| 15 | 64 | 103 / 155 |
-| 16 | 66 | 118 / 177 |
-| 17 | 72 | 135 / 203 |
-| 18 | 78 | 154 / 231 |
-| 19 | 84 | 176 / 264 |
-| 20 | 90 | 200 / 300 |
+| 1 |  | 75% of base |
+| 2 | 3 | 82% of base |
+| 3 | 6 | 91% of base |
+| 4 | 10 | 99% of base |
+| 5 | 14 | 107% of base |
+| 6 | 18 | 115% of base |
+| 7 | 22 | 123% of base |
+| 8 | 26 | 130% of base |
+| 9 | 31 | 137% of base |
+| 10 | 36 | 144% of base |
+| 11 | 41 | 151% of base |
+| 12 | 46 | 158% of base |
+| 13 | 52 | 166% of base |
+| 14 | 58 | 175% of base |
+| 15 | 64 | 183% of base |
+| 16 | 66 | 192% of base |
+| 17 | 72 | 202% of base |
+| 18 | 78 | 212% of base |
+| 19 | 84 | 223% of base |
+| 20 | 90 | 234% of base |
 
 ## Arcing Bolt
 
-- Critical hit chance: 9%
+- Converts 100% of Physical damage to Lightning damage
 - Chains 7 times
 
-| Level | Req. level | Deals # to # Lightning Damage |
+| Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 3 / 16 |
-| 2 | 3 | 4 / 21 |
-| 3 | 6 | 5 / 29 |
-| 4 | 10 | 7 / 38 |
-| 5 | 14 | 8 / 48 |
-| 6 | 18 | 10 / 59 |
-| 7 | 22 | 13 / 72 |
-| 8 | 26 | 15 / 86 |
-| 9 | 31 | 18 / 101 |
-| 10 | 36 | 21 / 119 |
-| 11 | 41 | 24 / 139 |
-| 12 | 46 | 28 / 161 |
-| 13 | 52 | 33 / 186 |
-| 14 | 58 | 38 / 214 |
-| 15 | 64 | 43 / 246 |
-| 16 | 66 | 50 / 282 |
-| 17 | 72 | 57 / 322 |
-| 18 | 78 | 65 / 368 |
-| 19 | 84 | 74 / 419 |
-| 20 | 90 | 84 / 477 |
+| 1 |  | 85% of base |
+| 2 | 3 | 93% of base |
+| 3 | 6 | 103% of base |
+| 4 | 10 | 112% of base |
+| 5 | 14 | 121% of base |
+| 6 | 18 | 130% of base |
+| 7 | 22 | 139% of base |
+| 8 | 26 | 148% of base |
+| 9 | 31 | 155% of base |
+| 10 | 36 | 163% of base |
+| 11 | 41 | 171% of base |
+| 12 | 46 | 179% of base |
+| 13 | 52 | 188% of base |
+| 14 | 58 | 198% of base |
+| 15 | 64 | 208% of base |
+| 16 | 66 | 218% of base |
+| 17 | 72 | 229% of base |
+| 18 | 78 | 240% of base |
+| 19 | 84 | 252% of base |
+| 20 | 90 | 265% of base |
 
 At 20% quality: 20% increased Cooldown Recovery Rate

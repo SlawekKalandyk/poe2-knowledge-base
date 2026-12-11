@@ -6,10 +6,9 @@ Granted by: The Unborn Lich (unique Ravenous Staff)
 
 Conjure a horrific skull rising from the lightless depths to bite your enemies dealing high damage at target location and leaving Withering Ground in its wake. Targeting close to you will cause you to jump back as you cast.
 
-Cast time 1 s · Cooldown 8 s
+Cast time 2.4 s · Cooldown 8 s
 
 - Critical hit chance: 15%
-- +1 second to Total Cast Time
 - Withered lasts 10 seconds
 - Emergence radius is 2.8 metres
 - Withering Ground duration is 8 seconds

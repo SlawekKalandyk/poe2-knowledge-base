@@ -1,7 +1,7 @@
 # Poisonburst Arrow
 
 Skill gem · Tier 1 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Chaos, Duration, Repeatable
+Tags: Attack, Projectile, AoE, Chaos, Duration, Repeatable
 Weapon: Bow
 
 Fire a virulent arrow that creates a burst of Poison on hit, affecting all enemies in an area.
@@ -32,8 +32,8 @@ Fire a virulent arrow that creates a burst of Poison on hit, affecting all enemi
 ## Poison Burst
 
 - Poison inflicted by this Skill is affected by Modifiers to Skill Effect Duration
-- Does not Hit, but Poisons enemies as though Hitting them
-- Poison duration is 3 seconds
+- Does not Hit, but Poisons targets as though Hitting them
+- Poison duration is 4 seconds
 
 | Level | Req. level | Burst radius is # metres |
 |---|---|---|

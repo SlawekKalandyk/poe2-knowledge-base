@@ -1,14 +1,13 @@
 # Ice-Tipped Arrows
 
-Skill gem · Tier 5 · Attributes: Dexterity 100%
-Tags: Spell, Attack, Buff, AoE, Projectile, Trigger, Cold, Duration
+Skill gem · Tier 9 · Attributes: Dexterity 100%
+Tags: Spell, Attack, Buff, Trigger, Projectile, AoE, Cold, Duration, Fragment
 Weapon: SpearBow
 
-Ready your active Bow or Spear, Empowering your next Repeatable Bow or Projectile Spear Attacks to Convert Physical Damage to Cold Damage and Trigger Ice Fragments on Hit. This Skill's cooldown can be bypassed by expending a Frenzy Charge. Cannot Empower Sustained Skills.
+Ready your active Bow or Spear, Empowering your next Repeatable Bow or Projectile Spear Attacks to Convert Physical Damage to Cold Damage and Trigger Ice Fragments on Hit at most once per enemy per Skill use. This Skill's cooldown can be bypassed by expending a Frenzy Charge. Cannot Empower Sustained Skills.
 
 Cast time 0.7 s · Cooldown 12 s
 
-- Maximum Buff duration is 20 seconds
 - Empowers 4 Attacks
 
 | Level | Req. level | Cost |
@@ -38,12 +37,14 @@ At 20% quality: 10% increased Cooldown Recovery Rate
 
 ## Also grants: Ice Fragments
 
+Projectiles which explode to deal Attack Cold Damage in an area after a short delay.
+
 Cooldown 0.15 s
 
 - Detonation Time is 2.5 seconds
-- 50% more Projectile Speed
 - Converts 100% of Physical damage to Cold damage
 - Fires 5 Projectiles
+- 50% more Projectile Speed
 - Explosion radius is 1.8 metres
 
 | Level | Req. level | Attack damage |

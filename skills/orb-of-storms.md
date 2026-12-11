@@ -1,6 +1,6 @@
 # Orb of Storms
 
-Skill gem · Tier 3 · Attributes: Intelligence 100%
+Skill gem · Tier 5 · Attributes: Intelligence 100%
 Tags: Spell, AoE, Sustained, Lightning, Duration, Chaining, Orb, Remnant, Repeatable
 
 Create an Orb of electricity that fires Chaining Lightning bolts at nearby enemies. The Orb leaves behind a Lightning Infusion Remnant when it expires.
@@ -10,6 +10,7 @@ Cast time 0.8 s
 - Critical hit chance: 10%
 - Fires a bolt every 4 seconds, and when you
 - cast a Spell near the Orb
+- Infusion Remnants you create can be collected from any distance
 - Orb expires after firing 6 bolts
 - Orb radius is 3.6 metres
 - Orb duration is 12 seconds

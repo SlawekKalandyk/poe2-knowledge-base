@@ -1,7 +1,7 @@
 # Detonate Minion
 
 Granted skill · Attributes: Dexterity 100%
-Tags: Attack, AoE, Fire
+Tags: Attack, AoE, Fire, Detonator
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
 Detonate an allied Minion whose current Life is below a threshold, dealing heavy Attack damage to nearby enemies.
@@ -9,8 +9,8 @@ Detonate an allied Minion whose current Life is below a threshold, dealing heavy
 Cooldown 3 s
 
 - Attack damage: 300% of base
-- Converts 100% of Physical damage to Fire damage
 - Deals additional Fire damage equal to 8% of Minion's maximum Life
+- Converts 100% of Physical damage to Fire damage
 - Explosion radius is 2.4 metres
 
 | Level | Req. level | Can target Minions with # Life or less |

@@ -1,7 +1,7 @@
 # Firebolt
 
 Granted skill · Attributes: Intelligence 100%
-Tags: Spell, AoE, Projectile, Fire, Repeatable
+Tags: Spell, Projectile, AoE, Fire, Repeatable
 Granted by: Staves bases (implicit); Dusk Vigil (unique Ashen Staff)
 
 Launch a fiery Projectile towards a target. The Projectile explodes on impact, damaging foes in a small area.

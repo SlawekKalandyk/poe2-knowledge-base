@@ -27,20 +27,20 @@
 | Jingling Focus | Lv 51, 73 Int | 47 | 1 |  |
 | Runeforged Whorl Focus | Lv 51, 73 Int | 47 | 1 |  |
 | Whorl Focus | Lv 51, 73 Int | 47 | 1 |  |
-| Elegant Focus | Lv 52, 74 Int | 47 | 1 |  |
-| Runeforged Elegant Focus | Lv 52, 74 Int |  | 1 |  |
 | Arrayed Focus | Lv 54, 77 Int | 49 | 1 |  |
+| Attuned Focus | Lv 54, 77 Int | 49 | 1 |  |
 | Runeforged Arrayed Focus | Lv 54, 77 Int | 43 | 1 |  |
-| Attuned Focus | Lv 57, 81 Int | 51 | 1 |  |
-| Runeforged Attuned Focus | Lv 57, 81 Int |  | 1 |  |
+| Runeforged Elegant Focus | Lv 54, 77 Int | 49 | 1 |  |
+| Radiant Focus | Lv 57, 81 Int | 51 | 1 |  |
+| Runeforged Attuned Focus | Lv 57, 81 Int | 46 | 1 |  |
 | Cultist Focus | Lv 59, 83 Int | 52 | 1 |  |
 | Runeforged Cultist Focus | Lv 59, 83 Int | 50 | 1 |  |
 | Hallowed Focus | Lv 61, 86 Int | 57 | 1 |  |
+| Oracular Focus | Lv 61, 86 Int | 54 | 1 |  |
 | Runeforged Hallowed Focus | Lv 61, 86 Int | 43 | 1 |  |
+| Runeforged Magus Focus | Lv 61, 86 Int | 43 | 1 |  |
 | Druidic Focus | Lv 65, 91 Int | 62 | 1 |  |
-| Magus Focus | Lv 65, 91 Int | 56 | 1 |  |
 | Runeforged Druidic Focus | Lv 65, 91 Int | 55 | 1 |  |
-| Runeforged Magus Focus | Lv 65, 91 Int |  | 1 |  |
 | Leyline Focus | Lv 70, 99 Int | 71 | 1 |  |
 | Runeforged Leyline Focus | Lv 70, 99 Int | 47 | 1 |  |
 | Runeforged Sacred Focus | Lv 75, 107 Int | 68 | 1 |  |

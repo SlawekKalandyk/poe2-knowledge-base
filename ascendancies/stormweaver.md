@@ -45,7 +45,7 @@ Path: Mana Regeneration (12% increased Mana Regeneration Rate)
 - Trigger Elemental Storm on Critical Hit with Spells
 - Grants Skill: [Elemental Storm](../skills/elemental-storm.md)
 
-Path: Spell Critical Chance (12% increased Critical Hit Chance for Spells)
+Path: Spell Critical Damage (20% increased Critical Spell Damage Bonus)
 
 ## Shaper of Winter
 
@@ -70,4 +70,4 @@ Path: Mana Regeneration (12% increased Mana Regeneration Rate) → Constant Gale
 
 - +2 to Limit for Elemental Skills
 
-Path: Spell Critical Chance (12% increased Critical Hit Chance for Spells) → Tempest Caller (Trigger Elemental Storm on Critical Hit with Spells; Grants Skill: Elemental Storm) → Spell Critical Chance (12% increased Critical Hit Chance for Spells)
+Path: Spell Critical Damage (20% increased Critical Spell Damage Bonus) → Tempest Caller (Trigger Elemental Storm on Critical Hit with Spells; Grants Skill: Elemental Storm) → Spell Critical Damage (20% increased Critical Spell Damage Bonus)

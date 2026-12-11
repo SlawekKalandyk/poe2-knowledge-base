@@ -7,7 +7,7 @@ Support family: Hulking Minions
 Supports skills of type: Companion
 No tier: not cut from an uncut gem
 
-Supports Skills which summon Companions causing them to be Gigantic and gain Evasion and Deflection based on your own.
+Supports Skills which summon Companions, causing them to be Gigantic and gain Evasion and Deflection based on your own.
 
 > In his roiling fog, their fear becomes form.
 > Dark truths unveiled by a shroud. They see only

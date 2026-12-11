@@ -1,5 +1,7 @@
 # Valour
 
-Valour is used to fuel Banner Skills. Killing an enemy with an Attack generates 1 Valour, and Banners passively gain 1 Valour per second while a Unique enemy is in your Presence. You can only gain Valour once every 0.5 seconds, and a Banner skill cannot gain Valour while its Banner is placed.
+Valour grants 1% more Armour and Evasion per 1 Valour. By default, you have 40 maximum Valour. 
 
-Each Banner has 50 maximum Valour by default. If you have multiple Banner skills active, each gains Valour separately.
+While you have Valour, you may not gain Rage or Darkness. Any Valour gained while you have Rage instead removes an equal amount of Rage, and the same is true for Darkness.
+
+All Valour is lost if you have not gained or consumed Valour in the last 20 seconds.

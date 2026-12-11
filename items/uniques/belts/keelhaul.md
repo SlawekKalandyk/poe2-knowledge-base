@@ -3,11 +3,11 @@
 Unique belts · Base: Linen Belt
 
 Implicit:
-- (20-30)% increased Mana Recovery from Flasks
 - Has (1-3) Charm Slot
+- (30-40)% increased Mana Recovery from Flasks
 
 Mods:
-- (-25-25)% reduced Flask Life Recovery rate
-- (-25-25)% reduced Flask Mana Recovery rate
-- Life Flasks gain 0.25 charges per Second
-- Mana Flasks gain 0.25 charges per Second
+- 50% reduced Flask Life Recovery rate
+- 50% reduced Flask Mana Recovery rate
+- Life Flasks gain (1-2) charges per Second
+- Mana Flasks gain (1-2) charges per Second

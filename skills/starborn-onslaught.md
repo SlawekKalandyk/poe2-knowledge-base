@@ -1,16 +1,16 @@
 # Starborn Onslaught
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Melee, Slam, Physical, Cold, Duration
+Tags: Attack, Melee, Slam, AoE, Physical, Cold, Duration, Conditional
 Weapon: Two Hand Mace
 Granted by: Twisted Empyrean (unique Aberrant Sledge)
 
 Build up Glory by Freezing or Chilling enemies. When you have maximum Glory you may jump backwards loosing your Mace with the force of a falling comet onto your target. The impact releases Fissures and causes stars to fall in the area for a brief period.
 
-- Converts 70% of Physical damage to Cold damage
 - Creates 3 fissures
-- +1.2 seconds to Total Attack Time
 - Requires 20 Glory to use
+- Converts 70% of Physical damage to Cold damage
+- Aftershocks deal 70% less damage
 - Fissures branch 2 times
 - Impact radius is 2.5 metres
 - +8 seconds to Fissure duration
@@ -67,7 +67,5 @@ Build up Glory by Freezing or Chilling enemies. When you have maximum Glory you 
 | 18 | 78 | 294% of base |
 | 19 | 84 | 306% of base |
 | 20 | 90 | 319% of base |
-
-Cost: 0 Mana
 
 At 20% quality: Calls down 4 Stars

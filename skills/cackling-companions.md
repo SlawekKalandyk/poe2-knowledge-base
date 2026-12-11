@@ -1,10 +1,10 @@
 # Cackling Companions
 
 Granted skill · Attributes: none
-Tags: Minion, Companion, Persistent, Physical
+Tags: Minion, Companion, Persistent, Physical, Pack
 Granted by: Hysseg's Claw (unique Familial Talisman)
 
-Activate to summon a cackle of Hyena Companions. The cackle is treated as a single Companion for effects that count or limit Companions, regardless of the number of Hyenas in the cackle. Hyenas whoop when they first appear, Hindering nearby enemies, and have a chance to Maim enemies they Hit.
+Activate to summon a Pack of Hyena Companions. Hyenas whoop when they first appear, Hindering nearby enemies, and have a chance to Maim enemies they Hit.
 
 Cast time 1 s
 

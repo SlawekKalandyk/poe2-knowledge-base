@@ -5,11 +5,11 @@ Tags: Support, Lineage, Spell, AoE
 Lineage support
 Support family: Spell Echo
 Supports skills of type: Cascadable
-Can't support: Cooldown + not SupportedByZarokh or UsedByProxy or Triggered or Persistent or Channel or Attack
+Can't support: Cooldown + not SupportedByZarokh or UsedByProxy or Triggered or Persistent or Channel or Attack or CannotHaveCooldown
 Adds skill types: Cooldown or SupportedByZarokh
 No tier: not cut from an uncut gem
 
-Supports Cascadable Spells you cast yourself. Supported Spells Echo thrice, but are given a Cooldown. Cannot support skills which already have a Cooldown.
+Supports Cascadable Spells you cast yourself. Supported Spells Echo thrice, but gain a Cooldown. Cannot Support Skills which already have a Cooldown.
 
 > Reliving the same day for all time, Zarokh raged against
 > the moments that made up his prison. There would be

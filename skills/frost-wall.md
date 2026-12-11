@@ -5,7 +5,7 @@ Tags: Spell, AoE, Cold, Duration
 
 Create a wall of Ice Crystals which holds back enemies. The Crystals explode if sufficiently damaged, or if pushed hard enough, damaging nearby enemies. Consumes a Lightning Infusion if possible to add another Lightning explosion if destroyed.
 
-Cast time 0.8 s · Cooldown 5 s (3 uses)
+Cast time 0.8 s · Cooldown 3 s
 
 - Critical hit chance: 11%
 - 50% more Magnitude of Chill inflicted

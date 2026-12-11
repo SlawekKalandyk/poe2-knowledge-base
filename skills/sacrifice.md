@@ -4,12 +4,12 @@ Skill gem · Tier 14 · Attributes: Intelligence 100%
 Tags: Buff, Minion, Persistent
 Granted by: Amulets bases (implicit)
 
-While active, your undead Reviving Minions can be used in place of Corpses by your skills, but your Minions Revive more slowly.
+While active, your Undead Reviving Minions can be used in place of Corpses by your skills, but your Minions Revive more slowly.
 
 Cast time 1 s · Reserves 60 Spirit
 
 - Must be active in both Weapon Sets
-- Skills can use your undead Reviving Minions in
+- Skills can use your Undead Reviving Minions in
 - place of Corpses
 
 | Level | Req. level | Minions Revive #% more slowly |

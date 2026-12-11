@@ -3,12 +3,12 @@
 Support gem · Attributes: Strength 100%
 Tags: Support, Conditional
 Support family: Dauntless
-Supports skills of type: Attack or Damage or CrossbowSkill or CrossbowAmmoSkill
-Can't support: HasUsageCondition + not SupportedByUnmoving or UsedByProxy or Triggered or Persistent
+Supports skills of type: Hit
+Can't support: HasUsageCondition + not SupportedByUnmoving or UsedByProxy or Triggered or Persistent or CannotHaveUsageCondition
 Adds skill types: HasUsageCondition or SupportedByUnmoving
 No tier: not cut from an uncut gem
 
-Supports Skills you use yourself which can cause Damaging Hits. Supported Skills cannot be used unless you have been stationary for a certain duration, but deal increasingly more damage the longer you are stationary. Cannot support Skills which have a cooldown or another usage Condition.
+Supports any Skill that Hits. Supported Skills cannot be used unless you have been stationary for a certain duration, but deal increasingly more damage the longer you are stationary. Cannot Support Skills which have a Cooldown or an existing Usage Condition.
 
 Cost multiplier 110%
 

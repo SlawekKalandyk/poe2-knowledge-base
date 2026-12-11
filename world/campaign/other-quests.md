@@ -25,3 +25,9 @@ No campaign areas for this act in the game data; only its quests are listed.
 ### Trialmaster's Challenge
 
 ### Explore the Temple
+
+### Shadow Over Ogham
+
+### Sands of Ruin
+
+### Death in the Ranges

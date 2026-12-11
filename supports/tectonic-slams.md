@@ -11,6 +11,6 @@ Supports Slams you use yourself, causing them to create simultaneous Aftershocks
 Cost multiplier 130%
 
 - Supported Skills have 30% less Aftershock area of effect
-- Supported Skills deal 45% less damage with Aftershocks
+- Supported Skills deal 35% less damage with Aftershocks
 - Supported Skills cause 1 additional Aftershock ahead and to each side of the initial area
 - Supported Skills have 15% less Attack Speed

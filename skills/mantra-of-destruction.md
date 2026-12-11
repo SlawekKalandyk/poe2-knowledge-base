@@ -1,7 +1,7 @@
 # Mantra of Destruction
 
 Skill gem · Tier 9 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Buff, Chaos, Duration, Conditional
+Tags: Spell, Buff, Chaos, Conditional
 Weapon: Quarterstaff
 
 Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo, use this skill to Empower your next Quarterstaff Attack, causing it to deal additional Chaos damage. Each kill with the Empowered Attack grants Purple Flames of Chayula for a duration.
@@ -9,8 +9,6 @@ Build Combo by successfully Striking Enemies with other skills. After reaching m
 Cast time 0.6 s
 
 - Requires 8 Combo to use
-- This Skill loses Combo if it generates no Combo for 8 seconds
-- Buff duration is up to 8 seconds, or until your next Attack
 - Purple Flames of Chayula Duration is 20 seconds
 
 | Level | Req. level | Empowered Attack gains #% of Damage as Chaos |

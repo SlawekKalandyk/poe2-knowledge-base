@@ -1,3 +1,5 @@
 # Anaemia
 
-Anaemia is a Debuff that allows more than 10 Corrupted Blood debuffs to be applied to a target. The Magnitude of Anaemia determines how many additional Corrupted Blood stacks to be applied.
+Anaemia is a Debuff that increases the amound of additional Life Loss caused by Corrupted Blood on the target.
+
+The Magnitude of Anaemia is determined by the effect that inflicts it, and it lasts for 60 seconds.

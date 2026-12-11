@@ -3,11 +3,11 @@
 Support gem · Attributes: Intelligence 100%
 Tags: Support, Lineage, Minion, Chaos
 Lineage support
-Support family: Blackblood
+Support family: Kurgal's Leash
 Supports skills of type: CommandsMinions or CommandableMinion
 No tier: not cut from an uncut gem
 
-Supports Commandable Minions causing you and the Supported Minion to gain Unholy Might when you Command them.
+Supports Commandable Minions, causing you and the Supported Minion to gain Unholy Might when you Command them.
 
 > Kurgal's first body was a mere stone golem, enslaved by a
 > collar. He found such ecstasy in the power of dominion,

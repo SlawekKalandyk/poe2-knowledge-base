@@ -8,7 +8,7 @@ Notables in order of distance from the start. "Path" = the passives you must tak
 
 ## Price of Power
 
-- Spells consume a Power Charge if able to deal 40% more Damage
+- Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage
 
 Path: Energy Shield if Consumed Power Charge (30% increased maximum Energy Shield if you've consumed a Power Charge Recently)
 

@@ -1,11 +1,12 @@
 # Pin III
 
-Support gem · Tier 5 · Attributes: Dexterity 100%
+Support gem · Attributes: Dexterity 100%
 Tags: Support, Physical
 Support family: Pin
-Supports skills of type: Attack or Damage or CrossbowAmmoSkill
+Supports skills of type: Hit
+No tier: not cut from an uncut gem
 
-Supports any skill that Hits enemies, allowing its Physical damage to Pin enemies but making it unable to Stun. Pin buildup caused by Supported Skill is lessened, but Pin duration is significantly longer.
+Supports any Skill that Hits, allowing its Physical damage to Pin targets but making it unable to Stun. Pin buildup caused by Supported Skill is lessened, but Pin duration is significantly longer.
 
 - Modifiers to Stun Buildup for Supported Skills instead apply to Pin Buildup
 - Supported Skills cannot cause Stun Buildup

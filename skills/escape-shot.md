@@ -1,14 +1,14 @@
 # Escape Shot
 
 Skill gem · Tier 1 · Attributes: Dexterity 100%
-Tags: Attack, AoE, Projectile, Trigger, Cold
+Tags: Attack, Trigger, Projectile, AoE, Cold, Fragment
 Weapon: Bow
 
-Leap backwards, firing an icy arrow which can Chill or Freeze enemies around the location from which you escaped. This arrow will create Ice Fragments on impact.
+Leap backwards, firing an icy arrow which can Chill or Freeze enemies around the location from which you escaped. This arrow will Trigger Ice Fragments on impact.
 
-- Converts 80% of Physical damage to Cold damage
 - Number of Projectiles cannot be modified
-- +0.7 seconds to Total Attack Time
+- Converts 80% of Physical damage to Cold damage
+- Minimum Use Time is 0.5 seconds
 - Impact radius is 2.4 metres
 
 | Level | Req. level | Cost | Attack damage | #% more Magnitude of Chill inflicted | #% more Freeze Buildup |
@@ -38,9 +38,11 @@ At 20% quality: 120% more Freeze Buildup
 
 ## Also grants: Ice Fragments
 
+Projectiles which explode to deal Attack Cold Damage in an area after a short delay.
+
 - Detonation Time is 2.5 seconds
-- 80% more Projectile Speed
 - Converts 100% of Physical damage to Cold damage
+- 80% more Projectile Speed
 - Explosion radius is 2 metres
 
 | Level | Req. level | Attack damage | Fires # Projectiles |
@@ -48,20 +50,20 @@ At 20% quality: 120% more Freeze Buildup
 | 1 |  | 60% of base | — |
 | 2 | 3 | 66% of base | — |
 | 3 | 6 | 73% of base | — |
-| 4 | 10 | 79% of base | — |
-| 5 | 14 | 85% of base | — |
-| 6 | 18 | 92% of base | — |
-| 7 | 22 | 98% of base | — |
-| 8 | 26 | 104% of base | — |
-| 9 | 31 | 109% of base | 2 |
-| 10 | 36 | 115% of base | 2 |
-| 11 | 41 | 121% of base | 2 |
-| 12 | 46 | 127% of base | 2 |
-| 13 | 52 | 133% of base | 3 |
-| 14 | 58 | 140% of base | 3 |
-| 15 | 64 | 147% of base | 3 |
-| 16 | 66 | 154% of base | 3 |
-| 17 | 72 | 162% of base | 4 |
-| 18 | 78 | 170% of base | 4 |
-| 19 | 84 | 178% of base | 4 |
-| 20 | 90 | 187% of base | 4 |
+| 4 | 10 | 80% of base | — |
+| 5 | 14 | 87% of base | — |
+| 6 | 18 | 94% of base | — |
+| 7 | 22 | 102% of base | — |
+| 8 | 26 | 109% of base | — |
+| 9 | 31 | 116% of base | 2 |
+| 10 | 36 | 123% of base | 2 |
+| 11 | 41 | 131% of base | 2 |
+| 12 | 46 | 140% of base | 2 |
+| 13 | 52 | 149% of base | 3 |
+| 14 | 58 | 160% of base | 3 |
+| 15 | 64 | 171% of base | 3 |
+| 16 | 66 | 183% of base | 3 |
+| 17 | 72 | 197% of base | 4 |
+| 18 | 78 | 211% of base | 4 |
+| 19 | 84 | 227% of base | 4 |
+| 20 | 90 | 245% of base | 4 |

@@ -6,7 +6,7 @@ Support family: Feeding Frenzy
 Supports skills of type: CreatesMinion
 Can't support: MinionsAreUndamagable
 
-Supports skills which create Minions, making them deal and take more damage. Cannot support skills which create undamageable Minions.
+Supports Skills which create damageable Minions, making those Minions both deal and take more damage.
 
 - Minions from Supported Skills deal 30% more Damage
 - Minions from Supported Skills take 20% more Damage

@@ -9,8 +9,8 @@ Launch icy Projectiles in a sweeping arc. Multiple Projectiles can hit the same 
 Cast time 1.2 s
 
 - Critical hit chance: 11%
-- 100% more Freeze Buildup
 - Fires 5 Projectiles
+- 100% more Freeze Buildup
 
 | Level | Req. level | Deals # to # Cold Damage |
 |---|---|---|

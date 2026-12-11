@@ -1,15 +1,14 @@
 # Devour
 
 Skill gem · Tier 5 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Shapeshift, Wyvern, AoE, Melee, Slam
+Tags: Attack, Shapeshift, Wyvern, Melee, Slam, AoE
 Weapon: Talisman
 
 Shapeshift into a Wyvern and devour a Corpse or Cullable enemy, and additional nearby Corpses. For each enemy or corpse devoured, you regenerate life and gain a Power Charge. If the target is far enough away, you will leap to them and damage nearby enemies where you land. Targeting nearby enemies or corpses will not perform a leap or a Slam.
 
 Attack speed 170% of base
 
-- Up to +0.5 seconds to Total
-- Attack Time based on distance travelled
+- Up to +0.5 seconds to Attack Time based on distance travelled
 - Impact radius is 1.8 metres
 - Corpse consumed over 1 second
 - Consumes up to 2 additional Corpses near the target

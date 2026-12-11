@@ -1,7 +1,7 @@
 # Valako's Charge
 
 Granted skill · Attributes: none
-Tags: Spell, AoE, Trigger, Lightning, Chaining
+Tags: Spell, Trigger, AoE, Lightning, Chaining
 Granted by: Lightning Coil (unique Ancestral Mail)
 
 While active, taking Lightning damage builds up charge on you. Reaching full charge expends all charge to Trigger this skill, creating a Chaining lightning bolt that arcs to nearby enemies.
@@ -62,7 +62,5 @@ Cooldown 1 s
 | 18 | 78 | 79 / 1497 | 5 |
 | 19 | 84 | 90 / 1706 | 5 |
 | 20 | 90 | 102 / 1942 | 5 |
-
-Cost: 0 Mana
 
 At 20% quality: Chains +2 times

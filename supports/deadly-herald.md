@@ -2,10 +2,10 @@
 
 Support gem · Tier 3 · Attributes: Dexterity 100%
 Tags: Support, Herald
-Support family: Deadly Heralds
+Support family: Deadly Herald
 Supports skills of type: Herald
 
-Supports Herald Skills, making their triggered effects deal more damage at the expense of higher Spirit cost.
+Supports Herald Skills, causing them to deal more damage.
 
 Reserves 20 Spirit
 

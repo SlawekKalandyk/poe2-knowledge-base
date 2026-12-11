@@ -16,5 +16,5 @@ Supports Persistent Buff Skills, causing you periodically grant Guard to allies 
 
 Reserves 30 Spirit
 
-- Allies in your Presence gain Guard equal to 10% of your maximum Life for 4 seconds, every 6 seconds while
+- Allies in your Presence gain Guard equal to 10% of your maximum Life for 6 seconds, every 6 seconds while
 - a Supported Skill is active

@@ -9,7 +9,7 @@ No tier: not cut from an uncut gem
 
 Supports Crossbow Skills, causing them to load a bolt into all Crossbow Ammunition on kill.
 
-> Confident their enemy was defenseless, the Keitans brazenly
+> Confident their enemy was defenceless, the Keitans brazenly
 > charged the walls - but Arjun's ammunition supply reports
 > had been... 'inaccurate'... just like everything else Bardiyan.
 

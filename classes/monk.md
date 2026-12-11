@@ -3,7 +3,7 @@
 My life has been naught but discipline and focus, preparing me for this. I fight for the Benevolent Dreamer. Free my hands, and those who seek chaos will fall before me!
 
 - Base attributes: Str 7, Dex 11, Int 11
-- Shares its passive tree start with: Shadow (not a playable class)
+- Shares its passive tree start with: Shadow
 
 ## Ascendancies
 

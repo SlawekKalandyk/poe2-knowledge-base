@@ -1,6 +1,6 @@
 # Endgame
 
-What you will do, you have always done.
+A shattered world awaits redemption.
 
 No campaign areas for this act in the game data; only its quests are listed.
 
@@ -33,6 +33,7 @@ Reward: Atlas Passive Points
 - Weathered Crisis Fragment
 - Origin Cradle
 - Origin Spark
+- Book of Specialisation
 
 ### Ezomyte Infiltration
 
@@ -161,5 +162,14 @@ Reward: Tablet
 ### Arbiter of Divinity
 
 ### Arbiter of Divinity
+
+### The Sovereign of Silas
+
+Reward: Currency
+- Sevira's First Signet
+- Sevira's Second Signet
+- Sevira's Third Signet
+- Waystone (Tier 5)
+- Choose one: Sovereign Iron | Undying Hide | Eternal Gold
 
 ### Confirm Hideout Submission

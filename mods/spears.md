@@ -114,6 +114,12 @@ Modifiers that can roll on spears. One table per mod group (only one mod of a gr
 | T8 | prefix | Burnished | 8 | Adds (4-6) to (7-11) Physical Damage |
 | T9 | prefix | Glinting | 1 | Adds (1-2) to (4-5) Physical Damage |
 
+### #% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Frenzy | 50 | (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge |
+
 ### #% increased Attack Speed (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -127,16 +133,23 @@ Modifiers that can roll on spears. One table per mod group (only one mod of a gr
 | T7 | suffix | of Ease | 11 | (8-10)% increased Attack Speed |
 | T8 | suffix | of Skill | 1 | (5-7)% increased Attack Speed |
 
-### #% increased Stun Duration (suffix)
+### #% increased Critical Hit Chance (suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | suffix | of the Concussion | 71 | (27-30)% increased Stun Duration |
-| T2 | suffix | of Staggering | 58 | (23-26)% increased Stun Duration |
-| T3 | suffix | of Slamming | 44 | (20-22)% increased Stun Duration |
-| T4 | suffix | of Stunning | 30 | (17-19)% increased Stun Duration |
-| T5 | suffix | of Dazing | 18 | (14-16)% increased Stun Duration |
-| T6 | suffix | of Impact | 5 | (11-13)% increased Stun Duration |
+| T1 | suffix | of Unmaking | 73 | (57-66)% increased Critical Hit Chance |
+| T2 | suffix | of Ruin | 59 | (47-56)% increased Critical Hit Chance |
+| T3 | suffix | of Calamity | 44 | (37-46)% increased Critical Hit Chance |
+| T4 | suffix | of Disaster | 30 | (27-36)% increased Critical Hit Chance |
+| T5 | suffix | of Havoc | 20 | (17-26)% increased Critical Hit Chance |
+| T6 | suffix | of Menace | 1 | (10-16)% increased Critical Hit Chance |
+
+### #% increased Magnitude of Damaging Ailments you inflict (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Degeneration | 70 | (31-45)% increased Magnitude of Damaging Ailments you inflict |
+| T2 | suffix | of Slow Demise | 55 | (20-30)% increased Magnitude of Damaging Ailments you inflict |
 
 ### #% reduced Attribute Requirements (suffix)
 
@@ -147,6 +160,12 @@ Modifiers that can roll on spears. One table per mod group (only one mod of a gr
 | T3 | suffix | of the Talented | 40 | 25% reduced Attribute Requirements |
 | T4 | suffix | of the Apt | 32 | 20% reduced Attribute Requirements |
 | T5 | suffix | of the Worthy | 24 | 15% reduced Attribute Requirements |
+
+### #% reduced Movement Speed Penalty from using Skills while moving (suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | suffix | of Unencumbrance | 55 | (10-20)% reduced Movement Speed Penalty from using Skills while moving |
 
 ### +# to Accuracy Rating; #% increased Light Radius (suffix)
 
@@ -210,17 +229,6 @@ Modifiers that can roll on spears. One table per mod group (only one mod of a gr
 | T4 | suffix | of Rage | 30 | +(14-16)% to Critical Damage Bonus |
 | T5 | suffix | of Anger | 21 | +(12-13)% to Critical Damage Bonus |
 | T6 | suffix | of Ire | 8 | +(10-11)% to Critical Damage Bonus |
-
-### +#% to Critical Hit Chance (suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | suffix | of Unmaking | 73 | +(4.41-5)% to Critical Hit Chance |
-| T2 | suffix | of Ruin | 59 | +(3.81-4.4)% to Critical Hit Chance |
-| T3 | suffix | of Calamity | 44 | +(3.11-3.8)% to Critical Hit Chance |
-| T4 | suffix | of Disaster | 30 | +(2.11-2.7)% to Critical Hit Chance |
-| T5 | suffix | of Havoc | 20 | +(1.51-2.1)% to Critical Hit Chance |
-| T6 | suffix | of Menace | 1 | +(1.01-1.5)% to Critical Hit Chance |
 
 ### Causes #% increased Stun Buildup (suffix)
 
@@ -302,29 +310,29 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | (60-79)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds |
 
-### Attacks with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Attacks with this Weapon Penetrate (15-25)% Cold Resistance |
-
-### Attacks with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Amanamu's | 65 | Attacks with this Weapon Penetrate (15-25)% Fire Resistance |
-
-### Attacks with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated prefix | Ulaman's | 65 | Attacks with this Weapon Penetrate (15-25)% Lightning Resistance |
-
 ### Companions deal #% increased Damage; #% increased Damage while your Companion is in your Presence (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated prefix | Amanamu's | 65 | Companions deal (40-59)% increased Damage; (40-59)% increased Damage while your Companion is in your Presence |
+
+### Hits with this Weapon Penetrate #% Cold Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Kurgal's | 65 | Hits with this Weapon Penetrate (15-25)% Cold Resistance |
+
+### Hits with this Weapon Penetrate #% Fire Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Amanamu's | 65 | Hits with this Weapon Penetrate (15-25)% Fire Resistance |
+
+### Hits with this Weapon Penetrate #% Lightning Resistance (desecrated prefix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
 
 ### Projectiles deal #% increased Damage with Hits against Enemies further than #m (desecrated prefix)
 
@@ -337,12 +345,6 @@ The game's desecrated (veiled) modifiers.
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated prefix | Kurgal's | 65 | Projectiles have (25-35)% chance to Chain an additional time from terrain |
-
-### #% chance to Pierce an Enemy (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated suffix | of Amanamu | 65 | (40-60)% chance to Pierce an Enemy |
 
 ### #% increased Attack Speed; #% increased Attack Speed while your Companion is in your Presence (desecrated suffix)
 
@@ -362,11 +364,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | (8-15)% increased Cost Efficiency of Attacks |
 
-### #% increased Immobilisation buildup (desecrated suffix)
+### #% increased Immobilisation Buildup (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated suffix | of Kurgal | 65 | (25-34)% increased Immobilisation buildup |
+| T1 | desecrated suffix | of Kurgal | 65 | (25-34)% increased Immobilisation Buildup |
 
 ### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
@@ -379,6 +381,12 @@ The game's desecrated (veiled) modifiers.
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Ulaman | 65 | (15-20)% of Skill Mana Costs Converted to Life Costs |
+
+### +#% Surpassing chance to Pierce a target (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Amanamu | 65 | +(40-60)% Surpassing chance to Pierce a target |
 
 ### Projectile Attacks have a #% chance to fire two additional Projectiles while moving (desecrated suffix)
 
@@ -395,12 +403,6 @@ The game's desecrated (veiled) modifiers.
 ## Corrupted implicits
 
 Implicits a corruption can add.
-
-### #% chance to Poison on Hit with this weapon (corrupted implicit)
-
-| Tier | Type | Item level | Effect |
-|---|---|---|---|
-| T1 | corrupted implicit | 1 | (10-15)% chance to Poison on Hit with this weapon |
 
 ### #% increased Attack Speed (corrupted implicit)
 

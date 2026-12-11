@@ -5,6 +5,7 @@ League: Runes of Aldur
 
 Implicit:
 - Grants Skill: Level (1-20) [Mist Raven](../../../skills/mist-raven.md)
+- Ignore all Movement Penalties from Armour
 
 Mods:
 - (210-240)% increased Evasion Rating

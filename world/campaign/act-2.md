@@ -167,3 +167,9 @@ Reward: Permanent Benefit Consumable
 ### Desert Omens
 
 ### Ash and Bone
+
+### A Call to Arms
+
+### Taming the Serpents
+
+### What Lies Sealed

@@ -1,12 +1,10 @@
 # Catharsis
 
-Support gem · Tier 2 · Attributes: Intelligence 100%
-Tags: Support, Physical, Chaos, Conditional
+Support gem · Attributes: Intelligence 100%
+Tags: Support, Conditional
 Support family: Catharsis
-Can't support: HasUsageCondition + not SupportedByCleanse or UsedByProxy or Triggered or Persistent
+Can't support: HasUsageCondition + not SupportedByCleanse or UsedByProxy or Triggered or Persistent or CannotHaveUsageCondition
 Adds skill types: HasUsageCondition or SupportedByCleanse
+No tier: not cut from an uncut gem
 
-Supports any Skill you use yourself, causing supported Skill to detonate Volatility that is present on you. Supported Skill can only be used while you have a certain amount of Volatility and cannot support Skills which already have another Condition.
-
-- Supported Skill requires 20 Volatility on you to use
-- Using Supported Skills will explode a random amount of Volatility on you
+Disabled, does nothing.

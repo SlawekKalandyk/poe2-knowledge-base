@@ -36,9 +36,9 @@ Path: Mana (3% increased maximum Mana)
 
 Path: Barya of Kelari (Grants Skill: Kelari, the Tainted Sands)
 
-## Kelari's Judgment
+## Kelari's Judgement
 
-- Grants Skill: Kelari's Judgment
+- Grants Skill: Kelari's Judgement
 
 Path: Barya of Kelari (Grants Skill: Kelari, the Tainted Sands)
 
@@ -50,8 +50,8 @@ Path: Barya of Kelari (Grants Skill: Kelari, the Tainted Sands)
 
 ## The Fourth Teaching
 
-- -1 second to base Energy Shield Recharge delay
 - 40% more Energy Shield Recharge Rate while on Low Energy Shield
+- -1 second to base Energy Shield Recharge delay
 
 Path: Energy Shield (20% increased maximum Energy Shield)
 
@@ -85,9 +85,9 @@ Path: Barya of Ruzhan (Grants Skill: Ruzhan, the Blazing Sword)
 
 Path: Barya of Ruzhan (Grants Skill: Ruzhan, the Blazing Sword)
 
-## Ruzhan's Trap
+## Ruzhan's Gambit
 
-- Grants Skill: Ruzhan's Trap
+- Grants Skill: Ruzhan's Gambit
 
 Path: Barya of Ruzhan (Grants Skill: Ruzhan, the Blazing Sword)
 
@@ -109,4 +109,4 @@ Path: Area of Effect (8% increased Area of Effect)
 - 60% of your current Energy Shield is added to your Armour for
 - determining your Physical Damage Reduction from Armour
 
-Path: Energy Shield (20% increased maximum Energy Shield) → The Fourth Teaching (-1 second to base Energy Shield Recharge delay; 40% more Energy Shield Recharge Rate while on Low Energy Shield) → Energy Shield (20% increased maximum Energy Shield)
+Path: Energy Shield (20% increased maximum Energy Shield) → The Fourth Teaching (40% more Energy Shield Recharge Rate while on Low Energy Shield; -1 second to base Energy Shield Recharge delay) → Energy Shield (20% increased maximum Energy Shield)

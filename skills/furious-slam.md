@@ -1,7 +1,7 @@
 # Furious Slam
 
 Skill gem · Tier 1 · Attributes: Strength 50%, Intelligence 50%
-Tags: Attack, Shapeshift, Bear, AoE, Melee, Slam
+Tags: Attack, Shapeshift, Bear, Melee, Slam, AoE, Duration
 Weapon: Talisman
 
 Shapeshift into a Bear and Slam the ground with great force, causing a pair of shockwaves. Can spend Rage to create larger shockwaves that leave behind Jagged Ground.
@@ -65,4 +65,4 @@ Attack speed 70% of base
 | 19 | 84 | 374% of base |
 | 20 | 90 | 398% of base |
 
-At 20% quality: 40% increased Stun Threshold while using Skill
+At 20% quality: Gain 20% of Damage as Extra Physical Damage

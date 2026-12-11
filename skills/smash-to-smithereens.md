@@ -1,7 +1,7 @@
 # Smash to Smithereens
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Trigger, Fire
+Tags: Attack, Trigger, AoE, Fire
 Weapon: Any Martial Weapon and Unarmed
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 

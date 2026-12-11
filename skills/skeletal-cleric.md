@@ -1,7 +1,7 @@
 # Skeletal Cleric
 
 Skill gem · Tier 13 · Attributes: Intelligence 100%
-Tags: Minion, Persistent
+Tags: Minion, Persistent, Undead
 
 Activate to summon Reviving Skeletal Clerics that heal other minions and revive fallen Skeletons.
 

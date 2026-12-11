@@ -5,7 +5,7 @@ Tags: Support, Buff, Persistent
 Support family: Thornskin
 Supports skills of type: Persistent + Buff
 
-Supports Persistent Buff Skills, causing you to deal increased Thorns Damage while the Supported Skill is active.
+Supports Persistent Buff Skills, causing you to deal increased Thorns damage while the Supported Skill is active.
 
 Reserves 20 Spirit
 

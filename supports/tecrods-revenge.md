@@ -9,7 +9,7 @@ Can't support: MinionsAreUndamagable
 Adds skill types: Duration
 No tier: not cut from an uncut gem
 
-Supports Skills that create Persistent Minions, causing those Minions to fight on when they are fatally wounded, dying after a duration. Minions from Supported Skills gain Soul Eater and a burst of speed on entering this state.
+Supports Skills that create Reviving Minions, causing those Minions to fight on when they are fatally wounded, gaining Soul Eater and a burst of speed then dying after a short delay.
 
 > The Lich Lords destroyed his body, but with his dying fury,
 > Tecrod found a way. He lurks deep, in the blood, in the flesh,

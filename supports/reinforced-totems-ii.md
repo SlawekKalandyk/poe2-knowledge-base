@@ -1,9 +1,10 @@
 # Reinforced Totems II
 
-Support gem · Tier 5 · Attributes: Strength 100%
+Support gem · Attributes: Strength 100%
 Tags: Support, Totem
 Support family: Reinforced Totems
 Supports skills of type: SummonsTotem
+No tier: not cut from an uncut gem
 
 Supports Skills which create Totems. Totems created by Supported Skills have additional Elemental Resistances.
 

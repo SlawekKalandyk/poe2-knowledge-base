@@ -1,18 +1,16 @@
 # Earthquake
 
 Skill gem · Tier 1 · Attributes: Strength 100%
-Tags: Attack, AoE, Melee, Slam, Duration
+Tags: Attack, Melee, Slam, AoE
 Weapon: Any Mace
 
-Smash the ground, dealing damage in an area and leaving behind Jagged Ground that slows enemies. The Jagged Ground erupts in a powerful Aftershock after a duration. Cannot create Jagged Ground on top of an existing patch, or if you already have the maximum number of active patches.
+Smash the ground, dealing damage in an area and leaving behind Jagged Ground that slows enemies. The Jagged Ground erupts in a powerful Aftershock after its Detonation Time. Cannot create Jagged Ground if you already have the maximum number of active patches.
 
-Attack speed 75% of base
-
-- 100% increased Magnitude of Jagged Ground you create
-- While Dual Wielding, both weapons hit with 30% less damage
+- While Dual Wielding, both weapons Hit separately with 30%
+- less damage
 - Impact radius is 1.8 metres
 - Jagged Ground radius is 1.8 metres
-- Jagged Ground duration is 4 seconds
+- Creates Jagged Ground with 4 seconds Detonation Time
 
 | Level | Req. level | Cost | Attack damage | Limit # Jagged Ground patches |
 |---|---|---|---|---|

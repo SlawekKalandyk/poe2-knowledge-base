@@ -1,9 +1,9 @@
 # Fragments Of The Past
 
 Granted skill · Attributes: none
-Tags: Attack, AoE, Projectile, Trigger, Sustained, Cold, Duration
+Tags: Attack, Trigger, Projectile, AoE, Sustained, Cold, Duration, Fragment
 Weapon: Any Martial Weapon and Unarmed
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Target: Cadigan's Forge (Infiltrator ascendancy)
 
 Spend Runic Ward to create a Verisium volcano that deals damage on initial eruption and Triggers Ice Fragments.
 
@@ -43,10 +43,12 @@ At 20% quality: +0.4 metres to eruption radius
 
 ## Also grants: Ice Fragments
 
+Projectiles which explode to deal Attack Cold Damage in an area after a short delay.
+
 - Detonation Time is 2.5 seconds
-- 60% more Projectile Speed
 - Converts 100% of Physical damage to Cold damage
 - Fires 2 Projectiles
+- 60% more Projectile Speed
 - Explosion radius is 1.8 metres
 
 | Level | Req. level | Attack damage |
