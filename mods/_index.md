@@ -44,3 +44,4 @@ Random modifiers (prefixes and suffixes) that can roll on each item class, with 
 | [Two Hand Swords](two-hand-swords.md) | 57 |
 | [Wands](wands.md) | 60 |
 | [Waystones](waystones.md) | 32 |
+| [Fists of Stone (Way of the Stonefist)](fists-of-stone.md) | 96 |

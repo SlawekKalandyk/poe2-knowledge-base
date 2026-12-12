@@ -1854,6 +1854,8 @@ def build_mods():
         idx.append([f"[{group}]({slug(group)}.md)", sum(1 for line in out if line.startswith("### "))])
     n_way = build_waystone_mods()
     idx.append(["[Waystones](waystones.md)", n_way])
+    n_fists = build_fists_of_stone()
+    idx.append(["[Fists of Stone (Way of the Stonefist)](fists-of-stone.md)", n_fists])
     write("mods/_index.md", "\n".join([
         "# Modifiers", "",
         "Random modifiers (prefixes and suffixes) that can roll on each item class, with tiers, item levels "
@@ -1865,6 +1867,83 @@ def build_mods():
         "so how common a mod is isn't in the data.",
         "- Values in ( ) are roll ranges.", "",
         md_table(["Item class", "Mod groups"], idx)]))
+
+
+HAND_WRAPS = "HandWraps"  # the game's Mods-table prefix for the Fists of Stone version of a glove mod
+
+
+def build_fists_of_stone():
+    """mods/fists-of-stone.md: what Way of the Stonefist turns glove mods into. The game's Mods table holds a
+    'HandWraps<id>' copy of each glove mod it transforms (rare and magic affixes and unique mods); this pairs each
+    with mod <id>. Unique gloves come from Path of Building's export files, which list each unique's mod ids.
+    Returns the number of mod groups."""
+    mods, mod_types = table("Mods"), table("ModType")
+    by_id = {m["Id"].rstrip("_"): i for i, m in enumerate(mods)}  # ids differ only in trailing "_" (Rating7__)
+    gems, bases = table("SkillGems"), table("BaseItemTypes")
+    granted = defaultdict(list)  # mod index -> skills it grants (ModGrantedSkills; no stat text for these)
+    for r in table("ModGrantedSkills"):
+        granted[r["Mod"]].append(f"Grants Skill: {bases[gems[r['Skill']]['BaseItemType']]['Name']}")
+    text = lambda i: "; ".join(granted[i] + mod_lines(i)) or "(no visible text)"
+    paired, orphans = set(), []
+    groups = defaultdict(list)
+    for i, m in enumerate(mods):
+        if not m["Id"].startswith(HAND_WRAPS) or "Implicit" in m["Id"]:
+            continue
+        src = by_id.get(m["Id"][len(HAND_WRAPS):].rstrip("_"))
+        if src is None:
+            orphans.append(i)
+            continue
+        paired.add(src)
+        s = mods[src]
+        if GEN_TYPE.get(s["GenerationType"]) not in ("Prefix", "Suffix"):
+            continue  # unique mods: listed per unique below
+        kind = GEN_TYPE[s["GenerationType"]].lower()
+        if s["Domain"] == DOMAIN["veiled"]:
+            kind = f"desecrated {kind}"
+        groups[(mod_types[s["ModType"]]["Name"], kind)].append((s["Level"], s["Name"] or "", src, i))
+    out = ["# Fists of Stone modifiers", "",
+           "Martial Artist's Way of the Stonefist turns equipped gloves into the Fists of Stone base and their explicit "
+           "modifiers into \"more powerful related Modifiers\". The game's Mods table holds a Fists of Stone version "
+           "of each glove mod it transforms (internal id `HandWraps` + the mod's id); this page pairs them by id. "
+           "The pairing is by id only: the data has no table that says the game applies it this way. Every row "
+           "names both mods, so one grep hit is complete.", "",
+           "## Rare and magic glove modifiers", "",
+           "One table per mod group of the normal glove mod. Item level = the normal mod's minimum item level "
+           "(its tier). Roll ranges of the Fists of Stone version are its own; how a rolled value carries over "
+           "isn't in the data.", ""]
+    for (group, kind), rows in sorted(groups.items(), key=lambda g: (g[0][1], template(mod_lines(g[1][0][2])))):
+        rows.sort()
+        out += [f"### {template(mod_lines(rows[0][2]))} ({kind})", "",
+                md_table(["Type", "Affix", "Item level", "Glove mod", "As Fists of Stone"],
+                         [[kind, cell(affix), str(lvl), cell(text(src)), cell(text(fos))]
+                          for lvl, affix, src, fos in rows]), ""]
+    out += ["## Unique gloves", "",
+            "Each unique glove's current mods (Path of Building export) and their Fists of Stone versions. Glove "
+            "mods are shown with the game's roll range; a unique's own range can differ (see its page). "
+            "\"No Fists of Stone version\" = the data has no `HandWraps` copy of that mod; such mods probably stay as "
+            "they are (poe2db's Fists of Stone uniques show them unchanged), but the game data doesn't say.", ""]
+    export = (POB / "Export" / "Uniques" / "gloves.lua").read_text("utf-8")
+    for u in sorted((parse_unique(t) for t in re.findall(r"\[\[(.*?)\]\]", export, re.S)), key=lambda u: u["name"]):
+        rows = []
+        for line in u["implicits"] + u["mods"]:
+            m = re.match(r"^(\([^)]*\) )?([A-Za-z0-9_]+)", line)
+            src = by_id.get(m.group(2).rstrip("_")) if m else None
+            if src is None:
+                continue
+            fos = by_id.get(HAND_WRAPS + mods[src]["Id"].rstrip("_"))
+            rows.append([u["name"], (m.group(1) or "") + cell(text(src)),
+                         cell(text(fos)) if fos is not None else "No Fists of Stone version (likely unchanged)"])
+        page = f"../items/uniques/gloves/{slug(u['name'])}.md"
+        link = f"[{u['name']}]({page})" if (KB / "items" / "uniques" / "gloves" / f"{slug(u['name'])}.md").exists() \
+            else u["name"]
+        out += [f"### {link} ({u['base']})", "", md_table(["Unique", "Unique mod", "As Fists of Stone"], rows), ""]
+    if orphans:
+        out += ["## Fists of Stone mods with no matching glove mod", "",
+                "`HandWraps` mods whose source id isn't in the Mods table under that name (probably uniques Path of "
+                "Building doesn't have yet, or renamed source mods):", ""]
+        out += [f"- `{mods[i]['Id']}`: {text(i)}" for i in orphans]
+    write("mods/fists-of-stone.md", "\n".join(out))
+    return len(groups)
 
 
 def build_waystone_mods():
