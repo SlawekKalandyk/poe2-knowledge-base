@@ -1,6 +1,35 @@
 # Tablets
 
-Glossary: "Tablets are special items that can be used in the Map Device to add more Endgame Mechanics to Maps on your Atlas." Implicit = the tablet's own effect; then the prefixes and suffixes it can roll. Values in ( ) are roll ranges.
+Glossary: "Tablets are special items that can be used in the Map Device to add more Endgame Mechanics to Maps on your Atlas." Implicit = the tablet's own effect; then the prefixes and suffixes only it can roll. Every tablet can also roll the ones under "Any tablet". Values in ( ) are roll ranges.
+
+## Any tablet
+
+| Type | Affix | Item level | Effect |
+|---|---|---|---|
+| prefix | Elevated | 1 | (12-18)% increased Experience gain in Map |
+| prefix | Bountiful | 1 | (25-35)% increased Gold found in Map |
+| prefix | Breeding | 1 | (5-7)% increased Pack Size in Map |
+| prefix | Collector's | 1 | (8-12)% increased Rarity of Items found in Map |
+| prefix | Treasurer's | 1 | Map contains (2-3) additional Rare Chests |
+| prefix | Azmeri's | 1 | Map contains 1 additional Azmeri Spirit |
+| prefix | Crystallised | 1 | Map contains an additional Essence |
+| prefix | Summoner's | 1 | Map contains an additional Summoning Circle |
+| prefix | Abounding | 1 | Map has (15-20)% increased Monster Rarity |
+| prefix | Brimming | 1 | Map has (25-35)% increased number of Rare Monsters |
+| prefix | Teeming | 1 | Map has (30-40)% increased Magic Monsters |
+| prefix | Exiled | 1 | Map is inhabited by 1 additional Rogue Exile |
+| prefix | Challenger's | 1 | Monsters have (10-15)% increased Effectiveness |
+| suffix | of the Cartographer | 1 | (30-40)% increased Quantity of Waystones found in Map |
+| suffix | of the Devoted | 1 | Map contains an additional Shrine |
+| suffix | of the Antiquarian | 1 | Map contains an additional Strongbox |
+| suffix | of Spirits | 1 | Map has (70-100)% increased chance to contain Azmeri Spirits |
+| suffix | of the Essence | 1 | Map has (70-100)% increased chance to contain Essences |
+| suffix | of the Exile | 1 | Map has (70-100)% increased chance to contain Rogue Exiles |
+| suffix | of Shrines | 1 | Map has (70-100)% increased chance to contain Shrines |
+| suffix | of Strongboxes | 1 | Map has (70-100)% increased chance to contain Strongboxes |
+| suffix | of the Summoning | 1 | Map has (70-100)% increased chance to contain a Summoning Circle |
+| suffix | of Undertaking | 1 | Map has 1 additional random Modifier |
+| suffix | of Contest | 1 | Unique Monsters have 1 additional Rare Modifier |
 
 ## Breach Tablet
 

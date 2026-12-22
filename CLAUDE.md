@@ -33,7 +33,7 @@ Data is current as of the game build and Path of Building commit in `SOURCE.md`.
 | `mechanics/character.md` | Character constants (life/mana/accuracy per level, resistance and block caps, charges …), starting attributes, experience table |
 | `world/campaign/` | One file per act (1–6): areas in order with area level, town/waypoint, bosses, connections; quests with rewards (class-specific rewards marked). Also `endgame.md` and `other-quests.md`, which hold quests only: the endgame has no campaign areas, and Trial and league quests have no act |
 | `world/endgame/maps.md` | Atlas maps (what waystones open), one table row per map: area level, unique map, biome, boss, map content, objective, special rules, flavour |
-| `world/endgame/tablets.md` | Each tablet: its effect and the prefixes and suffixes it can roll |
+| `world/endgame/tablets.md` | Tablet modifiers: the prefixes and suffixes any tablet can roll (`## Any tablet`), then each tablet's effect and the ones only it can roll |
 | `monsters/bosses.md` | Bosses by act, Trial of the Sekhemas, pinnacle and other endgame bosses, map bosses: area, area level, life and damage multipliers, named skills |
 | `monsters/spectres-and-companions.md` | Monsters that can become spectres (and, for Beasts, companions): category, life/damage multipliers, defences, resistances, Spirit cost, where they're found, named skills |
 | `builds/` | The user's own builds and notes. Hand-written; the only folder you should edit |

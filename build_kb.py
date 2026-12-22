@@ -2118,25 +2118,30 @@ def build_tablets():
                and classes[b["ItemClass"]]["Id"] == "TowerAugmentation" and b["Name"]]
     out = ["# Tablets", "", "Glossary: \"Tablets are special items that can be used in the Map Device to add more "
            "Endgame Mechanics to Maps on your Atlas.\" Implicit = the "
-           "tablet's own effect; then the prefixes and suffixes it can roll. Values in ( ) are roll ranges.", ""]
-    for b in tablets:
-        tags = {tags_t[t]["Id"] for t in b["Tags"]}
+           "tablet's own effect; then the prefixes and suffixes only it can roll. Every tablet can also roll the ones "
+           "under \"Any tablet\". Values in ( ) are roll ranges.", ""]
+
+    def rollable(b):
+        tags = {tags_t[t]["Id"] for t in b["Tags"]} | {"default"}
+        return {m["_index"] for m in mods_t if m["GenerationType"] in (1, 2) and m["Domain"] == b["ModDomain"]
+                and spawn_weight({"weights": [(tags_t[t]["Id"], v) for t, v in
+                                              zip(m["SpawnWeight_Tags"], m["SpawnWeight_Values"])]}, tags)}
+
+    def mod_table(indexes):
+        rows = [["prefix" if mods_t[i]["GenerationType"] == 1 else "suffix", mods_t[i]["Name"], mods_t[i]["Level"],
+                 "; ".join(mod_lines(i, "tablet_stat_descriptions")) or mods_t[i]["Id"]] for i in indexes]
+        return [md_table(["Type", "Affix", "Item level", "Effect"], sorted(rows, key=lambda r: (r[0], r[3]))), ""]
+
+    pools = [rollable(b) for b in tablets]
+    shared = set.intersection(*pools)
+    out += ["## Any tablet", "", *mod_table(shared)]
+    for b, pool in zip(tablets, pools):
         out += [f"## {b['Name']}", ""]
         for mi in b["Implicit_Mods"]:
             out += [f"Implicit: {'; '.join(mod_lines(mi, 'tablet_stat_descriptions')) or mods_t[mi]['Id']}"]
         out.append("")
-        rows = []
-        for m in mods_t:
-            if m["GenerationType"] not in (1, 2):
-                continue
-            weights = [(tags_t[t]["Id"], v) for t, v in zip(m["SpawnWeight_Tags"], m["SpawnWeight_Values"])]
-            if not any(t.startswith("tower_augment") for t, _ in weights):  # explicit tablet tags only
-                continue
-            if spawn_weight({"weights": weights}, tags):
-                rows.append(["prefix" if m["GenerationType"] == 1 else "suffix", m["Name"], m["Level"],
-                             "; ".join(mod_lines(m["_index"], "tablet_stat_descriptions")) or m["Id"]])
-        if rows:
-            out += [md_table(["Type", "Affix", "Item level", "Effect"], sorted(rows, key=lambda r: (r[0], r[3]))), ""]
+        if pool - shared:
+            out += mod_table(pool - shared)
     write("world/endgame/tablets.md", "\n".join(out))
 
 
