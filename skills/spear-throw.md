@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Projectile, AoE, Repeatable
 Weapon: Spear
-Granted by: Spears bases (implicit); Atziri's Contempt (unique Pronged Spear); Chainsting (unique Hunting Spear); Daevata's Wind (unique War Spear); Saitha's Spear (unique Barbed Spear); Skysliver (unique Winged Spear); Spire of Ire (unique Helix Spear); Splinter of Lorrata (unique Hardwood Spear); Tangletongue (unique Forked Spear); The Ordained (unique Grand Spear); Tyranny's Grip (unique Ironhead Spear)
+Granted by: Spears bases (implicit); Atziri's Contempt (unique Pronged Spear); Chainsting (unique Hunting Spear); Daevata's Wind (unique War Spear); Riptide (unique Seaglass Spear); Saitha's Spear (unique Barbed Spear); Skysliver (unique Winged Spear); Spire of Ire (unique Helix Spear); Splinter of Lorrata (unique Hardwood Spear); Tangletongue (unique Forked Spear); The Ordained (unique Grand Spear); Tyranny's Grip (unique Ironhead Spear)
 
 Hurl your Spear with force. Consumes a Frenzy Charge if you have one to cause the Spear to explode at the end of its flight.
 

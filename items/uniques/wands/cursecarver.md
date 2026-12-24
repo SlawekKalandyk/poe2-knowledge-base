@@ -8,7 +8,7 @@ Implicit:
 - Grants Skill: Level (1-20) [Decompose](../../../skills/decompose-corpsecloud.md)
 
 Mods:
-- (80-100)% increased Spell Damage
+- (34-44)% more Spell Damage
 - (10-20)% increased Cast Speed
 - Lose 10 Life per enemy killed
 - (30-50)% increased Mana Regeneration Rate

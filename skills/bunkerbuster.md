@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, AoE, Physical, Fire
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Siegebreaker (unique Ornate Belt)
 
 Target a location to send the closest reviving Minion moving towards it, removing Freeze and Pin from that Minion if affected, then consume that minion to create a powerful explosion dealing spell damage.
 

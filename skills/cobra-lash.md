@@ -4,13 +4,12 @@ Skill gem · Tier 5 · Attributes: Dexterity 50%, Intelligence 50%
 Tags: Attack, Projectile, Chaos
 Weapon: Dagger
 
-Throw a serpentine Projectile that Chains when used from Stealth and feeds on Poison. If the Projectile Hits a Poisoned target, it replaces their regular Poison with Necrotic Poison based off Cobra Lash's damage.
+Throw a serpentine Projectile that feeds on Poison. If the Projectile Hits a Poisoned target, it Chains between targets, and Spreads that target's non-Necrotic Poison to each subsequent target Hit.
 
 - 30% more attack speed while Dual Wielding
-- Each Projectile's first Hit against a target affected by non-Necrotic Poison removes that Poison to inflict that many Necrotic Poisons on that target and subsequent targets
 - Cannot otherwise inflict Poison
 
-| Level | Req. level | Cost | Attack damage | Chains +# times when Ambushing |
+| Level | Req. level | Cost | Attack damage | Chains +# times after Hitting a Poisoned target |
 |---|---|---|---|---|
 | 1 |  | 6 Mana | 65% of base | 4 |
 | 2 | 3 | 7 Mana | 71% of base | 4 |
@@ -33,4 +32,4 @@ Throw a serpentine Projectile that Chains when used from Stealth and feeds on Po
 | 19 | 84 | 39 Mana | 193% of base | 6 |
 | 20 | 90 | 42 Mana | 203% of base | 6 |
 
-At 20% quality: 20% increased Poison Duration
+At 20% quality: Gains 20% of damage as Chaos damage

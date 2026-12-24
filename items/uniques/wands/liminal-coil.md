@@ -9,7 +9,7 @@ Implicit:
 Mods:
 - Spell Hits Gain (23-31)% of Damage as Extra Chaos Damage per Curse on target
 - Spell Hits Gain (23-31)% of Damage as Extra Physical Damage per Curse on target
-- (71-113)% increased Spell Damage
+- (43-53)% more Spell Damage
 - (7-13)% increased Cast Speed
 - Magnitudes of Curses you inflict are zero
 - Curses you inflict ignore Curse limit

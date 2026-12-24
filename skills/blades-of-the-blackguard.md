@@ -1,7 +1,7 @@
 # Blades of the Blackguard
 
 Granted skill · Attributes: none
-Tags: Attack, Trigger, Melee, Sustained, Duration
+Tags: Attack, Trigger, Melee, AoE, Sustained, Duration
 Weapon: Any Martial Weapon and Unarmed
 Granted by: Blackguard Training (Master at Arms ascendancy)
 
@@ -14,7 +14,7 @@ Cooldown 0.5 s (5 uses)
 - Slam area, up to 5 Blades
 - Eruption radius is 1 metre
 - Blade duration is 8 seconds
-- Limit 10 active Blades
+- Limit 12 active Blades
 - Blades charge for 4 seconds when Hit by Lightning beams
 
 | Level | Req. level | Attack damage |

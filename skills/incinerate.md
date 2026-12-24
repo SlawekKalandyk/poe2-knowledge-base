@@ -3,7 +3,7 @@
 Skill gem · Tier 9 · Attributes: Intelligence 100%
 Tags: Spell, AoE, Sustained, Fire, Duration, Channelling
 
-Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel. Consumes a Fire Infusion if possible to also create Ignited Ground. Cannot gain fuel while using this skill.
+Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. Consumes a Fire Infusion if possible to also create Ignited Ground. Cannot gain fuel while using this skill.
 
 Cast time 0.25 s
 

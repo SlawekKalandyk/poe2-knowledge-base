@@ -178,14 +178,14 @@ Reward: Uncut Support Gem, Gold
 
 ### A Call to Arms
 
-- Choose one: Crimson Copper | Crimson Leather
+- Choose one: Sanguar Resin | Sanguar Thread
 
 ### The Restless Dead
 
 ### Forged in Blood
 
 Reward: Reforging Bench Unlock
-- Crimson Copper
+- Sanguar Resin
 - Choose one: Bone Wand | Shortbow | Clay Trap | Crone Knife | Broadsword | Bastard Sword | Tense Crossbow | Smithing Hammer | Oak Greathammer | Long Quarterstaff | Ironhead Spear | Nettle Talisman | Gelid Staff
 
 ### Prospero's Offer

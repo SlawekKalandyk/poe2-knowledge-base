@@ -5,7 +5,7 @@ Requires level: 56
 Source: Drops from Trialmaster in The Trial of Chaos
 
 Implicit:
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 - (20-30)% increased Stun Threshold
 
 Mods:

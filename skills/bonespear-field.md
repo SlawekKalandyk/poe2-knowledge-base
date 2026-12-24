@@ -3,7 +3,7 @@
 Granted skill · Attributes: Dexterity 100%
 Tags: Attack, Melee, AoE, Sustained, Physical, Duration, Hazard, Bone
 Weapon: Any Martial Weapon and Unarmed
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: The Infinite Pursuit (unique Bronze Greaves)
 
 Stomp the ground causing a field of bone spears to burst out of the ground in front of you. The spears remain for a duration, or explode when enemies touch them, damaging, Maiming and Impaling them.
 

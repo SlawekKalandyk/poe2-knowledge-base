@@ -1,10 +1,10 @@
 # Silks of Veneration
 
-Unique body armours · Base: Enlightened Robe
+Unique body armours · Base: Arcane Raiment
 League: Dawn of the Hunt
 
 Implicit:
-- (25-35)% increased effect of Arcane Surge on you
+- +1 to maximum number of Elemental Infusions
 
 Mods:
 - (150-200)% increased Energy Shield

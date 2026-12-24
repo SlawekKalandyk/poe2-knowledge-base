@@ -7,7 +7,7 @@ Implicit:
 - Grants Skill: Level (1-20) [Sigil of Power](../../../skills/sigil-of-power.md)
 
 Mods:
-- (80-120)% increased Spell Damage
+- (50-60)% more Spell Damage
 - (10-20)% increased Cast Speed
 - +(5-10)% to all Elemental Resistances
 - 20% increased Light Radius

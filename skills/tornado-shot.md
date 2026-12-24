@@ -4,7 +4,7 @@ Skill gem · Tier 11 · Attributes: Dexterity 100%
 Tags: Attack, Projectile, AoE, Physical, Duration, Repeatable, Wind
 Weapon: Bow
 
-Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles. Copied Projectiles cannot be copied again, even by further Tornados.
+Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles. Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.
 
 Attack speed 120% of base
 

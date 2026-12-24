@@ -1,6 +1,6 @@
 # Two Hand Swords
 
-30 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
+31 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
 
 | Base | Requires | Damage | Attacks/s | Crit | Sockets | Implicit |
 |---|---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | Runeforged Bastard Sword | Lv 46, 53 Str, 38 Dex | Physical 52–96 | 1.35 | 5% | 2 |  |
 | Chieftain Sword | Lv 47, 54 Str, 39 Dex | Physical 39–72 | 1.25 | 5% | 2 | Buried Blades are Ancestrally Boosted |
 | Runeforged Arced Blade | Lv 48, 55 Str, 40 Dex | Physical 46–86 | 1.4 | 5% | 2 |  |
+| Runeforged Arced Blade | Lv 48, 55 Str, 40 Dex | Physical 46–85 | 1.4 | 10% | 2 |  |
 | Claymore | Lv 51, 59 Str, 42 Dex | Physical 67–91 | 1.2 | 5% | 2 | Culling Strike against Unique Enemies |
 | Twilight Longsword | Lv 54, 62 Str, 44 Dex | Physical 48–101 | 1.25 | 5% | 2 | Bejewelled |
 | Montante | Lv 56, 64 Str, 46 Dex | Physical 67–100 | 1.15 | 6.5% | 2 | (15-20)% increased Area of Effect for Attacks |

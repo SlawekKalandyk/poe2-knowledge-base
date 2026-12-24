@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Projectile, AoE, Sustained, Duration, Channelling, Repeatable, Wind
 Weapon: Bow
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Windripper (unique Greatbow)
 
 Channel to charge up your bow before releasing a powerful shot. Releasing with Perfect Timing causes the arrow to transform into a roaring squall Projectile. On impact or reaching the end of its duration the Squall Projectile bursts into a set of smaller erratic squalls. If a smaller squall touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional squalls that deal more damage.  Passing over Elemental Ground Surfaces or Consuming an Elemental Whirlwind will grant squalls extra damage of that element.
 

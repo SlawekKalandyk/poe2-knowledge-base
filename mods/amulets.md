@@ -68,12 +68,12 @@ Modifiers that can roll on amulets. One table per mod group (only one mod of a g
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | prefix | Incanter's | 75 | (39-45)% increased Spell Damage |
-| T2 | prefix | Occultist's | 60 | (33-38)% increased Spell Damage |
-| T3 | prefix | Professor's | 46 | (27-32)% increased Spell Damage |
-| T4 | prefix | Scholar's | 33 | (21-26)% increased Spell Damage |
-| T5 | prefix | Adept's | 16 | (15-20)% increased Spell Damage |
-| T6 | prefix | Apprentice's | 1 | (9-14)% increased Spell Damage |
+| T1 | prefix | Incanter's | 75 | (42-48)% increased Spell Damage |
+| T2 | prefix | Occultist's | 60 | (35-41)% increased Spell Damage |
+| T3 | prefix | Professor's | 46 | (29-34)% increased Spell Damage |
+| T4 | prefix | Scholar's | 33 | (24-28)% increased Spell Damage |
+| T5 | prefix | Adept's | 16 | (19-23)% increased Spell Damage |
+| T6 | prefix | Apprentice's | 1 | (14-18)% increased Spell Damage |
 
 ### +# to Accuracy Rating (prefix)
 

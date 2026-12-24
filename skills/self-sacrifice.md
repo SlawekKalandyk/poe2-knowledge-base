@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Ligurium Talisman (unique Lapis Amulet)
 
 Sacrifice your own life force and harness the power of Ralakesh, as your blood re-enters your body imbued with power, recovering more Life than was lost as Energy Shield.
 

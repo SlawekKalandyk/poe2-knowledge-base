@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, AoE, Fire
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Ashrend (unique Pathfinder Coat)
 
 While active, paths of volcanic oaksworn roots are revealed to you. Standing over them grants you a powerful Fire damage boost.
 

@@ -1,13 +1,13 @@
 # Spectres and companions
 
-851 monsters that can be bound as a spectre (the game's spectre flag, filtered the way Path of Building's spectre list is: no bosses except beasts, no summoned, test or NPC monsters). Beasts can also be companions (the Companion skill summons a "Beast Companion"); companion columns are filled only for them. Life/damage × = multiplier over a normal monster; armour etc. × = fraction of a normal monster's value. Resists = fire/cold/lightning/chaos as a spectre and as a companion. Spirit = Spirit reserved as spectre / as companion, from Path of Building's formulas on the monster's experience multiplier (the game data has no Spirit cost). Grep the monster name.
+865 monsters that can be bound as a spectre (the game's spectre flag, filtered the way Path of Building's spectre list is: no bosses except beasts, no summoned, test or NPC monsters). Beasts can also be companions (the Companion skill summons a "Beast Companion"); companion columns are filled only for them. Life/damage × = multiplier over a normal monster; armour etc. × = fraction of a normal monster's value. Resists = fire/cold/lightning/chaos as a spectre and as a companion. Spirit = Spirit reserved as spectre / as companion, from Path of Building's formulas on the monster's experience multiplier (the game data has no Spirit cost). Grep the monster name.
 
 | Monster | Category | Life | Damage | Defences | Resists (spectre) | Resists (companion) | Spirit (spectre) | Spirit (companion) | Found in | Skills |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Cassius, the Wounded |  | ×0.1 | ×1 |  | 0/0/0/0 | — | 50 | — |  |  |
 | Flesh Rider |  | ×1 | ×1 | evasion ×0.3 | 0/0/0/0 | — | 50 | — |  |  |
 | Furious Broodmother |  | ×1 | ×1 | armour ×0.2, evasion ×0.4 | 0/0/75/0 | — | 50 | — |  |  |
-| Giant Cockroach |  | ×0.7 | ×0.7 | evasion ×0.25 | -30/0/0/0 | — | 38 | — | The Cisterns (Act 5); Found in Maps |  |
+| Giant Cockroach |  | ×0.7 | ×0.7 | evasion ×0.25 | -30/0/0/0 | — | 38 | — | Septic (Map); The Cisterns (Act 5); Found in Maps |  |
 | Worm-King |  | ×2.7 | ×2.3 |  | -30/0/0/0 | — | 105 | — | The Cisterns (Act 5); Found in Maps |  |
 | Abyss Fish | Beast | ×0.6 | ×0.6 | evasion ×0.25 | 0/0/-30/0 | 0/0/-30/0 | 34 | 23.1 |  |  |
 | Adorned Beetle | Beast | ×0.85 | ×0.85 | armour ×0.5 | 0/-30/0/0 | 0/-30/0/0 | 44 | 27.6 | Spring (Map); The Lost City (Act 2); Found in Maps; Trial of the Sekhemas (Floor 2); Trial of the Sekhemas (Floor 3) |  |
@@ -85,7 +85,7 @@
 | Flesh Larva | Beast | ×1 | ×1 |  | 0/0/0/0 | 0/0/0/0 | 50 | 30 | Abyssal Depths (Act 2); Dark Domain; Lightless Passage (Act 2); Lightless Void; Mud Burrow (Act 1); Found in Maps |  |
 | Frost Werewolf | Beast | ×1.05 | ×1.05 | evasion ×0.45 | -30/0/0/0 | -30/0/0/0 | 51 | 30.6 |  |  |
 | Fungal Artillery | Beast | ×1.2 | ×1.2 |  | 0/30/0/0 | 0/30/0/0 | 57 | 32.7 | Decay (Map); Lost Catacombs (Act 1); Seepage (Map); The Grim Tangle (Act 1); Found in Maps |  |
-| Fungal Reaver | Beast | ×2.5 | ×2.5 | armour ×0.5 | 0/0/0/0 | 0/0/0/0 | 99 | 47.4 | The Hallowed Tombs (Act 5); Found in Maps |  |
+| Fungal Reaver | Beast | ×2.5 | ×2.5 | armour ×0.5 | 0/0/0/0 | 0/0/0/0 | 99 | 47.4 | Mausoleum (Map); The Hallowed Tombs (Act 5); Found in Maps |  |
 | Fungal Wolf | Beast | ×1 | ×1 | evasion ×0.3 | 0/0/0/0 | 0/0/0/0 | 50 | 30 | Lost Catacombs (Act 1); The Grim Tangle (Act 1); Found in Maps |  |
 | Gargantuan Wasp | Beast | ×2 | ×2 |  | -30/0/0/0 | -30/0/0/0 | 84 | 42.3 | Arastas (Act 4); Mournful Cliffside; Found in Maps; Trenches (Map) |  |
 | Giant Maw | Beast | ×2.5 | ×2.5 | armour ×0.6 | 0/75/0/0 | 0/50/0/0 | 99 | 47.4 | Rugosa (Map); Singing Caverns (Act 4); Found in Maps |  |
@@ -149,6 +149,7 @@
 | Rabid Dog | Beast | ×1.15 | ×1.5 | evasion ×0.25 | 0/0/0/0 | 0/0/0/0 | 55 | 32.1 | Riverhold (Map); Found in Maps |  |
 | Radafilk, Champion of Bone | Beast | ×1.15 | ×1.15 | armour ×0.6 | 0/0/0/0 | 0/0/0/0 | 55 | 32.1 |  | Dash |
 | Rageful Minotaur | Beast | ×2 | ×2 | armour ×0.75 | 0/0/0/0 | 0/0/0/0 | 84 | 42.3 | The Grand Arena (Act 5); Found in Maps | Dash |
+| Rakkar, the Frozen Talon | Beast | ×2.88 | ×3.33 | evasion ×0.22, energyShield ×0.11 | 0/75/0/0 | 0/50/0/0 | 99 | 47.4 |  |  |
 | Rashida's Osseodon | Beast | ×2.5 | ×2.75 | armour ×0.7 | 0/30/0/0 | 0/30/0/0 | 99 | 47.4 |  |  |
 | Rasp Scavenger | Beast | ×0.8 | ×0.8 | armour ×0.3 | 0/-30/0/0 | 0/-30/0/0 | 42 | 26.7 | Confluence (Map); Deshar (Act 2); The Dreadnought's Wake (Act 2); Found in Maps; Trial of the Sekhemas (Floor 1); Trial of the Sekhemas (Floor 3) |  |
 | Rasp Scavenger | Beast | ×1 | ×1 | armour ×0.35 | 0/-30/0/0 | 0/-30/0/0 | 50 | 30 | Confluence (Map); Deshar (Act 2); The Dreadnought's Wake (Act 2); Found in Maps; Trial of the Sekhemas (Floor 1); Trial of the Sekhemas (Floor 3) |  |
@@ -157,22 +158,25 @@
 | Rathbreaker | Beast | ×2.03 | ×2.81 |  | 0/30/0/0 | 0/30/0/0 | 91 | 45 |  | Table Charge |
 | Ravenous Cerberus | Beast | ×1.8 | ×1.8 | armour ×0.25 | 0/30/0/0 | 0/30/0/0 | 77 | 40.2 | The Grand Arena (Act 5); Found in Maps | Dash |
 | Regurgitating Vulture | Beast | ×1.35 | ×1.35 |  | 0/30/0/0 | 0/30/0/0 | 62 | 34.8 | Deshar (Act 2) |  |
+| Restless Rook | Beast | ×1 | ×1 | evasion ×0.2 | 0/0/0/0 | 0/0/0/0 | 50 | 30 |  |  |
 | Rhex | Beast | ×1.1 | ×1.1 | evasion ×0.25 | 0/30/0/0 | 0/30/0/0 | 53 | 31.2 | Raucous Menagerie (Map); The Dreadnought's Wake (Act 2); Found in Maps |  |
 | River Drake | Beast | ×1.25 | ×1.25 | evasion ×0.2 | 0/30/0/0 | 0/30/0/0 | 59 | 33.3 | Chimeral Wetlands (Act 3); Creek (Map); The Drowned City (Act 3); The Matlan Waterways (Act 3); Found in Maps |  |
-| Rootmaw Bulb | Beast | ×0.65 | ×0.65 |  | -30/0/0/0 | -30/0/0/0 | 36 | 24 | Gardens of Cecilia (Act 5); Suburb (Map); Found in Maps |  |
-| Rootmaw Cutting | Beast | ×0.9 | ×0.9 |  | -30/0/0/0 | -30/0/0/0 | 46 | 28.2 | Gardens of Cecilia (Act 5); Suburb (Map); Found in Maps |  |
-| Rootmaw Mangler | Beast | ×2.22 | ×1.85 | armour ×0.35 | -30/0/0/0 | -30/0/0/0 | 79 | 40.8 | Gardens of Cecilia (Act 5); Suburb (Map); Found in Maps |  |
+| Rootmaw Bulb | Beast | ×0.65 | ×0.65 |  | -30/0/0/0 | -30/0/0/0 | 36 | 24 | Gardens of Cecilia (Act 5); Found in Maps |  |
+| Rootmaw Cutting | Beast | ×0.9 | ×0.9 |  | -30/0/0/0 | -30/0/0/0 | 46 | 28.2 | Gardens of Cecilia (Act 5); Found in Maps |  |
+| Rootmaw Mangler | Beast | ×2.22 | ×1.85 | armour ×0.35 | -30/0/0/0 | -30/0/0/0 | 79 | 40.8 | Gardens of Cecilia (Act 5); Found in Maps |  |
 | Rootmaw Sire | Beast | ×2.22 | ×1.85 | armour ×0.35 | -30/0/0/0 | -30/0/0/0 | 79 | 40.8 |  |  |
 | Rotten Wolf | Beast | ×1 | ×1 | evasion ×0.3 | 0/0/0/0 | 0/0/0/0 | 50 | 30 | Clearfell (Act 1); Found in Maps |  |
 | Rotting Crow | Beast | ×0.65 | ×0.65 | evasion ×0.8 | 0/0/-30/0 | 0/0/-30/0 | 36 | 24 | Ogham Farmlands (Act 1); Found in Maps |  |
-| Sanguar Chimera | Beast | ×3.35 | ×3.35 |  | 30/30/30/0 | 30/30/30/0 | 123 | 54.9 |  |  |
+| Sanguar Chimera | Beast | ×3.35 | ×2.68 |  | 0/0/0/0 | 0/0/0/0 | 123 | 54.9 |  |  |
 | Scarecrow Beast | Beast | ×2.25 | ×2.25 |  | 0/0/0/0 | 0/0/0/0 | 91 | 45 | Farmlands Hideout (Map); Ogham Farmlands (Act 1); Plantation (Map); Found in Maps | Dash |
 | Scorpion Monkey | Beast | ×0.8 | ×0.8 | evasion ×0.6 | 0/0/0/0 | 0/0/0/0 | 42 | 26.7 | Commune of the Lost (Map); Foreboding Village (Act 3); Menacing Ritual Site (Act 3); Ominous Altar (Map); Overgrown (Map); Riverside (Map); Rupture (Map); Sprawling Jungle; The Venom Crypts (Act 3); Found in Maps; Whakapanu Island (Act 4) |  |
 | Scourge of the Skies | Beast | ×2.5 | ×2.5 |  | -30/0/0/0 | -30/0/0/0 | 99 | 47.4 |  |  |
 | Scourge of the Skies | Beast | ×2.88 | ×2.5 |  | -30/0/0/0 | -30/0/0/0 | 99 | 47.4 |  |  |
 | Scute Lizard | Beast | ×1.5 | ×1.5 | evasion ×0.25 | 0/0/0/0 | 0/0/0/0 | 67 | 36.6 |  |  |
 | Serpentine Familiar | Beast | ×0.8 | ×0.8 | evasion ×0.5 | 0/0/0/0 | 0/0/0/0 | 42 | 26.7 |  |  |
+| Serrated Vermin | Beast | ×1 | ×1 | evasion ×0.3 | 0/0/0/0 | 0/0/0/0 | 50 | 30 | Nexus of Nightmare (Act 6) |  |
 | Sewer Rat | Beast | ×0.75 | ×0.9 | armour ×0.2, evasion ×0.25 | 0/0/0/0 | 0/0/0/0 | 40 | 25.8 |  |  |
+| Siro, the Tortured Beast | Beast | ×3 | ×2.23 | armour ×0.6 | 30/0/0/0 | 30/0/0/0 | 99 | 47.4 |  | Table Charge |
 | Skeleton Spriggan | Beast | ×1.3 | ×1.3 | armour ×0.15, energyShield ×0.1 | 0/30/0/0 | 0/30/0/0 | 60 | 34.2 | Freythorn (Act 1); Menacing Ritual Site (Act 3); Ominous Altar (Map); Slash (Map); The Ezomyte Megaliths (Map); Found in Maps |  |
 | Skittering Jellycrab | Beast | ×1.5 | ×1.5 | energyShield ×0.25 | 0/0/30/0 | 0/0/30/0 | 67 | 36.6 | Obscure Island; Rugosa (Map); Singing Caverns (Act 4); Found in Maps |  |
 | Skittering Jellycrab | Beast | ×0.7 | ×0.7 | evasion ×0.2, energyShield ×0.15 | 0/0/0/0 | 0/0/0/0 | 38 | 24.9 | Obscure Island; Rugosa (Map); Singing Caverns (Act 4); Found in Maps |  |
@@ -197,6 +201,8 @@
 | Tawhoa's Boar | Beast | ×1 | ×1 |  | 0/0/0/0 | 0/0/0/0 | 50 | 30 |  | Table Charge |
 | Tawhoa's Tuatara | Beast | ×1 | ×1 |  | 0/0/0/0 | 0/0/0/0 | 50 | 30 |  |  |
 | Tendril Prowler | Beast | ×1.4 | ×1.54 | evasion ×0.4 | -30/0/0/0 | -30/0/0/0 | 64 | 35.4 | Ogham Manor (Act 1); Found in Maps |  |
+| The Abominable Yeti | Beast | ×2.5 | ×4.63 | armour ×0.5 | 0/0/0/0 | 0/0/0/0 | 99 | 47.4 |  |  |
+| The Abominable Yeti | Beast | ×2.5 | ×4.63 | armour ×0.75 | 0/0/0/0 | 0/0/0/0 | 99 | 47.4 |  |  |
 | The Black Crow | Beast | ×2.5 | ×3.75 |  | 0/0/0/0 | 0/0/0/0 | 99 | 47.4 |  | Leap Slam, Shield Charge, Table Charge |
 | The Blind Beast | Beast | ×3 | ×2.5 | armour ×0.25 | 0/0/75/0 | 0/0/50/0 | 99 | 47.4 |  |  |
 | The Carnivorous Queen | Beast | ×2.05 | ×2.05 |  | -30/0/0/0 | -30/0/0/0 | 85 | 42.9 |  | Table Charge |
@@ -225,6 +231,8 @@
 | Volatile Boar | Beast | ×1.1 | ×1.1 |  | 30/0/0/0 | 30/0/0/0 | 53 | 31.2 |  | Table Charge |
 | Volatile Scarab | Beast | ×1.5 | ×1.5 |  | 0/-30/0/0 | 0/-30/0/0 | 67 | 36.6 |  |  |
 | Voracious Werewolf | Beast | ×1.05 | ×1.05 | evasion ×0.45 | -30/0/0/0 | -30/0/0/0 | 51 | 30.6 | Ogham Farmlands (Act 1); Ogham Village (Act 1) |  |
+| Vornas, the Fell Flame | Beast | ×3.13 | ×5 | armour ×0.8 | 75/0/0/0 | 50/0/0/0 | 99 | 47.4 |  |  |
+| Vornas, the Fell Flame | Beast | ×3.13 | ×3.13 | armour ×0.8 | 75/0/0/0 | 50/0/0/0 | 99 | 47.4 |  |  |
 | Werewolf Prowler | Beast | ×1.4 | ×1.54 | evasion ×0.4 | -30/0/0/0 | -30/0/0/0 | 64 | 35.4 | Ogham Farmlands (Act 1); Ogham Village (Act 1); The Ezomyte Megaliths (Map); The Grelwood (Act 1); Found in Maps |  |
 | Winged Fiend | Beast | ×0.8 | ×0.8 | evasion ×0.5 | 0/0/-30/0 | 0/0/-30/0 | 42 | 26.7 | Alpine Ridge (Map); The Spires of Deshar (Act 2); Found in Maps |  |
 | Winged Horror | Beast | ×1.35 | ×1.35 |  | 0/0/-30/0 | 0/0/-30/0 | 62 | 34.8 | The Titan Grotto (Act 2); The Undercroft (Act 5); Found in Maps; Trial of the Sekhemas (Floor 4) |  |
@@ -272,6 +280,7 @@
 | Precursor Spherator | Construct | ×2.58 | ×2.15 | armour ×0.8, energyShield ×0.5 | 0/0/0/0 | — | 88 | — | Ancient Gateway (Map); Eastern Gateway (Map); The Matriarch Halls (Map); The Patriarch Halls (Map); Western Gateway (Map) |  |
 | Quake Golem | Construct | ×1.8 | ×1.8 | armour ×1 | 75/0/0/0 | — | 77 | — | Hidden Grotto (Map); Sinter Rift (Map); Skull of the Titan (Act 2); Found in Maps; Traitor's Passage (Act 2); Trial of the Sekhemas (Floor 1); Valley of the Titans (Act 2) |  |
 | Reconstructor | Construct | ×1.1 | ×1.1 | armour ×1, energyShield ×0.15 | 0/0/-30/0 | — | 53 | — |  |  |
+| Ribrattle | Construct | ×0.8 | ×0.8 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
 | Rusted Dyna Golem | Construct | ×1.15 | ×1.15 | armour ×1, energyShield ×0.1 | 0/0/-30/0 | — | 55 | — | Jiquani's Machinarium (Act 3); The Assembly (Map); Found in Maps |  |
 | Rusted Reconstructor | Construct | ×1.1 | ×1.1 | armour ×1, energyShield ×0.15 | 0/0/-30/0 | — | 53 | — | Jiquani's Machinarium (Act 3) |  |
 | Shielded Transcendent | Construct | ×1.5 | ×1.28 | armour ×1, energyShield ×0.2 | 0/0/30/0 | — | 67 | — | The Black Chambers (Act 3); Found in Maps | ??? |
@@ -279,7 +288,9 @@
 | Skeleton Spriggan | Construct | ×1.3 | ×1.3 | armour ×0.2, energyShield ×0.1 | 0/30/0/0 | — | 60 | — | Freythorn (Act 1); Menacing Ritual Site (Act 3); Ominous Altar (Map); Slash (Map); The Ezomyte Megaliths (Map); Found in Maps |  |
 | Skitter Golem | Construct | ×0.6 | ×0.6 | armour ×0.6 | 30/0/0/0 | — | 34 | — | Hidden Grotto (Map); Sinter Rift (Map); Skull of the Titan (Act 2); Found in Maps; Traitor's Passage (Act 2); Trial of the Sekhemas (Floor 1); Valley of the Titans (Act 2) |  |
 | Skitter Mine | Construct | ×0.8 | ×0.8 | armour ×1, energyShield ×0.15 | 0/0/30/0 | — | 42 | — |  |  |
+| Skullslinger | Construct | ×0.8 | ×0.8 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
 | Slithering Roots | Construct | ×1.5 | ×1.5 | armour ×0.5 | 0/0/0/0 | — | 67 | — | Gardens of Cecilia (Act 5); Found in Maps |  |
+| Spinesnatcher | Construct | ×0.8 | ×0.92 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
 | Stone Sentinel | Construct | ×2.5 | ×2.5 | armour ×1 | 30/0/0/0 | — | 99 | — |  |  |
 | Swamp Golem | Construct | ×1.44 | ×1.8 | armour ×1 | 0/0/0/0 | — | 57 | — | Cenotes (Map); Found in Maps |  |
 | Terracotta Soldier | Construct | ×1.54 | ×1.27 | armour ×0.5 | 0/30/0/0 | — | 53 | — |  |  |
@@ -312,6 +323,7 @@
 | Bloodbilge | Demon | ×3 | ×2.18 |  | 0/0/0/0 | — | 113 | — |  |  |
 | Bloom Serpent | Demon | ×1 | ×1 | evasion ×0.2 | -30/0/0/0 | — | 50 | — | Blooming Field (Map); Chimeral Wetlands (Act 3); The Red Vale (Act 1); Found in Maps |  |
 | Boneflesh Crawler | Demon | ×1.15 | ×1.15 |  | 0/0/0/0 | — | 55 | — | Corrupted Expanse (Act 6); Found in Maps | Dash |
+| Boneflesh Ravager | Demon | ×0.9 | ×0.9 |  | 0/0/0/0 | — | 46 | — |  |  |
 | Colossal Eyeball | Demon | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — |  |  |
 | Congealed Crawler | Demon | ×1.4 | ×1.4 | armour ×0.3 | 0/30/0/0 | — | 64 | — | Plaza of Patrons (Act 5); Found in Maps | Dash |
 | Convulsing Marble | Demon | ×4 | ×4 | armour ×1 | 0/0/0/0 | — | 141 | — |  |  |
@@ -339,22 +351,22 @@
 | Flesh Larva | Demon | ×0.6 | ×0.6 |  | 0/0/0/0 | — | 34 | — | Abyssal Depths (Act 2); Dark Domain; Lightless Passage (Act 2); Lightless Void; Mud Burrow (Act 1); Found in Maps |  |
 | Fleshling Gazer | Demon | ×0.7 | ×0.7 |  | 0/0/0/0 | — | 38 | — |  |  |
 | Foreboding Colossus | Demon | ×3.25 | ×3.25 | armour ×0.6 | 0/0/0/0 | — | 121 | — | Doryani's Dream (Act 6); Found in Maps |  |
-| Forgotten Brutaliser | Demon | ×1.75 | ×1.75 | armour ×0.65 | 0/0/0/0 | — | 76 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Found in Maps |  |
-| Forgotten Brutaliser | Demon | ×3.06 | ×1.75 | armour ×0.65 | 0/0/0/0 | — | 76 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Found in Maps |  |
+| Forgotten Brutaliser | Demon | ×1.75 | ×1.75 | armour ×0.65 | 0/0/0/0 | — | 76 | — | Eternal Pantheon (Act 5); Found in Maps |  |
+| Forgotten Brutaliser | Demon | ×3.06 | ×1.75 | armour ×0.65 | 0/0/0/0 | — | 76 | — | Eternal Pantheon (Act 5); Found in Maps |  |
 | Forgotten Cloven | Demon | ×1.5 | ×1.43 |  | 0/0/0/0 | — | 67 | — | Eternal Pantheon (Act 5); Found in Maps |  |
 | Forgotten Cloven | Demon | ×2.63 | ×1.43 |  | 0/0/0/0 | — | 67 | — | Eternal Pantheon (Act 5); Found in Maps |  |
 | Forgotten Crawler | Demon | ×0.9 | ×0.9 | evasion ×0.3 | 0/0/30/0 | — | 46 | — | Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
 | Forgotten Crawler | Demon | ×1.58 | ×0.9 | evasion ×0.3 | 0/0/30/0 | — | 46 | — | Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
 | Forgotten Eviscerator | Demon | ×2.5 | ×2.5 | armour ×0.3, energyShield ×0.08 | 75/0/0/0 | — | 99 | — | Eternal Pantheon (Act 5); Found in Maps |  |
-| Forgotten Mauler | Demon | ×2.5 | ×2.5 | armour ×0.35 | 0/0/0/0 | — | 99 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Found in Maps |  |
-| Forgotten Mauler | Demon | ×4.38 | ×2.5 | armour ×0.35 | 0/0/0/0 | — | 99 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Found in Maps |  |
+| Forgotten Mauler | Demon | ×2.5 | ×2.5 | armour ×0.35 | 0/0/0/0 | — | 99 | — | Cloister (Map); Eternal Pantheon (Act 5); Found in Maps |  |
+| Forgotten Mauler | Demon | ×4.38 | ×2.5 | armour ×0.35 | 0/0/0/0 | — | 99 | — | Cloister (Map); Eternal Pantheon (Act 5); Found in Maps |  |
 | Forgotten Medusine | Demon | ×1.35 | ×1.35 | armour ×0.4 | 0/0/0/0 | — | 62 | — | Eternal Pantheon (Act 5); Found in Maps |  |
-| Forgotten Satyr | Demon | ×1.15 | ×1.15 | evasion ×0.15 | 0/0/0/0 | — | 55 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
-| Forgotten Satyr | Demon | ×2.3 | ×1.15 | evasion ×0.15 | 0/0/0/0 | — | 55 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
+| Forgotten Satyr | Demon | ×1.15 | ×1.15 | evasion ×0.15 | 0/0/0/0 | — | 55 | — | Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
+| Forgotten Satyr | Demon | ×2.3 | ×1.15 | evasion ×0.15 | 0/0/0/0 | — | 55 | — | Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
 | Forgotten Stag | Demon | ×2.25 | ×2.25 | armour ×0.6 | 0/0/0/0 | — | 91 | — | Eternal Pantheon (Act 5); The Viridian Wildwood (Map); Found in Maps | Table Charge |
 | Forgotten Stag | Demon | ×4.5 | ×2.25 | armour ×0.6 | 0/0/0/0 | — | 91 | — | Eternal Pantheon (Act 5); The Viridian Wildwood (Map); Found in Maps | Table Charge |
-| Forgotten Stalker | Demon | ×1.1 | ×1.1 | evasion ×0.3 | 0/0/0/0 | — | 53 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
-| Forgotten Stalker | Demon | ×1.93 | ×1.1 | evasion ×0.3 | 0/0/0/0 | — | 53 | — | Divine Heights (Map); Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
+| Forgotten Stalker | Demon | ×1.1 | ×1.1 | evasion ×0.3 | 0/0/0/0 | — | 53 | — | Cloister (Map); Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
+| Forgotten Stalker | Demon | ×1.93 | ×1.1 | evasion ×0.3 | 0/0/0/0 | — | 53 | — | Cloister (Map); Eternal Pantheon (Act 5); Mawdun Mine (Act 2); Found in Maps |  |
 | Fungoid of the Pit | Demon | ×0.85 | ×0.85 |  | 0/0/30/0 | — | 44 | — | Abyssal Depths (Act 2); Lightless Passage (Act 2) |  |
 | Fury | Demon | ×1.6 | ×1.6 |  | 0/0/0/0 | — | 71 | — |  |  |
 | Fury | Demon | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — |  |  |
@@ -392,7 +404,7 @@
 | Malformed Fleshmass | Demon | ×3.3 | ×3.14 | armour ×0.5 | 0/0/0/0 | — | 122 | — | Corrupted Expanse (Act 6); Crossing (Map); Found in Maps |  |
 | Malice | Demon | ×0.8 | ×0.48 | evasion ×0.5 | 0/0/0/0 | — | 42 | — |  |  |
 | Malice | Demon | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — |  |  |
-| Malignant Ridgeshell | Demon | ×1.3 | ×1.3 | armour ×0.25 | 0/0/0/0 | — | 60 | — | Domain of the Beast (Act 6) |  |
+| Malignant Ridgeshell | Demon | ×1.3 | ×1.3 | armour ×0.25 | 0/0/0/0 | — | 60 | — | Domain of the Beast (Act 6); Found in Maps |  |
 | Martyr of Mercy | Demon | ×1.65 | ×1.65 | armour ×0.5 | 0/0/0/0 | — | 72 | — | Oriana's Dream (Act 6); Found in Maps |  |
 | Melded Thought | Demon | ×1.5 | ×1.5 | energyShield ×0.12 | 0/0/0/0 | — | 67 | — | Doryani's Dream (Act 6); Found in Maps |  |
 | Mindless Guardian | Demon | ×1.5 | ×1.5 | armour ×0.4 | 0/0/0/0 | — | 67 | — | Doryani's Dream (Act 6); Found in Maps |  |
@@ -407,7 +419,7 @@
 | Pale Seraphim | Demon | ×2.25 | ×1.97 | armour ×0.25, evasion ×0.25 | 0/0/75/0 | — | 91 | — |  | Table Charge |
 | Pale Servitor | Demon | ×1.15 | ×1.15 | evasion ×0.4 | 0/0/30/0 | — | 55 | — |  |  |
 | Pale Virtue | Demon | ×1.15 | ×0.86 | evasion ×0.5 | 0/30/0/0 | — | 55 | — |  |  |
-| Persistent Hunger | Demon | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Domain of the Beast (Act 6); Nexus of Nightmare (Act 6) |  |
+| Persistent Hunger | Demon | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Domain of the Beast (Act 6); Nexus of Nightmare (Act 6); Found in Maps |  |
 | Primitive Instinct | Demon | ×2 | ×2 | armour ×0.5 | 0/0/0/0 | — | 84 | — | Nexus of Nightmare (Act 6); Found in Maps |  |
 | Primitive Instinct | Demon | ×5 | ×2 | armour ×0.5 | 0/0/0/0 | — | 84 | — | Nexus of Nightmare (Act 6); Found in Maps |  |
 | Primordium of the Pit | Demon | ×0.65 | ×0.78 | evasion ×0.25 | 0/0/30/0 | — | 36 | — | Abyssal Depths (Act 2) |  |
@@ -422,7 +434,7 @@
 | Ravenous Macerator | Demon | ×2.25 | ×2.25 | armour ×0.6 | 0/0/0/0 | — | 91 | — |  |  |
 | Ravenous Misshapen | Demon | ×1.15 | ×1.15 | energyShield ×0.15 | 0/0/30/0 | — | 55 | — |  | Arc |
 | Remnant of Dogma | Demon | ×1.45 | ×1.45 | energyShield ×0.12 | 0/0/0/0 | — | 66 | — | Oriana's Dream (Act 6); Found in Maps | Dash |
-| Restless Screamer | Demon | ×1.75 | ×1.75 | energyShield ×0.12 | 0/0/0/0 | — | 76 | — | Doryani's Dream (Act 6); Found in Maps |  |
+| Restless Screamer | Demon | ×1.4 | ×1.4 | energyShield ×0.12 | 0/0/0/0 | — | 64 | — | Doryani's Dream (Act 6); Found in Maps |  |
 | Saurian Servant | Demon | ×3 | ×2.7 | energyShield ×0.23 | 0/0/0/0 | — | 113 | — |  |  |
 | Scion of Kitava | Demon | ×1.35 | ×1.55 | evasion ×0.15 | 0/0/0/0 | — | 62 | — | Fallen Estates (Act 5) |  |
 | Sentient Carapace | Demon | ×2.75 | ×2.75 | armour ×0.6 | 0/0/0/0 | — | 106 | — | Domain of the Beast (Act 6); Found in Maps |  |
@@ -441,13 +453,13 @@
 | Starlit Pincerflesh | Demon | ×1 | ×1.2 |  | -30/0/0/0 | — | 50 | — |  |  |
 | Starlit Reaperflesh | Demon | ×1 | ×1.2 |  | -30/0/0/0 | — | 50 | — |  |  |
 | Starlit Statuesque | Demon | ×1.6 | ×1.6 | armour ×0.65 | 0/30/0/0 | — | 71 | — |  |  |
-| Stone Lamia | Demon | ×1.6 | ×1.6 | armour ×0.65 | 0/30/0/0 | — | 71 | — | Plaza of Patrons (Act 5); Found in Maps |  |
+| Stone Lamia | Demon | ×1.6 | ×1.6 | armour ×0.65 | 0/30/0/0 | — | 71 | — | Plaza (Map); Plaza of Patrons (Act 5); Found in Maps |  |
 | Strider of the Pit | Demon | ×2.2 | ×2.2 | armour ×0.4 | 0/0/75/0 | — | 90 | — | Abyssal Depths (Act 2); Lightless Passage (Act 2) |  |
 | Tangible Impulse | Demon | ×2.75 | ×2.75 | energyShield ×0.4 | 0/0/0/0 | — | 106 | — | Nexus of Nightmare (Act 6); Found in Maps |  |
 | Tangible Impulse | Demon | ×6.19 | ×2.75 | energyShield ×0.4 | 0/0/0/0 | — | 106 | — | Nexus of Nightmare (Act 6); Found in Maps |  |
 | Tentacle | Demon | ×1.25 | ×1.25 | armour ×0.5, evasion ×0.5 | 0/30/0/0 | — | 59 | — |  |  |
 | The Discarded Prototype | Demon | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — |  |  |
-| Thrashing Facsimile | Demon | ×1.15 | ×1.15 | armour ×0.35, evasion ×0.15 | 0/30/0/0 | — | 55 | — | Plaza of Patrons (Act 5); Found in Maps |  |
+| Thrashing Facsimile | Demon | ×1.15 | ×1.15 | armour ×0.35, evasion ×0.15 | 0/30/0/0 | — | 55 | — | Plaza (Map); Plaza of Patrons (Act 5); Found in Maps |  |
 | Transcended Thaumaturge | Demon | ×2.85 | ×2.85 | energyShield ×0.2 | 0/0/0/0 | — | 109 | — | Doryani's Dream (Act 6); Found in Maps |  |
 | Treant Hookhorror | Demon | ×1.15 | ×1.15 | evasion ×0.15 | 0/0/0/0 | — | 55 | — | The Viridian Wildwood (Map) |  |
 | Treant Splitbeast | Demon | ×1.5 | ×1.43 |  | 0/0/0/0 | — | 67 | — |  |  |
@@ -458,19 +470,20 @@
 | Twisted Faithful | Demon | ×1.15 | ×1.04 | armour ×0.5, evasion ×0.5 | 0/0/0/0 | — | 55 | — | Corrupted Expanse (Act 6); Found in Maps |  |
 | Twisted Sanguimancer | Demon | ×1.6 | ×1.6 | energyShield ×0.3 | 30/0/0/0 | — | 71 | — | Corrupted Expanse (Act 6); Found in Maps |  |
 | Unrealised Vision | Demon | ×2.85 | ×2.85 | energyShield ×0.2 | 0/0/0/0 | — | 109 | — | Doryani's Dream (Act 6); Found in Maps |  |
+| Viscid Crawler | Demon | ×1.4 | ×1.4 | armour ×0.3 | 0/30/0/0 | — | 64 | — |  | Ensnaring Arrow |
 | Wailing Widow | Demon | ×1.6 | ×1.92 | energyShield ×0.2 | 0/0/0/0 | — | 71 | — | Slums of Theopolis (Act 5); Found in Maps |  |
 | Wicked Amalgam | Demon | ×2.5 | ×2.5 | armour ×0.5 | 0/0/0/0 | — | 99 | — | Corrupted Expanse (Act 6); Found in Maps | Dash |
 | Wretched Adherent | Demon | ×2 | ×2 |  | 0/0/0/0 | — | 84 | — | Found in Maps |  |
 | Writhing Terror | Demon | ×1.4 | ×1.4 | armour ×0.3 | 0/30/0/0 | — | 64 | — |  |  |
 | Adorned Miscreation | Humanoid | ×1.6 | ×1.6 | evasion ×0.4 | 0/0/0/0 | — | 71 | — | Temple of Kopec (Act 3); Found in Maps |  |
-| Ambling Rootlet | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Blighted Crypt (Act 5); The Hallowed Tombs (Act 5); Found in Maps |  |
+| Ambling Rootlet | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Blighted Crypt (Act 5); Mausoleum (Map); The Hallowed Tombs (Act 5); Found in Maps |  |
 | Anatolia, the Dawn Artist | Humanoid | ×2 | ×1.3 | energyShield ×0.2 | 30/30/30/0 | — | 84 | — |  |  |
-| Ancestral Archer | Humanoid | ×1.5 | ×1.58 | evasion ×0.6 | 0/0/0/0 | — | 67 | — | Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Tavakai's Dream (Act 6); Found in Maps; Trail (Map) |  |
-| Ancestral Channeler | Humanoid | ×1.25 | ×1.25 | energyShield ×0.3 | 0/30/0/0 | — | 59 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps; Trail (Map) |  |
-| Ancestral Guardian | Humanoid | ×1.5 | ×1.65 | armour ×0.75 | 0/0/0/0 | — | 67 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps; Trail (Map) |  |
-| Ancestral Headtaker | Humanoid | ×1.5 | ×1.65 | armour ×0.5 | 0/0/0/0 | — | 67 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps; Trail (Map) |  |
-| Ancestral Hornbearer | Humanoid | ×1.65 | ×1.65 | armour ×0.5 | 0/0/0/0 | — | 72 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps; Trail (Map) |  |
-| Ancestral Warrior | Humanoid | ×1.6 | ×1.84 | armour ×0.5 | 0/0/0/0 | — | 71 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps; Trail (Map) |  |
+| Ancestral Archer | Humanoid | ×1.5 | ×1.58 | evasion ×0.6 | 0/0/0/0 | — | 67 | — | Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Tavakai's Dream (Act 6); Found in Maps |  |
+| Ancestral Channeler | Humanoid | ×1.25 | ×1.25 | energyShield ×0.3 | 0/30/0/0 | — | 59 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps |  |
+| Ancestral Guardian | Humanoid | ×1.5 | ×1.65 | armour ×0.75 | 0/0/0/0 | — | 67 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps |  |
+| Ancestral Headtaker | Humanoid | ×1.5 | ×1.65 | armour ×0.5 | 0/0/0/0 | — | 67 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps |  |
+| Ancestral Hornbearer | Humanoid | ×1.65 | ×1.65 | armour ×0.5 | 0/0/0/0 | — | 72 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps |  |
+| Ancestral Warrior | Humanoid | ×1.6 | ×1.84 | armour ×0.5 | 0/0/0/0 | — | 71 | — | Frenzied Village (Map); Halls of the Dead (Act 4); Morukoa Castle; Sinkhole (Map); Found in Maps |  |
 | Azak Brute | Humanoid | ×1.5 | ×1.5 | armour ×0.3, evasion ×0.3 | 0/0/0/0 | — | 67 | — | The Azak Bog (Act 3); The Matlan Waterways (Act 3); Found in Maps | Table Charge |
 | Azak Fledgling | Humanoid | ×1 | ×1 | evasion ×0.5 | 0/0/0/0 | — | 50 | — | The Azak Bog (Act 3); Found in Maps |  |
 | Azak Fleshstabber | Humanoid | ×1.1 | ×1.1 | armour ×0.2, evasion ×0.4 | 0/0/0/0 | — | 53 | — | Reservoir (Map); The Azak Bog (Act 3); The Matlan Waterways (Act 3); Found in Maps |  |
@@ -483,7 +496,7 @@
 | Azak Torchbearer | Humanoid | ×1 | ×1.1 | evasion ×0.5 | 30/0/0/0 | — | 50 | — | The Azak Bog (Act 3) |  |
 | Bannerbearing Zealot | Humanoid | ×1 | ×1 | evasion ×0.3 | 0/30/0/0 | — | 50 | — | Aggorat (Act 3) |  |
 | Blackbark Demolisher | Humanoid | ×1.65 | ×0.99 | armour ×0.4 | 75/0/0/0 | — | 72 | — | Morukoa Castle |  |
-| Blightstalker | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Blighted Crypt (Act 5); The Hallowed Tombs (Act 5); Found in Maps |  |
+| Blightstalker | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Blighted Crypt (Act 5); Mausoleum (Map); The Hallowed Tombs (Act 5); Found in Maps |  |
 | Blood Priest | Humanoid | ×2 | ×2 | evasion ×0.15, energyShield ×0.2 | 0/0/0/0 | — | 84 | — | Aggorat (Act 3); Lost Towers (Map); Sealed Vault (Map); Found in Maps | Exsanguinate |
 | Blood Priestess | Humanoid | ×1.98 | ×3 | evasion ×0.15 | 0/0/0/0 | — | 113 | — | Aggorat (Act 3); Lost Towers (Map); Sealed Vault (Map); Found in Maps |  |
 | Blood Zealot | Humanoid | ×1 | ×1 | evasion ×0.3 | 30/0/0/0 | — | 50 | — | Aggorat (Act 3); Frigid Bluffs; Lost Towers (Map); Sealed Vault (Map); Found in Maps |  |
@@ -534,7 +547,7 @@
 | Faceless Gladiator | Humanoid | ×1 | ×1.05 | armour ×0.4 | 0/0/0/0 | — | 50 | — | The Grand Arena (Act 5); Found in Maps |  |
 | Faceless Gladiator | Humanoid | ×1 | ×1 | armour ×0.25, evasion ×0.2 | 0/0/0/0 | — | 50 | — | The Grand Arena (Act 5); Found in Maps |  |
 | Faithful Archer | Humanoid | ×1.1 | ×1.16 | evasion ×0.25 | 0/0/0/0 | — | 53 | — | Arastas (Act 4); Cliffside (Map); Neglected Lighthouse (Map); Noble Terraces (Act 5); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) |  |
-| Faithful Warrior | Humanoid | ×1.15 | ×1.15 | armour ×0.4 | 0/0/0/0 | — | 55 | — | Arastas (Act 4); Cliffside (Map); Cradle of the Nine (Act 5); Noble Terraces (Act 5); Square of the Saviour (Act 5); The Excavation (Act 4); The Procession Hall (Act 5); Found in Maps; Treacherous Dig Site (Map) |  |
+| Faithful Warrior | Humanoid | ×1.15 | ×1.15 | armour ×0.4 | 0/0/0/0 | — | 55 | — | Arastas (Act 4); Cliffside (Map); Cradle of the Nine (Act 5); Mezzanine (Map); Noble Terraces (Act 5); Square of the Saviour (Act 5); The Excavation (Act 4); The Procession Hall (Act 5); Found in Maps; Treacherous Dig Site (Map) |  |
 | Faridun Bladedancer | Humanoid | ×1.1 | ×1.1 | evasion ×0.8 | 0/0/0/0 | — | 53 | — | Arid Reservoir (Act 2); Bandit Caravan (Act 2); Dreadnought (Act 2); Dried Cistern (Map); Fortified Gate (Act 2); Impenetrable Fortress (Map); Outlaw Convoy (Map); Sacred Reservoir (Map); The Halani Gates (Act 2); The Spires of Deshar (Act 2); Found in Maps | Whirling Blades |
 | Faridun Butcher | Humanoid | ×2 | ×2 | armour ×0.5 | 0/0/0/0 | — | 84 | — | Arid Reservoir (Act 2); Dreadnought (Act 2); Dried Cistern (Map); Fortified Gate (Act 2); Impenetrable Fortress (Map); Lazarin Castle; Outlaw Convoy (Map); Sacred Reservoir (Map); The Copper Citadel (Map); Found in Maps |  |
 | Faridun Fledgling | Humanoid | ×0.8 | ×0.8 | evasion ×0.5 | 0/0/0/0 | — | 42 | — | Arid Reservoir (Act 2); Bandit Caravan (Act 2); Dreadnought (Act 2); Dried Cistern (Map); Fortified Gate (Act 2); Impenetrable Fortress (Map); Outlaw Convoy (Map); Sacred Reservoir (Map); The Halani Gates (Act 2); The Spires of Deshar (Act 2); Found in Maps |  |
@@ -567,6 +580,7 @@
 | Flesh-eating Slumlord | Humanoid | ×2.7 | ×2.43 | armour ×0.4 | 0/0/0/0 | — | 105 | — | Asylum (Map); Slums of Theopolis (Act 5); Found in Maps |  |
 | Fleshbound Pair | Humanoid | ×2 | ×2 | energyShield ×0.2 | 30/0/0/0 | — | 84 | — | Den of Pleasure (Act 5); Found in Maps |  |
 | Forsaken Hulk | Humanoid | ×2.5 | ×2.5 |  | 0/0/0/0 | — | 99 | — | Mawdun Quarry (Act 2); Found in Maps |  |
+| Fossilised Juggernaut | Humanoid | ×2 | ×2 | armour ×0.5, energyShield ×0.1 | 0/0/0/0 | — | 84 | — |  |  |
 | Foul Blacksmith | Humanoid | ×1.3 | ×1.3 |  | 0/30/0/0 | — | 60 | — | Apex of Filth (Act 3); Backwash (Map); The Drowned City (Act 3); Found in Maps |  |
 | Foul Mauler | Humanoid | ×1.75 | ×1.75 | armour ×0.3 | 0/30/0/0 | — | 76 | — | Apex of Filth (Act 3); Backwash (Map); The Drowned City (Act 3); Found in Maps |  |
 | Foul Sage | Humanoid | ×1.5 | ×1.28 | energyShield ×0.2 | 0/30/0/0 | — | 67 | — | Apex of Filth (Act 3); Backwash (Map); The Drowned City (Act 3); Found in Maps |  |
@@ -575,13 +589,13 @@
 | Gelid Zealot | Humanoid | ×1.15 | ×1.15 | evasion ×0.4, energyShield ×0.2 | 0/30/0/0 | — | 55 | — | Aggorat (Act 3); Frigid Bluffs; Found in Maps; Utzaal (Act 3) | Eye of Winter |
 | Gemling Alchemist | Humanoid | ×1.7 | ×1.7 | energyShield ×0.35 | 0/0/30/0 | — | 74 | — | Estate of the High Templar (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Heretical Temple (Act 5); Found in Maps |  |
 | Gemling Host | Humanoid | ×0.38 | ×1.5 | energyShield ×0.3 | 0/0/0/0 | — | 67 | — | Estate of the High Templar (Act 5); Found in Maps |  |
-| Gemling Lieutenant | Humanoid | ×2.25 | ×2.25 | armour ×0.66 | 0/0/0/0 | — | 91 | — | Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Heretical Temple (Act 5); Found in Maps | Table Charge |
-| Gemling Mage | Humanoid | ×2.25 | ×2.25 | energyShield ×0.66 | 30/30/30/0 | — | 91 | — | Estate of the High Templar (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Heretical Temple (Act 5); Found in Maps | Elemental Weakness |
-| Gemling Militant | Humanoid | ×1.4 | ×1.4 | armour ×0.17 | 0/0/0/0 | — | 64 | — | Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Guarded Manse (Map); Heretical Temple (Act 5); Found in Maps |  |
+| Gemling Lieutenant | Humanoid | ×2.25 | ×2.25 | armour ×0.66 | 0/0/0/0 | — | 91 | — | Domicile (Map); Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Heretical Temple (Act 5); Found in Maps | Table Charge |
+| Gemling Mage | Humanoid | ×2.25 | ×2.25 | energyShield ×0.66 | 30/30/30/0 | — | 91 | — | Estate Hideout (Map); Estate of the High Templar (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Heretical Temple (Act 5); Found in Maps | Elemental Weakness |
+| Gemling Militant | Humanoid | ×1.4 | ×1.4 | armour ×0.17 | 0/0/0/0 | — | 64 | — | Estate Hideout (Map); Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Guarded Manse (Map); Heretical Temple (Act 5); Found in Maps |  |
 | Gemling Pikeman | Humanoid | ×1.4 | ×1.4 | evasion ×0.17 | 0/0/0/0 | — | 64 | — | Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Guarded Manse (Map); Heretical Temple (Act 5); Found in Maps | Dash |
-| Gemling Shieldbearer | Humanoid | ×1.7 | ×1.7 | armour ×0.35 | 0/0/0/0 | — | 74 | — | Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Guarded Manse (Map); Heretical Temple (Act 5); Found in Maps |  |
+| Gemling Shieldbearer | Humanoid | ×1.7 | ×1.7 | armour ×0.35 | 0/0/0/0 | — | 74 | — | Domicile (Map); Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Guarded Manse (Map); Heretical Temple (Act 5); Found in Maps |  |
 | Gemling Sniper | Humanoid | ×1.7 | ×1.7 | evasion ×0.35 | 0/30/0/0 | — | 74 | — | Estate of the High Templar (Act 5); Fallen Estates (Act 5); Garrisoned Estate (Act 5); Gemling Sanctum (Map); Guarded Manse (Map); Heretical Temple (Act 5); Found in Maps |  |
-| Ghastly Imitator | Humanoid | ×2 | ×1.6 |  | 0/0/0/0 | — | 84 | — | The Cisterns (Act 5); Found in Maps | Table Charge |
+| Ghastly Imitator | Humanoid | ×2 | ×1.6 |  | 0/0/0/0 | — | 84 | — | Septic (Map); The Cisterns (Act 5); Found in Maps | Table Charge |
 | Ghastly Siren | Humanoid | ×1.2 | ×1.02 | evasion ×0.4 | 0/30/0/0 | — | 57 | — | Singing Caverns (Act 4); Found in Maps |  |
 | Gnaeus, the Fell Sculptor | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — |  |  |
 | Goliath | Humanoid | ×2.5 | ×2.5 |  | 75/0/0/0 | — | 99 | — | Forge (Map); The Titan Grotto (Act 2); Found in Maps; Trial of the Sekhemas (Floor 4) |  |
@@ -601,7 +615,7 @@
 | Lost Men Zealot | Humanoid | ×1.35 | ×1.35 | energyShield ×0.15 | 30/0/0/0 | — | 62 | — | Lightless Passage (Act 2); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Penitentiary (Map); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
 | Madam Valora | Humanoid | ×1.5 | ×1.5 | armour ×0.2, evasion ×0.5 | 30/0/0/0 | — | 67 | — |  |  |
 | Mar Acolyte | Humanoid | ×1.5 | ×1.5 | evasion ×0.25, energyShield ×0.1 | 30/0/0/0 | — | 67 | — | Arid Plains (Map); Buried Shrines (Act 2); Channel (Map); Marrow (Map); Found in Maps; Trial of the Sekhemas (Floor 2) |  |
-| Maraketh Assassin | Humanoid | ×1.35 | ×1.35 | evasion ×0.5 | 0/0/0/0 | — | 62 | — |  |  |
+| Maraketh Assassin | Humanoid | ×1.35 | ×1.35 | evasion ×0.5 | 0/0/0/0 | — | 62 | — | Found in Maps |  |
 | Maraketh Blade | Humanoid | ×1.35 | ×1.35 | evasion ×0.3 | 0/0/0/0 | — | 62 | — | Asala's Dream (Act 6); Found in Maps | Whirling Blades |
 | Maraketh Marksman | Humanoid | ×1.35 | ×1.35 | evasion ×0.3 | 0/0/0/0 | — | 62 | — | Asala's Dream (Act 6); Found in Maps |  |
 | Maraketh Warrior | Humanoid | ×0.41 | ×1.35 |  | 0/0/0/0 | — | 62 | — |  |  |
@@ -646,9 +660,9 @@
 | Spearbearer Kin | Humanoid | ×0.75 | ×0.75 | armour ×0.5, evasion ×0.25 | 0/0/0/0 | — | 40 | — | Caldera (Map); Isle of Kin (Act 4); Kinfolk Bestiary (Act 4); Found in Maps; Volcanic Warrens (Act 4) |  |
 | Spearbearer Kin | Humanoid | ×0.75 | ×0.75 | armour ×0.25, evasion ×0.4 | 0/0/0/0 | — | 40 | — | Caldera (Map); Isle of Kin (Act 4); Kinfolk Bestiary (Act 4); Found in Maps; Volcanic Warrens (Act 4) |  |
 | Spearfisher | Humanoid | ×1.3 | ×1.04 | evasion ×0.45 | 0/30/0/0 | — | 60 | — | Morukoa Castle | Dash |
-| Spiteful Porter | Humanoid | ×2 | ×2 | armour ×0.35 | 0/0/0/0 | — | 84 | — | Slums of Theopolis (Act 5); Found in Maps |  |
+| Spiteful Porter | Humanoid | ×2 | ×2 | armour ×0.35 | 0/0/0/0 | — | 84 | — | Ghetto (Map); Slums of Theopolis (Act 5); Found in Maps |  |
 | Starmad Caller | Humanoid | ×1.15 | ×1.15 | evasion ×0.25, energyShield ×0.15 | 0/0/0/0 | — | 55 | — |  |  |
-| Subservant | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Den of Pleasure (Act 5); Found in Maps |  |
+| Subservant | Humanoid | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Cabaret (Map); Den of Pleasure (Act 5); Found in Maps |  |
 | Surgical Experimentalist | Humanoid | ×2 | ×2 | evasion ×0.3, energyShield ×0.2 | 0/0/30/0 | — | 84 | — | Eastern Enigma Chamber (Map); Mortuary (Map); The Black Chambers (Act 3); The Stone Citadel (Map); Found in Maps | Ball Lightning |
 | Tallwalker Kin | Humanoid | ×0.9 | ×0.9 | armour ×0.25 | 0/0/0/0 | — | 46 | — | Caldera (Map); Isle of Kin (Act 4); Kinfolk Bestiary (Act 4); Found in Maps; Volcanic Warrens (Act 4) |  |
 | Tanim | Humanoid | ×12 | ×1.2 | armour ×0.3, evasion ×0.3 | 0/0/0/0 | — | 57 | — |  |  |
@@ -662,18 +676,18 @@
 | Tuskbearer Kin | Humanoid | ×0.9 | ×0.9 | armour ×0.5 | 0/0/0/0 | — | 46 | — | Caldera (Map); Isle of Kin (Act 4); Kinfolk Bestiary (Act 4); Found in Maps; Volcanic Warrens (Act 4) |  |
 | Twilight Dogmatist | Humanoid | ×2.5 | ×2.5 | armour ×0.35, energyShield ×0.15 | 0/0/30/0 | — | 99 | — | Domes (Map); Noble Terraces (Act 5); Found in Maps |  |
 | Twilight Order Arbalest | Humanoid | ×1 | ×1 | armour ×0.25, evasion ×0.25 | 0/0/0/0 | — | 50 | — |  |  |
-| Twilight Order Assassin | Humanoid | ×1.15 | ×1.27 | evasion ×0.5 | 0/0/0/0 | — | 55 | — | Noble Terraces (Act 5); Oriath Harbour (Act 5); Overlook (Map); Square of the Saviour (Act 5); The Procession Hall (Act 5); Found in Maps; Twilight Watchtower (Act 5) |  |
-| Twilight Order Attendant | Humanoid | ×1.5 | ×1.5 | energyShield ×0.2 | 0/0/30/0 | — | 67 | — | Cradle of the Nine (Act 5); Found in Maps; Urban Park (Map) |  |
+| Twilight Order Assassin | Humanoid | ×1.15 | ×1.27 | evasion ×0.5 | 0/0/0/0 | — | 55 | — | Noble Terraces (Act 5); Oriath Harbour (Act 5); Square of the Saviour (Act 5); The Procession Hall (Act 5); Found in Maps; Twilight Watchtower (Act 5) |  |
+| Twilight Order Attendant | Humanoid | ×1.5 | ×1.5 | energyShield ×0.2 | 0/0/30/0 | — | 67 | — | Cradle of the Nine (Act 5); Found in Maps |  |
 | Twilight Order Crusader | Humanoid | ×2.2 | ×2.42 |  | 0/0/0/0 | — | 90 | — |  |  |
-| Twilight Order Oathsworn | Humanoid | ×1.2 | ×1.2 | energyShield ×0.2 | 0/0/0/0 | — | 57 | — | Arastas (Act 4); Cliffside (Map); Cradle of the Nine (Act 5); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Urban Park (Map) |  |
-| Twilight Order Officer | Humanoid | ×1.6 | ×1.6 | armour ×0.6 | 0/0/0/0 | — | 71 | — | Academy (Map); Arastas (Act 4); Cliffside (Map); Enslavement Quarry (Act 5); Neglected Lighthouse (Map); Oriath Harbour (Act 5); Snowfall (Map); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) |  |
+| Twilight Order Oathsworn | Humanoid | ×1.2 | ×1.2 | energyShield ×0.2 | 0/0/0/0 | — | 57 | — | Arastas (Act 4); Cliffside (Map); Cradle of the Nine (Act 5); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps |  |
+| Twilight Order Officer | Humanoid | ×1.6 | ×1.6 | armour ×0.6 | 0/0/0/0 | — | 71 | — | Arastas (Act 4); Cliffside (Map); Enslavement Quarry (Act 5); Neglected Lighthouse (Map); Oriath Harbour (Act 5); Snowfall (Map); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) |  |
 | Twilight Order Priest | Humanoid | ×1.5 | ×1.5 | energyShield ×0.2 | 30/30/30/0 | — | 67 | — | Arastas (Act 4); Archives (Map); Cliffside (Map); Cradle of the Nine (Act 5); Neglected Lighthouse (Map); The Procession Hall (Act 5); Found in Maps |  |
-| Twilight Order Scholar | Humanoid | ×1.5 | ×1.5 | energyShield ×0.2 | 0/0/30/0 | — | 67 | — | Cradle of the Nine (Act 5); Found in Maps |  |
-| Twilight Order Soldier | Humanoid | ×1.1 | ×1.1 | armour ×0.5 | 0/0/0/0 | — | 53 | — | Academy (Map); Arastas (Act 4); Cliffside (Map); Enslavement Quarry (Act 5); Neglected Lighthouse (Map); Oriath Harbour (Act 5); Snowfall (Map); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) | Table Charge |
-| Twilight Order Soldier | Humanoid | ×1.1 | ×1.1 | armour ×0.5 | 0/0/0/0 | — | 53 | — | Academy (Map); Arastas (Act 4); Cliffside (Map); Enslavement Quarry (Act 5); Neglected Lighthouse (Map); Oriath Harbour (Act 5); Snowfall (Map); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) |  |
+| Twilight Order Scholar | Humanoid | ×1.5 | ×1.5 | energyShield ×0.2 | 0/0/30/0 | — | 67 | — | Cradle of the Nine (Act 5); Mezzanine (Map); Found in Maps |  |
+| Twilight Order Soldier | Humanoid | ×1.1 | ×1.1 | armour ×0.5 | 0/0/0/0 | — | 53 | — | Arastas (Act 4); Cliffside (Map); Enslavement Quarry (Act 5); Neglected Lighthouse (Map); Oriath Harbour (Act 5); Snowfall (Map); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) | Table Charge |
+| Twilight Order Soldier | Humanoid | ×1.1 | ×1.1 | armour ×0.5 | 0/0/0/0 | — | 53 | — | Arastas (Act 4); Cliffside (Map); Enslavement Quarry (Act 5); Neglected Lighthouse (Map); Oriath Harbour (Act 5); Snowfall (Map); Square of the Saviour (Act 5); The Excavation (Act 4); Found in Maps; Treacherous Dig Site (Map); Twilight Watchtower (Act 5) |  |
 | Twilight Overseer | Humanoid | ×1.45 | ×1.45 | energyShield ×0.1 | 0/0/0/0 | — | 66 | — | The Procession Hall (Act 5); Found in Maps; Treacherous Dig Site (Map) |  |
 | Twilight Spellblade | Humanoid | ×1 | ×0.67 |  | 0/0/0/0 | — | 50 | — |  |  |
-| Twisted Mistress | Humanoid | ×1.5 | ×1.5 |  | 0/0/0/0 | — | 67 | — | Den of Pleasure (Act 5); Found in Maps |  |
+| Twisted Mistress | Humanoid | ×1.5 | ×1.5 |  | 0/0/0/0 | — | 67 | — | Cabaret (Map); Den of Pleasure (Act 5); Found in Maps |  |
 | Unbound Ancestor | Humanoid | ×1.65 | ×1.65 | energyShield ×0.6 | 0/30/0/0 | — | 72 | — | Tavakai's Dream (Act 6); Found in Maps |  |
 | Vaal Axeman | Humanoid | ×1.2 | ×1.2 | evasion ×0.5 | 0/0/0/0 | — | 57 | — | Aggorat (Act 3); Found in Maps |  |
 | Vaal Enforcer | Humanoid | ×1.7 | ×1.7 | armour ×0.75 | 0/0/0/0 | — | 74 | — | Library of Kamasa (Act 3) |  |
@@ -730,13 +744,13 @@
 | Decrepit Mercenary | Undead | ×1.2 | ×1.44 | armour ×0.5 | 30/0/0/0 | — | 57 | — | Bastille (Map); Corrupted Hamlet (Act 1); Defiled Village (Map); Farmlands Hideout (Map); Grimhaven (Map); Ogham Farmlands (Act 1); Ogham Village (Act 1); Razed Fields (Map); The Manor Ramparts (Act 1); Found in Maps |  |
 | Decrepit Mercenary | Undead | ×1.2 | ×1.2 | armour ×0.5 | 0/0/0/0 | — | 57 | — | Bastille (Map); Corrupted Hamlet (Act 1); Defiled Village (Map); Farmlands Hideout (Map); Grimhaven (Map); Ogham Farmlands (Act 1); Ogham Village (Act 1); Razed Fields (Map); The Manor Ramparts (Act 1); Found in Maps | Leap Slam |
 | Decrepit Mercenary | Undead | ×1.2 | ×1.44 | armour ×0.5 | 0/0/0/0 | — | 57 | — | Bastille (Map); Corrupted Hamlet (Act 1); Defiled Village (Map); Farmlands Hideout (Map); Grimhaven (Map); Ogham Farmlands (Act 1); Ogham Village (Act 1); Razed Fields (Map); The Manor Ramparts (Act 1); Found in Maps |  |
-| Decrepit Roustabout | Undead | ×2.5 | ×2.5 | armour ×0.42 | 0/0/0/0 | — | 99 | — | Docks (Map); Oriath Harbour (Act 5); Found in Maps |  |
+| Decrepit Roustabout | Undead | ×2.5 | ×2.5 | armour ×0.42 | 0/0/0/0 | — | 99 | — | Docks (Map); Oriath Harbour (Act 5); Found in Maps; Wharf (Map) |  |
 | Desiccated Lich | Undead | ×1.5 | ×1.5 | armour ×0.35, energyShield ×0.3 | -30/0/0/0 | — | 67 | — | Deserted (Map); Keth (Act 2); Serpent Clan Stronghold (Act 2); Found in Maps; Traitor's Passage (Act 2); Trial of the Sekhemas (Floor 2); Trial of the Sekhemas (Floor 3); Trial of the Sekhemas (Floor 4); Valley of the Titans (Act 2) |  |
 | Dread Servant | Undead | ×1.5 | ×1.5 | armour ×0.35, energyShield ×0.2 | -30/0/0/0 | — | 67 | — | Epitaph (Map); Found in Maps; Tomb of the Consort (Act 1) |  |
 | Drowned | Undead | ×1 | ×1.2 |  | 0/0/0/0 | — | 50 | — | The Riverbank (Act 1); Found in Maps |  |
 | Drowned Bearer | Undead | ×1.8 | ×1.8 |  | 30/0/0/0 | — | 77 | — | Castaway (Map); Flotsam (Map); Kedge Bay (Act 4); Found in Maps |  |
 | Drowned Crawler | Undead | ×1.5 | ×1.5 | evasion ×0.6 | 0/30/0/0 | — | 67 | — | Castaway (Map); Kedge Bay (Act 4); The Drowned City (Act 3); Found in Maps |  |
-| Drowned Explorer | Undead | ×1 | ×1.1 |  | 0/30/0/0 | — | 50 | — | Castaway (Map); Flotsam (Map); Journey's End (Act 4); Kedge Bay (Act 4); Marooned (Map); Port (Map); The Drowned City (Act 3); Found in Maps |  |
+| Drowned Explorer | Undead | ×1 | ×1.1 |  | 0/30/0/0 | — | 50 | — | Castaway (Map); Flotsam (Map); Journey's End (Act 4); Kedge Bay (Act 4); Port (Map); The Drowned City (Act 3); Found in Maps |  |
 | Drowned Spectre | Undead | ×0.3 | ×1 | energyShield ×0.1 | 0/0/0/0 | — | 50 | — |  |  |
 | Druid of the Broken Circle | Undead | ×1.5 | ×1.5 |  | 0/75/0/0 | — | 67 | — | Mystic Refuge (Act 3); Runic Catacombs; Sprawling Jungle |  |
 | Druidic Familiar | Undead | ×1 | ×1.3 |  | 0/0/0/0 | — | 50 | — |  |  |
@@ -782,7 +796,7 @@
 | Prowling Shade | Undead | ×2.25 | ×2.25 | evasion ×0.33, energyShield ×0.33 | 0/75/0/0 | — | 91 | — | Jiquani's Sanctum (Act 3); Found in Maps |  |
 | Prowling Skeleton | Undead | ×1.25 | ×1.25 |  | 0/30/0/0 | — | 59 | — | Abandoned Prison (Act 4); Solitary Confinement (Act 4) |  |
 | Rattling Gibbet | Undead | ×2 | ×2.3 | armour ×0.7 | 0/0/30/0 | — | 84 | — | Abandoned Prison (Act 4); Stronghold (Map); Found in Maps |  |
-| Restless Mariner | Undead | ×1 | ×1.2 |  | 0/0/0/0 | — | 50 | — | Docks (Map); Oriath Harbour (Act 5); Found in Maps |  |
+| Restless Mariner | Undead | ×1 | ×1.2 |  | 0/0/0/0 | — | 50 | — | Docks (Map); Oriath Harbour (Act 5); Found in Maps; Wharf (Map) |  |
 | Ribrattle | Undead | ×0.8 | ×0.8 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
 | Ribrattle | Undead | ×0.8 | ×0.8 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) | Despair, Temporal Chains, Enfeeble |
 | Risen Arbalest | Undead | ×1.35 | ×1.35 | armour ×0.4 | 0/0/0/0 | — | 62 | — | Buried Shrines (Act 2); Marrow (Map); Rustbowl (Map); Serpent Clan Stronghold (Act 2); The Ezomyte Megaliths (Map); The Lost City (Act 2); The Red Vale (Act 1); Found in Maps; Traitor's Passage (Act 2); Trial of the Sekhemas (Floor 2); Valley of the Titans (Act 2) | Rain of Arrows |
@@ -802,7 +816,7 @@
 | Rotted Rat | Undead | ×0.75 | ×0.75 | armour ×0.2, evasion ×0.25 | 0/0/0/0 | — | 40 | — | Jiquani's Machinarium (Act 3); Mystic Refuge (Act 3); The Venom Crypts (Act 3); Found in Maps |  |
 | Rotted Rat | Undead | ×0.8 | ×0.8 | armour ×0.2, evasion ×0.25 | 0/0/0/0 | — | 42 | — | Jiquani's Machinarium (Act 3); Mystic Refuge (Act 3); The Venom Crypts (Act 3); Found in Maps |  |
 | Rotting Cannoneer | Undead | ×1.5 | ×1.5 |  | 0/30/0/0 | — | 67 | — | Castaway (Map); Flotsam (Map); Journey's End (Act 4); Oriath Harbour (Act 5); Port (Map); Found in Maps |  |
-| Rotting Demolitionist | Undead | ×1.5 | ×1.5 |  | 0/30/0/0 | — | 67 | — | Castaway (Map); Flotsam (Map); Journey's End (Act 4); Marooned (Map); Oriath Harbour (Act 5); Found in Maps |  |
+| Rotting Demolitionist | Undead | ×1.5 | ×1.5 |  | 0/30/0/0 | — | 67 | — | Castaway (Map); Flotsam (Map); Journey's End (Act 4); Oriath Harbour (Act 5); Found in Maps |  |
 | Rotting Guard | Undead | ×1 | ×1.2 | armour ×0.5 | 0/30/0/0 | — | 50 | — |  |  |
 | Rotting Hulk | Undead | ×2.5 | ×2.5 | armour ×0.3 | 0/75/0/0 | — | 99 | — | Cenotes (Map); Sandswept Marsh (Act 3); Found in Maps; Vastiri Outskirts (Act 2) |  |
 | Rotting Soulcatcher | Undead | ×2 | ×2 | energyShield ×0.25 | 0/30/0/0 | — | 84 | — | Castaway (Map); Flotsam (Map); Journey's End (Act 4); Found in Maps |  |
@@ -821,7 +835,7 @@
 | Searot Sniper | Undead | ×1 | ×1.1 | armour ×0.3 | 0/0/0/0 | — | 50 | — | Castaway (Map); Kedge Bay (Act 4); Found in Maps |  |
 | Skeletal Cobra | Undead | ×1 | ×1 |  | 0/0/0/0 | — | 50 | — | Necromancer's Gathering (Map); Serpent Clan Stronghold (Act 2) |  |
 | Skullslinger | Undead | ×0.8 | ×0.8 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
-| Slumborn Urchin | Undead | ×0.65 | ×0.72 | evasion ×0.5 | 0/0/0/0 | — | 36 | — | Asylum (Map); Slums of Theopolis (Act 5); Found in Maps |  |
+| Slumborn Urchin | Undead | ×0.65 | ×0.72 | evasion ×0.5 | 0/0/0/0 | — | 36 | — | Asylum (Map); Ghetto (Map); Slums of Theopolis (Act 5); Found in Maps |  |
 | Spined Necromancer | Undead | ×1.49 | ×1.75 | energyShield ×0.3 | 30/30/30/0 | — | 76 | — | Abandoned Prison (Act 4); Crimson Cemetery (Act 1); Fortified Penitentiary (Map); Noble Necropolis (Map); Ogham Prison (Act 1); Solitary Confinement (Act 4); Found in Maps |  |
 | Spinesnatcher | Undead | ×0.8 | ×0.92 |  | 0/0/0/0 | — | 42 | — | Freythorn (Act 1); Lost Men Ritual Site (Act 4); Mastodon Badlands (Act 2); Serpent Clan Stronghold (Act 2); The Bone Pits (Act 2); Found in Maps; Wayward Isle (Map) |  |
 | Strider of Lelag Leng | Undead | ×2.2 | ×2.2 | armour ×0.4 | 0/0/0/0 | — | 90 | — |  |  |

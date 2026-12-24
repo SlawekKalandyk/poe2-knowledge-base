@@ -16,26 +16,26 @@ Attack speed 330% of base
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
-| 1 |  | 7.3 Mana per second | 18% of base |
-| 2 | 3 | 8.43 Mana per second | 20% of base |
-| 3 | 6 | 9.67 Mana per second | 22% of base |
-| 4 | 10 | 10.98 Mana per second | 24% of base |
-| 5 | 14 | 12.38 Mana per second | 26% of base |
-| 6 | 18 | 13.88 Mana per second | 28% of base |
-| 7 | 22 | 15.5 Mana per second | 29% of base |
-| 8 | 26 | 17.23 Mana per second | 31% of base |
-| 9 | 31 | 19.07 Mana per second | 33% of base |
-| 10 | 36 | 21.03 Mana per second | 34% of base |
-| 11 | 41 | 23.12 Mana per second | 36% of base |
-| 12 | 46 | 25.35 Mana per second | 38% of base |
-| 13 | 52 | 27.73 Mana per second | 40% of base |
-| 14 | 58 | 30.28 Mana per second | 42% of base |
-| 15 | 64 | 32.98 Mana per second | 44% of base |
-| 16 | 66 | 35.85 Mana per second | 46% of base |
-| 17 | 72 | 38.9 Mana per second | 48% of base |
-| 18 | 78 | 42.15 Mana per second | 51% of base |
-| 19 | 84 | 45.62 Mana per second | 53% of base |
-| 20 | 90 | 49.28 Mana per second | 56% of base |
+| 1 |  | 7.3 Mana per second | 23% of base |
+| 2 | 3 | 8.43 Mana per second | 25% of base |
+| 3 | 6 | 9.67 Mana per second | 28% of base |
+| 4 | 10 | 10.98 Mana per second | 30% of base |
+| 5 | 14 | 12.38 Mana per second | 33% of base |
+| 6 | 18 | 13.88 Mana per second | 35% of base |
+| 7 | 22 | 15.5 Mana per second | 38% of base |
+| 8 | 26 | 17.23 Mana per second | 40% of base |
+| 9 | 31 | 19.07 Mana per second | 42% of base |
+| 10 | 36 | 21.03 Mana per second | 44% of base |
+| 11 | 41 | 23.12 Mana per second | 46% of base |
+| 12 | 46 | 25.35 Mana per second | 49% of base |
+| 13 | 52 | 27.73 Mana per second | 51% of base |
+| 14 | 58 | 30.28 Mana per second | 54% of base |
+| 15 | 64 | 32.98 Mana per second | 56% of base |
+| 16 | 66 | 35.85 Mana per second | 59% of base |
+| 17 | 72 | 38.9 Mana per second | 62% of base |
+| 18 | 78 | 42.15 Mana per second | 65% of base |
+| 19 | 84 | 45.62 Mana per second | 68% of base |
+| 20 | 90 | 49.28 Mana per second | 72% of base |
 
 ## Sand-Enhanced
 

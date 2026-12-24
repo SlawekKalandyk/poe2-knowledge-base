@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, Trigger, AoE, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Fidelio (unique Shaded Mask)
 
 Triggers when your Marks activate to create a burst of smoke which Blinds nearby audience members, grants you Stealth, and leaves a Shade where you stood.
 

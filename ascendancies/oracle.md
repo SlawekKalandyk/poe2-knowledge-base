@@ -49,7 +49,7 @@ Path: Immobilisation Buildup (20% increased Immobilisation Buildup)
 
 ## Entwined Realities
 
-- Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree
+- Non-Keystone Passive Skills in Very Large Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree
 
 Path: Passive Point (Grants 1 Passive Skill Point) → The Unseen Path (Walk the Paths Not Taken) → Passive Point (Grants 1 Passive Skill Point)
 

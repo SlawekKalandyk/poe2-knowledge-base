@@ -1,11 +1,16 @@
 # Zerphi's Serape
 
-Unique body armours · Base: Scalper's Jacket
+Unique body armours · Base: Reckoner Jacket
+Requires level: 65
 League: Dawn of the Hunt
 
+Implicit:
+- Gain 1 Tailwind when you enter Stealth
+
+Mods:
 - (210-270)% increased Evasion and Energy Shield
-- +(40-60) to maximum Mana
-- 50% increased Attribute Requirements
-- (-30-30)% reduced Life Regeneration rate
-- (-30-30)% reduced Mana Regeneration Rate
+- Lose 1% of maximum Life per second while you have a Soul
+- Life Regeneration can Overflow Maximum Life
+- (0-50)% less Life Regeneration Rate
+- (2-4)% increased Life Regeneration rate per Soul
 - Soul Eater

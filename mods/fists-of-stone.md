@@ -873,15 +873,6 @@ One table per mod group of the normal glove mod. Item level = the normal mod's m
 
 Each unique glove's current mods (Path of Building export) and their Fists of Stone versions. Glove mods are shown with the game's roll range; a unique's own range can differ (see its page). "No Fists of Stone version" = the data has no `HandWraps` copy of that mod; such mods probably stay as they are (poe2db's Fists of Stone uniques show them unchanged), but the game data doesn't say.
 
-### [Aerisvane's Wings](../items/uniques/gloves/aerisvanes-wings.md) (Burnished Gauntlets)
-
-| Unique | Unique mod | As Fists of Stone |
-|---|---|---|
-| Aerisvane's Wings | (80-120)% increased Armour and Evasion | (10-15)% more Global Evasion Rating and Energy Shield |
-| Aerisvane's Wings | (8-14)% increased Attack Speed | 10% chance to gain Onslaught for 4 seconds on Hit |
-| Aerisvane's Wings | +(20-30) to Intelligence | (20-25)% increased Cooldown Recovery Rate |
-| Aerisvane's Wings | Decimating Strike | Deal Double Damage to Enemies that are on Full Life |
-
 ### [Atziri's Acuity](../items/uniques/gloves/atziris-acuity.md) (Moulded Mitts)
 
 | Unique | Unique mod | As Fists of Stone |
@@ -915,22 +906,35 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 
 | Unique | Unique mod | As Fists of Stone |
 |---|---|---|
-| Blueflame Bracers | +20 to maximum Energy Shield | Has +1 to Evasion Rating per 2 player levels; Has +1 to maximum Energy Shield per 2 player levels |
-| Blueflame Bracers | +(10-20) to Intelligence | (10-15)% increased Cooldown Recovery Rate |
-| Blueflame Bracers | +(20-30)% to Fire Resistance | +2% to Maximum Fire Resistance; +(20-30)% to Fire Resistance |
-| Blueflame Bracers | +(20-30)% to Cold Resistance | Gain (10-20)% of Fire damage as Extra Lightning damage |
 | Blueflame Bracers | 100% of Fire Damage Converted to Cold Damage | 100% of Fire damage Converted to Lightning damage |
+| Blueflame Bracers | Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes | No Fists of Stone version (likely unchanged) |
+| Blueflame Bracers | +(20-30)% to Cold Resistance | Gain (10-20)% of Fire damage as Extra Lightning damage |
+| Blueflame Bracers | +(20-30)% to Fire Resistance | +2% to Maximum Fire Resistance; +(20-30)% to Fire Resistance |
+| Blueflame Bracers | Grants Skill: Frostflame | No Fists of Stone version (likely unchanged) |
+| Blueflame Bracers | (120-160)% increased Armour and Energy Shield | (15-20)% more Global Evasion Rating and Energy Shield |
+
+### [Caged Mammoth](../items/uniques/gloves/caged-mammoth.md) (Titan Mitts)
+
+| Unique | Unique mod | As Fists of Stone |
+|---|---|---|
+| Caged Mammoth | Adds 10 to 15 Physical Damage to Attacks | Attacks Gain (10-20)% of Damage as Extra Physical Damage |
+| Caged Mammoth | 10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock | Lose all Rage on reaching Maximum Rage |
+| Caged Mammoth | (20-30)% increased Glory generation | 50% less Rage effect |
+| Caged Mammoth | Aftershocks of Slam skills have (10-20)% chance to create Jagged Ground | Gain (3-5) Rage on Melee Hit |
+| Caged Mammoth | (80-110)% increased Armour | (15-20)% more Global Evasion Rating and Energy Shield |
+| Caged Mammoth | Melee Skills have (25-75)% reduced Detonation Time | Gain a (15-25) Glory on reaching Maximum Rage |
 
 ### [Candlemaker](../items/uniques/gloves/candlemaker.md) (Sombre Gloves)
 
 | Unique | Unique mod | As Fists of Stone |
 |---|---|---|
 | Candlemaker | (50-80)% increased Energy Shield | (10-15)% more Global Evasion Rating and Energy Shield |
-| Candlemaker | (30-50)% increased Fire Damage | Attacks Gain (4-7)% of Damage as Extra Fire Damage |
 | Candlemaker | (10-20)% reduced Cold Damage | Attacks Gain (4-7)% of Damage as Extra Cold Damage |
 | Candlemaker | +(20-40)% to Fire Resistance | +(2-3)% to Maximum Fire Resistance; +(15-25)% to Fire Resistance |
 | Candlemaker | -(20-10)% to Cold Resistance | (30-50)% increased Chill Duration on you |
 | Candlemaker | Flammability Magnitude is doubled | Enemies Ignited or Chilled by you have -(25-15)% to Elemental Resistances |
+| Candlemaker | (30-50)% increased Fire Damage | Attacks Gain (4-7)% of Damage as Extra Fire Damage |
+| Candlemaker | Grants Skill: Candlemaker's Incinerate | No Fists of Stone version (likely unchanged) |
 
 ### [Death Articulated](../items/uniques/gloves/death-articulated.md) (Ornate Gauntlets)
 
@@ -952,6 +956,7 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Deathblow | Gain (20-30) Life per enemy killed | Recover 3% of maximum Life on Kill |
 | Deathblow | Gain (20-30) Mana per enemy killed | Recover 3% of maximum Mana on Kill |
 | Deathblow | Culling Strike | Culling Strike |
+| Deathblow | Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies | No Fists of Stone version (likely unchanged) |
 
 ### [Demon Stitcher](../items/uniques/gloves/demon-stitcher.md) (Intricate Gloves)
 
@@ -968,8 +973,8 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 |---|---|---|
 | Doedre's Tenure | +(20-30) to maximum Energy Shield | Has +2 to Evasion Rating per 2 player levels; Has +1 to maximum Energy Shield per 2 player levels |
 | Doedre's Tenure | 100% increased Spell Damage | 100% increased Attack Damage |
-| Doedre's Tenure | (15-25)% reduced Cast Speed | (15-25)% reduced Attack Speed |
 | Doedre's Tenure | +(10-15) to Intelligence | 15% increased Cooldown Recovery Rate |
+| Doedre's Tenure | Spells have +0.1 seconds to Total Cast Time | No Fists of Stone version (likely unchanged) |
 
 ### [Dreadfist](../items/uniques/gloves/dreadfist.md) (Bolstered Mitts)
 
@@ -978,8 +983,18 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Dreadfist | (60-100)% increased Armour | (15-20)% more Global Evasion Rating and Energy Shield |
 | Dreadfist | (20-30)% increased Critical Damage Bonus | +(1.5-2)% to Critical Hit Chance |
 | Dreadfist | Critical Hits Impale | Deal your Thorns damage to enemies you Critically Hit with Melee Attacks |
-| Dreadfist | (no visible text) | (25-35)% increased Thorns Critical Damage Bonus |
 | Dreadfist | (20-31) to (32-49) Physical Thorns damage | (24-35) to (36-57) Cold Thorns damage |
+
+### [Dreamer's Benediction](../items/uniques/gloves/dreamers-benediction.md) (Spiral Wraps)
+
+| Unique | Unique mod | As Fists of Stone |
+|---|---|---|
+| Dreamer's Benediction | Grants Skill: Chayula's Grasp | Grants Skill: Withering Presence; Hand of Chayula Echoes an additional time for each Curse on you |
+| Dreamer's Benediction | Curse Skills have (30-50)% increased Skill Effect Duration | (61-97)% increased effect of Curses on you |
+| Dreamer's Benediction | (10-15)% increased Cast Speed | (13-23)% increased Attack Speed |
+| Dreamer's Benediction | +(40-70) to Evasion Rating; +(30-50) to maximum Energy Shield | (11-17)% more Global Evasion Rating and Energy Shield |
+| Dreamer's Benediction | (40-60)% increased Mana Cost Efficiency of Curses | (13-23)% increased Damage per Curse on you |
+| Dreamer's Benediction | 100% increased Attribute Requirements | A random Curse is inflicted on you when you use a Skill, ignoring Curse Limit |
 
 ### [Empire's Grasp](../items/uniques/gloves/empires-grasp.md) (Titan Mitts)
 
@@ -988,8 +1003,8 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Empire's Grasp | (150-200)% increased Armour | (15-20)% more Global Evasion Rating and Energy Shield |
 | Empire's Grasp | +(20-30) to Strength | (15-22)% increased Area of Effect for Attacks |
 | Empire's Grasp | Gain (30-50) Life per enemy killed | Recover 3% of maximum Life on Kill |
-| Empire's Grasp | (10-20)% increased Global Physical Damage | Attack Damage with Hits is Lucky while you are Surrounded |
 | Empire's Grasp | Knockback direction is reversed | Knockback direction is reversed |
+| Empire's Grasp | Inflict Sundered Armour on Knocking back enemies with; Fully Broken Armour | Break 40% of Armour on Heavy Stunning an Enemy |
 
 ### [Essentia Sanguis](../items/uniques/gloves/essentia-sanguis.md) (Furtive Wraps)
 
@@ -1032,7 +1047,7 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Grip of Winter | (40-50)% increased Freeze Buildup | All Damage from Hits Contributes to Freeze Buildup |
 | Grip of Winter | (20-30)% increased Magnitude of Chill you inflict | All Damage from Hits Contributes to Chill Magnitude |
 
-### [Hand of Wisdom and Action](../items/uniques/gloves/hand-of-wisdom-and-action.md) (Variant: Pre 0.2.0)
+### [Hand of Wisdom and Action](../items/uniques/gloves/hand-of-wisdom-and-action.md) (Spiral Wraps)
 
 | Unique | Unique mod | As Fists of Stone |
 |---|---|---|
@@ -1047,6 +1062,7 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 |---|---|---|
 | Hateforge | (300-400)% increased Armour | +(70-100) to maximum Runic Ward |
 | Hateforge | Gain (3-6) Rage on Hit | Gain (6-8) Rage on Hit |
+| Hateforge | +(-10-10) to Maximum Rage | +(-10-10) to Maximum Rage |
 | Hateforge | Gain a random Charge on reaching Maximum Rage, no more than once every (3-6) seconds | Recover (3-5)% of maximum Runic Ward on reaching Maximum Rage |
 | Hateforge | Lose all Rage on reaching Maximum Rage | Lose all Rage on reaching Maximum Rage |
 
@@ -1066,11 +1082,12 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 
 | Unique | Unique mod | As Fists of Stone |
 |---|---|---|
-| Idle Hands | (40-60)% increased Evasion Rating | (10-15)% more Global Evasion Rating and Energy Shield |
-| Idle Hands | +(60-100) to Accuracy Rating | (10-20)% chance to Blind Enemies on Hit with Attacks |
+| Idle Hands | Grants Skill: Idle Hands | No Fists of Stone version (likely unchanged) |
 | Idle Hands | +(15-25) to Intelligence | (10-15)% increased Cooldown Recovery Rate |
-| Idle Hands | 25% increased Attack Speed while on Full Mana | 25% more Attack damage while on Low Mana |
 | Idle Hands | You count as on Full Mana while at 90% of maximum Mana or above | You are considered on Low Mana while at 50% of maximum Mana or below instead |
+| Idle Hands | 12% increased Skill Speed while on Full Mana | No Fists of Stone version (likely unchanged) |
+| Idle Hands | +(30-50) to maximum Energy Shield | Has +3 to maximum Energy Shield per 2 player levels |
+| Idle Hands | +(30-50) to Evasion Rating | Has +1 to Evasion Rating per 2 player levels |
 
 ### [Jarngreipr](../items/uniques/gloves/jarngreipr.md) (Ringmail Gauntlets)
 
@@ -1082,15 +1099,16 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Jarngreipr | (4-8)% increased Attack Speed | (10-15)% chance to gain Onslaught for 4 seconds on Hit |
 | Jarngreipr | Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills | Dexterity can satisfy other Attribute Requirements of Melee Weapons and Melee Skills |
 
-### [Killjoy](../items/uniques/gloves/killjoy.md) (Linen Wraps)
+### [Killjoy](../items/uniques/gloves/killjoy.md) (Buckled Wraps)
 
 | Unique | Unique mod | As Fists of Stone |
 |---|---|---|
-| Killjoy | (70-100)% increased Evasion and Energy Shield | +(50-70) to maximum Runic Ward |
-| Killjoy | +(60-90) to maximum Life | (6-8)% more damage taken while on Low Life |
 | Killjoy | (20-30)% increased Critical Damage Bonus | +(1-2)% to Critical Hit Chance |
 | Killjoy | Flasks do not recover Life | Recover 1% of maximum Runic Ward on Kill |
 | Killjoy | On-Kill Effects happen twice | On-Kill Effects happen twice |
+| Killjoy | +(60-90) to maximum Life | (6-8)% more damage taken while on Low Life |
+| Killjoy | Gain (25-35) Life per enemy killed | Recover 3% of maximum Life on Kill |
+| Killjoy | (70-100)% increased Evasion and Energy Shield | +(50-70) to maximum Runic Ward |
 
 ### [Kitoko's Current](../items/uniques/gloves/kitokos-current.md) (Jewelled Gloves)
 
@@ -1137,11 +1155,11 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Unique | Unique mod | As Fists of Stone |
 |---|---|---|
 | Nightscale | (60-100)% increased Energy Shield | (15-20)% more Global Evasion Rating and Energy Shield |
-| Nightscale | (30-40)% increased Critical Hit Chance | (40-60)% increased Critical Hit Chance |
 | Nightscale | +(10-20) to Intelligence | 15% increased Cooldown Recovery Rate |
 | Nightscale | +(20-30)% to Cold Resistance | +2% to Maximum Cold Resistance; +(20-30)% to Cold Resistance |
+| Nightscale | (30-40)% increased Critical Hit Chance | (40-60)% increased Critical Hit Chance |
+| Nightscale | Grants Skill: Siren's Scales | No Fists of Stone version (likely unchanged) |
 | Nightscale | 100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently | 100% increased amount of Mana Leeched if you've dealt a Critical Hit Recently |
-| Nightscale | Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently | You have no Mana Regeneration |
 
 ### [Northpaw](../items/uniques/gloves/northpaw.md) (Suede Bracers)
 
@@ -1173,6 +1191,18 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Plaguefinger | (20-30)% chance to Poison on Hit | Critical Hits Poison the enemy |
 | Plaguefinger | All Damage from Hits Contributes to Poison Magnitude | (30-40)% increased Magnitude of Poison you inflict with Critical Hits |
 
+### [Pledge of Absolution](../items/uniques/gloves/pledge-of-absolution.md) (Burnished Gauntlets)
+
+| Unique | Unique mod | As Fists of Stone |
+|---|---|---|
+| Pledge of Absolution | (80-100)% increased Armour Break Duration | No Fists of Stone version (likely unchanged) |
+| Pledge of Absolution | Break your Armour equal to 1% of Physical Damage you deal with Hits | No Fists of Stone version (likely unchanged) |
+| Pledge of Absolution | You have Divine Strikes while your Armour is Fully Broken | No Fists of Stone version (likely unchanged) |
+| Pledge of Absolution | Gain Deflection Rating equal to 100% of Missing Armour | No Fists of Stone version (likely unchanged) |
+| Pledge of Absolution | Hits against you Break Armour equal to (40-60)% of Physical Damage | No Fists of Stone version (likely unchanged) |
+| Pledge of Absolution | (8-14)% increased Attack Speed | 10% chance to gain Onslaught for 4 seconds on Hit |
+| Pledge of Absolution | (80-120)% increased Armour and Evasion | (10-15)% more Global Evasion Rating and Energy Shield |
+
 ### [Shackles of the Wretched](../items/uniques/gloves/shackles-of-the-wretched.md) (Aged Cuffs)
 
 | Unique | Unique mod | As Fists of Stone |
@@ -1202,6 +1232,28 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Snakebite | (6-10) Life Regeneration per second | Regenerate (0.5-1.5)% of maximum Life per second |
 | Snakebite | (20-30)% chance to Poison on Hit | (20-30)% increased Magnitude of Chill you inflict |
 | Snakebite | Targets can be affected by +1 of your Poisons at the same time | Targets can be affected by two of your Chills at the same time |
+
+### [The Celestial Brace](../items/uniques/gloves/the-celestial-brace.md) (Destroyer Mitts)
+
+| Unique | Unique mod | As Fists of Stone |
+|---|---|---|
+| The Celestial Brace | Adds (12-16) to (24-30) Physical Damage to Attacks | No Fists of Stone version (likely unchanged) |
+| The Celestial Brace | (10-15)% increased Block chance | +(10-20)% to Block chance |
+| The Celestial Brace | Your Armour cannot be Broken | No Fists of Stone version (likely unchanged) |
+| The Celestial Brace | Gain Fortified when you Block a Hit while your Shield is Raised | No Fists of Stone version (likely unchanged) |
+| The Celestial Brace | (140-200)% increased Armour | (15-20)% more Global Evasion Rating and Energy Shield |
+
+### [The Master's Reach](../items/uniques/gloves/the-masters-reach.md) (Tethering Bands)
+
+| Unique | Unique mod | As Fists of Stone |
+|---|---|---|
+| The Master's Reach | Grants Skill: Untether | No Fists of Stone version (likely unchanged) |
+| The Master's Reach | +(75-125) to maximum Life | (8-13)% less damage taken while on Low Life |
+| The Master's Reach | +(15-25) to Intelligence | (15-25)% increased Cooldown Recovery Rate |
+| The Master's Reach | (200-300)% increased Armour and Energy Shield | (20-25)% more Global Evasion Rating and Energy Shield |
+| The Master's Reach | (80-100)% of damage taken from enemies with an Open Weakness Recouped as Life | No Fists of Stone version (likely unchanged) |
+| The Master's Reach | Reveal Weaknesses against Rare and Unique enemies | No Fists of Stone version (likely unchanged) |
+| The Master's Reach | Eat a Soul when you Hit an enemy with an Open Weakness | No Fists of Stone version (likely unchanged) |
 
 ### [The Prisoner's Manacles](../items/uniques/gloves/the-prisoners-manacles.md) (Kalguuran Cuffs)
 
@@ -1236,6 +1288,7 @@ Each unique glove's current mods (Path of Building export) and their Fists of St
 | Treefingers | +(15-20) to Strength | (14-18)% increased Area of Effect for Attacks |
 | Treefingers | (20-30)% increased Stun Buildup | (20-30)% increased Immobilisation Buildup |
 | Treefingers | Giant's Blood | Hollow Palm Technique |
+| Treefingers | Ignore Strength Requirements of main hand Weapon | +50 to Strength |
 
 ### [Valako's Vice](../items/uniques/gloves/valakos-vice.md) (Plate Gauntlets)
 

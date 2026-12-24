@@ -150,3 +150,17 @@ new guaranteed Fractured Crafted modifier
 | Essence | Tier | Used on | Adds |
 |---|---|---|---|
 | Essence of the Breach | 1 | Jewellery | +20% to Maximum Quality |
+
+## Removes a random modifier and augments a Rare Caster Weapon with a
+new guaranteed modifier
+
+| Essence | Tier | Used on | Adds |
+|---|---|---|---|
+| Essence of the Sanguar | 1 | Staff or Wand | Empowered Spells inflict Corrupted Blood on; Hit equal to (20-30)% of Damage Dealt |
+
+## Removes a random modifier and augments a Rare Martial Weapon with a
+new guaranteed modifier
+
+| Essence | Tier | Used on | Adds |
+|---|---|---|---|
+| Bloodbound Essence | 1 | Martial Weapon | Critical Hits with this weapon inflicts Corrupted Blood on; Hit equal to (21-27)% of Damage Dealt |

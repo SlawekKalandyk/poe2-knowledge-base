@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, Aura
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Igniferis (unique Crimson Amulet)
 
 Emit an Aura that grants Damage Recouped as Life and Mana to you and Allies in your Presence.
 
@@ -29,4 +29,4 @@ Emit an Aura that grants Damage Recouped as Life and Mana to you and Allies in y
 | 19 | 84 | 38 | 29 | 14 | 48 |
 | 20 | 90 | 40 | 30 | 15 | 50 |
 
-At 20% quality: Aura grants 0.3 Life Regeneration per second
+At 20% quality: Aura grants 10% increased speed of Recoup Effects

@@ -48,7 +48,7 @@ Path: Reduced Resistances (-20% to all Elemental Resistances) → Unfurled Finge
 
 ## Devotion to the King
 
-- Grants Skill: Queen's Procession
+- Grants Skill: [Queen's Procession](../skills/queens-procession.md)
 
 Path: Movement Speed (3% increased Movement Speed) → As the Whispers Demand (Grants Skill: Ritual Sacrifice) → Movement Speed (3% increased Movement Speed)
 

@@ -26,13 +26,13 @@ Path: Impale Effect (15% increased Impale Magnitude)
 - You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:
 - +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour
 - +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour
-- Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation
+- Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation
 
 Choose one of:
-- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation; Grants Skill: [Leylines](../skills/leylines.md)
-- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation; Grants Skill: [Remnants of Kalguur](../skills/remnants-of-kalguur.md)
-- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation; Grants Skill: [Conductive Runes](../skills/conductive-runes.md)
-- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation; Grants Skill: [Fragments Of The Past](../skills/fragments-of-the-past.md)
+- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation; Grants Skill: [Leylines](../skills/leylines.md)
+- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation; Grants Skill: [Remnants of Kalguur](../skills/remnants-of-kalguur.md)
+- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation; Grants Skill: [Conductive Runes](../skills/conductive-runes.md)
+- **Target: Cadigan's Forge**: +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour; +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour; Chosen Skill has 100% increased Runic Ward Cost Efficiency and no base Reservation; Grants Skill: [Fragments Of The Past](../skills/fragments-of-the-past.md)
 
 Path: Runic Ward (5% increased maximum Runic Ward)
 
@@ -45,7 +45,7 @@ Path: Detonator Area (Detonator skills have 10% increased Area of Effect)
 
 ## Expert Planning
 
-- Non-Instant Skills with Cooldowns have +1 Cooldown Use
+- Non-Instant Skills with Cooldowns have +1 Cooldown use
 - 30% increased Cooldown Recovery Rate
 
 Path: Cooldown Recovery Rate (8% increased Cooldown Recovery Rate)

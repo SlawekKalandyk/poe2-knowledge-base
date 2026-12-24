@@ -3,7 +3,7 @@
 Granted skill · Attributes: Strength 100%
 Tags: Attack, Melee, Slam, AoE, Physical, Duration
 Weapon: Any Martial Weapon
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Apron of Emiran (unique Hermit Garb)
 
 Manifest the Executioner's guillotine to Slam your target after a short delay, dealing immense Bleeding damage and Culling enemies if their life is low enough. Enemies around you that can be Culled will be highlighted.
 

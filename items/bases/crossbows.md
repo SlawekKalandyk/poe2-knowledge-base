@@ -1,6 +1,6 @@
 # Crossbows
 
-35 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
+36 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
 
 | Base | Requires | Damage | Attacks/s | Crit | Reload | Sockets | Implicit |
 |---|---|---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | Cannonade Crossbow | Lv 59, 58 Str, 58 Dex | Physical 19–90 | 1.55 | 5% | 0.75 s | 2 | Grenade Skills Fire an additional Projectile |
 | Esoteric Crossbow | Lv 61, 60 Str, 60 Dex | Physical 29–87 | 1.45 | 5% | 0.95 s | 2 | (15-20)% chance to double Projectiles of Merging Skills |
 | Bleak Crossbow | Lv 62, 60 Str, 60 Dex | Physical 24–95 | 1.55 | 5% | 1 s | 2 | Loads an additional bolt |
+| Runeforged Piercing Crossbow | Lv 65, 74 Str, 74 Dex | Physical 27–129 | 1.55 | 12% | 0.85 s | 2 | Bolts Pierce 1 additional target |
 | Trarthan Cannon | Lv 65, 104 Str, 52 Dex | Physical 53–123 | 1.4 | 5% |  | 2 | (25-35)% increased Cooldown Recovery Rate for Grenade Skills; Cannot load or fire Ammunition |
 | Flexed Crossbow | Lv 67, 74 Str, 74 Dex | Physical 24–111 | 1.6 | 5% | 0.85 s | 2 | (20-30)% increased Bolt Speed |
 | Stout Crossbow | Lv 67, 74 Str, 74 Dex | Physical 30–121 | 1.45 | 5% | 0.75 s | 2 |  |

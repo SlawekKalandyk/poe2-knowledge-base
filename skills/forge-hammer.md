@@ -42,7 +42,7 @@ Cooldown 8 s
 ## Fissures
 
 - Converts 70% of Physical damage to Fire damage
-- Aftershocks deal 70% less damage
+- Aftershocks deal 40% less damage
 - Fissure duration is 8 seconds
 
 | Level | Req. level | Attack damage |

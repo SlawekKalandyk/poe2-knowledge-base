@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Blocking, Attack, Melee, AoE, Physical, Duration, Channelling
 Weapon: Buckler or Targe
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Bloodbarrier (unique Iron Buckler); Calgyra's Arc (unique Ornate Buckler); Dunkelhalt (unique Leather Buckler); Kaltenhalt (unique Ridged Buckler); Nocturne (unique Wooden Buckler); Rondel de Ezo (unique Plated Buckler); Silverthorne (unique Spiked Buckler); Stalwart Ode (unique Laminate Buckler); Sunsplinter (unique Array Buckler); Benevolence (unique Commander Sword); Bluetongue (unique Shortsword); Elysium (unique Sickle Sword); Greentusk (unique Sanctuary Sword); Redbeak (unique Shortsword); Arvil's Wheel (unique Hardwood Targe); Eyes of the Runefather (unique Venerable Defender); Feathered Fortress (unique Crescent Targe); Merit of Service (unique Pelage Targe)
 
 Ready your Buckler or Targe to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup. Using this Skill in Ready Stance causes you to dash to the target before Parrying them.
 

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Totem, Spell, Projectile, AoE, Fire, Duration
-Granted by: Wands bases (implicit)
+Granted by: Wands bases (implicit); Ashcaller (unique Searing Wand)
 
 Raise a Totem that bombards Ignited enemies with Molten Effusion.
 

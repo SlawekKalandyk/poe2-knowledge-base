@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell, AoE, Sustained, Fire, Duration, Channelling
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Candlemaker (unique Sombre Gloves)
 
 Conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel. Consumes a Fire Infusion if possible to gain massively increased Range and apply Exposure.
 

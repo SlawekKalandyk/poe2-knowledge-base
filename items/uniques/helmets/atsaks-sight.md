@@ -6,4 +6,4 @@ Unique helmets · Base: Veiled Mask
 - (30-40)% increased Critical Hit Chance
 - +(10-20) to Dexterity
 - +(10-20) to Intelligence
-- Critical Hits Poison the enemy
+- Ambushing Hits inflict Poison

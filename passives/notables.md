@@ -1,13 +1,13 @@
 # Notable passives
 
-1066 notables, one per line: name: stats · near (closest class start +passives) · anoint (Distilled Emotions). Grep, don't read whole.
+1069 notables, one per line: name: stats · near (closest class start +passives) · anoint (Distilled Emotions). Grep, don't read whole.
 
 - **A Debt to Darkness**: +5 to Maximum Darkness; 20% increased Shade duration · near Shadow/Monk start +16 · anoint Greed + Guilt + Suffering
 - **A Thirst for More**: Recover 3% of maximum Life on Kill if you have used a Life Flask in the past 8 seconds · near Duelist/Mercenary, Warrior start +19 · anoint Despair + Greed + Paranoia
 - **Abasement**: 20% increased Stun Recovery; Add 30% of maximum Energy Shield to your Stun Threshold · near Shadow/Monk, Witch/Sorceress start +18 · anoint Paranoia + Despair + Fear
 - **Acceleration**: 3% increased Movement Speed; 6% increased Skill Speed · near Ranger/Huntress start +17 · anoint Fear + Envy + Disgust
 - **Adaptable Assault**: +0.4 metres to Melee Strike Range if you've dealt a Projectile Attack Hit in the past eight seconds; Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds · near Ranger/Huntress start +10 · anoint Envy + Guilt + Envy
-- **Adaptive Skin**: +1% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently · near Druid, Warrior start +19 · anoint Disgust + Isolation + Guilt
+- **Adaptive Skin**: +2% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently · near Druid, Warrior start +19 · anoint Disgust + Isolation + Guilt
 - **Admonisher**: 25% increased Warcry Speed; 25% increased Warcry Cooldown Recovery Rate · near Warrior start +12 · anoint Disgust + Suffering + Disgust
 - **Adrenaline Rush**: 4% increased Movement Speed if you've Killed Recently; 8% increased Attack Speed if you've killed Recently · near Duelist/Mercenary start +11 · anoint Disgust + Ire + Fear
 - **Advanced Munitions**: 25% increased chance to inflict Ailments with Projectiles · near Duelist/Mercenary start +15 · anoint Guilt + Fear + Greed
@@ -119,9 +119,9 @@
 - **Breakage**: Break 60% increased Armour; 10% chance to Defend with 200% of Armour · near Druid, Warrior start +16 · anoint Fear + Envy + Greed
 - **Breaking Blows**: 30% increased Stun Buildup; 12% increased Area of Effect if you have Stunned an Enemy Recently · near Warrior start +15 · anoint Disgust + Disgust + Disgust
 - **Breaking Point**: 10% increased Duration of Elemental Ailments on Enemies; 30% increased Magnitude of Non-Damaging Ailments you inflict · near Druid, Witch/Sorceress start +14 · anoint Fear + Paranoia + Fear
-- **Breath of Fire**: Damage Penetrates 15% Fire Resistance; +10 to Strength · near Witch/Sorceress start +11 · anoint Fear + Ire + Isolation
-- **Breath of Ice**: Damage Penetrates 15% Cold Resistance; +10 to Intelligence · near Witch/Sorceress start +11 · anoint Suffering + Disgust + Suffering
-- **Breath of Lightning**: Damage Penetrates 15% Lightning Resistance; +10 to Dexterity · near Witch/Sorceress start +11 · anoint Disgust + Paranoia + Isolation
+- **Breath of Fire**: 15% increased Fire Damage; Damage Penetrates 15% Fire Resistance; +10 to Strength · near Witch/Sorceress start +11 · anoint Fear + Ire + Isolation
+- **Breath of Ice**: 15% increased Cold Damage; Damage Penetrates 15% Cold Resistance; +10 to Intelligence · near Witch/Sorceress start +11 · anoint Suffering + Disgust + Suffering
+- **Breath of Lightning**: 15% increased Lightning Damage; Damage Penetrates 15% Lightning Resistance; +10 to Dexterity · near Witch/Sorceress start +11 · anoint Disgust + Paranoia + Isolation
 - **Brinerot Ferocity**: 4% increased Attack Speed; +8% to Lightning Resistance; +30% of Armour also applies to Lightning Damage · near Duelist/Mercenary start +15 · anoint Suffering + Ire + Fear
 - **Bringer of Order**: 20% increased Damage; Minions deal 20% increased Damage · near Druid start +20 · anoint Envy + Fear + Disgust
 - **Briny Carapace**: 100% increased Stun Threshold for each time you've been Stunned Recently · near Shadow/Monk start +10 · anoint Guilt + Ire + Paranoia
@@ -133,7 +133,7 @@
 - **Burn Away**: 15% increased Fire Damage; 10% increased Ignite Magnitude; Damage Penetrates 10% Fire Resistance · near Warrior start +8 · anoint Fear + Disgust + Disgust
 - **Burning Nature**: 25% increased Fire Damage; 15% increased Ignite Duration on Enemies · near Druid, Warrior start +16 · anoint Greed + Isolation + Greed
 - **Burning Strikes**: Gain 12% of Physical Damage as Extra Fire Damage · near Warrior start +9 · anoint Envy + Disgust + Isolation
-- **Burnout**: Ignites you inflict deal Damage 15% faster · near Witch/Sorceress start +20 · anoint Isolation + Greed + Paranoia
+- **Burnout**: +1 to Level of all Fire Skills; Ignites you inflict deal Damage 15% faster · near Witch/Sorceress start +20 · anoint Isolation + Greed + Paranoia
 - **Cacophony**: 40% increased Damage with Warcries; Warcry Skills have 25% increased Area of Effect · near Warrior start +16 · anoint Isolation + Guilt + Fear
 - **Calculated Hunter**: 5% reduced Skill Speed; 50% increased Critical Damage Bonus against Unique Enemies · near Druid, Warrior start +16 · only for Oracle
 - **Call Upon the Deep**: Damage Penetrates 20% Elemental Resistances for each time you've used a Skill that Requires Glory in the past 6 seconds · near Druid start +15 · only for Oracle
@@ -323,7 +323,7 @@
 - **Energising Archon**: 20% faster start of Energy Shield Recharge while affected by an Archon Buff; 30% increased Archon Buff duration · near Shadow/Monk, Witch/Sorceress start +19 · anoint Isolation + Paranoia + Envy
 - **Energising Deflection**: 12% faster start of Energy Shield Recharge; 6% increased Deflection Rating · near Ranger/Huntress, Shadow/Monk start +17 · anoint Paranoia + Greed + Suffering
 - **Engineered Blaze**: 4% increased Area of Effect for Attacks per Enemy you've Ignited in the past 8 seconds, up to 40% · near Duelist/Mercenary start +18 · anoint Ire + Despair + Isolation
-- **Engineering Enigma**: Skills which Throw Traps have +1 Cooldown Use · near Shadow/Monk start +15 · anoint Despair + Ire + Fear
+- **Engineering Enigma**: Skills which Throw Traps have +1 Cooldown use · near Shadow/Monk start +15 · anoint Despair + Ire + Fear
 - **Enhanced Barrier**: 25% increased maximum Energy Shield; 5% of Maximum Life Converted to Energy Shield · near Witch/Sorceress start +18 · anoint Isolation + Paranoia + Isolation
 - **Enhanced Reflexes**: 20% increased Evasion Rating; Gain Deflection Rating equal to 5% of Evasion Rating; 8% increased Dexterity · near Ranger/Huntress, Shadow/Monk start +17 · anoint Fear + Ire + Envy
 - **Enhancing Attacks**: 12% increased Spell Damage for each different Non-Instant Attack you've used in the past 8 seconds · near Druid start +15 · anoint Envy + Guilt + Disgust
@@ -354,6 +354,7 @@
 - **Exploit the Elements**: 24% increased Damage with Hits against Enemies affected by Elemental Ailments; 30% increased chance to inflict Ailments against Rare or Unique Enemies · near Witch/Sorceress start +12 · anoint Greed + Fear + Isolation
 - **Explosive Empowerment**: Empowered Attacks deal 20% increased Damage; Enemies you kill with Empowered Attacks have a 10% chance to Explode, dealing a tenth of their maximum Life as Fire Damage · near Druid start +15 · anoint Paranoia + Suffering + Despair
 - **Explosive Impact**: 15% increased Area of Effect; Burning Enemies you kill have a 5% chance to Explode, dealing a; tenth of their maximum Life as Fire Damage · near Druid, Witch/Sorceress start +17 · anoint Greed + Disgust + Fear
+- **Explosives Expert**: 15% reduced Trap Detonation Time; 40% increased Critical Damage Bonus with Traps · near Shadow/Monk start +18 · anoint Isolation + Envy + Envy
 - **Exposed Wounds**: Hits Break 30% increased Armour on targets with Ailments; 15% increased chance to inflict Ailments · near Duelist/Mercenary start +8
 - **Exposed to the Cosmos**: Damage Penetrates 18% Cold Resistance; 20% increased chance to inflict Ailments against Enemies with Exposure · near Shadow/Monk start +18 · anoint Isolation + Fear + Paranoia
 - **Exposed to the Inferno**: Damage Penetrates 18% Fire Resistance; 15% increased duration of Ailments against enemies with Exposure · near Duelist/Mercenary, Ranger/Huntress start +14 · anoint Isolation + Envy + Disgust
@@ -378,13 +379,13 @@
 - **Finesse**: 10% increased Accuracy Rating; Gain Accuracy Rating equal to your Intelligence · near Shadow/Monk start +11 · anoint Fear + Suffering + Disgust
 - **Finish Them**: 40% increased Culling Strike Threshold against Immobilised Enemies · near Duelist/Mercenary, Ranger/Huntress start +19 · anoint Suffering + Despair + Guilt
 - **Finish the Job**: 25% increased Critical Damage Bonus against High Alert Enemies; 25% increased Critical Damage Bonus against Enemies that are on Low Life · near Shadow/Monk start +14 · anoint Ire + Guilt + Disgust
-- **Firestarter**: 80% increased Flammability Magnitude; Enemies Ignited by you have -5% to Fire Resistance · near Druid, Witch/Sorceress start +14 · anoint Greed + Isolation + Guilt
+- **Firestarter**: 80% increased Flammability Magnitude; Enemies Ignited by you have -15% to Fire Resistance · near Druid, Witch/Sorceress start +14 · anoint Greed + Isolation + Guilt
 - **First Approach**: Cannot be Blinded while on Full Life; Opening Blows deal 60% increased Damage · near Ranger/Huntress, Shadow/Monk start +15 · anoint Paranoia + Ire + Fear
 - **First Principle of the Hollow**: 20% increased Evasion Rating; 20% increased maximum Energy Shield; +5% to Cold Resistance; +5% to Lightning Resistance · near Shadow/Monk start +17 · anoint Paranoia + Despair + Disgust
 - **First Sting**: 50% chance to Poison on Hit against Enemies that are not Poisoned; 30% increased Magnitude of Poison you inflict on targets that are not Poisoned · near Druid start +15 · only for Oracle
 - **First Teachings of the Keeper**: +5% to Fire Resistance; +5% to Chaos Resistance; Gain Deflection Rating equal to 8% of Evasion Rating; 10% faster start of Energy Shield Recharge · near Shadow/Monk start +16 · anoint Disgust + Greed + Despair
 - **Flamekeeper**: 20% increased Fire Damage; 15% increased Ignite Magnitude; 30% reduced Magnitude of Ignite on you · near Druid, Warrior start +19 · anoint Guilt + Ire + Ire
-- **Flamewalker**: Gain 15% of Damage as Extra Fire Damage while on Ignited Ground; 40% reduced Magnitude of Ignite on you · near Witch/Sorceress start +18 · anoint Suffering + Fear + Greed
+- **Flamewalker**: Gain 15% of Damage as Extra Fire Damage while on Ignited Ground; 40% reduced Magnitude of Ignite on you; 5% reduced Movement Speed Penalty from using Fire Skills while moving · near Witch/Sorceress start +18 · anoint Suffering + Fear + Greed
 - **Flare**: Gain 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds · near Warrior start +10 · anoint Disgust + Disgust + Despair
 - **Flash Storm**: 30% increased chance to Shock; Damage Penetrates 15% Lightning Resistance · near Duelist/Mercenary, Ranger/Huntress start +17 · anoint Paranoia + Ire + Isolation
 - **Flashy Parrying**: 12% increased Block chance; 20% increased Parried Debuff Duration · near Ranger/Huntress start +9 · anoint Greed + Guilt + Greed
@@ -417,7 +418,7 @@
 - **Freedom of Movement**: 20% increased Evasion Rating; 10% reduced Slowing Potency of Debuffs on You; 5% reduced Movement Speed Penalty from using Skills while moving · near Ranger/Huntress start +11 · anoint Greed + Greed + Envy
 - **Frenetic**: 35% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds · near Ranger/Huntress, Shadow/Monk start +12 · anoint Ire + Suffering + Guilt
 - **Friend to Many**: Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence · near Druid start +20 · only for Oracle
-- **Frostwalker**: Gain 15% of Damage as Extra Cold Damage while on Chilled Ground; 40% reduced Effect of Chill on you · near Witch/Sorceress start +18 · anoint Paranoia + Fear + Suffering
+- **Frostwalker**: Gain 15% of Damage as Extra Cold Damage while on Chilled Ground; 40% reduced Effect of Chill on you; 5% reduced Movement Speed Penalty from using Cold Skills while moving · near Witch/Sorceress start +18 · anoint Paranoia + Fear + Suffering
 - **Frozen Claw**: Gain 8% of Damage as Extra Cold Damage while Shapeshifted · near Druid start +20 · anoint Suffering + Envy + Ire
 - **Frozen Limit**: +1 to maximum Cold Infusions · near Witch/Sorceress start +13 · anoint Greed + Envy + Fear
 - **Fuel the Fight**: 30% increased amount of Mana Leeched; Leech Mana 10% faster · near Duelist/Mercenary start +16 · anoint Fear + Despair + Guilt
@@ -444,7 +445,7 @@
 - **Grandstanding**: 20% increased effect of Intimidate; Warcry Skills have 20% increased Area of Effect · near Duelist/Mercenary start +10 · anoint Paranoia + Ire + Envy
 - **Gravedigger**: Minions Revive 15% faster; Recover 2% of maximum Life when one of your Minions is Revived · near Witch/Sorceress start +11 · anoint Ire + Fear + Disgust
 - **Greatest Defence**: 4% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield · near Druid, Warrior start +20 · anoint Suffering + Fear + Disgust
-- **Greatsword**: +30% to Critical Damage Bonus with Two Handed Melee Weapons; +0.3 metres to Melee Strike Range with Two Handed Weapons · near Duelist/Mercenary, Warrior start +15 · anoint Guilt + Disgust + Envy
+- **Greatsword**: +30% to Critical Damage Bonus with Two Handed Melee Weapons; +0.3 metres to Melee Strike Range with Two Handed Weapons · near Duelist/Mercenary, Warrior start +18 · anoint Guilt + Disgust + Envy
 - **Grenadier**: Grenade Skills have +1 Cooldown Use · near Duelist/Mercenary start +14 · anoint Paranoia + Fear + Isolation
 - **Grip of Evil**: Minions have 40% increased Critical Damage Bonus · near Witch/Sorceress start +17 · anoint Isolation + Despair + Ire
 - **Grit**: 20% chance when you gain an Endurance Charge to gain an additional Endurance Charge · near Druid, Warrior start +11 · anoint Suffering + Disgust + Envy
@@ -462,6 +463,7 @@
 - **Hallowed**: Add 20% of maximum Energy Shield to your Stun Threshold; Add 20% of maximum Energy Shield to your Ailment Threshold · near Druid, Witch/Sorceress start +14 · anoint Despair + Disgust + Disgust
 - **Hard to Kill**: 40% increased Flask Life Recovery rate; Regenerate 0.75% of maximum Life per second · near Duelist/Mercenary start +7
 - **Harmonic Generator**: 40% increased Power Charge Duration; 40% increased Magnitude of Shock you inflict with Critical Hits · near Ranger/Huntress, Shadow/Monk start +15 · anoint Paranoia + Fear + Despair
+- **Harmony of Elements**: +1% to all Maximum Elemental Resistances; 25% increased Exposure Effect · near Druid, Witch/Sorceress start +19 · anoint Despair + Guilt + Paranoia
 - **Harness the Elements**: 20% increased Damage for each type of Elemental Ailment on Enemy · near Ranger/Huntress start +11 · anoint Disgust + Disgust + Isolation
 - **Harsh Winter**: 8% increased Cast Speed with Cold Skills; 16% increased Skill Effect Duration · near Shadow/Monk, Witch/Sorceress start +17 · anoint Fear + Despair + Ire
 - **Hastening Barrier**: 5% increased Cast Speed; 10% increased Cast Speed when on Full Life · near Witch/Sorceress start +11 · anoint Paranoia + Greed + Paranoia
@@ -520,6 +522,7 @@
 - **Incendiary**: 60% increased Flammability Magnitude; 30% increased Damage with Hits against Burning Enemies · near Duelist/Mercenary start +14 · anoint Isolation + Disgust + Guilt
 - **Inescapable Cold**: 40% increased Freeze Buildup; 20% increased Freeze Duration on Enemies · near Witch/Sorceress start +17 · anoint Ire + Paranoia + Isolation
 - **Infernal Limit**: +1 to maximum Fire Infusions · near Witch/Sorceress start +13 · anoint Envy + Greed + Fear
+- **Infinite Incantation**: 6% increased Cast Speed per Spell Echoed Recently, up to 30% · near Witch/Sorceress start +10 · anoint Despair + Ire + Guilt
 - **Infused Edge**: 15% increased Poison Duration; Recover 2% of maximum Mana on kill against enemies affected by Necrotic Poison · near Ranger/Huntress, Shadow/Monk start +16 · anoint Paranoia + Disgust + Greed
 - **Infused Flesh**: +20 to maximum Life; 10% of Damage taken Recouped as Life · near Shadow/Monk, Witch/Sorceress start +9 · anoint Greed + Envy + Envy
 - **Infused Limits**: +1 to maximum number of Elemental Infusions · near Druid, Witch/Sorceress start +19 · anoint Greed + Isolation + Paranoia
@@ -698,7 +701,7 @@
 - **Pocket Sand**: 50% increased Blind Effect · near Ranger/Huntress, Shadow/Monk start +15 · anoint Paranoia + Guilt + Paranoia
 - **Polished Iron**: 25% increased Armour; Gain additional Stun Threshold equal to 30% of Item Armour on Equipped Armour Items · near Warrior start +10 · anoint Paranoia + Guilt + Despair
 - **Polymathy**: 7% increased Attributes · near Duelist/Mercenary start +18 · anoint Isolation + Suffering + Paranoia
-- **Potent Incantation**: 30% increased Spell Damage; 5% reduced Cast Speed · near Witch/Sorceress start +11 · anoint Paranoia + Paranoia + Disgust
+- **Potent Incantation**: 25% increased Spell Damage; 25% increased Mana Cost Efficiency while on Low Mana · near Witch/Sorceress start +11 · anoint Paranoia + Paranoia + Disgust
 - **Potent Port**: 40% increased Mana Recovery from Flasks; 30% increased Spell Damage if you've used a Mana Flask in the past 8 seconds · near Witch/Sorceress start +16 · anoint Paranoia + Envy + Ire
 - **Power Conduction**: 25% increased Shock Duration; 25% increased Magnitude of Shock you inflict · near Witch/Sorceress start +21 · anoint Guilt + Suffering + Suffering
 - **Power Shots**: 15% reduced Attack Speed with Crossbows; 50% increased Critical Damage Bonus with Crossbows · near Duelist/Mercenary start +22 · anoint Paranoia + Isolation + Suffering
@@ -728,7 +731,7 @@
 - **Prolonged Assault**: 16% increased Attack Damage; 16% increased Skill Effect Duration; Buffs on you expire 10% slower · near Duelist/Mercenary, Ranger/Huntress start +11 · anoint Guilt + Despair + Suffering
 - **Prolonged Fury**: Inherent loss of Rage is 25% slower · near Warrior start +12 · anoint Ire + Greed + Despair
 - **Prospero's Due**: When you create a Shade consume all your Power Charges to create an additional Shade per Power Charge consumed; 20% chance to gain a Power Charge when your Shades die · near not connected · anoint Contempt + Isolation + Isolation
-- **Prospero's Pact**: Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:; First Trap: 11% chance for Damage with Hits to be Lucky; Second Trap: 33% chance for Damage with Hits to be Lucky; Third Trap: 66% chance for Damage with Hits to be Lucky · near Shadow/Monk start +18 · anoint Isolation + Envy + Envy
+- **Prospero's Pact**: Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:; First Trap: 11% chance for Damage with Hits to be Lucky; Second Trap: 33% chance for Damage with Hits to be Lucky; Third Trap: 66% chance for Damage with Hits to be Lucky · near Shadow/Monk start +18 · anoint Disgust + Disgust + Guilt
 - **Protraction**: 20% increased Skill Effect Duration; 15% increased Duration of Damaging Ailments on Enemies · near Warrior start +14 · anoint Despair + Disgust + Guilt
 - **Psychic Fragmentation**: 12% chance for Spell Skills to fire 2 additional Projectiles · near Shadow/Monk, Witch/Sorceress start +13 · anoint Paranoia + Disgust + Isolation
 - **Punctured Lung**: Enemies you Fully Armour Break cannot Regenerate Life; Enemies you Fully Armour Break are Maimed · near Warrior start +17 · anoint Fear + Guilt + Greed
@@ -905,7 +908,7 @@
 - **Stormbreaker**: 20% increased Damage for each type of Elemental Ailment on Enemy · near Witch/Sorceress start +15 · anoint Isolation + Despair + Guilt
 - **Stormcharged**: Damage Penetrates 8% of Enemy Elemental Resistances; 5% increased Attack and Cast Speed with Elemental Skills · near Druid, Witch/Sorceress start +18 · anoint Fear + Fear + Envy
 - **Stormkeeper**: 20% increased Lightning Damage; 30% reduced effect of Shock on you; 15% increased Magnitude of Shock you inflict · near Druid, Warrior start +19 · anoint Ire + Guilt + Guilt
-- **Stormwalker**: Gain 15% of Damage as Extra Lightning Damage while on Shocked Ground; 40% reduced effect of Shock on you · near Witch/Sorceress start +18 · anoint Suffering + Greed + Fear
+- **Stormwalker**: Gain 15% of Damage as Extra Lightning Damage while on Shocked Ground; 5% reduced Movement Speed Penalty from using Lightning Skills while moving; 40% reduced effect of Shock on you · near Witch/Sorceress start +18 · anoint Suffering + Greed + Fear
 - **Straight Shot**: Projectiles deal 15% increased Damage with Hits for each time they have Pierced · near Duelist/Mercenary, Ranger/Huntress start +20 · anoint Envy + Paranoia + Isolation
 - **Strength of the Deep**: 10% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges · near Druid start +8 · only for Oracle
 - **Strike Fast**: 3% increased Attack Speed; 5% increased Magnitude of Bleeding for each time you have Hit an Enemy Recently, up to 50% · near Ranger/Huntress start +14 · anoint Envy + Envy + Disgust
@@ -1040,7 +1043,7 @@
 - **Void**: 29% increased Chaos Damage; Enemies you Curse have -3% to Chaos Resistance · near Witch/Sorceress start +16 · anoint Isolation + Ire + Disgust
 - **Volatile Catalyst**: 8% increased Area of Effect; 10% increased Cooldown Recovery Rate · near Duelist/Mercenary start +7
 - **Volatile Grenades**: 25% reduced Grenade Detonation Time · near Duelist/Mercenary start +15 · anoint Paranoia + Ire + Despair
-- **Volcanic Skin**: Gain 8% of Damage as Extra Fire Damage; +20% to Fire Resistance · near Witch/Sorceress start +19 · anoint Suffering + Isolation + Paranoia
+- **Volcanic Skin**: Gain 10% of Damage as Extra Fire Damage; +20% to Fire Resistance · near Witch/Sorceress start +19 · anoint Suffering + Isolation + Paranoia
 - **Voll's Protection**: +15% of Armour also applies to Elemental Damage; 10% faster start of Energy Shield Recharge; 10% increased Block chance; Gain 10 Energy Shield when you Block; Recover 10 Life when you Block · near Druid start +16 · anoint Isolation + Paranoia + Despair
 - **Voracious**: 15% increased Attack Speed while Leeching · near Duelist/Mercenary, Warrior start +12 · anoint Greed + Isolation + Suffering
 - **Vulgar Methods**: 10% reduced maximum Mana; 35% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits; +15 to Strength · near Druid, Warrior start +13 · anoint Ire + Guilt + Despair

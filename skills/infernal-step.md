@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Sword, Melee, Strike, AoE, Fire
 Weapon: Two Hand Sword
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Oro's Sacrifice (unique Twilight Longsword)
 
 Take fire damage as you traverse through an infernal realm to teleport and Strike enemies. The more you use this skill, the more you become marked by Sacrificial Flames which increase the damage taken, damage dealt, and number of additional Strikes made when using this skill.
 

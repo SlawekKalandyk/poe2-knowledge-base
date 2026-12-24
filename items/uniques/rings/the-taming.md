@@ -1,7 +1,7 @@
 # The Taming
 
 Unique rings · Base: Prismatic Ring
-Requires level: 42
+Requires level: 42, 42
 League: Runes of Aldur
 
 Implicit:

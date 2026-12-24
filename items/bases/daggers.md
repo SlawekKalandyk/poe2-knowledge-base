@@ -1,6 +1,6 @@
 # Daggers
 
-23 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
+26 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
 
 | Base | Requires | Damage | Attacks/s | Crit | Sockets | Implicit |
 |---|---|---|---|---|---|---|
@@ -14,7 +14,10 @@
 | Obsidian Dagger | Lv 33, 39 Dex, 29 Int | Physical 10–29 | 1.8 | 16% | 1 | Ambushing Hits with this weapon inflict Bleeding |
 | Bloodletting Dagger | Lv 39, 46 Dex, 33 Int | Physical 13–34 | 1.7 | 15% | 1 | Ambushing Hits with this Weapon inflict Corrupted Blood on; Hit equal to (21-37)% of Damage dealt |
 | Mail Breaker | Lv 45, 52 Dex, 37 Int | Physical 17–35 | 1.8 | 15% | 1 | Ambushing Hits with this weapon Break (400-500) Armour |
+| Runeforged Crone Knife | Lv 48, 55 Dex, 55 Int | Physical 20–41, Cold 6–13 | 1.8 | 17% | 1 |  |
 | Phantom Kris | Lv 49, 57 Dex, 40 Int | Physical 14–43 | 1.75 | 15% | 1 | +(5-7) to Maximum Darkness |
+| Runeforged Bloodletting Dagger | Lv 50, 58 Dex, 41 Int | Physical 20–53 | 1.7 | 16% | 1 | Ambushing Hits with this Weapon inflict Corrupted Blood on; Hit equal to (21-37)% of Damage dealt |
+| Runeforged Glass Shank | Lv 50, 58 Dex, 41 Int | Cold 30–56 | 1.85 | 15% | 1 |  |
 | Parrying Dagger | Lv 54, 62 Dex, 44 Int | Physical 14–49 | 1.8 | 15% | 1 |  |
 | Charged Dirk | Lv 58, 66 Dex, 47 Int | Physical 9–49, Lightning 3–21 | 1.7 | 15% | 1 | Impales inflicted with this Weapon are Electrified |
 | Cinquedea | Lv 61, 69 Dex, 49 Int | Physical 15–45 | 1.75 | 15% | 1 | Extracts an additional Impale on Hit |

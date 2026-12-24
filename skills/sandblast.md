@@ -35,6 +35,7 @@ Build Glory by Hitting enemies with Attacks. When you have maximum Glory, whip u
 
 ## Sand Disk
 
+- Both weapons Hit separately while Dual Wielding
 - Disk radius is 3 metres
 - Disk duration is 10 seconds
 - Disk Hits every 0.15 seconds

@@ -42,23 +42,23 @@ At 20% quality: +0.4 metres to Melee Strike Range
 
 | Level | Req. level | Attack damage |
 |---|---|---|
-| 1 |  | 90% of base |
-| 2 | 3 | 99% of base |
-| 3 | 6 | 109% of base |
-| 4 | 10 | 119% of base |
-| 5 | 14 | 128% of base |
-| 6 | 18 | 138% of base |
-| 7 | 22 | 147% of base |
-| 8 | 26 | 156% of base |
-| 9 | 31 | 164% of base |
-| 10 | 36 | 172% of base |
-| 11 | 41 | 181% of base |
-| 12 | 46 | 190% of base |
-| 13 | 52 | 199% of base |
-| 14 | 58 | 209% of base |
-| 15 | 64 | 220% of base |
-| 16 | 66 | 231% of base |
-| 17 | 72 | 242% of base |
-| 18 | 78 | 255% of base |
-| 19 | 84 | 267% of base |
-| 20 | 90 | 281% of base |
+| 1 |  | 120% of base |
+| 2 | 3 | 132% of base |
+| 3 | 6 | 145% of base |
+| 4 | 10 | 158% of base |
+| 5 | 14 | 171% of base |
+| 6 | 18 | 184% of base |
+| 7 | 22 | 197% of base |
+| 8 | 26 | 208% of base |
+| 9 | 31 | 219% of base |
+| 10 | 36 | 230% of base |
+| 11 | 41 | 241% of base |
+| 12 | 46 | 253% of base |
+| 13 | 52 | 266% of base |
+| 14 | 58 | 279% of base |
+| 15 | 64 | 293% of base |
+| 16 | 66 | 308% of base |
+| 17 | 72 | 323% of base |
+| 18 | 78 | 339% of base |
+| 19 | 84 | 356% of base |
+| 20 | 90 | 374% of base |

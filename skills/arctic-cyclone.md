@@ -3,14 +3,15 @@
 Granted skill · Attributes: Strength 50%, Dexterity 50%
 Tags: Attack, Sword, Melee, Strike, AoE, Sustained, Duration, Channelling, Wind
 Weapon: Two Hand Sword
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Shiversting (unique Bastard Sword)
 
 Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling.
 
 Attack speed 330% of base
 
 - Converts 50% of Physical damage to Cold damage
-- 35% less attack speed while Dual Wielding
+- While Dual Wielding, 35% less attack speed and both weapons Hit separately
+- Other modifiers to Attack speed also affect this Skill's cost
 - Blood and Sand enhancements last 6 seconds
 - Cannot be Knocked Back while Channelling
 - Elemental cyclones Gain 50% of damage as damage of the corresponding Type

@@ -1391,22 +1391,25 @@ def build_bases(gems):
 
 
 UNIQUE_GROUPS = {"amulet": "Amulets", "axe": "Axes", "belt": "Belts", "body": "Body Armours", "boots": "Boots",
-                 "bow": "Bows", "claw": "Claws", "crossbow": "Crossbows", "dagger": "Daggers",
+                 "bow": "Bows", "buckler": "Bucklers", "claw": "Claws",
+                 "crestshield": "Crest Shields", "crossbow": "Crossbows", "dagger": "Daggers",
                  "fishing": "Fishing Rods", "flail": "Flails", "flask": "Flasks and Charms", "focus": "Foci",
                  "gloves": "Gloves", "helmet": "Helmets", "incursionlimb": "Transcendent Limbs", "jewel": "Jewels",
-                 "mace": "Maces", "quiver": "Quivers", "ring": "Rings", "sceptre": "Sceptres", "shield": "Shields",
+                 "mace": "Maces", "quarterstaff": "Quarterstaves", "quiver": "Quivers", "ring": "Rings", "sceptre": "Sceptres",
                  "soulcore": "Soul Cores", "spear": "Spears", "staff": "Staves", "sword": "Swords",
-                 "talisman": "Talismans", "tincture": "Tinctures", "traptool": "Traps", "wand": "Wands"}
+                 "talisman": "Talismans", "targe": "Targes", "tincture": "Tinctures",
+                 "towershield": "Tower Shields", "traptool": "Traps", "wand": "Wands"}
 UNIQUE_META = {"Source", "League", "Variant", "Selected Variant", "Selected Alt Variant",
                "Selected Alt Variant Two", "Selected Alt Variant Three", "Has Alt Variant", "Has Alt Variant Two",
                "Has Alt Variant Three", "Sockets", "Limited to", "Radius", "Implicits", "Version", "Crafted",
-               "Allow Duplicate Variants", "Right ring slot", "Left ring slot", "LevelReq", "Requires Level"}
+               "Allow Duplicate Variants", "Right ring slot", "Left ring slot", "LevelReq", "Requires Level",
+               "Selected Version", "Selected Variant Group", "Base Type Id"}
 
 
 def parse_unique(text):
     lines = [l.strip() for l in text.strip().split("\n") if l.strip()]
     meta, raw = defaultdict(list), []
-    for line in lines[2:]:
+    for line in lines[1:]:
         m = re.match(r"^([A-Z][A-Za-z ]+): (.*)$", line) or re.match(r"^(Requires Level) (\d+)$", line)
         if m and m.group(1) in UNIQUE_META:
             meta[m.group(1)].append(m.group(2))
@@ -1414,14 +1417,19 @@ def parse_unique(text):
             raw.append(line)
 
     def live(labels):  # "Pre 0.x" = an older version of the item
-        return {i + 1 for i, v in enumerate(labels) if not v.startswith("Pre ")} or (
+        return {i + 1 for i, v in enumerate(labels) if not re.search(r"\bPre \d", v)} or (
             {len(labels)} if labels else set())
 
     names, versions = meta["Variant"], meta["Version"]
     current, current_versions = live(names), live(versions)
     n_implicit = int(meta["Implicits"][0]) if meta["Implicits"] else 0
-    implicits, mods = [], []
-    for i, line in enumerate(raw):
+    # the base is the first line after the metadata; items whose base changed have one tagged line per version
+    base_names = {b["Name"] for b in table("BaseItemTypes")}
+    n_bases = 1
+    while n_bases < len(raw) and raw[n_bases].startswith("{") and re.sub(r"\{[^}]*\}", "", raw[n_bases]) in base_names:
+        n_bases += 1
+    bases, implicits, mods = [], [], []
+    for i, line in enumerate(raw, -n_bases):
         variants = version = None
         desecrated = False
         while m := re.match(r"^\{([^}]*)\}", line):
@@ -1437,6 +1445,11 @@ def parse_unique(text):
         if version is not None and current_versions and not version & current_versions:
             continue
         label = ""
+        if i < 0 and variants is not None and not variants & current:
+            continue
+        if i < 0:
+            bases.append(line)
+            continue
         if variants is not None and current:
             hit = variants & current
             if not hit:
@@ -1445,7 +1458,7 @@ def parse_unique(text):
                 label = "(" + ", ".join(names[v - 1] for v in sorted(hit)) + ") "
         (implicits if i < n_implicit else mods).append(label + line + (" (desecrated)" if desecrated else ""))
     plain = lambda s: re.sub(r"\w+\{([^}]*)\}", r"\1", s)
-    return {"name": lines[0], "base": lines[1], "source": [plain(s) for s in meta["Source"]],
+    return {"name": lines[0], "base": " / ".join(bases), "source": [plain(s) for s in meta["Source"]],
             "level": meta["Requires Level"] + meta["LevelReq"],
             "league": meta["League"], "limited": meta["Limited to"], "radius": meta["Radius"],
             "variants": [names[v - 1] for v in sorted(current)] if len(current) > 1 else [],

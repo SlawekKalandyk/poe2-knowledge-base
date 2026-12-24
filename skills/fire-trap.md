@@ -42,23 +42,23 @@ Cooldown 6 s (2 uses)
 |---|---|---|
 | 1 |  | 110% of base |
 | 2 | 3 | 121% of base |
-| 3 | 6 | 133% of base |
-| 4 | 10 | 145% of base |
-| 5 | 14 | 158% of base |
-| 6 | 18 | 170% of base |
-| 7 | 22 | 183% of base |
-| 8 | 26 | 195% of base |
-| 9 | 31 | 206% of base |
-| 10 | 36 | 217% of base |
-| 11 | 41 | 230% of base |
-| 12 | 46 | 244% of base |
-| 13 | 52 | 258% of base |
-| 14 | 58 | 274% of base |
-| 15 | 64 | 291% of base |
-| 16 | 66 | 309% of base |
-| 17 | 72 | 329% of base |
-| 18 | 78 | 351% of base |
-| 19 | 84 | 374% of base |
-| 20 | 90 | 398% of base |
+| 3 | 6 | 134% of base |
+| 4 | 10 | 147% of base |
+| 5 | 14 | 160% of base |
+| 6 | 18 | 173% of base |
+| 7 | 22 | 187% of base |
+| 8 | 26 | 200% of base |
+| 9 | 31 | 212% of base |
+| 10 | 36 | 226% of base |
+| 11 | 41 | 241% of base |
+| 12 | 46 | 257% of base |
+| 13 | 52 | 274% of base |
+| 14 | 58 | 293% of base |
+| 15 | 64 | 313% of base |
+| 16 | 66 | 336% of base |
+| 17 | 72 | 361% of base |
+| 18 | 78 | 387% of base |
+| 19 | 84 | 417% of base |
+| 20 | 90 | 449% of base |
 
 At 20% quality: 40% more Ignite Magnitude

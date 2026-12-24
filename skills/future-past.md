@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, Duration
-Granted by: Hinekora's Sight (unique Stellar Amulet)
+Granted by: Hinekora's Will (unique Stellar Amulet)
 
 Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge Rolling, Hinekora restores you to full Life immediately before taking damage from the Hit, and grants you Sight Beyond Sight, which prevents you from dying.
 

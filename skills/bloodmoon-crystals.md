@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, Trigger, Projectile, AoE, Physical, Fragment
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Shattered Moon (unique Frigid Wand)
 
 Fires explosive blood-filled Fragments which deal Physical Damage in an Area based on a percentage of the expected Damage of the Bleeding on the target. Cannot inflict Bleeding.
 

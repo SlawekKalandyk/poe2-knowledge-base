@@ -4,13 +4,13 @@ Skill gem · Tier 11 · Attributes: Dexterity 50%, Intelligence 50%
 Tags: Buff, Trap, Duration
 Weapon: Trap
 
-Dip into your emergency reserves, gaining a temporary Buff that lets you throw more Traps. Each Trap thrown spends a Cooldown use.
+Dip into your emergency reserves, gaining a temporary Buff that lets you throw more Traps.
 
 Cast time 0.5 s · Cooldown 50 s
 
 - Cooldown does not recover during Buff effect
 - Buff duration is 6 seconds
-- Trap Skills throw an additional Trap during Buff effect
+- Trap Skills throw 2 additional Traps during Buff effect
 - +4 to Trap Limit during Buff effect
 
 | Level | Req. level | Cost | #% reduced Trap Cooldown Recovery Rate during | Buff effect | #% increased Trap Cooldown Recovery Rate during |

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Dexterity 100%
 Tags: Buff, Persistent, Trigger, AoE, Physical, Chaos, Nova
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Quatl's Molt (unique Serpentscale Coat)
 
 While active, store Venom while you Sprint. When your sprint ends, this skill is Triggered to unleash the stored Venom to damage and apply Necrotic Poison to enemies around you.
 

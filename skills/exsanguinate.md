@@ -1,6 +1,6 @@
 # Exsanguinate
 
-Granted skill · Attributes: Intelligence 100%
+Granted skill · Attributes: none
 Tags: Spell, Physical, Chaining, Repeatable
 Granted by: Blood Barbs (Blood Mage ascendancy); Wands bases (implicit)
 

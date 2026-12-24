@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Viper's Pledge (unique Bloodletting Dagger)
 
 Sacrifice a portion of your Life to gain Blood Sacrament, causing your Attack Hits to always inflict Bleeding and enemies in your Presence to gain Corrupted Blood. Duration is extended based on Life sacrificed.
 

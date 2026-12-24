@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Blocking, Attack, Melee, AoE, Physical, Channelling
 Weapon: Any ArmouredShield or ThrownShield
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Aegis Aurora (unique Deified Crest Shield); Alkem Eira (unique Blazon Crest Shield); Crest of Ardura (unique Jingling Crest Shield); Mahuxotl's Machination (unique Omen Crest Shield); Oaksworn (unique Sigil Crest Shield); Prism Guardian (unique Intricate Crest Shield); Rise of the Phoenix (unique Omen Crest Shield); Saffell's Frame (unique Emblem Crest Shield); Chernobog's Pillar (unique Blacksteel Tower Shield); Dionadair (unique Splintered Tower Shield); Doomgate (unique Braced Tower Shield); Lycosidae (unique Rampart Tower Shield); Nightfall (unique Glacial Fortress); Redblade Banner (unique Heraldric Tower Shield); Svalinn (unique Crucible Tower Shield); The Surrender (unique Vaal Tower Shield); The Wailing Wall (unique Effigial Tower Shield); Window to Paradise (unique Barricade Tower Shield); Wulfsbane (unique Painted Tower Shield)
 
 Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block, but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup.
 

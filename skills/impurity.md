@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Strength 25%, Intelligence 75%
 Tags: Buff, Persistent, Aura, Chaos
-Granted by: Palm of the Dreamer (unique Shrine Sceptre)
+Granted by: Duskblight (unique Bold Sabatons); Palm of the Dreamer (unique Shrine Sceptre)
 
 Emit an Aura that boosts the Chaos Resistance of you and Allies in your Presence.
 

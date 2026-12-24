@@ -5,7 +5,7 @@ League: Dawn of the Hunt
 
 Implicit:
 - +(140-180) to Armour
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 
 Mods:
 - +(20-30) to Strength

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, AoE
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Powertread (unique Hunting Shoes)
 
 While active, the earth offers its lifeforce to you, revealing areas of latent Power. Standing over the area for the full duration causes the energy to dissipate and grants you a Power Charge.
 

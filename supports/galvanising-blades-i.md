@@ -5,7 +5,7 @@ Tags: Support
 Support family: Galvanising Blades
 Supports skills of type: CreatesBuriedBlades or BuriedBlade
 
-Supports Buried Blade skills, causing you and Allies to gain damage from neaby supported  Buried Blades.
+Supports Buried Blade skills, causing you and Allies to gain damage from nearby supported  Buried Blades.
 
 Cast time 1 s · Cost multiplier 130%
 

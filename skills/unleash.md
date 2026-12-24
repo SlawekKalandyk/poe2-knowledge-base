@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell, Buff
-Granted by: Staves bases (implicit)
+Granted by: Staves bases (implicit); Screamcatcher (unique Roaring Staff)
 
 Augment yourself with temporal magic for a short duration, Empowering the next Repeatable Spell you cast to Repeat multiple times. Cannot Empower Skills with a Cooldown.
 

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, Buff, Persistent
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Vow of Naoma (unique Wayfarer Jacket)
 
 While active, passively leaves sand mirages of your recent past. Cast the Spell to return to the oldest mirage, teleporting to that location and granting Tailwind.
 

@@ -3,7 +3,7 @@
 Granted skill · Attributes: Strength 100%
 Tags: Attack, Trigger, Melee, Slam, AoE, Duration
 Weapon: Any Mace
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Tidebreaker (unique Pointed Maul)
 
 After Heavy Stunning a Rare or Unique enemy, receive the aid of the Brine King to send a massive Anchor that falls from the sky onto your target, Slamming into the ground after a short delay to deal immense damage and Crush your enemies.
 

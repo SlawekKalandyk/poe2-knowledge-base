@@ -22,23 +22,23 @@ Attack speed 550% of base
 | 1 |  | 1 Mana | 8% of base |
 | 2 | 3 | 1 Mana | 9% of base |
 | 3 | 6 | 1 Mana | 10% of base |
-| 4 | 10 | 2 Mana | 11% of base |
-| 5 | 14 | 2 Mana | 11% of base |
+| 4 | 10 | 1 Mana | 11% of base |
+| 5 | 14 | 1 Mana | 11% of base |
 | 6 | 18 | 2 Mana | 12% of base |
-| 7 | 22 | 3 Mana | 13% of base |
-| 8 | 26 | 3 Mana | 14% of base |
-| 9 | 31 | 3 Mana | 15% of base |
-| 10 | 36 | 4 Mana | 16% of base |
-| 11 | 41 | 4 Mana | 17% of base |
-| 12 | 46 | 5 Mana | 18% of base |
-| 13 | 52 | 5 Mana | 19% of base |
-| 14 | 58 | 6 Mana | 20% of base |
-| 15 | 64 | 6 Mana | 21% of base |
-| 16 | 66 | 7 Mana | 23% of base |
-| 17 | 72 | 7 Mana | 24% of base |
-| 18 | 78 | 8 Mana | 25% of base |
-| 19 | 84 | 9 Mana | 27% of base |
-| 20 | 90 | 9 Mana | 29% of base |
+| 7 | 22 | 2 Mana | 13% of base |
+| 8 | 26 | 2 Mana | 14% of base |
+| 9 | 31 | 2 Mana | 15% of base |
+| 10 | 36 | 2 Mana | 16% of base |
+| 11 | 41 | 3 Mana | 17% of base |
+| 12 | 46 | 3 Mana | 18% of base |
+| 13 | 52 | 3 Mana | 19% of base |
+| 14 | 58 | 4 Mana | 20% of base |
+| 15 | 64 | 4 Mana | 21% of base |
+| 16 | 66 | 4 Mana | 23% of base |
+| 17 | 72 | 5 Mana | 24% of base |
+| 18 | 78 | 5 Mana | 25% of base |
+| 19 | 84 | 5 Mana | 27% of base |
+| 20 | 90 | 6 Mana | 29% of base |
 
 ### Shard
 

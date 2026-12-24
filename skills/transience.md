@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Strength 25%, Intelligence 75%
 Tags: Buff, Persistent, Aura
-Granted by: Sceptres bases (implicit)
+Granted by: Sceptres bases (implicit); The Sands of Time (unique Chronal Sceptre)
 
 Emit an Aura that boosts the Skill Speed and Cooldown Recovery Rate of you and Allies in your Presence.
 

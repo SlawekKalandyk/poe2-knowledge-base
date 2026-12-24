@@ -10,10 +10,10 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 |---|---|---|---|---|
 | T1 | prefix | Vile | 75 | (35-40)% increased Chaos Damage |
 | T2 | prefix | Malignant | 65 | (29-34)% increased Chaos Damage |
-| T3 | prefix | Darkened | 46 | (23-28)% increased Chaos Damage |
-| T4 | prefix | Clouded | 33 | (18-22)% increased Chaos Damage |
-| T5 | prefix | Tainted | 16 | (13-17)% increased Chaos Damage |
-| T6 | prefix | Impure | 8 | (8-12)% increased Chaos Damage |
+| T3 | prefix | Darkened | 46 | (24-28)% increased Chaos Damage |
+| T4 | prefix | Clouded | 33 | (19-23)% increased Chaos Damage |
+| T5 | prefix | Tainted | 16 | (15-18)% increased Chaos Damage |
+| T6 | prefix | Impure | 8 | (12-14)% increased Chaos Damage |
 
 ### #% increased Cold Damage (prefix)
 
@@ -21,10 +21,10 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 |---|---|---|---|---|
 | T1 | prefix | Crystalline | 75 | (35-40)% increased Cold Damage |
 | T2 | prefix | Hailing | 65 | (29-34)% increased Cold Damage |
-| T3 | prefix | Snowy | 46 | (23-28)% increased Cold Damage |
-| T4 | prefix | Alpine | 33 | (18-22)% increased Cold Damage |
-| T5 | prefix | Biting | 16 | (13-17)% increased Cold Damage |
-| T6 | prefix | Bitter | 8 | (8-12)% increased Cold Damage |
+| T3 | prefix | Snowy | 46 | (24-28)% increased Cold Damage |
+| T4 | prefix | Alpine | 33 | (19-23)% increased Cold Damage |
+| T5 | prefix | Biting | 16 | (15-18)% increased Cold Damage |
+| T6 | prefix | Bitter | 8 | (12-14)% increased Cold Damage |
 
 ### #% increased Curse Magnitudes (prefix)
 
@@ -50,10 +50,10 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 |---|---|---|---|---|
 | T1 | prefix | Magmatic | 75 | (35-40)% increased Fire Damage |
 | T2 | prefix | Volcanic | 65 | (29-34)% increased Fire Damage |
-| T3 | prefix | Cauterising | 46 | (23-28)% increased Fire Damage |
-| T4 | prefix | Blistering | 33 | (18-22)% increased Fire Damage |
-| T5 | prefix | Sizzling | 16 | (13-17)% increased Fire Damage |
-| T6 | prefix | Searing | 8 | (8-12)% increased Fire Damage |
+| T3 | prefix | Cauterising | 46 | (24-28)% increased Fire Damage |
+| T4 | prefix | Blistering | 33 | (19-23)% increased Fire Damage |
+| T5 | prefix | Sizzling | 16 | (15-18)% increased Fire Damage |
+| T6 | prefix | Searing | 8 | (12-14)% increased Fire Damage |
 
 ### #% increased Lightning Damage (prefix)
 
@@ -61,10 +61,10 @@ Modifiers that can roll on rings. One table per mod group (only one mod of a gro
 |---|---|---|---|---|
 | T1 | prefix | Smiting | 75 | (35-40)% increased Lightning Damage |
 | T2 | prefix | Striking | 65 | (29-34)% increased Lightning Damage |
-| T3 | prefix | Coursing | 46 | (23-28)% increased Lightning Damage |
-| T4 | prefix | Bolting | 33 | (18-22)% increased Lightning Damage |
-| T5 | prefix | Hissing | 16 | (13-17)% increased Lightning Damage |
-| T6 | prefix | Charged | 8 | (8-12)% increased Lightning Damage |
+| T3 | prefix | Coursing | 46 | (24-28)% increased Lightning Damage |
+| T4 | prefix | Bolting | 33 | (19-23)% increased Lightning Damage |
+| T5 | prefix | Hissing | 16 | (15-18)% increased Lightning Damage |
+| T6 | prefix | Charged | 8 | (12-14)% increased Lightning Damage |
 
 ### #% increased Mana Cost Efficiency of Spells (prefix)
 

@@ -48,8 +48,8 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **The Queen of Filth** (Apex of Filth, area level 41): life ×2.88 · damage ×3
 - **Ketzuli, High Priest of the Sun** (Temple of Kopec, area level 42): life ×2.88 · damage ×2.5 · skills: Dash
 - **Viper Napuatzi** (Utzaal, area level 43): life ×2.88 · damage ×2.5
-- **Doryani, Royal Thaumaturge** (The Black Chambers, area level 45): life ×3.3 · damage ×3
-- **Doryani's Triumph** (The Black Chambers, area level 45): life ×4.2 · damage ×4.5
+- **Doryani, Royal Thaumaturge** (The Black Chambers, area level 45): life ×3.6 · damage ×3
+- **Doryani's Triumph** (The Black Chambers, area level 45): life ×4.65 · damage ×4.5
 
 ## Act 4
 
@@ -63,7 +63,7 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Scourge of the Skies** (Shrike Island, area level 46): life ×2.88 · damage ×2.5
 - **Torvian, Hand of the Saviour** (Arastas, area level 52): life ×2.88 · damage ×2.5
 - **Benedictus, First Herald of Utopia** (The Excavation, area level 52): life ×2.69 · damage ×2.5
-- **Tavakai, the Chieftain** (Heart of the Tribe, area level 53): life ×3.38 · damage ×2.85
+- **Tavakai, the Chieftain** (Heart of the Tribe, area level 53): life ×3.75 · damage ×2.85
 
 ## Act 5
 
@@ -88,7 +88,7 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Doryani, the Prodigium** (Doryani's Dream, area level 61): life ×3.25 · damage ×2.5
 - **Tavakai, the Ngakuramakoi** (Tavakai's Dream, area level 61): life ×3.25 · damage ×3.13
 - **Oriana, the Fractured** (Oriana's Dream, area level 63): life ×3.25 · damage ×3.13
-- **The Beast** (Nexus of Nightmare, area level 64): life ×3 · damage ×3
+- **The Beast** (Nexus of Nightmare, area level 64): life ×5.4 · damage ×3
 
 ## Endgame: pinnacle and other bosses
 
@@ -114,7 +114,7 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Rek Tak Por, the Vile Tongued** (Necromancer's Gathering, area level 65): life ×2.5 · damage ×2.5
 - **Rithva, Warlord of Lazarin** (Lazarin Castle, area level 80): life ×2.5 · damage ×2.5
 - **Ryaldon, the Flaming Tyrant** (Impenetrable Fortress, area level 65): life ×3.13 · damage ×5
-- **Sevira, Sovereign of Silas** (The Sanguar Sanctuary, area level 80): life ×4 · damage ×4 · skills: Dash
+- **Sevira, Sovereign of Silas** (The Sanguar Sanctuary, area level 80): life ×6 · damage ×3 · skills: Dash
 - **Sigbert of the Sullied Oath** (Noble Necropolis, area level 65): life ×2 · damage ×3.13
 - **Styrn, Fallen Knight of Aldur** (Tomb of the Fallen Knight, area level 80): life ×3.13 · damage ×2.88
 - **Tasgul, Swallower of Light** (Lightless Void, area level 79): life ×5.25 · damage ×3.3
@@ -140,6 +140,7 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 ## Endgame: map bosses
 
 - **Acheron, Priest of the Damned** (Archives, area level 65): life ×3.25 · damage ×2.5
+- **Acheron, Priest of the Damned** (Mezzanine, area level 65): life ×3.25 · damage ×2.5
 - **Akthi, the Final Sting** (Arid Plains, area level 65): life ×2 · damage ×2.5
 - **Akthi, the Final Sting** (Arroyo, area level 65): life ×2 · damage ×2.5
 - **Anundr, the Sandworm** (Arid Plains, area level 65): life ×2 · damage ×2.5
@@ -203,18 +204,16 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Manoki, the Defiled** (The Jade Isles, area level 65): life ×1.5 · damage ×2.85
 - **Manoki, the Fevered** (The Jade Isles, area level 65): life ×1.5 · damage ×2.85
 - **Margot, the Castrator** (Asylum, area level 65): life ×2.81 · damage ×2.5
+- **Margot, the Castrator** (Ghetto, area level 65): life ×2.81 · damage ×2.5
 - **Maztli, Flesh-Shaper** (Sealed Vault, area level 65): life ×2.4 · damage ×3
 - **Meltwax, Mockery of Faith** (Crypt, area level 65): life ×2.5 · damage ×2.6
 - **Micata, the Remade** (Mortuary, area level 65): life ×2.5 · damage ×3 · skills: ???
-- **Mortin, the Sworn Guardian** (Academy, area level 65): life ×3 · damage ×4
-- **Mortin, the Sworn Guardian** (Divine Heights, area level 65): life ×3 · damage ×4
 - **Morvak, the Infernal** (Canyon, area level 65): life ×3.13 · damage ×5
-- **Morvak, the Infernal** (Precipice, area level 65): life ×3.13 · damage ×5
 - **Morwyn, the Kinslayer** (Azmerian Ranges, area level 65): life ×2.5 · damage ×2.5
 - **Morwyn, the Kinslayer** (Deforestation, area level 65): life ×2.5 · damage ×2.5
 - **Murtagh, the Engorged** (Woodland, area level 65): life ×3.13 · damage ×2 · skills: Shield Charge, Table Charge
 - **Netor, the Gem-Crusted** (Circuit, area level 65): life ×3 · damage ×2.23 · skills: Table Charge
-- **Netor, the Gem-Crusted** (Suburb, area level 65): life ×3 · damage ×2.23 · skills: Table Charge
+- **Netor, the Gem-Crusted** (Domicile, area level 65): life ×3 · damage ×2.23 · skills: Table Charge
 - **Oloton, the Remorseless** (Lofty Summit, area level 65): life ×2.63 · damage ×2.81 · skills: Dash, Face Last Target
 - **Phya, Sentinel of the Cradle** (The Matriarch Halls, area level 65): life ×6.08 · damage ×2 · skills: Dash
 - **Phyx, Sentinel of the Spark** (The Patriarch Halls, area level 65): life ×6.08 · damage ×2 · skills: Dash
@@ -226,14 +225,15 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Precursor Separator** (Western Gateway, area level 65): life ×2.88 · damage ×2.5
 - **Rael, the Frost Hand** (Razed Fields, area level 65): life ×1.5 · damage ×2.08
 - **Rattlecage, the Earthbreaker** (Geode, area level 65): life ×2.5 · damage ×2.5
-- **Raynor, the Subjugator** (Kingdom's Edge, area level 65): life ×2.68 · damage ×2.5 · skills: Table Charge, Spectral Helix
+- **Ravaging Blightfiend** (Mausoleum, area level 65): life ×2.88 · damage ×2.5
+- **Raynor, the Subjugator** (Wharf, area level 65): life ×2.68 · damage ×2.5 · skills: Table Charge, Spectral Helix
+- **Remius, Auria's Chosen Son** (Cloister, area level 65): life ×3.25 · damage ×2.5
 - **Remius, Auria's Chosen Son** (Crossing, area level 65): life ×3.25 · damage ×2.5
 - **Riona, Winter's Cackle** (Mire, area level 65): life ×2.5 · damage ×2
 - **Rootgrasp, the Hateful Forest** (Greenhouse, area level 65): life ×2.5 · damage ×2
 - **Rootgrasp, the Hateful Forest** (Spider Woods, area level 65): life ×2.5 · damage ×2
 - **Saphira, The Dread Consort** (Epitaph, area level 65): life ×2.5 · damage ×3
 - **Saphira, The Dread Consort** (Grimhaven, area level 65): life ×2.5 · damage ×3
-- **Serath, the Scaled One** (Marooned, area level 65): life ×2.88 · damage ×2.83
 - **Serath, the Scaled One** (Orbala's Crossing, area level 65): life ×2.88 · damage ×2.83
 - **Serath, the Scaled One** (Ornate Chambers, area level 65): life ×2.88 · damage ×2.83
 - **Stormgore, the Guardian** (Sinking Spire, area level 65): life ×2.5 · damage ×2.5 · skills: Dash
@@ -254,8 +254,9 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **The Fungus Behemoth** (Decay, area level 65): life ×2.5 · damage ×2 · skills: Izaro Warp
 - **The Fungus Behemoth** (Hive, area level 65): life ×2.5 · damage ×2 · skills: Izaro Warp
 - **The Fungus Behemoth** (Seepage, area level 65): life ×2.5 · damage ×2 · skills: Izaro Warp
-- **The Heinous Violation** (Urban Park, area level 65): life ×3.5 · damage ×2.5
+- **The Heinous Violation** (Plaza, area level 65): life ×3.5 · damage ×2.5
 - **The Queen of Filth** (Ashlands, area level 65): life ×2.88 · damage ×3
+- **The Rabid King** (Septic, area level 65): life ×3.13 · damage ×3.13
 - **The Raven Trickster** (The Withered Willow, area level 79): life ×9.9 · damage ×4.5
 - **The Ravenous Fang** (Caldera, area level 65): life ×3 · damage ×2.5
 - **The Sandstrider** (Sandspit, area level 65): life ×2.88 · damage ×3
@@ -267,7 +268,7 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Trividon, the One-Eyed** (Domes, area level 65): life ×3 · damage ×2.88
 - **Tycho, the Black Praetor** (Necropolis, area level 65): life ×2.5 · damage ×3.13 · skills: Blazing Lance, Dash
 - **Ultor, Reckoning's Hammer** (Docks, area level 65): life ×2.88 · damage ×2.5
-- **Ultor, Reckoning's Hammer** (Overlook, area level 65): life ×2.88 · damage ×2.5
+- **Valentino, the Bohemian** (Cabaret, area level 65): life ×2.75 · damage ×2.5
 - **Valentino, the Bohemian** (Fetid, area level 65): life ×2.75 · damage ×2.5
 - **Varloch, the Ashen Lord** (Derelict Mansion, area level 65): life ×2.4 · damage ×3.45 · skills: Dash, Blazing Lance
 - **Varloch, the Ashen Lord** (Plantation, area level 65): life ×2.75 · damage ×3 · skills: Dash, Blazing Lance
@@ -279,7 +280,6 @@ Bosses by where they're fought. life/damage × = the monster's own base multipli
 - **Vorrik, The Infernal Engineer** (Mineshaft, area level 65): life ×2.5 · damage ×2.75
 - **Vorrik, The Infernal Engineer** (Slick, area level 65): life ×2.5 · damage ×2.75
 - **Yama The White** (Sinkhole, area level 65): life ×2.63 · damage ×3.38
-- **Yama The White** (Trail, area level 65): life ×2.63 · damage ×3.38
 - **Yaota, the Loathsome** (Backwash, area level 65): life ×2.5 · damage ×3
 - **Ytzara, Blood Oracle** (Sealed Vault, area level 65): life ×2.4 · damage ×3
 - **Zahmir, the Blade Sovereign** (Sacred Reservoir, area level 65): life ×3.45 · damage ×3.99

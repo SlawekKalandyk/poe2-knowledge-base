@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, AoE, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Obern's Bastion (unique Stacked Sabatons)
 
 While stationary a Bastion of Light starts to charge. When fully charged, Consecrated Ground is placed at your feet and grants the Bastion of Light Buff which provides Life Regeneration, Movement Speed, Elemental Ailment Immunity and Light Stun Immunity.
 

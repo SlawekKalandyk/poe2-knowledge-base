@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Buff, Persistent, Trigger, AoE, Duration
 Weapon: Any Martial Weapon and Unarmed
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Gloomform (unique Waxed Jacket)
 
 While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit. The same explosion is also Triggered if you are Hit while Sprinting.
 
@@ -15,6 +15,7 @@ Cast time 1 s · Cooldown 4 s (3 uses)
 
 ## Also grants: ExplodeShadowIllusionPlayer
 
+- Shade duration is 2 seconds
 - Explosion radius is 3 metres
 - Modifiers to Shade damage apply to explosion damage
 

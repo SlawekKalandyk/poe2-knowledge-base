@@ -3,7 +3,7 @@
 Skill gem · Tier 5 · Attributes: Dexterity 50%, Intelligence 50%
 Tags: Warcry, AoE, Chaos, Duration, Nova
 
-Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth.
+Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers subsequent Attacks you use or Trigger to deal extra Chaos damage. Does not break Stealth.
 
 Cast time 0.8 s · Cooldown 6 s
 

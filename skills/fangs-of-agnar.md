@@ -3,7 +3,7 @@
 Granted skill · Attributes: Strength 50%, Dexterity 50%
 Tags: Attack, Sword, Melee, Slam, AoE, Cold, Duration
 Weapon: Two Hand Sword
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Agnar (unique Vampiric Longsword)
 
 Swing your Sword once to each side, creating two walls of fang-like Ice Crystals before you. Then coat your blade in ice before Slamming it down, dealing damage and destroying Crystals in the area.
 

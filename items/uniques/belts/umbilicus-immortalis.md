@@ -1,17 +1,17 @@
 # Umbilicus Immortalis
 
-Unique belts · Base: Linen Belt
+Unique belts · Base: Rawhide Belt
 Requires level: 24
 League: Rise of the Abyssal
 
 Implicit:
-- Has (1-3) Charm Slot
-- (30-40)% increased Mana Recovery from Flasks
+- Has (1-2) Charm Slot
+- (30-40)% increased Life Recovery from Flasks
 
 Mods:
-- (30-40)% reduced Flask Effect Duration
 - +(20-30) to Intelligence
 - Minions have (20-30)% increased maximum Life
 - Your Life Flask also applies to your Minions
-- Minions cannot Die while affected by a Life Flask
-- (20-30)% increased Flask Charges gained
+- Life Flasks gain 0.5 charges per Second
+- Undead Minions cannot be killed
+- Undead Minions deal 5% less damage per 5% of maximum Life they have missing

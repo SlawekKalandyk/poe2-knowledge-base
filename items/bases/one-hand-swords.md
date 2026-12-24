@@ -1,6 +1,6 @@
 # One Hand Swords
 
-26 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
+29 bases, by required level. Implicit = the base's built-in modifier (charms: trigger; effect). Sockets = augment sockets listed in the base's item type file; other sources can add more, and the overall cap isn't in this data.
 
 | Base | Requires | Damage | Attacks/s | Crit | Sockets | Implicit |
 |---|---|---|---|---|---|---|
@@ -16,7 +16,10 @@
 | Slaughter Blade | Lv 33, 29 Str, 39 Dex | Physical 29–43 | 1.35 | 5% | 1 |  |
 | Treasured Blade | Lv 37, 32 Str, 44 Dex | Physical 29–39 | 1.45 | 5% | 1 | (15-20)% increased Rarity of Items found |
 | Cutlass | Lv 45, 37 Str, 52 Dex | Physical 33–49 | 1.5 | 5% | 1 | Ready Stance has 25% less Movement Speed Penalty |
+| Runeforged Shortsword | Lv 48, 40 Str, 55 Dex | Physical 74–110 | 1.55 | 5% | 1 |  |
+| Runeforged Shortsword | Lv 48, 40 Str, 55 Dex | Physical 47–71 | 1.55 | 8% | 1 |  |
 | Runic Shortsword | Lv 48, 40 Str, 55 Dex | Physical 25–51 | 1.5 | 6% | 1 | +1 to maximum Sockets |
+| Runeforged Sanctuary Sword | Lv 50, 41 Str, 58 Dex | Physical 57–95 | 1.45 | 5% | 1 |  |
 | Kopis | Lv 51, 42 Str, 59 Dex | Physical 30–56 | 1.4 | 8% | 1 |  |
 | Commander Sword | Lv 54, 44 Str, 62 Dex | Physical 40–54 | 1.45 | 5% | 1 | Rallies for (10-12)% of Weapon Damage |
 | Falchion | Lv 57, 46 Str, 65 Dex | Physical 40–67 | 1.4 | 5% | 1 |  |

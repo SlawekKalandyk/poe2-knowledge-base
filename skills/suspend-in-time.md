@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Trigger, AoE, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: The Sands of Time (unique Chronal Sceptre)
 
 Creates a Sand Mimic of yourself, suspended in time at the point of casting the Triggering Spell. If you reach the Limit of Sand Mimics, they will all finish casting their Spells and disappear.
 

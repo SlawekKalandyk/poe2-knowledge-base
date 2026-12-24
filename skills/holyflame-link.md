@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Link, Spell, Buff, Fire, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: The Hallowed Monarch (unique Lavish Crown)
 
 Targets an Ally to apply a buff which Links you to them. While linked, they deal additional Fire damage based on your maximum Life. Linked Minions take significantly less damage.
 

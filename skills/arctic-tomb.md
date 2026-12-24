@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Spell, Persistent, Trigger, AoE, Cold, Staged
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Icetomb (unique Mail Vestments)
 
 While active, periodically grants stages of an icy barrier that gives you more Armour per stage. Being Hit by an Enemy while you have this buff consumes all stages to Trigger Arctic Force, releasing a burst of Cold Spell damage around you.
 

@@ -4,7 +4,7 @@ Skill gem · Tier 4 · Attributes: Intelligence 100%
 Tags: Spell, Buff, Persistent, AoE, Fire, Duration
 Granted by: Amulets bases (implicit)
 
-While active, Fire Spells you use yourself will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.
+While active, Fire Spells you or your Meta Minions use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.
 
 Cast time 1 s · Reserves 30 Spirit
 

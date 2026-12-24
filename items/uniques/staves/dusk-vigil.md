@@ -8,7 +8,7 @@ Implicit:
 
 Mods:
 - Gain (30-50)% of Damage as Extra Fire Damage
-- (80-120)% increased Spell Damage
+- (52-59)% more Spell Damage
 - Gain (5-10) Life per enemy killed
 - 25% increased Mana Regeneration Rate
 - Trigger Ember Fusillade Skill on casting a Spell

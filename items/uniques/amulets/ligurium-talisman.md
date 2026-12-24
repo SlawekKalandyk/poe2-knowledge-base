@@ -4,6 +4,7 @@ Unique amulets · Base: Lapis Amulet
 Requires level: 35
 
 Implicit:
+- Grants Skill: Level (1-20) [Self Sacrifice](../../../skills/self-sacrifice.md)
 - +(10-15) to Intelligence
 
 Mods:

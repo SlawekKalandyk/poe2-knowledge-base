@@ -4,16 +4,15 @@ Skill gem · Tier 11 · Attributes: Strength 50%, Dexterity 50%
 Tags: Attack, Sword, Melee, Strike, AoE, Physical, Conditional
 Weapon: Any Sword
 
-Consumes your Frenzy Charges to teleport to enemies around you and Strike them. Killing blows Dismember enemies and increase the rest of the Skill use's effectiveness.
+Consumes your Frenzy Charges to teleport to enemies around you and Strike them. Killing blows Dismember enemies and prolong the Skill use, causing you to teleport and Strike even more times in a larger area.
 
 Attack speed 140% of base
 
 - You cannot gain Frenzy Charges while using this Skill
+- Both weapons Hit separately while Dual Wielding
 - Killing Blows Dismember targets
 - Requires 1 Frenzy Charge to use this Skill
-- Normal monsters grant 1 additional Strike
-- Magic monsters grant 2 additional Strikes
-- Rare and Unique monsters grant 3 additional Strikes
+- Killing Blows grant Additional Strikes
 - Base Zone radius is 6 metres
 - Strikes 3 times per Frenzy Charge Consumed, with 480% more Attack Speed
 - Zone radius is increased by 10% per Killing Blow with this Skill during its use, up to 100%

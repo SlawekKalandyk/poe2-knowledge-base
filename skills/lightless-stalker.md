@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, Minion, Persistent, Trigger, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: The Watcher in the Dark (unique Rotwood Oar)
 
 Summons an immortal Lightless Stalker Minion which puts enemies it Hits under the Watcher's Gaze. Killing those enemies, or Hitting them if Rare or Unique, Triggers Foul Eye to summon a temporary Minions.
 

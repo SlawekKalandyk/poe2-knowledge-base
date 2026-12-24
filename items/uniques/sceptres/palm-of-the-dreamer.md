@@ -8,6 +8,7 @@ Implicit:
 - Grants Skill: Level (1-20) [Impurity](../../../skills/impurity.md)
 
 Mods:
+- 100% reduced Spirit
 - Gain 27% of Damage as Extra Chaos Damage
 - Allies in your Presence deal (13-17) to (25-37) added Attack Chaos Damage
 - +(7-13) to all Attributes

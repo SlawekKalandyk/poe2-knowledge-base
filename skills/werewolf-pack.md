@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Minion, Companion, Persistent, Physical, Pack
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Alpha's Howl (unique Plumed Cap)
 
 Activate to summon a Pack of Werewolf Companions. Werewolves explode dealing Cold Damage on death. Werewolves can be Buffed by Lunar Blessing.
 

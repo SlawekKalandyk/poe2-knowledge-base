@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Spell, Persistent, Trigger, AoE, Sustained, Cold, Duration, Storm
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Byrnabas (unique Wide Belt); Byrnabas (unique Wide Belt)
 
 Harness the power of the storms, regularly conjuring a Cold tornado that chases down and Slows enemies.
 

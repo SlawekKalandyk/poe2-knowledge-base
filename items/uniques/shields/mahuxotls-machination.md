@@ -1,9 +1,0 @@
-# Mahuxotl's Machination
-
-Unique shields · Base: Omen Crest Shield
-Requires level: 48
-Source: Drops from Trialmaster in The Trial of Chaos
-
-- (66-333)% increased effect of Socketed Soul Cores
-- (333-666)% increased Armour and Energy Shield
-- Everlasting Sacrifice

@@ -45,26 +45,26 @@ Attack speed 400% of base
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
-| 1 |  | 2 Mana | 30% of base |
-| 2 | 3 | 3 Mana | 33% of base |
-| 3 | 6 | 3 Mana | 36% of base |
-| 4 | 10 | 4 Mana | 40% of base |
-| 5 | 14 | 4 Mana | 43% of base |
-| 6 | 18 | 5 Mana | 46% of base |
-| 7 | 22 | 5 Mana | 50% of base |
-| 8 | 26 | 6 Mana | 53% of base |
-| 9 | 31 | 7 Mana | 56% of base |
-| 10 | 36 | 7 Mana | 59% of base |
-| 11 | 41 | 8 Mana | 63% of base |
-| 12 | 46 | 9 Mana | 66% of base |
-| 13 | 52 | 10 Mana | 70% of base |
-| 14 | 58 | 11 Mana | 75% of base |
-| 15 | 64 | 12 Mana | 79% of base |
-| 16 | 66 | 13 Mana | 84% of base |
-| 17 | 72 | 14 Mana | 90% of base |
-| 18 | 78 | 15 Mana | 96% of base |
-| 19 | 84 | 16 Mana | 102% of base |
-| 20 | 90 | 18 Mana | 109% of base |
+| 1 |  | 1 Mana | 30% of base |
+| 2 | 3 | 1 Mana | 33% of base |
+| 3 | 6 | 1 Mana | 36% of base |
+| 4 | 10 | 2 Mana | 40% of base |
+| 5 | 14 | 2 Mana | 43% of base |
+| 6 | 18 | 2 Mana | 46% of base |
+| 7 | 22 | 2 Mana | 50% of base |
+| 8 | 26 | 3 Mana | 53% of base |
+| 9 | 31 | 3 Mana | 56% of base |
+| 10 | 36 | 3 Mana | 59% of base |
+| 11 | 41 | 4 Mana | 63% of base |
+| 12 | 46 | 4 Mana | 66% of base |
+| 13 | 52 | 4 Mana | 70% of base |
+| 14 | 58 | 5 Mana | 75% of base |
+| 15 | 64 | 5 Mana | 79% of base |
+| 16 | 66 | 5 Mana | 84% of base |
+| 17 | 72 | 6 Mana | 90% of base |
+| 18 | 78 | 6 Mana | 96% of base |
+| 19 | 84 | 7 Mana | 102% of base |
+| 20 | 90 | 7 Mana | 109% of base |
 
 ### Beam
 

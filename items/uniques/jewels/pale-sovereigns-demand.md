@@ -1,0 +1,107 @@
+# Pale Sovereign's Demand
+
+Unique jewels · Base: Diamond
+Source: Drops from Sevira, Sovereign of Silas
+League: Conquerors of Wraeclast
+Limited to: 1
+Variants: Lesser Molten Affinity, Lesser Glacial Affinity, Lesser Fulmination Affinity, Lesser Entropy Affinity, Lesser Impact Affinity, Lesser Leadership Affinity, Lesser Vitae Affinity, Lesser Anima Affinity, Lesser Resilience Affinity, Lesser Elusion Affinity, Lesser Aegis Affinity, Lesser Menace Affinity, Lesser Agility Affinity, Lesser Influence Affinity, Lesser Assault Affinity, Lesser Arcana Affinity, Lesser Defiance Affinity, Lesser Wasting Affinity, Lesser Bewitchment Affinity, Moderate Molten Affinity, Moderate Scorching Affinity, Moderate Infernal Affinity, Moderate Glacial Affinity, Moderate Arctic Affinity, Moderate Gelid Affinity, Moderate Fulmination Affinity, Moderate Static Affinity, Moderate Charged Affinity, Moderate Entropy Affinity, Moderate Viscera Affinity, Moderate Lancing Affinity, Moderate Subdual Affinity, Moderate Crushing Affinity, Moderate Osteomancy Affinity, Moderate Root Affinity, Moderate Leadership Affinity, Moderate Horde Affinity, Moderate Bond Affinity, Moderate Adjuration Affinity, Moderate Vitae Affinity, Moderate Thirst Affinity, Moderate Hunger Affinity, Moderate Sanguimancy Affinity, Moderate Anima Affinity, Moderate Welling Affinity, Moderate Satiety Affinity, Moderate Resilience Affinity, Moderate Elusion Affinity, Moderate Aegis Affinity, Moderate Initiative Affinity, Moderate Marksman Affinity, Moderate Reaper Affinity, Moderate Skulking Affinity, Moderate Agility Affinity, Moderate Tumble Affinity, Moderate Alacrity Affinity, Moderate Influence Affinity, Moderate Vigour Affinity, Moderate Morale Affinity, Moderate Enhancement Affinity, Moderate Bastion Affinity, Moderate Berserk Affinity, Moderate Flow Affinity, Moderate Boast Affinity, Moderate Monument Affinity, Moderate Siege Affinity, Moderate Slinger Affinity, Moderate Idolatry Affinity, Moderate Principle Affinity, Moderate Dispersion Affinity, Moderate Insulation Affinity, Moderate Conduction Affinity, Moderate Order Affinity, Moderate Virulence Affinity, Moderate Anemia Affinity, Moderate Bewitchment Affinity, Moderate Ruination Affinity, Moderate Liturgy Affinity, Greater Molten Affinity, Greater Glacial Affinity, Greater Fulmination Affinity, Greater Entropy Affinity, Greater Impact Affinity, Greater Leadership Affinity, Greater Vitae Affinity, Greater Anima Affinity, Greater Resilience Affinity, Greater Elusion Affinity, Greater Aegis Affinity, Greater Menace Affinity, Greater Agility Affinity, Greater Influence Affinity, Greater Assault Affinity, Greater Arcana Affinity, Greater Defiance Affinity, Greater Wasting Affinity, Greater Bewitchment Affinity, No Greater Affinity
+
+- (Lesser Molten Affinity) Grants Lesser Molten Affinity
+- (Lesser Glacial Affinity) Grants Lesser Glacial Affinity
+- (Lesser Fulmination Affinity) Grants Lesser Fulmination Affinity
+- (Lesser Entropy Affinity) Grants Lesser Entropy Affinity
+- (Lesser Impact Affinity) Grants Lesser Impact Affinity
+- (Lesser Leadership Affinity) Grants Lesser Leadership Affinity
+- (Lesser Vitae Affinity) Grants Lesser Vitae Affinity
+- (Lesser Anima Affinity) Grants Lesser Anima Affinity
+- (Lesser Resilience Affinity) Grants Lesser Resilience Affinity
+- (Lesser Elusion Affinity) Grants Lesser Elusion Affinity
+- (Lesser Aegis Affinity) Grants Lesser Aegis Affinity
+- (Lesser Menace Affinity) Grants Lesser Menace Affinity
+- (Lesser Agility Affinity) Grants Lesser Agility Affinity
+- (Lesser Influence Affinity) Grants Lesser Influence Affinity
+- (Lesser Assault Affinity) Grants Lesser Assault Affinity
+- (Lesser Arcana Affinity) Grants Lesser Arcana Affinity
+- (Lesser Defiance Affinity) Grants Lesser Defiance Affinity
+- (Lesser Wasting Affinity) Grants Lesser Wasting Affinity
+- (Lesser Bewitchment Affinity) Grants Lesser Bewitchment Affinity
+- (Moderate Molten Affinity) Grants Moderate Molten Affinity
+- (Moderate Scorching Affinity) Grants Moderate Scorching Affinity
+- (Moderate Infernal Affinity) Grants Moderate Infernal Affinity
+- (Moderate Glacial Affinity) Grants Moderate Glacial Affinity
+- (Moderate Arctic Affinity) Grants Moderate Arctic Affinity
+- (Moderate Gelid Affinity) Grants Moderate Gelid Affinity
+- (Moderate Fulmination Affinity) Grants Moderate Fulmination Affinity
+- (Moderate Static Affinity) Grants Moderate Static Affinity
+- (Moderate Charged Affinity) Grants Moderate Charged Affinity
+- (Moderate Entropy Affinity) Grants Moderate Entropy Affinity
+- (Moderate Viscera Affinity) Grants Moderate Viscera Affinity
+- (Moderate Lancing Affinity) Grants Moderate Lancing Affinity
+- (Moderate Subdual Affinity) Grants Moderate Subdual Affinity
+- (Moderate Crushing Affinity) Grants Moderate Crushing Affinity
+- (Moderate Osteomancy Affinity) Grants Moderate Osteomancy Affinity
+- (Moderate Root Affinity) Grants Moderate Root Affinity
+- (Moderate Leadership Affinity) Grants Moderate Leadership Affinity
+- (Moderate Horde Affinity) Grants Moderate Horde Affinity
+- (Moderate Bond Affinity) Grants Moderate Bond Affinity
+- (Moderate Adjuration Affinity) Grants Moderate Adjuration Affinity
+- (Moderate Vitae Affinity) Grants Moderate Vitae Affinity
+- (Moderate Thirst Affinity) Grants Moderate Thirst Affinity
+- (Moderate Hunger Affinity) Grants Moderate Hunger Affinity
+- (Moderate Sanguimancy Affinity) Grants Moderate Sanguimancy Affinity
+- (Moderate Anima Affinity) Grants Moderate Anima Affinity
+- (Moderate Welling Affinity) Grants Moderate Welling Affinity
+- (Moderate Satiety Affinity) Grants Moderate Satiety Affinity
+- (Moderate Resilience Affinity) Grants Moderate Resilience Affinity
+- (Moderate Elusion Affinity) Grants Moderate Elusion Affinity
+- (Moderate Aegis Affinity) Grants Moderate Aegis Affinity
+- (Moderate Initiative Affinity) Grants Moderate Initiative Affinity
+- (Moderate Marksman Affinity) Grants Moderate Marksman Affinity
+- (Moderate Reaper Affinity) Grants Moderate Reaper Affinity
+- (Moderate Skulking Affinity) Grants Moderate Skulking Affinity
+- (Moderate Agility Affinity) Grants Moderate Agility Affinity
+- (Moderate Tumble Affinity) Grants Moderate Tumble Affinity
+- (Moderate Alacrity Affinity) Grants Moderate Alacrity Affinity
+- (Moderate Influence Affinity) Grants Moderate Influence Affinity
+- (Moderate Vigour Affinity) Grants Moderate Vigour Affinity
+- (Moderate Morale Affinity) Grants Moderate Morale Affinity
+- (Moderate Enhancement Affinity) Grants Moderate Enhancement Affinity
+- (Moderate Bastion Affinity) Grants Moderate Bastion Affinity
+- (Moderate Berserk Affinity) Grants Moderate Berserk Affinity
+- (Moderate Flow Affinity) Grants Moderate Flow Affinity
+- (Moderate Boast Affinity) Grants Moderate Boast Affinity
+- (Moderate Monument Affinity) Grants Moderate Monument Affinity
+- (Moderate Siege Affinity) Grants Moderate Siege Affinity
+- (Moderate Slinger Affinity) Grants Moderate Slinger Affinity
+- (Moderate Idolatry Affinity) Grants Moderate Idolatry Affinity
+- (Moderate Principle Affinity) Grants Moderate Principle Affinity
+- (Moderate Dispersion Affinity) Grants Moderate Dispersion Affinity
+- (Moderate Insulation Affinity) Grants Moderate Insulation Affinity
+- (Moderate Conduction Affinity) Grants Moderate Conduction Affinity
+- (Moderate Order Affinity) Grants Moderate Order Affinity
+- (Moderate Virulence Affinity) Grants Moderate Virulence Affinity
+- (Moderate Anemia Affinity) Grants Moderate Anemia Affinity
+- (Moderate Bewitchment Affinity) Grants Moderate Bewitchment Affinity
+- (Moderate Ruination Affinity) Grants Moderate Ruination Affinity
+- (Moderate Liturgy Affinity) Grants Moderate Liturgy Affinity
+- (Greater Molten Affinity) Grants Greater Molten Affinity
+- (Greater Glacial Affinity) Grants Greater Glacial Affinity
+- (Greater Fulmination Affinity) Grants Greater Fulmination Affinity
+- (Greater Entropy Affinity) Grants Greater Entropy Affinity
+- (Greater Impact Affinity) Grants Greater Impact Affinity
+- (Greater Leadership Affinity) Grants Greater Leadership Affinity
+- (Greater Vitae Affinity) Grants Greater Vitae Affinity
+- (Greater Anima Affinity) Grants Greater Anima Affinity
+- (Greater Resilience Affinity) Grants Greater Resilience Affinity
+- (Greater Elusion Affinity) Grants Greater Elusion Affinity
+- (Greater Aegis Affinity) Grants Greater Aegis Affinity
+- (Greater Menace Affinity) Grants Greater Menace Affinity
+- (Greater Agility Affinity) Grants Greater Agility Affinity
+- (Greater Influence Affinity) Grants Greater Influence Affinity
+- (Greater Assault Affinity) Grants Greater Assault Affinity
+- (Greater Arcana Affinity) Grants Greater Arcana Affinity
+- (Greater Defiance Affinity) Grants Greater Defiance Affinity
+- (Greater Wasting Affinity) Grants Greater Wasting Affinity
+- (Greater Bewitchment Affinity) Grants Greater Bewitchment Affinity
+- Corrupted
+- (No Greater Affinity)

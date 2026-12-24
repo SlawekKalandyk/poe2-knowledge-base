@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Sword, Melee, AoE, Chaos, Channelling, Travel
 Weapon: Any Sword
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Makoto (unique Cursed Blade)
 
 Channel to sheath your Sword before releasing to dash forward through enemies. Releasing with Perfect Timing causes you to draw and slash at a target enemy at the end of your dash. Hits against you while Channelling are Blocked and inflict enemies with the Parried Debuff. Failing to Perfectly Time this skill causes it to go on cooldown.
 
@@ -13,7 +13,7 @@ Cooldown 8 s
 - Maximum Channelling time is 2.5 seconds
 - Inflicts Parried on Hit
 - Does not break Stealth until released
-- Dash width is 2.6 metres
+- Dash width is 1.6 metres
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Cooldown 8 s
 ## Perfect Dash
 
 - Increases to Attack Speed apply to Critical Damage Bonus
+- +1 metre to Melee Strike Range
 
 | Level | Req. level | Attack damage |
 |---|---|---|
@@ -64,3 +65,5 @@ Cooldown 8 s
 | 18 | 78 | 951% of base |
 | 19 | 84 | 1023% of base |
 | 20 | 90 | 1102% of base |
+
+At 20% quality: 20% increased Cooldown Recovery Rate

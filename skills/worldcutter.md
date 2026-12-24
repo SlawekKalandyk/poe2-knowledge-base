@@ -13,26 +13,26 @@ Channel to encase your sword with power and release to cleave the world in twain
 
 | Level | Req. level | Cost | Attack damage |
 |---|---|---|---|
-| 1 |  | 20 Mana | 80% of base |
-| 2 | 3 | 24 Mana | 88% of base |
-| 3 | 6 | 27 Mana | 97% of base |
-| 4 | 10 | 31 Mana | 106% of base |
-| 5 | 14 | 35 Mana | 115% of base |
-| 6 | 18 | 39 Mana | 124% of base |
-| 7 | 22 | 44 Mana | 133% of base |
-| 8 | 26 | 49 Mana | 142% of base |
-| 9 | 31 | 54 Mana | 150% of base |
-| 10 | 36 | 59 Mana | 158% of base |
-| 11 | 41 | 65 Mana | 167% of base |
-| 12 | 46 | 72 Mana | 177% of base |
-| 13 | 52 | 79 Mana | 188% of base |
-| 14 | 58 | 86 Mana | 199% of base |
-| 15 | 64 | 93 Mana | 212% of base |
-| 16 | 66 | 102 Mana | 225% of base |
-| 17 | 72 | 110 Mana | 239% of base |
-| 18 | 78 | 120 Mana | 255% of base |
-| 19 | 84 | 129 Mana | 272% of base |
-| 20 | 90 | 140 Mana | 290% of base |
+| 1 |  | 20 Mana | 92% of base |
+| 2 | 3 | 24 Mana | 101% of base |
+| 3 | 6 | 27 Mana | 111% of base |
+| 4 | 10 | 31 Mana | 122% of base |
+| 5 | 14 | 35 Mana | 132% of base |
+| 6 | 18 | 39 Mana | 142% of base |
+| 7 | 22 | 44 Mana | 153% of base |
+| 8 | 26 | 49 Mana | 163% of base |
+| 9 | 31 | 54 Mana | 172% of base |
+| 10 | 36 | 59 Mana | 182% of base |
+| 11 | 41 | 65 Mana | 192% of base |
+| 12 | 46 | 72 Mana | 204% of base |
+| 13 | 52 | 79 Mana | 216% of base |
+| 14 | 58 | 86 Mana | 229% of base |
+| 15 | 64 | 93 Mana | 243% of base |
+| 16 | 66 | 102 Mana | 259% of base |
+| 17 | 72 | 110 Mana | 275% of base |
+| 18 | 78 | 120 Mana | 293% of base |
+| 19 | 84 | 129 Mana | 312% of base |
+| 20 | 90 | 140 Mana | 333% of base |
 
 ## Blood-Enhanced
 
@@ -40,26 +40,26 @@ Channel to encase your sword with power and release to cleave the world in twain
 
 | Level | Req. level | Deals # Physical damage per second |
 |---|---|---|
-| 1 |  | 2.1 |
-| 2 | 3 | 3.1 |
-| 3 | 6 | 4.6 |
-| 4 | 10 | 6.2 |
-| 5 | 14 | 8.2 |
-| 6 | 18 | 10.4 |
-| 7 | 22 | 13 |
-| 8 | 26 | 16 |
-| 9 | 31 | 19.4 |
-| 10 | 36 | 23.5 |
-| 11 | 41 | 28.1 |
-| 12 | 46 | 33.6 |
-| 13 | 52 | 39.9 |
-| 14 | 58 | 47.3 |
-| 15 | 64 | 55.8 |
-| 16 | 66 | 65.9 |
-| 17 | 72 | 77.6 |
-| 18 | 78 | 91.3 |
-| 19 | 84 | 107.4 |
-| 20 | 90 | 126.3 |
+| 1 |  | 3 |
+| 2 | 3 | 4.4 |
+| 3 | 6 | 6.4 |
+| 4 | 10 | 8.7 |
+| 5 | 14 | 11.4 |
+| 6 | 18 | 14.6 |
+| 7 | 22 | 18.2 |
+| 8 | 26 | 22.4 |
+| 9 | 31 | 27.2 |
+| 10 | 36 | 32.9 |
+| 11 | 41 | 39.4 |
+| 12 | 46 | 47 |
+| 13 | 52 | 55.9 |
+| 14 | 58 | 66.2 |
+| 15 | 64 | 78.2 |
+| 16 | 66 | 92.2 |
+| 17 | 72 | 108.6 |
+| 18 | 78 | 127.9 |
+| 19 | 84 | 150.4 |
+| 20 | 90 | 176.8 |
 
 ## Sand-Enhanced
 

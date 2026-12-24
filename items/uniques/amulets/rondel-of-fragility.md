@@ -3,6 +3,7 @@
 Unique amulets · Base: Lunar Amulet
 
 Implicit:
+- Grants Skill: Level (1-20) [Empower Medallion](../../../skills/empower-medallion.md)
 - +(20-30) to maximum Energy Shield
 
 Mods:

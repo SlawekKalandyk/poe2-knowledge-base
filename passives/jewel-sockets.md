@@ -17,7 +17,7 @@ Notables listed are within 4 passives of the socket.
 - **Jewel Socket** (node 21984): near Shadow/Monk, Witch/Sorceress start +21; notables nearby: Bone Armour, Bone Spike, Crypt Keeper, Touch of the Grave
 - **Jewel Socket** (node 22613): near Shadow/Monk, Witch/Sorceress start +18; notables nearby: Deep Trance, Lucidity, The Soul Meridian
 - **Jewel Socket** (node 23788): near Duelist/Mercenary, Ranger/Huntress start +20; notables nearby: Blurred Motion, Refills, Succour
-- **Jewel Socket** (node 24912): near Duelist/Mercenary, Warrior start +16; notables nearby: Greatsword, Lay Siege
+- **Jewel Socket** (node 24912): near Duelist/Mercenary, Warrior start +18; notables nearby: Greatsword, Lay Siege
 - **Jewel Socket** (node 25809): near Shadow/Monk start +18; notables nearby: Oath of the Brotherhood, Silent Steps
 - **Jewel Socket** (node 25970): near Druid, Witch/Sorceress start +15; notables nearby: Explosive Impact, Firestarter, Intense Flames, Slow Burn
 - **Jewel Socket** (node 26196): near Druid start +20; notables nearby: Ball and Chain, Morning Star, Rattling Ball, Spiked Whip
@@ -60,7 +60,7 @@ Notables listed are within 4 passives of the socket.
 - **Jewel Socket** (node 60234): near Druid, Warrior start +19; notables nearby: Adaptive Skin, Bhatair's Storm, Dominus' Providence, Glaciated
 - **Jewel Socket** (node 60735): near Ranger/Huntress start +12; notables nearby: Intense Dose, Non Lethal, Staggering Wounds, Wasting
 - **Jewel Socket** (node 61419): near Witch/Sorceress start +20; notables nearby: Pure Power
-- **Jewel Socket** (node 61834): near Shadow/Monk start +22; notables nearby: Clever Construction, Devastating Devices, Prospero's Pact
+- **Jewel Socket** (node 61834): near Shadow/Monk start +22; notables nearby: Clever Construction, Devastating Devices, Explosives Expert
 - **Jewel Socket** (node 63132): near Duelist/Mercenary start +20; notables nearby: Jack of all Trades, Polymathy
 - **Sinister Jewel Socket** (node 3367, sinister, noRadius): near not connected; notables nearby: none
 - **Sinister Jewel Socket** (node 23960, sinister, noRadius): near not connected; notables nearby: none

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Attack, Trigger, Melee, Slam, AoE, Lightning, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Thunderstep (unique Studded Boots)
 
 Slam the ground with thunderous force, dealing attack damage which isn't based on your equipped weapon, and leaving Shocked Ground in the area.
 

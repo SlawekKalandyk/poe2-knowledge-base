@@ -64,6 +64,7 @@ Cooldown 3 s (3 uses)
 ### Explosion
 
 - Converts 100% of Physical damage to Fire damage
+- Inflicts 100% more Flammability Magnitude
 
 | Level | Req. level | Attack damage |
 |---|---|---|

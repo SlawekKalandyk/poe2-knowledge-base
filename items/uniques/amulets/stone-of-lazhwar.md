@@ -9,4 +9,6 @@ Implicit:
 Mods:
 - +(50-100) to maximum Mana
 - (15-25)% increased Cast Speed
-- +(15-25)% to Block Chance while holding a Focus
+- (20-30)% increased Mana Cost Efficiency
+- +5% to Block chance per 10% of maximum Mana you have
+- Lose 10% of your maximum Mana when you Block

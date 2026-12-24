@@ -1,10 +1,10 @@
 # Concussive Trap
 
 Skill gem · Tier 3 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Attack, Trigger, Trap, AoE, Duration, Payoff, Hazard, Wind
+Tags: Attack, Trigger, Trap, Projectile, AoE, Duration, Payoff, Hazard, Wind
 Weapon: Trap
 
-Throw a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release a cone of embers that Spread the Ignite as Ignited Ground, and any gas clouds in the area are expanded.
+Throw a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release Projectiles that explode and Spread the Ignite as Ignited Ground on impact, and any gas clouds in the area are expanded.
 
 Cooldown 6 s (3 uses)
 
@@ -37,7 +37,7 @@ Cooldown 6 s (3 uses)
 - Knocks Back Enemies
 - Shockwave radius is 3.2 metres
 - Consumes Freeze on Hit to cause an icy blast
-- Consumes Ignite on Hit to create a burst of embers
+- Consumes Ignite on Hit to fire Projectiles
 - Gas clouds in area gain 50% more area of effect
 
 | Level | Req. level | Attack damage |
@@ -91,10 +91,11 @@ Cooldown 6 s (3 uses)
 | 19 | 84 | 1106% of base |
 | 20 | 90 | 1217% of base |
 
-### Embers
+### Projectiles
 
 - Converts 100% of Physical damage to Fire damage
-- Ignited Ground radius is 1.5 metres
+- Fires 3 Projectiles
+- Explosion and Ignited Ground radius are 1.5 metres
 - Ignited Ground duration is 4 seconds
 
 | Level | Req. level | Attack damage |

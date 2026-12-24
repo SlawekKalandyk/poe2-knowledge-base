@@ -4,7 +4,7 @@ Skill gem · Tier 4 · Attributes: Intelligence 100%
 Tags: Buff, Minion, Persistent, Fire, Duration, Undead
 Granted by: Amulets bases (implicit)
 
-While active, Fire Spells you use yourself will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.
+While active, Fire Spells you or your Meta Minions use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.
 
 Cast time 1 s · Reserves 30 Spirit
 

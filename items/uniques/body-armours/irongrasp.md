@@ -1,6 +1,6 @@
 # Irongrasp
 
-Unique body armours · Base: Vagabond Armour
+Unique body armours · Base: Knight Armour
 
 - (100-150)% increased Armour and Evasion
 - +100 to Strength

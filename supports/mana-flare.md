@@ -18,7 +18,7 @@ Cast time 1 s · Cooldown 1 s
 - Flare radius is 2 metres
 - Consumes 25% of current Mana to deal that much Fire damage
 
-## Also grants: Mana Flare()
+## Also grants: Mana Flare ()
 
 Cooldown 1 s
 

@@ -9,5 +9,5 @@ Mods:
 - 20% reduced maximum Life
 - +(10-20) to all Attributes
 - +(10-20)% to all Elemental Resistances
-- (100-200)% increased amount of Life Leeched
+- Leech 25% of Physical Attack Damage as Life
 - 50% increased Damage while Leeching

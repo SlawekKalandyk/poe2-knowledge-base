@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell, Trigger, Projectile, AoE, Physical, Cold, Duration, Repeatable, Fragment
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Shattered Moon (unique Frigid Wand)
 
 Conjure a frozen Bloodmoon that hovers above you and grows each time you recast this spell. After a short duration, the Bloodmoon launches at an enemy, dealing Cold damage in an area on impact and prioritising the last enemy targeted. The area of the impact and likelihood of Freezing and inflicting Bleeding on enemies increases with the size of the Bloodmoon. Consumes a Cold Infusion if possible to create Chilled Ground and Trigger Ice Fragments. The Bloodmoon does not collide with enemies.
 

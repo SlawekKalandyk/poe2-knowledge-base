@@ -64,12 +64,13 @@ One keystone per conqueror (numbered by the data's conqueror index; the variant 
 
 ## Undying Hate
 
-- (Amanamu) Glorifying the defilement of (100-8000) souls in tribute to Amanamu
-- (Kulemak) Glorifying the defilement of (100-8000) souls in tribute to Kulemak
-- (Kurgal) Glorifying the defilement of (100-8000) souls in tribute to Kurgal
-- (Tecrod) Glorifying the defilement of (100-8000) souls in tribute to Tecrod
-- (Ulaman) Glorifying the defilement of (100-8000) souls in tribute to Ulaman
+- (Amanamu) Glorifying the defilement of (79-30977) souls in tribute to Amanamu
+- (Kulemak) Glorifying the defilement of (79-30977) souls in tribute to Kulemak
+- (Kurgal) Glorifying the defilement of (79-30977) souls in tribute to Kurgal
+- (Tecrod) Glorifying the defilement of (79-30977) souls in tribute to Tecrod
+- (Ulaman) Glorifying the defilement of (79-30977) souls in tribute to Ulaman
 - Passives in radius are Conquered by the Abyssals
+- Desecration makes this item unstable
 - Historic
 
 Source: Drops from Vessel of Kulemak

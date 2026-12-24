@@ -46,32 +46,32 @@ Attack speed 200% of base
 - Blade orbit radius is 1.5 metres
 - Blades orbit you every 0.67 seconds
 - Maximum 50 non-weapon blades
-- Blades disintegrate 65% slower against
+- Blades disintegrate 85% slower against
 - Normal and Magic monsters
 - Blades vanish if you create no blades for 30 seconds
 
 | Level | Req. level | Non-weapon blades disintegrate after # Hits |
 |---|---|---|
-| 1 |  | 5 |
-| 2 | 3 | 5 |
-| 3 | 6 | 5 |
-| 4 | 10 | 5 |
-| 5 | 14 | 5 |
-| 6 | 18 | 5 |
-| 7 | 22 | 6 |
-| 8 | 26 | 6 |
-| 9 | 31 | 6 |
-| 10 | 36 | 6 |
-| 11 | 41 | 6 |
-| 12 | 46 | 6 |
-| 13 | 52 | 7 |
-| 14 | 58 | 7 |
-| 15 | 64 | 7 |
-| 16 | 66 | 7 |
-| 17 | 72 | 7 |
-| 18 | 78 | 7 |
-| 19 | 84 | 8 |
-| 20 | 90 | 8 |
+| 1 |  | 6 |
+| 2 | 3 | 6 |
+| 3 | 6 | 6 |
+| 4 | 10 | 6 |
+| 5 | 14 | 6 |
+| 6 | 18 | 6 |
+| 7 | 22 | 7 |
+| 8 | 26 | 7 |
+| 9 | 31 | 7 |
+| 10 | 36 | 7 |
+| 11 | 41 | 7 |
+| 12 | 46 | 7 |
+| 13 | 52 | 8 |
+| 14 | 58 | 8 |
+| 15 | 64 | 8 |
+| 16 | 66 | 8 |
+| 17 | 72 | 8 |
+| 18 | 78 | 8 |
+| 19 | 84 | 9 |
+| 20 | 90 | 9 |
 
 ## Enhanced Blades
 

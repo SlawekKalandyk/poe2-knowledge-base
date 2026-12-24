@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell, Trigger, AoE, Sustained, Cold, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Keelhaul (unique Linen Belt)
 
 Create a geyser of water out of the ground that rapidly hits enemies with freezing Cold damage.
 

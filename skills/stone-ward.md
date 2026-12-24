@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Titanrot Cataphract (unique Maraketh Cuirass)
 
 While active, stores a portion of Physical Damage you prevent from Hits you take. Using this skill creates an armour of stone, granting Guard based on the amount of damage prevention stored.
 

@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Melee, Slam, Projectile, AoE, Physical, Cold, Travel
 Weapon: Any Shield or ThrownShield
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Nightfall (unique Glacial Fortress)
 
 Hurl your Shield as a Projectile which Returns to you at the end of its flight. While the Shield is in flight, this skill is replaced with Embrace the Fall. This skill's cooldown is skipped if you catch the Shield as it Returns, or destroy an Ice Crystal with the Embrace the Fall.
 

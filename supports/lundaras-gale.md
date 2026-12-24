@@ -20,7 +20,7 @@ Cost multiplier 140%
 
 ## Also grants: Gale
 
-Fires multiple twisters over a short time, which moves forward erratically repeatedly Hitting enemies to deal Spell damage. The twisters will deal Passing extra damage of Elements matching Elemental Ground Surfaces they pass over, or which have already boosted the Triggering storm.
+Fires multiple twisters over a short time, which moves forward erratically repeatedly Hitting enemies to deal Spell damage. The twisters will deal extra damage of Elements matching Elemental Ground Surfaces they pass over, or which have already boosted the Triggering storm.
 
 - Critical hit chance: 7%
 - Fires 5 Projectiles

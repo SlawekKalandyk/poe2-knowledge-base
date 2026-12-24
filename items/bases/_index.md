@@ -4,7 +4,7 @@ Equipment, flask, charm and jewel base types from the game data. Bases marked [D
 
 | Item class | Bases |
 |---|---|
-| [Amulets](amulets.md) | 21 |
+| [Amulets](amulets.md) | 23 |
 | [Belts](belts.md) | 16 |
 | [Body Armours](body-armours.md) | 295 |
 | [Boots](boots.md) | 166 |
@@ -13,8 +13,8 @@ Equipment, flask, charm and jewel base types from the game data. Bases marked [D
 | [Charms](charms.md) | 13 |
 | [Claws](claws.md) | 13 |
 | [Crest Shields](crest-shields.md) | 39 |
-| [Crossbows](crossbows.md) | 35 |
-| [Daggers](daggers.md) | 23 |
+| [Crossbows](crossbows.md) | 36 |
+| [Daggers](daggers.md) | 26 |
 | [Fishing Rods](fishing-rods.md) | 1 |
 | [Flails](flails.md) | 13 |
 | [Flasks](flasks.md) | 18 |
@@ -24,7 +24,7 @@ Equipment, flask, charm and jewel base types from the game data. Bases marked [D
 | [Jewels](jewels.md) | 9 |
 | [One Hand Axes](one-hand-axes.md) | 13 |
 | [One Hand Maces](one-hand-maces.md) | 36 |
-| [One Hand Swords](one-hand-swords.md) | 26 |
+| [One Hand Swords](one-hand-swords.md) | 29 |
 | [Quarterstaves](quarterstaves.md) | 33 |
 | [Quivers](quivers.md) | 11 |
 | [Rings](rings.md) | 29 |
@@ -38,5 +38,5 @@ Equipment, flask, charm and jewel base types from the game data. Bases marked [D
 | [Traps](traps.md) | 22 |
 | [Two Hand Axes](two-hand-axes.md) | 13 |
 | [Two Hand Maces](two-hand-maces.md) | 35 |
-| [Two Hand Swords](two-hand-swords.md) | 30 |
+| [Two Hand Swords](two-hand-swords.md) | 31 |
 | [Wands](wands.md) | 14 |

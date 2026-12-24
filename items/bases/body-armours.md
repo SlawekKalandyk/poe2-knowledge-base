@@ -182,18 +182,18 @@
 | Runeforged Trailblazer Armour | Armour/Evasion | Lv 59, 52 Str, 52 Dex | 199 | 181 |  | -4% | 2 |  |
 | Runner Vest | Evasion | Lv 59, 94 Dex |  | 412 |  | -3% | 2 |  |
 | Trailblazer Armour | Armour/Evasion | Lv 59, 52 Str, 52 Dex | 249 | 226 |  | -4% | 2 |  |
-| Exquisite Vest | Evasion | Lv 61, 113 Dex |  | 425 |  | -3% | 2 | Ignore all Movement Penalties from Armour |
-| Glorious Plate | Armour | Lv 61, 113 Str | 467 |  |  | -5% | 2 | Skills generate (3-5) Glory when you Warcry |
-| Havoc Raiment | Energy Shield | Lv 61, 113 Int |  |  | 131 | -3% | 2 | Offering Skills have (20-30)% increased Buff effect |
-| Heroic Armour | Armour/Evasion | Lv 61, 62 Str, 62 Dex | 257 | 234 |  | -4% | 2 | Banner Skills have (12-20)% increased Aura Magnitudes |
-| Reckoner Jacket | Evasion/Energy Shield | Lv 61, 62 Dex, 62 Int |  | 234 | 72 | -3% | 2 | Gain 1 Tailwind when you enter Stealth |
-| Revered Vestments | Armour/Energy Shield | Lv 61, 62 Str, 62 Int | 257 |  | 72 | -4% | 2 | Immune to Curses |
-| Runeforged Exquisite Vest | Evasion | Lv 61, 80 Dex, 80 Int |  | 187 | 58 | -3% | 2 | Ignore all Movement Penalties from Armour |
-| Runeforged Glorious Plate | Armour | Lv 61, 113 Str | 351 |  |  | -5% | 2 | Skills generate (3-5) Glory when you Warcry |
-| Runeforged Havoc Raiment | Energy Shield | Lv 61, 113 Int |  |  | 88 | -3% | 2 | Offering Skills have (20-30)% increased Buff effect |
-| Runeforged Heroic Armour | Armour/Evasion | Lv 61, 62 Str, 62 Dex | 193 | 175 |  | -4% | 2 | Banner Skills have (12-20)% increased Aura Magnitudes |
-| Runeforged Reckoner Jacket | Evasion/Energy Shield | Lv 61, 62 Dex, 62 Int |  | 199 | 61 | -3% | 2 | Gain 1 Tailwind when you enter Stealth |
-| Runeforged Revered Vestments | Armour/Energy Shield | Lv 61, 62 Str, 62 Int | 193 |  | 54 | -4% | 2 | Immune to Curses |
+| Exquisite Vest | Evasion | Lv 61, 105 Dex |  | 425 |  | -3% | 2 | Ignore all Movement Penalties from Armour |
+| Glorious Plate | Armour | Lv 61, 105 Str | 467 |  |  | -5% | 2 | Skills generate (3-5) Glory when you Warcry |
+| Havoc Raiment | Energy Shield | Lv 61, 105 Int |  |  | 131 | -3% | 2 | Offering Skills have (20-30)% increased Buff effect |
+| Heroic Armour | Armour/Evasion | Lv 61, 58 Str, 58 Dex | 257 | 234 |  | -4% | 2 | Banner Skills have (12-20)% increased Aura Magnitudes |
+| Reckoner Jacket | Evasion/Energy Shield | Lv 61, 58 Dex, 58 Int |  | 234 | 72 | -3% | 2 | Gain 1 Tailwind when you enter Stealth |
+| Revered Vestments | Armour/Energy Shield | Lv 61, 58 Str, 58 Int | 257 |  | 72 | -4% | 2 | Immune to Curses |
+| Runeforged Exquisite Vest | Evasion | Lv 61, 105 Dex |  | 340 |  | -3% | 2 | Ignore all Movement Penalties from Armour |
+| Runeforged Glorious Plate | Armour | Lv 61, 105 Str | 351 |  |  | -5% | 2 | Skills generate (3-5) Glory when you Warcry |
+| Runeforged Havoc Raiment | Energy Shield | Lv 61, 105 Int |  |  | 88 | -3% | 2 | Offering Skills have (20-30)% increased Buff effect |
+| Runeforged Heroic Armour | Armour/Evasion | Lv 61, 58 Str, 58 Dex | 193 | 175 |  | -4% | 2 | Banner Skills have (12-20)% increased Aura Magnitudes |
+| Runeforged Reckoner Jacket | Evasion/Energy Shield | Lv 61, 58 Dex, 58 Int |  | 199 | 61 | -3% | 2 | Gain 1 Tailwind when you enter Stealth |
+| Runeforged Revered Vestments | Armour/Energy Shield | Lv 61, 58 Str, 58 Int | 193 |  | 54 | -4% | 2 | Immune to Curses |
 | Ceremonial Robe | Energy Shield | Lv 62, 98 Int |  |  | 132 | -3% | 2 |  |
 | Golden Mail | Armour/Evasion | Lv 62, 54 Str, 54 Dex | 261 | 237 |  | -4% | 2 |  |
 | Hawker's Jacket | Evasion/Energy Shield | Lv 62, 54 Dex, 54 Int |  | 237 | 73 | -3% | 2 |  |
@@ -231,22 +231,22 @@
 | Swiftstalker Coat | Evasion | Lv 65, 121 Dex |  | 451 |  | -3% | 2 | (20-30)% reduced Slowing Potency of Debuffs on You |
 | Vile Robe | Energy Shield | Lv 65, 121 Int |  |  | 171 | -3% | 2 |  |
 | Wolfskin Mantle | Armour/Energy Shield | Lv 65, 67 Str, 67 Int | 273 |  | 76 | -4% | 2 |  |
-| Arcane Raiment | Energy Shield | Lv 67, 121 Int |  |  | 138 | -3% | 2 | +1 to maximum number of Elemental Infusions |
-| Belted Coat | Evasion | Lv 67, 121 Dex |  | 451 |  | -3% | 2 | Charms applied to you have (15-25)% increased Effect |
-| Conqueror Plate | Armour | Lv 67, 121 Str | 496 |  |  | -5% | 2 | Intimidate enemies when they Hit you |
-| Corvus Mantle | Armour/Energy Shield | Lv 67, 67 Str, 67 Int | 273 |  | 76 | -4% | 2 | Temporary Minion Skills have +(1-2) to Limit of Minions summoned |
-| Runeforged Arcane Raiment | Energy Shield | Lv 67, 121 Int |  |  | 113 | -3% | 2 | +1 to maximum number of Elemental Infusions |
-| Runeforged Belted Coat | Evasion | Lv 67, 121 Dex |  | 316 |  | -3% | 2 | Charms applied to you have (15-25)% increased Effect |
-| Runeforged Conqueror Plate | Armour | Lv 67, 121 Str | 496 |  |  | -5% | 2 | Intimidate enemies when they Hit you |
-| Runeforged Corvus Mantle | Armour/Energy Shield | Lv 67, 67 Str, 67 Int | 223 |  | 62 | -4% | 2 | Temporary Minion Skills have +(1-2) to Limit of Minions summoned |
-| Runeforged Tournament Mail | Armour/Evasion | Lv 67, 67 Str, 67 Dex | 232 | 211 |  | -4% | 2 | +(20-25)% to Fire Resistance |
-| Runeforged Tournament Mail | Armour/Evasion | Lv 67, 67 Str, 67 Dex | 232 | 211 |  | -4% | 2 | +(20-25)% to Cold Resistance |
-| Runeforged Tournament Mail | Armour/Evasion | Lv 67, 67 Str, 67 Dex | 232 | 211 |  | -4% | 2 | +(20-25)% to Lightning Resistance |
-| Runeforged Umbral Garb | Evasion/Energy Shield | Lv 67, 67 Dex, 67 Int |  | 236 | 72 | -3% | 2 | Gain Accuracy Rating equal to your Intelligence |
-| Tournament Mail | Armour/Evasion | Lv 67, 67 Str, 67 Dex | 273 | 248 |  | -4% | 2 | +(20-25)% to Fire Resistance |
-| Tournament Mail | Armour/Evasion | Lv 67, 67 Str, 67 Dex | 273 | 248 |  | -4% | 2 | +(20-25)% to Cold Resistance |
-| Tournament Mail | Armour/Evasion | Lv 67, 67 Str, 67 Dex | 273 | 248 |  | -4% | 2 | +(20-25)% to Lightning Resistance |
-| Umbral Garb | Evasion/Energy Shield | Lv 67, 67 Dex, 67 Int |  | 248 | 76 | -3% | 2 | Gain Accuracy Rating equal to your Intelligence |
+| Arcane Raiment | Energy Shield | Lv 67, 116 Int |  |  | 138 | -3% | 2 | +1 to maximum number of Elemental Infusions |
+| Belted Coat | Evasion | Lv 67, 116 Dex |  | 451 |  | -3% | 2 | Charms applied to you have (15-25)% increased Effect |
+| Conqueror Plate | Armour | Lv 67, 116 Str | 496 |  |  | -5% | 2 | Intimidate enemies when they Hit you |
+| Corvus Mantle | Armour/Energy Shield | Lv 67, 65 Str, 65 Int | 273 |  | 76 | -4% | 2 | Temporary Minion Skills have +(1-2) to Limit of Minions summoned |
+| Runeforged Arcane Raiment | Energy Shield | Lv 67, 116 Int |  |  | 113 | -3% | 2 | +1 to maximum number of Elemental Infusions |
+| Runeforged Belted Coat | Evasion | Lv 67, 116 Dex |  | 316 |  | -3% | 2 | Charms applied to you have (15-25)% increased Effect |
+| Runeforged Conqueror Plate | Armour | Lv 67, 116 Str | 496 |  |  | -5% | 2 | Intimidate enemies when they Hit you |
+| Runeforged Corvus Mantle | Armour/Energy Shield | Lv 67, 65 Str, 65 Int | 223 |  | 62 | -4% | 2 | Temporary Minion Skills have +(1-2) to Limit of Minions summoned |
+| Runeforged Tournament Mail | Armour/Evasion | Lv 67, 65 Str, 65 Dex | 232 | 211 |  | -4% | 2 | +(20-25)% to Fire Resistance |
+| Runeforged Tournament Mail | Armour/Evasion | Lv 67, 65 Str, 65 Dex | 232 | 211 |  | -4% | 2 | +(20-25)% to Cold Resistance |
+| Runeforged Tournament Mail | Armour/Evasion | Lv 67, 65 Str, 65 Dex | 232 | 211 |  | -4% | 2 | +(20-25)% to Lightning Resistance |
+| Runeforged Umbral Garb | Evasion/Energy Shield | Lv 67, 65 Dex, 65 Int |  | 236 | 72 | -3% | 2 | Gain Accuracy Rating equal to your Intelligence |
+| Tournament Mail | Armour/Evasion | Lv 67, 65 Str, 65 Dex | 273 | 248 |  | -4% | 2 | +(20-25)% to Fire Resistance |
+| Tournament Mail | Armour/Evasion | Lv 67, 65 Str, 65 Dex | 273 | 248 |  | -4% | 2 | +(20-25)% to Cold Resistance |
+| Tournament Mail | Armour/Evasion | Lv 67, 65 Str, 65 Dex | 273 | 248 |  | -4% | 2 | +(20-25)% to Lightning Resistance |
+| Umbral Garb | Evasion/Energy Shield | Lv 67, 65 Dex, 65 Int |  | 248 | 76 | -3% | 2 | Gain Accuracy Rating equal to your Intelligence |
 | Conjurer Mantle | Armour/Energy Shield | Lv 70, 67 Str, 67 Int | 273 |  | 76 | -4% | 2 | +(20-30) to Spirit |
 | Flowing Raiment | Energy Shield | Lv 70, 121 Int |  |  | 153 | -3% | 2 | (40-50)% increased Mana Regeneration Rate |
 | Ornate Plate | Armour | Lv 70, 121 Str | 496 |  |  | -5% | 2 | Regenerate (1.5-2.5)% of maximum Life per second |

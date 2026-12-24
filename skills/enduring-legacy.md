@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, Meta
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: The Fallen Formation (unique Lamellar Mail)
 
 Applies the Auras of socketed Banner Skills around you, affecting you and nearby allies constantly without placing the Banners.
 

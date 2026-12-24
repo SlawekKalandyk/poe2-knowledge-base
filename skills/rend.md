@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Shapeshift, Wyvern, Melee, Strike, AoE, Duration
 Weapon: Talisman
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Fellflight (unique Stellar Amulet)
 
 Shapeshift into a Wyvern and perform a wide slash with your wingtip claws. Consumes a Power Charge if possible to grant you a Buff that gives you extra Lightning damage. While you have the Buff, Rend covers a much larger area but is slower.
 

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Minion, Persistent, Command, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Beetlebite (unique Threaded Shoes)
 
 Harness Kelari's power to passively summon Beetle Minions to your aid and Consume Corpses in your Presence to cause even more to burst forth. The Beetles rush towards enemies and explode, Breaking their Armour.
 

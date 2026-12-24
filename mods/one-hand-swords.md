@@ -376,12 +376,6 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Kurgal | 65 | (7-15)% increased Mana Cost Efficiency of Channelling Skills |
 
-### #% increased Movement Speed Penalty while Readied (desecrated suffix)
-
-| Tier | Type | Affix | Item level | Effect |
-|---|---|---|---|---|
-| T1 | desecrated suffix | of Ulaman | 65 | (14-22)% increased Movement Speed Penalty while Readied |
-
 ### #% increased Spirit Reservation Efficiency of Skills (desecrated suffix)
 
 | Tier | Type | Affix | Item level | Effect |
@@ -399,6 +393,12 @@ The game's desecrated (veiled) modifiers.
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
 | T1 | desecrated suffix | of Ulaman | 65 | (15-20)% of Skill Mana Costs Converted to Life Costs |
+
+### #% reduced Movement Speed Penalty while Readied (desecrated suffix)
+
+| Tier | Type | Affix | Item level | Effect |
+|---|---|---|---|---|
+| T1 | desecrated suffix | of Ulaman | 65 | (14-22)% reduced Movement Speed Penalty while Readied |
 
 ### +# to Buried Blade Limit (desecrated suffix)
 

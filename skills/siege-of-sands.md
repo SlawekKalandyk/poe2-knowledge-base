@@ -3,12 +3,13 @@
 Granted skill · Attributes: none
 Tags: Attack, Sword, Melee, AoE, Channelling, Staged
 Weapon: Any Sword
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Elysium (unique Sickle Sword)
 
 Channel to gather ancient sand within your Sword before dashing through an enemy or target location, dealing damage as you travel. After arriving, for each stage reached, a Sand Mirage appears and uses the Sand Dash skill to slash through your target. Wind Blades on enemies Hit activate immediately and deal higher damage.
 
 Cooldown 5 s
 
+- Maximum Channelling time is 3.5 seconds
 - Gains a Stage every 1 second
 - Gain Stages 100% faster per Stage
 - Modifiers to Attack Speed also apply to Stage gain frequency

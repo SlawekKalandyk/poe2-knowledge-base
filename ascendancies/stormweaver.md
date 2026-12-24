@@ -47,17 +47,12 @@ Path: Mana Regeneration (12% increased Mana Regeneration Rate)
 
 Path: Spell Critical Damage (20% increased Critical Spell Damage Bonus)
 
-## Shaper of Winter
-
-- All Damage from Hits Contributes to Chill Magnitude
-
-Path: Chill Duration (25% increased Chill Duration on Enemies) → Heavy Snows (Targets can be affected by two of your Chills at the same time; Your Chills can Slow targets by up to a maximum of 35%; 25% less Magnitude of Chill you inflict) → Chill Duration (25% increased Chill Duration on Enemies)
-
 ## Shaper of Storms
 
+- All Damage from Hits Contributes to Chill Magnitude
 - All Damage from Hits Contributes to Shock Chance
 
-Path: Shock Chance (20% increased chance to Shock) → Strike Twice (Targets can be affected by two of your Shocks at the same time; 25% less Magnitude of Shock you inflict) → Shock Chance (20% increased chance to Shock)
+Path: Chill Duration (25% increased Chill Duration on Enemies) → Heavy Snows (Targets can be affected by two of your Chills at the same time; Your Chills can Slow targets by up to a maximum of 35%; 25% less Magnitude of Chill you inflict) → Chill Duration (25% increased Chill Duration on Enemies)
 
 ## Force of Will
 

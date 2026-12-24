@@ -1,15 +1,16 @@
 # Kinetic Overload
 
 Granted skill · Attributes: none
-Tags: Attack, Melee, AoE, Physical, Channelling
+Tags: Blocking, Attack, Melee, AoE, Physical, Channelling
 Weapon: Crossbow
 No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
 
-Raise your Crossbow to Block all incoming Blockable hits. Releasing creates a kinetic blast, dealing Physical damage to enemies in front of you. Deals more damage based on your Heavy Stun Buildup. While your Crossbow is raised Blocking too much damage may Heavy Stun you.
+Raise your Crossbow to Block all incoming Blockable hits. While your Crossbow is raised Blocked Hits build up Heavy Stun on you. Releasing shortly after you Block a Hit creates a kinetic blast, dealing Physical damage to enemies in front of you. Deals more damage based on your Heavy Stun Buildup.
 
 - Can't be Evaded
 - 300% more Stun buildup
-- Kinetic Overload always Light Stuns
+- Cone length is 3 metres
+- Hits inflict Light Stun
 - Deals 10% more Damage per 5% Heavy Stun buildup on you
 
 | Level | Req. level | Attack damage |

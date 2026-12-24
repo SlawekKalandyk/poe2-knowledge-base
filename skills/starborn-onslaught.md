@@ -10,7 +10,7 @@ Build up Glory by Freezing or Chilling enemies. When you have maximum Glory you 
 - Creates 3 fissures
 - Requires 20 Glory to use
 - Converts 70% of Physical damage to Cold damage
-- Aftershocks deal 70% less damage
+- Aftershocks deal 40% less damage
 - Fissures branch 2 times
 - Impact radius is 2.5 metres
 - +8 seconds to Fissure duration

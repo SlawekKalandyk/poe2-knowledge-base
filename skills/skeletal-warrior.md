@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Minion, Persistent, Physical, Undead
-Granted by: Sceptres bases (implicit); The Dark Defiler (unique Rattling Sceptre)
+Granted by: Sceptres bases (implicit); Hand of Weeping Black (unique Rattling Sceptre); The Dark Defiler (unique Rattling Sceptre)
 
 Activate to summon Reviving Skeletal Warriors.
 

@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Melee, Strike, AoE, Physical, Cold, Payoff
 Weapon: Spear
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Riptide (unique Seaglass Spear)
 
 Lunge towards an enemy to lance them. Hitting an enemy that is Frozen Consumes the Freeze causing an implosion that pulls nearby enemies followed by a secondary Cold damage explosion. This skill cannot be Ancestrally Boosted.
 

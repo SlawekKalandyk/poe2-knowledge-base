@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell, Projectile, AoE, Physical, Duration, Channelling, Staged
-Granted by: Staves bases (implicit)
+Granted by: Staves bases (implicit); Ervig's Cane (unique Druidic Staff)
 
 Channel to convene the earth around you into an immense boulder Projectile. Loosing the boulder causes a devastating impact at target location that is larger and more intense based on the length of time you spent Channelling.
 

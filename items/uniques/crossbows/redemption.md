@@ -4,8 +4,8 @@ Unique crossbows · Base: Trarthan Cannon
 League: Runes of Aldur
 
 Implicit:
-- (25-35)% increased Cooldown Recovery Rate for Grenade Skills
 - Cannot load or fire Ammunition
+- (25-35)% increased Cooldown Recovery Rate for Grenade Skills
 
 Mods:
 - (300-400)% increased Physical Damage

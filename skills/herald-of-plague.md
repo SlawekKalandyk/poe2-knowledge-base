@@ -9,27 +9,29 @@ While active, killing a Poisoned enemy spreads its Poison to other nearby enemie
 
 Cast time 1 s · Reserves 30 Spirit
 
-| Level | Req. level | Each Poison affecting enemies you Kill is Spread to an enemy within # metres | #% chance to Hinder enemies on spreading Poison to them |
+- Each Poison affecting enemies you kill is Spread to
+
+| Level | Req. level | #% chance to Hinder enemies on spreading Poison to them | # enemies within # metres |
 |---|---|---|---|
-| 1 |  | 1.5 | 10 |
-| 2 | 3 | 1.5 | 11 |
-| 3 | 6 | 1.5 | 12 |
-| 4 | 10 | 1.5 | 13 |
-| 5 | 14 | 1.5 | 14 |
-| 6 | 18 | 1.6 | 15 |
-| 7 | 22 | 1.6 | 16 |
-| 8 | 26 | 1.6 | 17 |
-| 9 | 31 | 1.6 | 18 |
-| 10 | 36 | 1.6 | 19 |
-| 11 | 41 | 1.7 | 20 |
-| 12 | 46 | 1.7 | 21 |
-| 13 | 52 | 1.7 | 22 |
-| 14 | 58 | 1.7 | 23 |
-| 15 | 64 | 1.7 | 24 |
-| 16 | 66 | 1.8 | 25 |
-| 17 | 72 | 1.8 | 26 |
-| 18 | 78 | 1.8 | 27 |
-| 19 | 84 | 1.8 | 28 |
-| 20 | 90 | 1.8 | 29 |
+| 1 |  | 10 | 3 / 1.5 |
+| 2 | 3 | 11 | 3 / 1.5 |
+| 3 | 6 | 12 | 3 / 1.5 |
+| 4 | 10 | 13 | 3 / 1.5 |
+| 5 | 14 | 14 | 3 / 1.5 |
+| 6 | 18 | 15 | 3 / 1.6 |
+| 7 | 22 | 16 | 3 / 1.6 |
+| 8 | 26 | 17 | 3 / 1.6 |
+| 9 | 31 | 18 | 4 / 1.6 |
+| 10 | 36 | 19 | 4 / 1.6 |
+| 11 | 41 | 20 | 4 / 1.7 |
+| 12 | 46 | 21 | 4 / 1.7 |
+| 13 | 52 | 22 | 4 / 1.7 |
+| 14 | 58 | 23 | 4 / 1.7 |
+| 15 | 64 | 24 | 4 / 1.7 |
+| 16 | 66 | 25 | 4 / 1.8 |
+| 17 | 72 | 26 | 5 / 1.8 |
+| 18 | 78 | 27 | 5 / 1.8 |
+| 19 | 84 | 28 | 5 / 1.8 |
+| 20 | 90 | 29 | 5 / 1.8 |
 
 At 20% quality: 20% chance to Hinder enemies on spreading Poison to them

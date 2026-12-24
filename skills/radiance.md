@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Persistent, AoE, Fire
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Radiant Grief (unique Lace Hood)
 
 Emit radiant light from your helmet, Igniting enemies in an Area around you based on your Light Radius.
 

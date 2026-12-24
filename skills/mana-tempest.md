@@ -2,6 +2,7 @@
 
 Skill gem · Tier 7 · Attributes: Intelligence 100%
 Tags: Spell, Buff, Lightning, Storm
+Granted by: The Thaumic Draw (unique Volant Quiver)
 
 Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana.
 

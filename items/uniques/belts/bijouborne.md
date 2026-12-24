@@ -5,7 +5,7 @@ League: Dawn of the Hunt
 
 Implicit:
 - Grants Skill: Level (1-20) [Cast on Charm Use](../../../skills/cast-on-charm-use.md)
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 - (20-30)% increased Charm Charges gained
 
 Mods:

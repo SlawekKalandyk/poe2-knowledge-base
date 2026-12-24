@@ -2,7 +2,7 @@
 
 Skill gem · Tier 14 · Attributes: Intelligence 100%
 Tags: Buff, Persistent, Lightning
-Granted by: Amulets bases (implicit)
+Granted by: Amulets bases (implicit); The Thaumic Draw (unique Volant Quiver)
 
 While active, causes your Non-Channelling Spells to cost additional mana and deal extra Lightning damage, both based on your maximum Mana.
 

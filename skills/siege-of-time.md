@@ -9,6 +9,7 @@ If you have collected enough Time-Infused Sand, using this skill first consumes 
 
 Cooldown 10 s
 
+- Maximum Channelling time is 3.5 seconds
 - Consumes 30 Time-Infused Sand when used to Trigger Halt the Flow, if possible
 - Gains a Stage every 1 second
 - Gain Stages 100% faster per Stage

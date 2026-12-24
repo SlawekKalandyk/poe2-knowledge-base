@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell, Buff, Persistent, Aura, Cold
-Granted by: Sceptres bases (implicit); The Whispering Ice (unique Permafrost Staff)
+Granted by: Sceptres bases (implicit); The Pandemonius (unique Lapis Amulet); Death's Hand (unique Clasped Sceptre); The Whispering Ice (unique Permafrost Staff)
 
 Chills all enemies in your Presence.
 

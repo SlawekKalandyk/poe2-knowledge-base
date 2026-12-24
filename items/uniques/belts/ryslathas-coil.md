@@ -3,7 +3,7 @@
 Unique belts · Base: Ornate Belt
 
 Implicit:
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 - (10-15)% reduced Charm Charges used
 
 Mods:

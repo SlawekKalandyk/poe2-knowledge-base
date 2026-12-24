@@ -8,6 +8,7 @@ Implicit:
 - Grants Skill: Level (1-20) [Purity of Fire](../../../skills/purity-of-fire.md)
 
 Mods:
+- 50% reduced Spirit
 - Gain 25% of Damage as Extra Fire Damage
 - Allies in your Presence deal (15-23) to (28-35) added Attack Fire Damage
 - 50% of your Base Life Regeneration is granted to Allies in your Presence

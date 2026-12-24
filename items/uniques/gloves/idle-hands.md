@@ -2,8 +2,12 @@
 
 Unique gloves · Base: Sectioned Bracers
 
-- (40-60)% increased Evasion Rating
-- +(60-100) to Accuracy Rating
+Implicit:
+- Grants Skill: Level (1-20) [Idle Hands](../../../skills/idle-hands.md)
+
+Mods:
+- +(30-50) to Evasion Rating
+- +(30-50) to maximum Energy Shield
 - +(15-25) to Intelligence
-- 25% increased Attack Speed while on Full Mana
 - You count as on Full Mana while at 90% of maximum Mana or above
+- 12% increased Skill Speed while on Full Mana

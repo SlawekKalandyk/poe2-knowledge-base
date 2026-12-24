@@ -5,7 +5,7 @@ Tags: Attack, Trigger, Melee, AoE, Cold, Duration
 Weapon: Non-Talisman Melee Weapon
 Granted by: Mutewind (Master at Arms ascendancy)
 
-Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Projectiles that touch the Tempest are copied and Trigger a burst of ice at the end of their flight. Slamming the Tempest Triggers bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.
+Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown Spears, and Crossbow bolts that touch the Tempest are copied and Trigger a burst of ice at the end of their flight. Slamming the Tempest Triggers bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. Returning Projectiles cannot be copied.
 
 Cooldown 6 s
 

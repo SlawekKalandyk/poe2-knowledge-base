@@ -4,7 +4,7 @@ Unique belts · Base: Utility Belt
 League: Runes of Aldur
 
 Implicit:
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 - 20% of Flask Recovery applied Instantly
 
 Mods:

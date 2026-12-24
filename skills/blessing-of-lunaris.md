@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Strength 50%, Intelligence 50%
 Tags: Spell, Buff, Trigger, AoE, Cold, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: The Everlasting Gaze (unique Azure Amulet)
 
 Offer your Energy Shield to Lunaris to receive a blessing, gaining bonus Cold damage for yourself. While the Buff is active, your Cold Spells call down Moonbeams on Hit.
 

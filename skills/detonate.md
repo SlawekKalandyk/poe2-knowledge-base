@@ -1,14 +1,15 @@
 # Detonate
 
 Skill gem · Tier 9 · Attributes: Dexterity 50%, Intelligence 50%
-Tags: Trap, Detonator
+Tags: Spell, Trap, Detonator
 Weapon: Trap
 
-Trigger all of your placed Traps, causing them to detonate in the order in which you placed them. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.
+Trigger your placed Traps within a large area, causing them to detonate in the order in which you placed them. If you use this Skill from Stealth, all of the detonations count as Ambushing, and this Skill spends your Darkness to grant its damage bonus to the Traps.
 
 Cast time 0.5 s
 
 - Has no Sockets
+- Trigger radius is 5.5 metres
 
 | Level | Req. level | Cost | Traps Triggered have #% more area of effect |
 |---|---|---|---|

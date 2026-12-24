@@ -7,7 +7,7 @@ Weapon: Any Mace
 Slam the ground, creating a branching Molten Fissure that deals damage as it travels and remains for a duration. Using a different Slam on a Molten Fissure creates a spreading Aftershock.
 
 - Converts 80% of Physical damage to Fire damage
-- Aftershocks deal 70% less damage
+- Aftershocks deal 40% less damage
 - While Dual Wielding, 30% less attack speed and both weapons Hit separately
 - Fissures branch 2 times
 - Fissure duration is 12 seconds

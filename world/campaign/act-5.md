@@ -144,6 +144,8 @@ Reward: Uncut Skill Gem
 
 ### Eternal Servants
 
+### Gemling Orders
+
 ### Blood Beneath the Tombs
 
 ### The Rat Eater

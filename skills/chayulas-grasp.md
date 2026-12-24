@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, AoE, Physical, Chaos, Duration, Hazard, Repeatable
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Dreamer's Benediction (unique Spiral Wraps)
 
 Call forth Hazardous Breach hands which create crushing vacuums when enemies stray too close. Crushing vacuums deal extra Chaos damage for every Curse inflicted on targets.
 

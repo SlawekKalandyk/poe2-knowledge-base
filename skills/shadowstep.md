@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Spell, Duration, Travel
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Nightwalker (unique Frayed Shoes)
 
 While active, replaces your dodge roll with a short-cooldown Spell that allows you to warp through the shadows, instantly reappearing a medium distance away, and leaving a Shade in the space you left.
 

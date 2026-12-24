@@ -37,7 +37,7 @@ Shapeshift into a burning monstrosity and leap through the air to crash down upo
 ## Fissures
 
 - Converts 100% of Physical damage to Fire damage
-- Aftershocks deal 70% less damage
+- Aftershocks deal 40% less damage
 
 | Level | Req. level | Attack damage |
 |---|---|---|

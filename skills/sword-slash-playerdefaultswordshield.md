@@ -101,20 +101,20 @@ Strike with your Sword. Fires a shockwave if used in Ready Stance, a blood wave 
 | 3 | 6 | 30% of base |
 | 4 | 10 | 33% of base |
 | 5 | 14 | 36% of base |
-| 6 | 18 | 38% of base |
-| 7 | 22 | 41% of base |
-| 8 | 26 | 43% of base |
-| 9 | 31 | 46% of base |
-| 10 | 36 | 48% of base |
-| 11 | 41 | 50% of base |
-| 12 | 46 | 53% of base |
-| 13 | 52 | 55% of base |
-| 14 | 58 | 58% of base |
-| 15 | 64 | 61% of base |
-| 16 | 66 | 64% of base |
-| 17 | 72 | 67% of base |
-| 18 | 78 | 71% of base |
-| 19 | 84 | 74% of base |
-| 20 | 90 | 78% of base |
+| 6 | 18 | 39% of base |
+| 7 | 22 | 42% of base |
+| 8 | 26 | 44% of base |
+| 9 | 31 | 47% of base |
+| 10 | 36 | 49% of base |
+| 11 | 41 | 52% of base |
+| 12 | 46 | 55% of base |
+| 13 | 52 | 59% of base |
+| 14 | 58 | 62% of base |
+| 15 | 64 | 66% of base |
+| 16 | 66 | 70% of base |
+| 17 | 72 | 75% of base |
+| 18 | 78 | 80% of base |
+| 19 | 84 | 85% of base |
+| 20 | 90 | 91% of base |
 
 Cost: 0 Mana

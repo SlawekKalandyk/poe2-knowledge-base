@@ -37,4 +37,4 @@ Cast time 0.6 s
 | 19 | 84 | 77 Mana | 415 / 622 |
 | 20 | 90 | 85 Mana | 481 / 721 |
 
-At 20% quality: Inflicts 20% more Flammability Magnitude
+At 20% quality: 30% more Ignite Magnitude

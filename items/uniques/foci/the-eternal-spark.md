@@ -6,4 +6,4 @@ Unique foci · Base: Crystal Focus
 - +5% to Maximum Lightning Resistance
 - +(20-30)% to Lightning Resistance
 - 40% increased Mana Regeneration Rate
-- 40% increased Mana Regeneration Rate while stationary
+- 100% more Mana Recovery from Flasks

@@ -4,7 +4,7 @@ Granted skill · Attributes: none
 Tags: Banner, Attack, Melee, AoE, Physical, Duration, Channelling, Travel, Conditional
 Granted by: Glorious Entrance (Knight ascendancy)
 
-Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. Provides a Banner Aura while Channelling which is placed when the charge ends. The speed of this Skill is affected by movement speed insteaf of Attack speed.
+Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup and exploding when crashing into obstacles. Provides a Banner Aura while Channelling which is placed when the charge ends. The speed of this Skill is affected by movement speed instead of Attack speed.
 
 - This skill generates 50% less Glory from Unique Monsters
 - Requires 100 Glory to use

@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: Intelligence 100%
 Tags: Spell
-Granted by: Wands bases (implicit); Lifesprig (unique Attuned Wand)
+Granted by: Wands bases (implicit); Grasp of Undeath (unique Galvanic Wand); Lifesprig (unique Attuned Wand)
 
 Leech Mana from an enemy over a prolonged period, as well as briefly Hindering them.
 

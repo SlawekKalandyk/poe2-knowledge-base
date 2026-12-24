@@ -11,34 +11,33 @@ Cast time 0.8 s · Cooldown 8 s
 - range, counting up to 50 Power
 - Intimidates enemies for 8 seconds
 - Warcry radius is 4 metres
-- Empowered Attacks Trigger a Shockwave on up to the first 5 enemies Hit
 
-| Level | Req. level | Cost |
-|---|---|---|
-| 1 |  | 19 Mana |
-| 2 | 3 | 22 Mana |
-| 3 | 6 | 24 Mana |
-| 4 | 10 | 27 Mana |
-| 5 | 14 | 30 Mana |
-| 6 | 18 | 33 Mana |
-| 7 | 22 | 36 Mana |
-| 8 | 26 | 39 Mana |
-| 9 | 31 | 42 Mana |
-| 10 | 36 | 46 Mana |
-| 11 | 41 | 49 Mana |
-| 12 | 46 | 52 Mana |
-| 13 | 52 | 56 Mana |
-| 14 | 58 | 60 Mana |
-| 15 | 64 | 64 Mana |
-| 16 | 66 | 68 Mana |
-| 17 | 72 | 72 Mana |
-| 18 | 78 | 76 Mana |
-| 19 | 84 | 80 Mana |
-| 20 | 90 | 85 Mana |
+| Level | Req. level | Cost | Empowered Attacks Trigger a Shockwave on up to the first # enemies Hit |
+|---|---|---|---|
+| 1 |  | 19 Mana | 5 |
+| 2 | 3 | 22 Mana | 5 |
+| 3 | 6 | 24 Mana | 5 |
+| 4 | 10 | 27 Mana | 5 |
+| 5 | 14 | 30 Mana | 5 |
+| 6 | 18 | 33 Mana | 5 |
+| 7 | 22 | 36 Mana | 5 |
+| 8 | 26 | 39 Mana | 5 |
+| 9 | 31 | 42 Mana | 6 |
+| 10 | 36 | 46 Mana | 6 |
+| 11 | 41 | 49 Mana | 6 |
+| 12 | 46 | 52 Mana | 6 |
+| 13 | 52 | 56 Mana | 6 |
+| 14 | 58 | 60 Mana | 6 |
+| 15 | 64 | 64 Mana | 6 |
+| 16 | 66 | 68 Mana | 6 |
+| 17 | 72 | 72 Mana | 7 |
+| 18 | 78 | 76 Mana | 7 |
+| 19 | 84 | 80 Mana | 7 |
+| 20 | 90 | 85 Mana | 7 |
 
 ## Also grants: Shockwave
 
-- 70% more Stun buildup
+- 100% more Stun buildup
 - Explosion radius is 1.4 metres
 
 | Level | Req. level | Attack damage |

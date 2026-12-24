@@ -9,7 +9,7 @@ Shapeshift into a Bear and repeatedly pound the ground, creating Molten Fissures
 Attack speed 70% of base
 
 - Converts 80% of Physical damage to Fire damage
-- Aftershocks deal 70% less damage
+- Aftershocks deal 40% less damage
 - Modifiers to Attack speed also affect this Skill's cost
 - Gain 3 Rage on Hit
 - Fissure duration is 12 seconds

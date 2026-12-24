@@ -3,8 +3,8 @@
 Unique belts · Base: Long Belt
 
 Implicit:
+- Has (1-2) Charm Slot
 - (15-20)% increased Charm Effect Duration
-- Has (1-3) Charm Slot
 
 Mods:
 - +(40-60) to maximum Energy Shield

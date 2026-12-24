@@ -4,7 +4,6 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 
 | Map | Area level | Unique | Biome | Boss | Map content | Objective | Notes | Flavour |
 |---|---|---|---|---|---|---|---|---|
-| Academy | 65 |  |  | Mortin, the Sworn Guardian |  |  |  | Curated lives shaped within an extravagant cage. |
 | Alpine Ridge | 65 |  |  | Ignatia, the Flame-Sworn, Gelida, the Frost-Tongue |  | Activate the Precursor Beacon |  | The path grows treacherous as the world falls away. |
 | Amphitheatre | 65 |  |  | Incarnation of Death |  |  |  | The spectacles of man oft end in bloodshed. |
 | Ancient Gateway | 65 | yes |  |  |  | Find and activate the Precursor Beacon |  | Long lost secrets lie buried beyond. |
@@ -25,6 +24,7 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Blooming Field | 65 |  |  | The Black Crow |  |  |  | Bright colours hide the rot beneath. |
 | Bluff | 65 |  |  | Gressor-Kul, the Apex |  | Activate the Precursor Beacon |  | Life still clings to the highest places. |
 | Burial Bog | 65 |  |  | Grudgelash, Vile Thorn |  |  |  | The land returns the dead as easily as it received them. |
+| Cabaret | 65 |  |  | Valentino, the Bohemian |  |  |  | An audience long gone, yet the show must go on. |
 | Caer Tarth | 79 |  |  | The Bodach |  |  |  | Once the heart of Druidic power and culture... |
 | Caldera | 65 |  |  | The Ravenous Fang |  |  |  | An undrinkable lagoon girt in unbreathable air. |
 | Canal Hideout | 65 |  |  |  | Hideout | Clear out all monsters in the Hideout |  | A moment in time, on the eve of the end. |
@@ -37,6 +37,7 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Chateau | 65 |  |  |  |  |  |  | DNT Flavour Text |
 | Circuit | 65 |  |  | Netor, the Gem-Crusted |  |  |  | An arena of yore, where gladiators became champions. |
 | Cliffside | 65 |  |  | Brakkus, the Juggernaut |  |  |  | The grandest sculptures are carved with neither hammer nor chisel. |
+| Cloister | 65 |  |  | Remius, Auria's Chosen Son |  |  |  | Corruption carpets the once-loved promenade. |
 | Coastal Warcamp | 65 |  |  |  |  | Defeat the enemy Forces |  | The tides wage war with the sands. |
 | Colony | 65 |  |  | Chetza, the Feathered Plague |  |  |  | Feathers adorn cliffs covered in avian carnage. |
 | Commune of the Lost | 65 |  |  | Vasya, the Mistbound |  |  |  | Travellers journey to all manner of woods. |
@@ -54,9 +55,9 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Desert Forum | 65 |  |  |  |  | Defeat the enemy Forces |  | All who live among the sands may walk here. |
 | Deserted | 65 |  |  | Lord of the Pit |  |  |  | A city ravaged by time and sands. |
 | Digsite | 65 |  |  | Aurelian, the Grand Adjudicator |  |  |  | They dig not to discover, but to escape. |
-| Divine Heights | 65 |  |  | Mortin, the Sworn Guardian |  |  |  | From here, one cannot help but look down upon humanity. |
 | Docks | 65 |  |  | Ultor, Reckoning's Hammer |  |  |  | A harbour with no sails to catch its breeze. |
 | Domes | 65 |  |  | Trividon, the One-Eyed |  |  |  | Night illumines the insidious routes carved by nobles. |
+| Domicile | 65 |  |  | Netor, the Gem-Crusted |  |  |  | Decadence built upon the backs of pious fools. |
 | Dried Cistern | 65 |  |  | Meslar, the Time Sworn |  |  |  | The Vastiri was not always a desert. In this place, the waters once flowed... |
 | Eastern Enigma Chamber | 80 |  |  | Doryani, Royal Thaumaturge, Doryani's Triumph |  |  |  | Your eyes betray you at every turn. |
 | Eastern Gateway | 65 | yes |  | Precursor Refiner |  | Find and activate the Precursor Beacon |  | What kind of people could have built such a thing? |
@@ -76,6 +77,7 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Frozen Lake | 80 |  |  |  |  | Defeat the enemy Forces |  | Beneath the ice, the flowing scarlet churns in anticipation. |
 | Garukhan's Tomb | 65 |  |  |  |  |  |  | Secrets and shadows... |
 | Gemling Sanctum | 65 |  |  | Paron, the Suffering |  |  |  | The gemlings remain, their masters long dead. |
+| Ghetto | 65 |  |  | Margot, the Castrator |  |  |  | Dreary ruins born of imposed suffering. |
 | Grazed Prairie | 65 |  |  |  | Grand Expedition | Place Explosives & Activate the Detonator |  | The land has forgotten what came before. |
 | Greenhouse | 65 |  |  | Rootgrasp, the Hateful Forest |  |  |  | Fell blooms and grasping roots grow in shadow. |
 | Grimhaven | 65 |  |  | Saphira, The Dread Consort |  |  |  | Avarice in the conqueror builds contempt among the conquered. |
@@ -94,18 +96,18 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Inferno | 65 |  |  |  |  |  |  | Embers swirl as bark crackles and sparks. |
 | Jado's Campsite | 65 | yes |  |  | Merchant | Take an Item from the Nameless Seer |  | A travelling merchant offers wares in perilous times. |
 | Karui Castle | 80 |  |  |  | Karui Castle | Sit on the Throne to claim the Castle |  | A coastal garrison carved from timber and tide... |
-| Kingdom's Edge | 65 |  |  | Raynor, the Subjugator |  |  |  | The slums are a scab the Kingdom dare not scratch. |
 | Lazarin Castle | 80 |  |  | Rithva, Warlord of Lazarin | Maraketh Castle |  |  | A great fortress stretches across the desert... |
 | Limestone Hideout | 65 |  |  |  | Hideout | Clear out all monsters in the Hideout |  | A forgotten grotto, lost to the world. |
 | Lofty Summit | 65 |  |  | Oloton, the Remorseless |  |  |  | The last vestiges of earth, lost beyond the sky. |
 | Lost Towers | 65 |  |  | Chetza, the Feathered Plague |  | Activate the Precursor Beacon |  | The grandest of monuments, standing proudly before an audience of none. |
 | Lush Isle | 65 |  |  |  | Grand Expedition | Place Explosives & Activate the Detonator |  | Life roils over layers of bones. |
 | Maraketh Castle | 80 |  |  |  | Maraketh Castle | Sit on the Throne to claim the Castle |  | A great fortress stretches across the desert... |
-| Marooned | 65 |  |  | Serath, the Scaled One |  |  |  | The hungry isle waits for its next meal to wash ashore. |
 | Marrow | 65 |  |  | Zar Wali, the Bone Tyrant |  |  |  | Darkness enshrouds these endless chasms. |
+| Mausoleum | 65 |  |  | Ravaging Blightfiend |  |  |  | A foul plague spreads among noble bones. |
 | Merchant's Campsite | 65 | yes |  |  | Merchant | Take an Item from the Nameless Seer |  | A travelling merchant offers wares in perilous times. |
 | Merciless Tribe | 65 |  |  | Amatili, the Blood Boiler, Apokito, the Skin Flayer |  |  |  | Your flesh will be flayed for all to see. |
 | Mesa | 65 |  |  | Karash, The Dune Dweller |  | Activate the Precursor Beacon |  | Bleak heights overlook a devastated land. |
+| Mezzanine | 65 |  |  | Acheron, Priest of the Damned |  |  |  | They march to their death, urged ever onward. |
 | Mineshaft | 65 |  |  | Vorrik, The Infernal Engineer |  |  |  | A dark labyrinth of steel and stone. |
 | Mire | 65 |  |  | Riona, Winter's Cackle |  |  |  | These waters devour the same souls they feed. |
 | Molten Vault | 65 |  |  | Gulzal, the Living Furnace  |  |  |  | The cult of Kamasa exploited Utzaal long before its fall. |
@@ -127,13 +129,12 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Outlands | 65 |  |  |  |  |  |  | Stone shelters brace against the doom of the desert. |
 | Outlaw Convoy | 65 |  |  |  |  | Defeat the enemy Commander |  | A waylay intended to take travellers unawares. |
 | Overgrown | 65 |  |  | Tetzcatl, the Blazing Guardian |  |  |  | A garden bereft of its gardener still grows as it pleases. |
-| Overlook | 65 |  |  | Ultor, Reckoning's Hammer |  |  |  | A breathtaking view of what Wraeclast once was. |
 | Penitentiary | 65 |  |  | Incarnation of Death |  |  |  | Restless prisoners yearn for freedom. |
 | Pit | 65 |  |  | Brakkus, the Juggernaut |  |  |  | They scrabble and dig; they know not why... |
 | Plantation | 65 |  |  | Varloch, the Ashen Lord |  |  |  | A mad Thane rules over ruin. |
 | Player Hideout | 65 |  |  |  | Player Hideout | Activate the Corrupted Precursor Beacon. |  |  |
+| Plaza | 65 |  |  | The Heinous Violation |  |  |  | Shadow oozes from the cracks of gilded glory. |
 | Port | 65 |  |  | Malgor, the Nautilord |  |  |  | The sea returns everything eventually. Even the dead. |
-| Precipice | 65 |  |  | Morvak, the Infernal |  |  |  | This cavern burns hot and deadly. |
 | Precursor Tower | 65 |  | Desert | Precursor Displacer, Precursor Extractor |  |  |  | There is no how, or why, or when. Only awe. |
 | Prison Hideout | 65 |  |  |  | Hideout | Clear out all monsters in the Hideout |  | A refuge from the villains it once contained. |
 | Rathmire Castle | 80 |  |  | Eldra, Warlord of Rathmire | Ezomyte Castle |  |  | A sturdy castle dug into the mountainside... |
@@ -157,6 +158,7 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Sealed Vault | 65 |  |  | Ytzara, Blood Oracle, Maztli, Flesh-Shaper |  |  | Estazunti's Vault Find and activate a Vessel of Estazunti in one of the connected Maps to access the Sealed Vault. | Closed and forgotten to time, the Vault holds living secrets. |
 | Secluded Temple | 65 |  |  | Uhtred, the Stardrinker |  |  |  | What lies beyond the limits of mortal understanding? |
 | Seepage | 65 |  |  | The Fungus Behemoth |  |  |  | The fetid home of foul generations. |
+| Septic | 65 |  |  | The Rabid King |  |  |  | Sprawling infrastructure of waste and water. |
 | Serpent Territory | 65 |  |  | Ihemod, the Rattling King |  |  |  | Prove your worth to the Serpent Clan. |
 | Shrine Hideout | 65 |  |  |  | Hideout | Clear out all monsters in the Hideout |  | A fragment of a glorious past. |
 | Simulacrum of Delusion | 80 |  |  |  | Simulacrum |  |  | Exactly as you remember it... |
@@ -175,7 +177,6 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Steaming Springs | 65 |  |  | Manassa, the Serpent Queen |  |  |  | The tears of a ravaged earth. |
 | Steppe | 65 |  |  | Gozen, Rebellious Rustlord |  |  |  | Even the sparse vegetation does not linger here long. |
 | Stronghold | 65 |  |  | The Shackled Horror |  |  |  | Merchants and pirates alike need a safe port to peddle their wares. |
-| Suburb | 65 |  |  | Netor, the Gem-Crusted |  |  |  | DNT FIll me in! |
 | Sulphuric Caverns | 65 |  |  | The Bone Colossus, Lord of the Pit |  |  |  | Beasts of many kinds sought shelter one final time. |
 | Sump | 65 |  |  | Brakka, the Withered Crone |  |  |  | Humanity trapped within a cage of desperation and agony. |
 | Sun Temple | 65 |  |  | Tonqui, Seer of the Sun |  |  |  | Wet stone emanates an inner warmth. Vaal brilliance lies in wait. |
@@ -203,11 +204,9 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | The Well of Souls | 79 |  |  | Vessel of Kulemak |  |  |  | From anywhere, and everywhere, it is... down. |
 | The Withered Willow | 79 |  |  | The Raven Trickster |  |  |  | A gnarled tree reflects a terrifying truth. |
 | The Ziggurat Refuge | 65 |  |  |  |  |  |  | The last light at the end of the world. |
-| Trail | 65 |  |  | Yama The White |  |  |  | The cult of Kamasa exploited Utzaal long before its fall. |
 | Treacherous Dig Site | 65 |  |  | Bodom, the Scorned Axe |  |  |  | Those who stop digging are made into mortar. |
 | Trenches | 65 |  |  | Gorian, the Moving Earth |  |  |  | The Cataclysm tore the land asunder. |
 | Untainted Paradise | 65 | yes |  |  | Unique Map |  |  | Life grows strong in this realm of plenty. |
-| Urban Park | 65 |  |  | The Heinous Violation |  |  |  | Man-made nature built to amuse the city folk. |
 | Vaal City | 65 |  |  | Viper Napuatzi |  |  |  | Hubris convinces men they can survive the mistakes of their forebears. |
 | Vaal Ruins | 65 |  |  |  |  |  |  | The secrets of the Vaal await an intrepid explorer. |
 | Vaal Village | 65 |  |  |  |  |  |  | Vice wears a mask of simplicity. |
@@ -217,6 +216,7 @@ Endgame map areas (what a waystone opens), one row per map: area level, whether 
 | Western Enigma Chamber | 75 |  |  | Count Geonor, Geonor, the Putrid Wolf |  |  |  | Where reality begins and ends is uncertain. |
 | Western Gateway | 65 | yes |  | Precursor Separator |  | Find and activate the Precursor Beacon |  | Silent and imposing, it dominates the landscape. |
 | Wetlands | 65 |  |  | Caedron, the Hyena Lord |  |  |  | Mud and air seethes with warped life. |
+| Wharf | 65 |  |  | Raynor, the Subjugator |  |  |  | Skies as black as the wrathful water below. |
 | Willow | 65 |  |  | Connal, the Tormented |  |  |  | Leaves cling to trees as souls cling to life. |
 | Woodland | 65 |  |  | Murtagh, the Engorged, Colm, the Rancorous |  |  |  | The woods give their leaves to the seasons. Man takes the rest. |
 

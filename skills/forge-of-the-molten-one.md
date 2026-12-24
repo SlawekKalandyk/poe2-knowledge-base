@@ -1,7 +1,7 @@
 # Forge of the Molten One
 
 Granted skill · Attributes: none
-Tags: Attack, Trigger, AoE, Fire, Duration
+Tags: Attack, Trigger, Melee, AoE, Fire, Duration
 Weapon: Non-Talisman Melee Weapon
 Granted by: Redblade (Master at Arms ascendancy)
 

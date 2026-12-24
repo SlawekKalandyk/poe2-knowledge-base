@@ -2,9 +2,9 @@
 
 Granted skill · Attributes: none
 Tags: Buff, Spell, Duration, Channelling, Staged
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Rondel of Fragility (unique Lunar Amulet)
 
-Draw out latent power from your amulet for a short time, granting you a Buff that increases the bonuses gained from your equipped Amulet. Channelling gains stages, making the Buff more powerful and refreshing it's duration.
+Draw out latent power from your amulet for a short time, granting you a Buff that increases the bonuses gained from your equipped Amulet. Channelling gains stages, making the Buff more powerful and refreshing its duration.
 
 Cast time 0.6 s
 

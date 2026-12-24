@@ -314,11 +314,11 @@ The game's desecrated (veiled) modifiers.
 |---|---|---|---|---|
 | T1 | desecrated prefix | Ulaman's | 65 | Hits with this Weapon Penetrate (15-25)% Lightning Resistance |
 
-### Skills which Throw Traps have +# Cooldown Use (desecrated prefix)
+### Skills which Throw Traps have +# Cooldown use (desecrated prefix)
 
 | Tier | Type | Affix | Item level | Effect |
 |---|---|---|---|---|
-| T1 | desecrated prefix | Kurgal's | 65 | Skills which Throw Traps have +1 Cooldown Use |
+| T1 | desecrated prefix | Kurgal's | 65 | Skills which Throw Traps have +1 Cooldown use |
 
 ### Traps have #% Surpassing Chance to Rearm (desecrated prefix)
 

@@ -7,4 +7,3 @@ League: Dawn of the Hunt
 - (20-30)% increased Critical Damage Bonus
 - Critical Hits Impale
 - (20-31) to (32-49) Physical Thorns damage
-- UniqueCriticalsCannotConsumeImpale1

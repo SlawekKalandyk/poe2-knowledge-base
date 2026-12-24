@@ -2,7 +2,7 @@
 
 Granted skill · Attributes: none
 Tags: Spell, Buff, Persistent, Trigger, Cold, Fire, Duration
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Blueflame Bracers (unique Goldcast Cuffs)
 
 While active, ice latches onto enemies you Ignite, rapidly Freezing them but preventing them from being Ignited further until the Ignite expires.
 

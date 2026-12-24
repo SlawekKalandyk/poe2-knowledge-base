@@ -7,7 +7,7 @@ Traps cannot be used to Attack directly. Instead, they can be thrown to a target
 By default:
 • Traps arm 0.4 seconds after landing, affected by modifiers to Detonation Time
 • Armed Traps Trigger if there is an enemy within 1.6 metres of them
-• Your Trap Limit is 5
+• Your Trap Limit is 7
 
 Traps will not Trigger while you are in Stealth, but throwing a Trap does not break Stealth. Entering Stealth causes Traps to regain a cooldown use.
 

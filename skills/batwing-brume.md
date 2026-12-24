@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Melee, AoE, Sustained, Physical, Duration, Storm
 Weapon: Dagger
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Belmund's Bane (unique Winged Dagger)
 
 Dissolve into a swarm of bats, reappearing at target location and setting loose a Storm of bats. The Storm rapidly deals Attack damage to Enemies in it, and grants more Evasion to Allies.
 

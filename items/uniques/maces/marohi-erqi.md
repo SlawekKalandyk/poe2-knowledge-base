@@ -1,7 +1,7 @@
 # Marohi Erqi
 
 Unique maces · Base: Totemic Greatclub
-Requires level: 60
+Requires level: 60, 60
 League: Rise of the Abyssal
 
 Implicit:

@@ -6,7 +6,7 @@ Implicit:
 - Grants Skill: Level (1-20) [Solar Orb](../../../skills/solar-orb.md)
 
 Mods:
-- (80-120)% increased Fire Damage
+- (51-62)% more Spell Fire Damage
 - (10-20)% increased Cast Speed
 - 100% increased Flammability Magnitude
 - 100% increased Ignite Magnitude

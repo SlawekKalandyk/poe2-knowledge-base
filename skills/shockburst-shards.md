@@ -20,23 +20,23 @@ Rapidly fire charged bolts that fragment in flight, releasing damaging pulses up
 | 1 |  | 6 Mana | 15% of base |
 | 2 | 3 | 7 Mana | 16% of base |
 | 3 | 6 | 8 Mana | 18% of base |
-| 4 | 10 | 10 Mana | 20% of base |
-| 5 | 14 | 11 Mana | 21% of base |
-| 6 | 18 | 12 Mana | 23% of base |
-| 7 | 22 | 14 Mana | 25% of base |
-| 8 | 26 | 15 Mana | 27% of base |
-| 9 | 31 | 17 Mana | 28% of base |
-| 10 | 36 | 19 Mana | 30% of base |
-| 11 | 41 | 21 Mana | 31% of base |
-| 12 | 46 | 23 Mana | 33% of base |
-| 13 | 52 | 25 Mana | 35% of base |
-| 14 | 58 | 27 Mana | 37% of base |
-| 15 | 64 | 30 Mana | 40% of base |
-| 16 | 66 | 32 Mana | 42% of base |
-| 17 | 72 | 35 Mana | 45% of base |
-| 18 | 78 | 38 Mana | 48% of base |
-| 19 | 84 | 41 Mana | 51% of base |
-| 20 | 90 | 44 Mana | 54% of base |
+| 4 | 10 | 9 Mana | 20% of base |
+| 5 | 14 | 10 Mana | 21% of base |
+| 6 | 18 | 11 Mana | 23% of base |
+| 7 | 22 | 12 Mana | 25% of base |
+| 8 | 26 | 13 Mana | 27% of base |
+| 9 | 31 | 15 Mana | 28% of base |
+| 10 | 36 | 16 Mana | 30% of base |
+| 11 | 41 | 18 Mana | 31% of base |
+| 12 | 46 | 19 Mana | 33% of base |
+| 13 | 52 | 21 Mana | 35% of base |
+| 14 | 58 | 22 Mana | 37% of base |
+| 15 | 64 | 24 Mana | 40% of base |
+| 16 | 66 | 26 Mana | 42% of base |
+| 17 | 72 | 28 Mana | 45% of base |
+| 18 | 78 | 30 Mana | 48% of base |
+| 19 | 84 | 32 Mana | 51% of base |
+| 20 | 90 | 35 Mana | 54% of base |
 
 ### Pulse
 

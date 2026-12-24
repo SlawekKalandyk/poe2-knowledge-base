@@ -47,7 +47,7 @@ A blade erupts from the ground, damaging nearby enemies and persisting for a dur
 
 - Eruption radius is 1 metre
 - Blade duration is 8 seconds
-- Limit 15 active Blades
+- Limit 17 active Blades
 - Blades charge for 4 seconds when Hit by Lightning beams
 
 | Level | Req. level | Attack damage |

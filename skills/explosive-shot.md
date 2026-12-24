@@ -9,6 +9,8 @@ Load your Crossbow with flaming bolts that explode on impact. The explosion will
 - 30% less Reload speed
 - +1 Bolt loaded per clip
 
+At 20% quality: 20% more Reload speed
+
 ## Also grants: Explosive Shot
 
 Fire a flaming bolt that explodes on impact. The explosion will cause a secondary Fire damage explosion from each Ignited target Hit, and cause any Grenades in its area of effect to also explode.
@@ -96,5 +98,3 @@ Attack speed 70% of base
 | 18 | 78 | 2.9 |
 | 19 | 84 | 3 |
 | 20 | 90 | 3 |
-
-At 20% quality: 30% more Ignite Magnitude

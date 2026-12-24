@@ -5,7 +5,7 @@ Tags: Attack, Trigger, Melee, Projectile, AoE, Lightning, Duration, Chaining
 Weapon: Non-Talisman Melee Weapon
 Granted by: Brinerot (Master at Arms ascendancy)
 
-Charge your weapon and hurl it at the target location, creating an electrified Conduit. Striking the Conduit Triggers Living Conduits to emerge and fire lightning bolts at enemies. Projectiles that pass through the Conduit cause it to Trigger deadly Brinerot Arcs. Reusing this Skill recalls your weapon.
+Charge your weapon and hurl it at the target location, creating an electrified Conduit. Striking the Conduit Triggers Living Conduits to emerge and fire lightning bolts at enemies. Arrows, thrown Spears, and Crossbow bolts that pass through the Conduit cause it to Trigger deadly Brinerot Arcs. Reusing this Skill recalls your weapon.
 
 Cooldown 6 s
 

@@ -5,7 +5,7 @@ League: Rise of the Abyssal
 Variants: Helmet, Body Armour, Gloves, Boots, Shield
 
 Implicit:
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 - Flasks gain (0.25-0.33) charges per Second
 
 Mods:

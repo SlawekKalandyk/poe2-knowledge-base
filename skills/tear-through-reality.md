@@ -3,7 +3,7 @@
 Granted skill · Attributes: none
 Tags: Attack, Sword, Melee, AoE, Fire, Chaos, Duration
 Weapon: Any Sword
-No tier: not cut from an uncut gem; no passive, base item or unique grants it by name (sources such as other skills and shapeshift forms aren't traced)
+Granted by: Benevolence (unique Commander Sword)
 
 Dash through an enemy or target location, dealing damage as you travel. Can be used in Ready Stance to slash a tear in reality, causing chaotic flames to wash out over nearby enemies until the tear closes.
 

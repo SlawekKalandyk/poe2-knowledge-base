@@ -4,7 +4,7 @@ Unique belts · Base: Utility Belt
 Source: Drops from The King in the Mists in Crux of Nothingness
 
 Implicit:
-- Has (1-3) Charm Slot
+- Has (1-2) Charm Slot
 - 20% of Flask Recovery applied Instantly
 
 Mods:
